@@ -321,7 +321,7 @@ def event_page(ev, same_day, venue):
 
 def index_page(events):
     out = [head("Events in Columbia, MO · Full calendar of things to do · CoMo Events",
-                f"{len(events)} upcoming public events in Columbia, Missouri: Mizzou, downtown, music, food, family and more. Updated every two hours.",
+                f"{len(events)} upcoming public events in Columbia, Missouri: Mizzou, downtown, music, food, family and more. Updated every hour.",
                 f"{SITE}/e/", FALLBACK_IMAGE)]
     out.append('<h1 style="margin-top:4px">Upcoming events in Columbia, MO</h1>')
     out.append(f'<p class="desc" style="margin-top:0">{len(events)} public events from Mizzou, downtown venues, the library and more. '
@@ -408,7 +408,7 @@ def build_landing(events, venues_table, now):
     tonight = [ev for ev in upcoming if parse(ev["start"]).date() == today or (parse(ev["start"]) <= now and parse(ev.get("end") or ev["start"]) >= now)]
     pages.append(("tonight", landing_page("tonight", f"Things to do in Columbia, MO today & tonight · {now:%A, %B %-d}",
         "Things to do in Columbia, MO today and tonight",
-        f"{len(tonight)} events happening today in Columbia, Missouri: live music, Mizzou, downtown bars, family activities, theater and more. Updated every two hours.",
+        f"{len(tonight)} events happening today in Columbia, Missouri: live music, Mizzou, downtown bars, family activities, theater and more. Updated every hour.",
         tonight, "Nothing else is listed for today. See this weekend's events below.", [home, ("Tonight", f"{SITE}/tonight/")])))
 
     # this weekend (Fri-Sun; on a weekend day, the current one)
@@ -478,7 +478,7 @@ def build_landing(events, venues_table, now):
         top = f'<div class="facts">{" ".join(f"<span>{x}</span>" for x in facts)}</div>' if facts else ""
         pages.append((f"venues/{slug}", landing_page(f"venues/{slug}", f"{name} events · Columbia, MO schedule",
             f"{name} events in Columbia, MO",
-            f"{len(evs)} upcoming events at {name}{(', ' + addr) if addr else ''} in Columbia, Missouri. Dates, times, tickets and directions, updated every two hours.",
+            f"{len(evs)} upcoming events at {name}{(', ' + addr) if addr else ''} in Columbia, Missouri. Dates, times, tickets and directions, updated every hour.",
             evs, "No upcoming events are listed here right now.", [home, ("Venues", f"{SITE}/venues/"), (name, f"{SITE}/venues/{slug}/")], top,
             embed_section(name, slug))))
         vlinks.append((name, slug, len(evs)))
@@ -511,7 +511,7 @@ def embed_snippet(name, slug):
 def embed_section(name, slug):
     return (f'<h2>Add this calendar to your website</h2>'
             f'<p class="intro">Run {html.escape(name)} or a site about it? Paste this code into any web page to show its upcoming events. '
-            f'It updates itself every two hours and is free.</p>'
+            f'It updates itself every hour and is free.</p>'
             f'<textarea class="snippet" readonly aria-label="Embed code" onclick="this.select()">{html.escape(embed_snippet(name, slug))}</textarea>'
             f'<p class="btns" style="margin-top:4px"><button class="btn" type="button" '
             f'onclick="navigator.clipboard.writeText(document.querySelector(\'textarea.snippet\').value);this.textContent=\'Copied\'">Copy code</button> '
@@ -661,7 +661,7 @@ def build_seasons(events, now, active):
         h1 = f"{season['h1']} {label}"
         when = f" {season['name']} falls on {holiday:%A, %B %-d}." if holiday and holiday >= now.date() else ""
         intro = (f"{len(evs)} {season['name']} events in Columbia, Missouri: {season['blurb']}.{when} "
-                 "Updated every two hours from venues, Mizzou, the library and local organizers.")
+                 "Updated every hour from venues, Mizzou, the library and local organizers.")
         write_page(path, landing_page(path, h1, h1, intro, evs,
                    f"{season['name']} events will show up here as they are announced. Check this weekend's events below.",
                    [home, (h1, f"{SITE}/{path}/")]))

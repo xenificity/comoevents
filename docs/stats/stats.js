@@ -261,7 +261,7 @@
       tile(tiles, "Events listed now", fmt(d.feed.listedNow), "upcoming in Columbia");
       tile(tiles, "Events listed so far", fmt(d.totals.eventsAllTime), "since " + shortDay(parseDay(d.totals.firstDay)) + ", " + d.totals.firstDay.slice(0, 4));
       tile(tiles, "Venues covered", fmt(d.totals.venuesAllTime), "places with at least one event");
-      tile(tiles, "Sources", fmt(d.totals.sourcesNow), "calendars read every 2 hours");
+      tile(tiles, "Sources", fmt(d.totals.sourcesNow), "calendars read every hour");
     }
 
     // visitors

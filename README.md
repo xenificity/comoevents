@@ -76,7 +76,7 @@ CoMoEvents/Models          Event, EventStore (load/refresh/favorites), TimeWindo
 CoMoEvents/Views           MapScreen, UpcomingScreen, SavedScreen, EventList, EventDetailView
 CoMoEvents/Resources       bundled events.json snapshot
 scripts/update-feed.sh     rebuild + copy
-.github/workflows/feed.yml scheduled rebuild (every 2 hours)
+.github/workflows/feed.yml rebuild, started every hour by the Cloudflare Worker (social/), with a 3-hourly GitHub schedule as backup
 project.yml                XcodeGen spec; regenerate the project after adding files
 ```
 

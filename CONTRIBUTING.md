@@ -45,7 +45,7 @@ Good first asks:
 - Do not commit `CoMoEvents.xcodeproj` or `build/` (they are ignored) or `feed/cache/pages.json`.
 - After adding or renaming Swift files, run `xcodegen generate` again.
 - To refresh the events locally: `./scripts/update-feed.sh`. The first run takes a few minutes.
-  A GitHub Action also rebuilds `feed/events.json` every two hours on its own.
+  A GitHub Action also rebuilds `feed/events.json` every hour on its own.
 - Build from the terminal to check nothing broke:
   ```bash
   xcodebuild -project CoMoEvents.xcodeproj -scheme CoMoEvents \

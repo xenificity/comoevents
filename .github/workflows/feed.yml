@@ -1,8 +1,8 @@
 name: Rebuild event feed
 on:
   schedule:
-    - cron: "17 */2 * * *"   # every 2 hours
-  workflow_dispatch:   # also started every 2 hours by the Cloudflare Worker (social/, dispatchFeed)
+    - cron: "47 */3 * * *"   # backup only; the Cloudflare Worker starts it every hour at :17
+  workflow_dispatch:   # started every hour at :17 by the Cloudflare Worker (social/, dispatchFeed)
 # GitHub's schedule and the Worker can fire close together: run one at a time, never two side by side
 concurrency:
   group: feed

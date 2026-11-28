@@ -82,12 +82,13 @@ const PROVIDERS = {
 
 export default {
   // Every minute: approve new community posts (no manual review for now; Report/Block still work).
-  // Every minute: approve new posts. At :17 of every even UTC hour also start the GitHub feed rebuild. GitHub's
+  // Every minute: approve new posts. At :17 of every hour also start the GitHub feed rebuild (every 2 hours until
+  // Nov 28 2026). GitHub's
   // own schedule skips many runs (it ran every 6-12 hours in Nov 2026). This rides on the minute cron because a
   // second cron expression ("17 */2 * * *") never fired the dispatch on Nov 18 2026.
   async scheduled(event, env, ctx) {
     const t = new Date(event.scheduledTime || Date.now());
-    if (t.getUTCMinutes() === 17 && t.getUTCHours() % 2 === 0) ctx.waitUntil(dispatchFeed(env));
+    if (t.getUTCMinutes() === 17) ctx.waitUntil(dispatchFeed(env));
     ctx.waitUntil(approveNew(env).catch((e) => console.error("approve", String(e))));
   },
 

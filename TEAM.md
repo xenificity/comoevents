@@ -57,7 +57,7 @@ instructions and all the work are shared through GitHub.
 
 - Start by getting the latest files: `git pull` (or ask Claude to "pull the latest").
 - Do your work on a branch and open a pull request, as CONTRIBUTING.md describes. A robot
-  refreshes the feed on `main` every two hours, so direct pushes to `main` often collide.
+  refreshes the feed on `main` every hour, so direct pushes to `main` often collide.
 - Save drafts and results as files in the repository (for example `Marketing/drafts/`).
   A chat is private to the person who had it; a file in the repository is seen by everyone.
 - To change how an officer behaves, edit its file in `.claude/agents/` and open a pull
