@@ -1822,6 +1822,12 @@ def ig_nights(caption, posted):
         except ValueError:
             pass
     hm = None
+    rng = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)?\s*(?:-|–|—|to)\s*\d{1,2}(?::\d{2})?\s*(am|pm|a\.m\.|p\.m\.)", t)
+    if rng:                    # "5–6:30 PM" starts at 5 PM, not 6:30
+        h = int(rng.group(1)) % 12
+        if not (rng.group(3) or rng.group(4)).startswith("a"):
+            h += 12
+        return sorted(dates - closed), closed, (h, int(rng.group(2) or 0))
     m = re.search(r"\b(?:doors?(?:\s+open)?|starts?|music|show|party|opens?)\s*(?:at|@|:)?\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)?", t) \
         or re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(pm|p\.m\.)\b", t)
     if m:
@@ -1860,10 +1866,32 @@ def ig_event_name(caption):
     return None
 
 
+_IG_NOUNS = (r"meetup|meet-up|yoga|comedy|trivia|bingo|karaoke|open mic|workshop|class|market|concert|recital|show|party|"
+             r"tasting|screening|fundraiser|festival|social|mixer|brunch|crawl|tournament|showcase|jam|lecture|reading|tour|"
+             r"exhibit|exhibition|reception|celebration|gala|dance|night")
+_IG_PHRASE = re.compile(r"\b((?:[a-z][a-z'’-]*\s+){1,2}(?:" + _IG_NOUNS + r"))\b")
+_IG_FILLER = re.compile(r"^(?:(?:a|an|the|our|your|their|some|this|that|next|every|and|or|for|of|to|with|at|in|on|join|enjoy|"
+                        r"us|is|are|be|it|we|you|all|more|great|fun|little|big|first)\s+)+")
+
+
+def ig_phrase(caption):
+    """A plain event phrase when there is no Title Case name: #puppyyoga, "stand-up comedy", "breed meetup"."""
+    c = caption or ""
+    for tag in re.findall(r"#(\w+)", c):
+        m = re.match(r"^([a-z]{3,})(" + _IG_NOUNS.replace(" ", "") + r")$", tag.lower())
+        if m:
+            return f"{m.group(1)} {m.group(2)}".title()
+    for m in _IG_PHRASE.finditer(c.lower()):
+        p = _IG_FILLER.sub("", m.group(1)).strip()
+        if len(p.split()) >= 2 and not _IG_DAYWORDS.search(p.split()[0]):
+            return re.sub(r"(?:^|(?<=[\s-]))([a-z])", lambda x: x.group(1).upper(), p)
+    return None
+
+
 def ig_title(caption, use_name=True):
-    """The event's name: a Title Case event name if the caption has one, else its first real line,
-    or None when it is just "come party tonight"."""
-    named = ig_event_name(caption) if use_name else None
+    """The event's name: a Title Case event name if the caption has one, else a plain event phrase,
+    else its first real line, or None when it is just "come party tonight"."""
+    named = (ig_event_name(caption) or ig_phrase(caption)) if use_name else ig_phrase(caption)
     if named:
         return named
     for line in (caption or "").split("\n"):
@@ -1940,7 +1968,7 @@ _IG_NOT_EVENT = re.compile(r"\b(thank(?:s| you)|had a blast|last night|that'?s a
 
 _IG_NEVER = re.compile(r"\b(sales?\b|deals?\b|% off|merch|gift cards?|(?:vendor |volunteer )?applications?|apply\b|"
                         r"hiring|audition|election|vote\b|submissions?\b|submit\b|deadline|call for (?:art|artists|entries)|shop (?:local|small)|small business saturday|support (?:small|local)|"
-                        r"available for adoption|up for adoption|adoptable)", re.I)
+                        r"available for adoption|up for adoption|adoptable|angel tree|off the tree|turn (?:it|them) in\b|donations? (?:due|accepted))", re.I)
 
 
 def ig_is_event(caption, hm):
