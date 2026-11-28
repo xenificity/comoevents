@@ -680,6 +680,24 @@
    "title": "Speakeasy @ Regulation"
   },
   {
+   "_slug": "2026-mizzou-football-vs-oklahoma-1231c3",
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/"
+   ],
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Mizzou Football faces Oklahoma at Faurot Field in Columbia.",
+   "end": "2026-11-28T20:00:00-06:00",
+   "id": "1231c396380ee6f2",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/07/Mizzou-Football-2026.png",
+   "source": "baselocal",
+   "start": "2026-11-28T00:00:00-06:00",
+   "title": "2026 Mizzou Football vs. Oklahoma",
+   "venue": "Faurot Field"
+  },
+  {
    "_slug": "back-water-at-the-tavern-af4ca8",
    "categories": [
     "community"
@@ -1089,6 +1107,19 @@
    "venue": "Shanthi Mandir"
   },
   {
+   "_slug": "live-oklahoma-vs-missouri-football-2026-79c1bb",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "id": "79c1bbc5ed111a59",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9mZGVjMGFkMmE2YTQ0YWQzYzllOGJlZDNjMThkYTdjMzQwNjNiZTRkMTkzOWVkNjMxYWE2Y2E4YTQ0YjFiN2VmLXJpbWctdzEyMDAtaDY3NS1kYzA4MDgxOC1nbWlyP3Y9MTc5NTg1MTQwMA.avif",
+   "source": "allevents",
+   "start": "2026-11-28T14:15:00-06:00",
+   "title": "[#LIVE!] Oklahoma vs Missouri Football 2026",
+   "venue": "Faurot Field at Memorial Stadium, Columbia, Missouri, USA"
+  },
+  {
    "_slug": "crafternoon-9aff57",
    "alsoOn": [
     "https://allevents.in/columbia/crafternoon/200031129828815"
@@ -1123,16 +1154,15 @@
   {
    "_slug": "2026-mizzou-football-v-oklahoma-8689e0",
    "categories": [
-    "sports",
-    "family"
+    "sports"
    ],
    "category": "sports",
-   "description": "Children ages 2 and under receive free admission and do not require a ticket, provided they are seated on a parent or guardian lap. 2026 Mizzou Fo…",
-   "end": "2026-11-28T16:15:00-06:00",
    "id": "8689e0b929aef717",
-   "source": "macaronikid",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9lMWM0OGIzNjEzYzlhYTkxZDNmOGE1Nzg1M2I4YTc3MTU3ODVkMTQ4OWEzY2RjNWFkMmJlZDI1ZTRkN2UxYTZlLXJpbWctdzEwMjQtaDU3Ni1kYzVmNWE0YS1nbWlyLmpwZz92PTE3ODAyMjcwMzQ.avif",
+   "source": "allevents",
    "start": "2026-11-28T15:15:00-06:00",
-   "title": "2026 Mizzou Football v Oklahoma"
+   "title": "2026 Mizzou Football v Oklahoma",
+   "venue": "Faurot Field at Memorial Stadium"
   },
   {
    "_slug": "football-missouri-vs-oklahoma-9005c7",
@@ -1407,9 +1437,9 @@
   {
    "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party",
+    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/",
     "https://baselocal.com/mo/columbia/events/#jive-turkey-dj-dance-party",
-    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/"
+    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party"
    ],
    "categories": [
     "party",
@@ -1579,8 +1609,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
