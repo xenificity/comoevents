@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       handles:
-        description: "Instagram handles, space separated (no @). Empty = feed/instagram-candidates.txt. 'dry-run' = list the events feed/instagram-new.json would add"
+        description: "Instagram handles, space separated (no @). Empty = feed/instagram-candidates.txt. 'dry-run' = list the events feed/instagram.json gives now (reads every account: about 60 of Meta's 200 calls an hour)"
         required: false
         default: ""
 jobs:
@@ -23,6 +23,6 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           HANDLES: ${{ github.event.inputs.handles }}
         run: |
-          if [ "$HANDLES" = "dry-run" ]; then python3 scripts/instagram_probe.py --dry-run feed/instagram-new.json
+          if [ "$HANDLES" = "dry-run" ]; then IG_READ_ALL=1 python3 scripts/instagram_probe.py --dry-run feed/instagram.json
           elif [ -n "$HANDLES" ]; then python3 scripts/instagram_probe.py $HANDLES
           else python3 scripts/instagram_probe.py --file feed/instagram-candidates.txt; fi

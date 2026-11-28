@@ -1773,6 +1773,8 @@ def src_weekly(days):
 # Captions rarely name the event, so each row says how to title a night; days come from words like "tonight" or
 # "this Saturday" read against the post date, the time from "doors at 8", and "closed" posts cancel that day.
 IG_USER_ID = "17841421971247090"   # @como.event
+IG_CACHE_PATH = os.path.join(HERE, "cache", "instagram.json")   # last posts per account (public captions)
+IG_EVERY_HOURS = 3     # Meta allows ~200 calls an hour: read each account every 3 hours, reuse the cache between
 IG_CLOSED = {}   # venue name (lower) -> dates an account said it is closed; main() drops other listings there
 INSTAGRAM_PATH = os.path.join(HERE, "instagram.json")
 _IG_DAYS = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
@@ -1981,15 +1983,26 @@ def src_instagram(days):
         log("  instagram: no IG_TOKEN, skipped")
         return []
     now = dt.datetime.now(TZ)
-    out, ok, failed = [], 0, []
+    cache = load_json(IG_CACHE_PATH, {})
+    out, ok, failed, limited = [], 0, [], False
     for a in _ig_accounts():
         handle = a["handle"]
-        try:
-            posts = ig_fetch(handle, token)
-            ok += 1
-        except Exception as e:
-            failed.append(handle)
-            log(f"  instagram @{handle}: {e}")
+        slot = int(hashlib.sha1(handle.encode()).hexdigest(), 16) % IG_EVERY_HOURS
+        due = handle not in cache or now.hour % IG_EVERY_HOURS == slot or os.environ.get("IG_READ_ALL")
+        posts = (cache.get(handle) or {}).get("posts") or []
+        if due and not limited:
+            try:
+                posts = ig_fetch(handle, token)
+                cache[handle] = {"at": now.isoformat(timespec="seconds"), "posts": posts}
+                ok += 1
+            except Exception as e:
+                failed.append(handle)
+                log(f"  instagram @{handle}: {e}")
+                if "code 4:" in str(e) or "code 17:" in str(e) or "code 32:" in str(e):
+                    limited = True          # Meta's rate limit: stop asking this hour, use the cache
+                if handle not in cache:
+                    continue
+        elif handle not in cache:
             continue
         nights, closed, n_before = {}, set(), len(out)
         for p in posts:   # newest first
@@ -2060,8 +2073,16 @@ def src_instagram(days):
             if ev:
                 out.append(ev)
         log(f"  instagram @{handle}: {len(posts)} posts, {len(out) - n_before} events")
-    if failed and not ok:
+    keep = {a["handle"] for a in _ig_accounts()}
+    cache = {h: v for h, v in cache.items() if h in keep}
+    try:
+        os.makedirs(os.path.dirname(IG_CACHE_PATH), exist_ok=True)
+        json.dump(cache, open(IG_CACHE_PATH, "w"), ensure_ascii=False, indent=0)
+    except Exception as e:
+        log("  instagram cache not saved:", e)
+    if failed and not ok and not cache:
         raise RuntimeError(f"instagram: every account failed ({', '.join(failed[:5])})")   # carry the last run forward
+    log(f"  instagram: read {ok} accounts now, {len(failed)} failed{' (rate limit)' if limited else ''}, {len(out)} events")
     return out
 
 

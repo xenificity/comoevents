@@ -190,5 +190,9 @@ Read README.md first. Short version:
   "CoMo Events Feed" 1861177014910128, development mode, Ajay is admin). Token = never-expiring Page token in the IG_TOKEN
   repo secret, made by `scripts/instagram_token_setup.py` (Ajay runs it; it reads the Explorer token and App Secret hidden).
   Sent as an `Authorization: OAuth` header, never in a URL. `ig_nights()` reads "tonight"/"this Saturday"/12/5/"Dec 31"
-  against the post time, "doors at 8", and "closed <day>"; private-party posts are skipped. Never scrape Instagram pages or
+  against the post time, "doors at 8", and "closed <day>"; private-party posts are skipped. 63 accounts (venues, Mizzou orgs, dog
+  groups) in feed/instagram.json; `ig_is_event` keeps only posts with an event word or a time and never sales/applications/
+  adoptable-pet posts; `ig_event_name` pulls Title Case names. Meta allows ~200 calls/hour: each account is read every 3 hours
+  (hash slot) with posts cached in feed/cache/instagram.json; a code 4 rate-limit stops reading for that hour. Test handles
+  with the "Instagram probe" workflow (handles, or 'dry-run'); don't run it repeatedly or the hourly feed loses its quota. Never scrape Instagram pages or
   use Ajay's own login for this. Feed also refreshes hourly (worker at :17); ids are kept stable across runs in `dedupe`.

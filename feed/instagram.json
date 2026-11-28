@@ -1,8 +1,474 @@
 {
  "_readme": "Instagram accounts read by src_instagram (feed/aggregate.py) through Meta's Business Discovery API. Only Business or Creator accounts can be read. kind=venue: a fixed place, every post about a night becomes '<title>' at that place. kind=org: a group (student org, promoter); a post becomes an event only when the caption names a day AND a place (a known venue, a campus building, '📍 ...' or 'at <Place>'). title: template for venue nights ({weekday}); leave out to use the caption's first line. skip_weekdays: 0=Mon..6=Sun (covered elsewhere). Test new handles first with the 'Instagram probe' workflow.",
  "accounts": [
-  {"handle": "socialroomcomo", "kind": "venue", "name": "The Social Room", "venue": "The Social Room",
-   "address": "220 N 8th St, Columbia, MO 65201", "lat": 38.9536, "lng": -92.329, "time": "20:00", "hours": 5.5,
-   "category": "nightlife", "title": "{weekday} Night at The Social Room", "skip_weekdays": [6]}
+  {
+   "handle": "socialroomcomo",
+   "kind": "venue",
+   "name": "The Social Room",
+   "venue": "The Social Room",
+   "address": "220 N 8th St, Columbia, MO 65201",
+   "lat": 38.9536,
+   "lng": -92.329,
+   "time": "20:00",
+   "hours": 5.5,
+   "category": "nightlife",
+   "title": "{weekday} Night at The Social Room",
+   "skip_weekdays": [
+    6
+   ]
+  },
+  {
+   "handle": "9thcomo",
+   "kind": "venue",
+   "name": "9th Street Public House",
+   "venue": "9th Street Public House",
+   "address": "36 N 9th St, Columbia, MO 65201",
+   "category": "nightlife"
+  },
+  {
+   "handle": "endwelltaverna",
+   "kind": "venue",
+   "name": "Endwell Taverna",
+   "venue": "Endwell Taverna",
+   "category": "food"
+  },
+  {
+   "handle": "gunterhanscafe",
+   "kind": "venue",
+   "name": "Günter Hans",
+   "venue": "Günter Hans",
+   "address": "7 Hitt St, Columbia, MO 65201",
+   "lat": 38.951033,
+   "lng": -92.3285
+  },
+  {
+   "handle": "itapcomo",
+   "kind": "venue",
+   "name": "International Tap House",
+   "venue": "International Tap House",
+   "address": "308 S 9th St, Columbia, MO 65201",
+   "lat": 38.947813,
+   "lng": -92.3264,
+   "category": "nightlife"
+  },
+  {
+   "handle": "otrcomo",
+   "kind": "venue",
+   "name": "On The Rocks",
+   "venue": "On The Rocks",
+   "address": "1011 E Broadway, Columbia, MO",
+   "lat": 38.951586,
+   "lng": -92.3247,
+   "category": "nightlife"
+  },
+  {
+   "handle": "sonofaguncomo",
+   "kind": "venue",
+   "name": "Son of a Gun",
+   "venue": "Son of a Gun",
+   "address": "16 N 9th St, Columbia, MO",
+   "lat": 38.952136,
+   "lng": -92.3265,
+   "category": "nightlife"
+  },
+  {
+   "handle": "atriumcomo",
+   "kind": "venue",
+   "name": "The Atrium on Tenth",
+   "venue": "The Atrium on Tenth"
+  },
+  {
+   "handle": "toptenwines",
+   "kind": "venue",
+   "name": "Top Ten Wines",
+   "venue": "Top Ten Wines",
+   "address": "111 S 9th St #160, Columbia, MO 65201",
+   "lat": 38.950153,
+   "lng": -92.3263
+  },
+  {
+   "handle": "tropical_liqueurs",
+   "kind": "venue",
+   "name": "Tropical Liqueurs",
+   "venue": "Tropical Liqueurs",
+   "address": "515 E Broadway, Columbia, MO",
+   "lat": 38.9517,
+   "lng": -92.3329,
+   "category": "nightlife"
+  },
+  {
+   "handle": "fieldhousecomo",
+   "kind": "venue",
+   "name": "The Fieldhouse",
+   "venue": "The Fieldhouse",
+   "address": "1107 E Broadway, Columbia, MO",
+   "lat": 38.9516,
+   "lng": -92.3237,
+   "category": "nightlife"
+  },
+  {
+   "handle": "orr_street_studios",
+   "kind": "venue",
+   "name": "Orr Street Studios",
+   "venue": "Orr Street Studios Gallery",
+   "address": "106 Orr St, Columbia, MO",
+   "lat": 38.952697,
+   "lng": -92.3249,
+   "category": "arts"
+  },
+  {
+   "handle": "thepeacenook",
+   "kind": "venue",
+   "name": "Peace Nook",
+   "venue": "Peace Nook"
+  },
+  {
+   "handle": "sagerreeves",
+   "kind": "venue",
+   "name": "Sager Reeves Gallery",
+   "venue": "Sager Reeves Gallery",
+   "address": "1025 E Walnut St, Columbia, MO 65201",
+   "lat": 38.952635,
+   "lng": -92.3241,
+   "category": "arts"
+  },
+  {
+   "handle": "sixmileordinary",
+   "kind": "org",
+   "name": "Six Mile Ordinary"
+  },
+  {
+   "handle": "thirstyturtlecomo",
+   "kind": "venue",
+   "name": "Thirsty Turtle",
+   "venue": "Thirsty Turtle",
+   "address": "916 Business Loop 70 E, Columbia, MO 65201",
+   "lat": 38.963955,
+   "lng": -92.3302,
+   "category": "nightlife"
+  },
+  {
+   "handle": "trumansbarandgrill",
+   "kind": "venue",
+   "name": "Truman's Bar & Grill",
+   "venue": "Truman's Bar & Grill",
+   "category": "nightlife"
+  },
+  {
+   "handle": "boonehistory",
+   "kind": "venue",
+   "name": "Boone County History & Culture Center",
+   "venue": "Boone County History & Culture Center",
+   "address": "3801 Ponderosa St, Columbia, MO",
+   "lat": 38.907329,
+   "lng": -92.295
+  },
+  {
+   "handle": "yellowdogbookshop",
+   "kind": "venue",
+   "name": "Yellow Dog Bookshop",
+   "venue": "Yellow Dog Bookshop"
+  },
+  {
+   "handle": "columbiaballetacademy",
+   "kind": "org",
+   "name": "Columbia Ballet",
+   "category": "arts"
+  },
+  {
+   "handle": "northvillageartsdistrictcomo",
+   "kind": "venue",
+   "name": "North Village Arts District",
+   "venue": "North Village Arts District",
+   "address": "1019 E Walnut St",
+   "lat": 38.95275,
+   "lng": -92.3245,
+   "category": "arts"
+  },
+  {
+   "handle": "logboatbrewing",
+   "kind": "venue",
+   "name": "Logboat Brewing",
+   "venue": "Logboat Brewing Company",
+   "address": "504 Fay St",
+   "lat": 38.9567,
+   "lng": -92.3335
+  },
+  {
+   "handle": "buroakbrewing",
+   "kind": "venue",
+   "name": "Bur Oak Brewing",
+   "venue": "Bur Oak Brewing Company",
+   "address": "8250 Trade Center Dr",
+   "lat": 38.927,
+   "lng": -92.2459
+  },
+  {
+   "handle": "broadwaybrewery",
+   "kind": "venue",
+   "name": "Broadway Brewery",
+   "venue": "Broadway Brewery",
+   "address": "816 E Broadway",
+   "lat": 38.9514,
+   "lng": -92.329
+  },
+  {
+   "handle": "vaultcolumbia",
+   "kind": "venue",
+   "name": "Vault",
+   "venue": "Vault Cocktail Bar",
+   "address": "23 S 8th St, Columbia, MO 65201",
+   "lat": 38.950797,
+   "lng": -92.3289,
+   "category": "nightlife"
+  },
+  {
+   "handle": "accessarts",
+   "kind": "venue",
+   "name": "Access Arts",
+   "venue": "Access Arts",
+   "address": "1724 McAlester St, Columbia, MO 65201",
+   "lat": 38.959548,
+   "lng": -92.3123,
+   "category": "arts"
+  },
+  {
+   "handle": "mcgintyscomo",
+   "kind": "venue",
+   "name": "McGinty's Pub",
+   "venue": "McGinty's Pub",
+   "address": "1312 Old 63 S, Columbia, MO 65201",
+   "lat": 38.933306,
+   "lng": -92.3085,
+   "category": "nightlife"
+  },
+  {
+   "handle": "theunderstudycomo",
+   "kind": "venue",
+   "name": "The Understudy",
+   "venue": "The Understudy",
+   "address": "813 Cherry St, Columbia, MO 65201",
+   "lat": 38.9506,
+   "lng": -92.3297,
+   "category": "nightlife"
+  },
+  {
+   "handle": "bluestemmissouri",
+   "kind": "venue",
+   "name": "Bluestem Missouri Crafts",
+   "venue": "Bluestem Missouri Crafts",
+   "address": "13 S 9th St, Columbia, MO",
+   "lat": 38.95105,
+   "lng": -92.3265,
+   "category": "arts"
+  },
+  {
+   "handle": "comoparks",
+   "kind": "org",
+   "name": "Columbia Parks and Recreation"
+  },
+  {
+   "handle": "columbiacivicorchestra",
+   "kind": "org",
+   "name": "Columbia Civic Orchestra",
+   "category": "music"
+  },
+  {
+   "handle": "msamizzou",
+   "kind": "org",
+   "name": "Missouri Students Association",
+   "campus": true
+  },
+  {
+   "handle": "mizgetinvolved",
+   "kind": "org",
+   "name": "Mizzou Get Involved",
+   "campus": true
+  },
+  {
+   "handle": "mizzoulife",
+   "kind": "org",
+   "name": "Mizzou Life",
+   "campus": true
+  },
+  {
+   "handle": "mizzourec",
+   "kind": "org",
+   "name": "Mizzou Rec",
+   "venue": "MizzouRec",
+   "address": "1000 Rollins St",
+   "campus": true,
+   "category": "sports"
+  },
+  {
+   "handle": "mizzouesports",
+   "kind": "org",
+   "name": "Mizzou Esports",
+   "campus": true
+  },
+  {
+   "handle": "kcou881",
+   "kind": "org",
+   "name": "KCOU 88.1",
+   "campus": true,
+   "category": "music"
+  },
+  {
+   "handle": "caimizzou",
+   "kind": "org",
+   "name": "Cultural Association of India",
+   "campus": true
+  },
+  {
+   "handle": "mizzoulbc",
+   "kind": "org",
+   "name": "Legion of Black Collegians",
+   "campus": true
+  },
+  {
+   "handle": "jsa_mizzou",
+   "kind": "org",
+   "name": "Japanese Student Association",
+   "campus": true
+  },
+  {
+   "handle": "mso_mizzou",
+   "kind": "org",
+   "name": "Muslim Student Organization",
+   "campus": true
+  },
+  {
+   "handle": "mizzouhillel",
+   "kind": "org",
+   "name": "Mizzou Hillel",
+   "campus": true
+  },
+  {
+   "handle": "mizzoupha",
+   "kind": "org",
+   "name": "Mizzou Panhellenic",
+   "campus": true
+  },
+  {
+   "handle": "mizzoufsl",
+   "kind": "org",
+   "name": "Mizzou Fraternity & Sorority Life",
+   "campus": true
+  },
+  {
+   "handle": "mizzouthon",
+   "kind": "org",
+   "name": "Mizzouthon",
+   "campus": true
+  },
+  {
+   "handle": "mizzouclubdance",
+   "kind": "org",
+   "name": "Mizzou Club Dance",
+   "campus": true
+  },
+  {
+   "handle": "mu_improv",
+   "kind": "org",
+   "name": "MU Improv",
+   "venue": "The Shack",
+   "address": "901 Rollins St",
+   "campus": true,
+   "category": "arts"
+  },
+  {
+   "handle": "mizzoutheatre",
+   "kind": "org",
+   "name": "Mizzou Theatre",
+   "campus": true,
+   "category": "arts"
+  },
+  {
+   "handle": "mizzoumusic",
+   "kind": "org",
+   "name": "MU School of Music",
+   "campus": true,
+   "category": "music"
+  },
+  {
+   "handle": "universityconcertseries",
+   "kind": "org",
+   "name": "University Concert Series",
+   "category": "arts"
+  },
+  {
+   "handle": "mizzeum",
+   "kind": "venue",
+   "name": "Museum of Art and Archaeology",
+   "venue": "Museum of Art and Archaeology",
+   "category": "arts"
+  },
+  {
+   "handle": "mizzougpc",
+   "kind": "org",
+   "name": "Graduate Professional Council",
+   "campus": true
+  },
+  {
+   "handle": "mizzouaasb",
+   "kind": "org",
+   "name": "Mizzou Alumni Association Student Board",
+   "campus": true
+  },
+  {
+   "handle": "tigerpantry",
+   "kind": "org",
+   "name": "Tiger Pantry",
+   "campus": true
+  },
+  {
+   "handle": "mizzouydsa",
+   "kind": "org",
+   "name": "Mizzou YDSA",
+   "campus": true
+  },
+  {
+   "handle": "midmopride",
+   "kind": "org",
+   "name": "Mid-Missouri PrideFest"
+  },
+  {
+   "handle": "columbiatrackclubmo",
+   "kind": "org",
+   "name": "Columbia Track Club",
+   "category": "sports"
+  },
+  {
+   "handle": "riffmusicalimprov",
+   "kind": "org",
+   "name": "Riff! Musical Improv",
+   "category": "arts"
+  },
+  {
+   "handle": "cmhspets",
+   "kind": "org",
+   "name": "Central Missouri Humane Society"
+  },
+  {
+   "handle": "unchainedmelodies",
+   "kind": "org",
+   "name": "Unchained Melodies Dog Rescue"
+  },
+  {
+   "handle": "the_spay_neuter_project",
+   "kind": "org",
+   "name": "Spay Neuter Project"
+  },
+  {
+   "handle": "lizziandroccos",
+   "kind": "venue",
+   "name": "Lizzi & Rocco's",
+   "venue": "Lizzi & Rocco's Natural Pet Market"
+  },
+  {
+   "handle": "columbiacaninesportscenter",
+   "kind": "org",
+   "name": "Columbia Canine Sports Center"
+  }
  ]
 }
