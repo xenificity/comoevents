@@ -184,3 +184,10 @@ Read README.md first. Short version:
   - Debug-only test overrides: `SIMCTL_CHILD_FEED_URL=http://localhost:8765/events.json`, `SIMCTL_CHILD_WORKER_URL=http://localhost:8799` (wrangler dev --local --var DEV:1); web: localStorage `como.api`.
   - New feed sources: valhallasgate + hexagonalley (ICS_SITES), src_divebar, src_cps (school arts), src_weekly (`feed/weekly.json`), src_pierpont. Daily check: `scripts/check_feed.py`.
 - Nov 2026 source check (week of Nov 23): no new readers added. Existing readers all fine (`src_mizzouarts` events appear under source `mizzou`; `src_caam` returns 0 only because the next concerts are not posted yet, the page is parsed fine). Not added yet: events.abc17news.com (WordPress Tribe, but 403 to non-browser clients: bot block), mostateparks.com upcoming-events (statewide list, location only on each event page: too many fetches), columbiaorchestra.org / truefalse.org / broadwaybrewery.com / themissouritheatre.org (no feed or JSON-LD events, text only), logboatbrewing.com and columbiaartleague.org events (Squarespace but no /events collection), columbiaaudubon.org and gocomo.com (JS challenge page). Guessing `?ical=1` / Tribe REST on ~30 Columbia domains found no open ones.
+- Instagram-only venues (Nov 2026): `src_instagram` reads `INSTAGRAM_VENUES` (now @socialroomcomo) through Meta's Business
+  Discovery API as @como.event (IG user 17841421971247090, linked to the CoMo Events Facebook Page 1410430142161289; Meta app
+  "CoMo Events Feed" 1861177014910128, development mode, Ajay is admin). Token = never-expiring Page token in the IG_TOKEN
+  repo secret, made by `scripts/instagram_token_setup.py` (Ajay runs it; it reads the Explorer token and App Secret hidden).
+  Sent as an `Authorization: OAuth` header, never in a URL. `ig_nights()` reads "tonight"/"this Saturday"/12/5/"Dec 31"
+  against the post time, "doors at 8", and "closed <day>"; private-party posts are skipped. Never scrape Instagram pages or
+  use Ajay's own login for this. Feed also refreshes hourly (worker at :17); ids are kept stable across runs in `dedupe`.

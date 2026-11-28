@@ -19,6 +19,8 @@ jobs:
           python-version: "3.12"
       - run: pip install requests python-dateutil pillow
       - run: python3 feed/aggregate.py --max-geocode 40
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}   # Instagram-only venues (src_instagram); empty = skipped
       - run: python3 scripts/make_covers.py   # cover pictures for events without one (Chrome is on the runner)
       - run: cp feed/events.json docs/events.json && cp feed/venues.json docs/venues.json && cp feed/search.json docs/search.json   # same-origin copies for the web app
       - run: python3 scripts/build_event_pages.py   # one page per event for Google's event search + sitemap

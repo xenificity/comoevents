@@ -1765,6 +1765,122 @@ def src_weekly(days):
     return out
 
 
+# ---------- Instagram-only venues (Meta Business Discovery API) ----------
+# Some places post their nights only on Instagram. Meta's Business Discovery API lets our own business account
+# (@como.event, linked to the CoMo Events Facebook Page) read another business account's public posts. The
+# token lives in the IG_TOKEN secret (a never-expiring Page token from scripts/instagram_token_setup.sh, Meta app
+# "CoMo Events Feed" 1861177014910128). It is sent in a header, never in a URL, so it cannot end up in a log.
+# Captions rarely name the event, so each row says how to title a night; days come from words like "tonight" or
+# "this Saturday" read against the post date, the time from "doors at 8", and "closed" posts cancel that day.
+IG_USER_ID = "17841421971247090"   # @como.event
+INSTAGRAM_VENUES = {
+    "socialroomcomo": {"venue": "The Social Room", "address": "220 N 8th St, Columbia, MO 65201",
+                       "lat": 38.9536, "lng": -92.329, "time": "20:00", "hours": 5.5, "category": "nightlife",
+                       "title": "{weekday} Night at The Social Room",
+                       "skip_weekdays": [6]},   # Sundays come from weekly.json (Sloppy Sunday)
+}
+_IG_DAYS = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
+_IG_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def ig_nights(caption, posted):
+    """Which nights a caption is about, read against the post's local time.
+    Returns (open dates, closed dates, (hour, minute) or None). "Closed today, come back Friday" closes only today:
+    a day counts as closed when it is named within a few words after "closed"."""
+    t = (caption or "").lower()
+    closed = set()
+    for m in re.finditer(r"\bclosed\b(?! (?:party|event|set))", t):
+        near = t[m.end():m.end() + 22]
+        cd, _, _ = ig_nights(near, posted) if near.strip() else ([], set(), None)
+        closed.update(cd or [posted.date()])
+        t = t[:m.start()] + " " * (m.end() + 22 - m.start()) + t[m.end() + 22:]   # do not read those days again
+    t = t.strip()
+    day = posted.date()            # a "tonight" posted at 3 AM means the coming evening: same date
+    dates = set()
+    if re.search(r"\btonigh?t+\b|\btoday\b|\btonite\b", t):
+        dates.add(day)
+    for m in re.finditer(r"\b(?:(this|next)\s+)?(mon|tues|wednes|thurs|fri|satur|sun)day(?:s)?\b", t):
+        wd = _IG_DAYS[m.group(2) + "day"]
+        d = day + dt.timedelta(days=(wd - day.weekday()) % 7)
+        if m.group(1) == "next" and (d - day).days < 2:
+            d += dt.timedelta(days=7)
+        dates.add(d)
+    if re.search(r"\bthis weekend\b", t):
+        for wd in (4, 5):
+            dates.add(day + dt.timedelta(days=(wd - day.weekday()) % 7))
+    for m in re.finditer(r"\b(\d{1,2})/(\d{1,2})\b", t):
+        mo, dd = int(m.group(1)), int(m.group(2))
+        try:
+            d = dt.date(day.year + (1 if mo < day.month - 6 else 0), mo, dd)
+            if (d - day).days >= -1: dates.add(d)
+        except ValueError:
+            pass
+    for m in re.finditer(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b", t):
+        try:
+            mo = _IG_MONTHS[m.group(1)]
+            d = dt.date(day.year + (1 if mo < day.month - 6 else 0), mo, int(m.group(2)))
+            if (d - day).days >= -1: dates.add(d)
+        except ValueError:
+            pass
+    hm = None
+    m = re.search(r"\b(?:doors?(?:\s+open)?|starts?|music|show|party|opens?)\s*(?:at|@|:)?\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)?", t) \
+        or re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(pm|p\.m\.)\b", t)
+    if m:
+        h = int(m.group(1)) % 12
+        if not (m.group(3) or "").startswith("a"):
+            h += 12            # nightlife: a bare "8" means 8 PM
+        hm = (h, int(m.group(2) or 0))
+    return sorted(dates - closed), closed, hm
+
+
+def src_instagram(days):
+    token = os.environ.get("IG_TOKEN")
+    if not token:
+        log("  instagram: no IG_TOKEN, skipped")
+        return []
+    now = dt.datetime.now(TZ)
+    out = []
+    for handle, v in INSTAGRAM_VENUES.items():
+        fields = f"business_discovery.username({handle}){{media.limit(30){{caption,timestamp,permalink}}}}"
+        r = S.get(f"https://graph.facebook.com/v27.0/{IG_USER_ID}", params={"fields": fields},
+                  headers={"Authorization": "OAuth " + token}, timeout=30)
+        if r.status_code != 200:
+            err = (r.json().get("error") or {}) if r.headers.get("content-type", "").startswith("application/json") else {}
+            raise RuntimeError(f"instagram {handle}: HTTP {r.status_code} {err.get('code')} {str(err.get('message'))[:120]}")
+        posts = ((r.json().get("business_discovery") or {}).get("media") or {}).get("data") or []
+        nights, closed = {}, set()
+        for p in posts:   # newest first
+            posted = dt.datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(TZ)
+            if (now - posted).days > 14:
+                continue
+            ds, shut, hm = ig_nights(p.get("caption"), posted)
+            closed |= shut
+            if re.search(r"\bprivate\b|\bmembers only\b|\binvite only\b", (p.get("caption") or "").lower()):
+                closed |= set(ds)     # a private party is not a public event
+                continue
+            for d in ds:
+                if d not in nights:     # the newest post about a night wins
+                    nights[d] = (p, hm)
+        for d, (p, hm) in sorted(nights.items()):
+            if d in closed or d.weekday() in v.get("skip_weekdays", []):
+                continue
+            hh, mm = hm or tuple(int(x) for x in v["time"].split(":"))
+            start = dt.datetime.combine(d, dt.time(hh, mm), TZ)
+            if start < now - dt.timedelta(hours=3) or (start - now).days > days:
+                continue
+            title = v["title"].format(weekday=start.strftime("%A"))
+            caption = re.sub(r"\s+", " ", p.get("caption") or "").strip()
+            ev = make_event("instagram", v["venue"], f"{handle}|{d}", title, start,
+                            start + dt.timedelta(hours=float(v.get("hours") or 3)),
+                            venue=v["venue"], address=v["address"], lat=v["lat"], lng=v["lng"],
+                            url=p.get("permalink"), category=v.get("category") or "nightlife",
+                            description=(caption + " (from @" + handle + " on Instagram)")[:600], organizer=v["venue"])
+            if ev:
+                out.append(ev)
+        log(f"  instagram @{handle}: {len(posts)} posts, {len(out)} nights, closed {sorted(str(c) for c in closed)}")
+    return out
+
+
 DIVEBAR = ("Dive Bar", "1116 Business Loop 70 E, Columbia, MO 65201", 38.9638, -92.3234, "https://divebarcomo.com/live-music/")
 _DIVE_TIME = re.compile(r"(\d{1,2})(?::(\d{2}))?\s*(?:-\s*\d{1,2}(?::\d{2})?\s*)?([ap])\.?m\b", re.I)
 
@@ -1883,7 +1999,7 @@ def src_pierpont(days):
 SOURCES = [src_mizzou, src_engage, src_visitcolumbia, src_eventbrite, src_allevents, src_baselocal, src_bluenote, src_dbrl,
            src_posh, src_tribe, src_vox, src_ics, src_extra,
            src_squarespace, src_ragtag, src_stephens, src_talkinghorse, src_mizzouarts, src_wealwaysswing, src_lyceum, src_caam,
-           src_tockify, src_ccis, src_macaronikid, src_comotickets, src_chamber, src_runsignup, src_pierpont, src_divebar, src_cps, src_weekly]
+           src_tockify, src_ccis, src_macaronikid, src_comotickets, src_chamber, src_runsignup, src_pierpont, src_divebar, src_cps, src_weekly, src_instagram]
 
 # ----------------------------------------------------------------- merge
 DEDUPE_STOP = set("the a an of at in on and or for with to vs v am pm presents presented by featuring feat ft live event "
