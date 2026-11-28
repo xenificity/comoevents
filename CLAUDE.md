@@ -176,6 +176,7 @@ Read README.md first. Short version:
 - Version 1.3 (Nov 2026), app and web:
   - Places tab: `scripts/build_places.py` builds `docs/places.json` (+ app snapshot `CoMoEvents/Resources/places.json`) from Visit Columbia's directory API plus `feed/places-extra.json` (hand rows win). Friends moved under Saved (toolbar button / `router.showFriends`; web `#friends-btn`).
   - Free food: `freefood` concept in feed/search.json tags events; `store.freeFoodOnly` (iOS) / `state.freeFood` (web) filter map + Upcoming.
+  - Dogs (Nov 2026, iOS 1.3.1): `dogs` concept (search.json; excludes hot/corn dogs), `store.dogsOnly` + `DogsChip` (MapScreen.swift) / `state.dogs` + `isDog` (app.js), link comoevents://dogs.
   - Worker (no sign-in): `POST /report` + `GET /fixes` (KV `rep:<event>:<kind>:<value>:<reporter>`; a fix needs 3 distinct reporters; aggregate.py `apply_user_fixes` applies time/place/cancelled each run). `POST /invite`, `GET /invite/<id>`, `POST /invite/<id>/rsvp` (KV `inv:<id>`, deleted a week after the event); invite page `docs/in/index.html`.
   - Game day: `GameDay.swift` / `docs/extras.js` homeGame + plan (preview: Debug env `GAMEDAY=2026-11-21`, web `?gameday=2026-11-21`). Links: comoevents://places, freefood, gameday, weekend.
   - Weekend digest: NotificationService `weekendRequests` (Thu 6 PM, Fri 3 PM, 3 weekends; picks 14 days so pending stays under 64). Test: `SIMCTL_CHILD_WEEKEND_TEST=1`.

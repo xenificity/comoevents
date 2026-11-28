@@ -20,6 +20,7 @@ final class EventStore: ObservableObject {
     @Published var audience: Audience? = nil
     /// "Free food" filter, shared by the map and Upcoming.
     @Published var freeFoodOnly = false
+    @Published var dogsOnly = false
     @Published private(set) var favorites: Set<String> {
         didSet {
             UserDefaults.standard.set(Array(favorites), forKey: "favorites")
@@ -153,6 +154,7 @@ final class EventStore: ObservableObject {
             && e.suits(audience)
             && e.belongs(to: categories)
             && (!freeFoodOnly || e.isFreeFood)
+            && (!dogsOnly || e.isDogEvent)
             && (q.isEmpty || e.title.lowercased().contains(q) || (e.venue ?? "").lowercased().contains(q))
         }
     }

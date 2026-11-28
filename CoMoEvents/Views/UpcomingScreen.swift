@@ -15,7 +15,7 @@ struct UpcomingScreen: View {
     @State private var personalPicks = false
 
     private var inputs: String {
-        "\(search)|\(categories.map(\.rawValue).sorted().joined())|\(store.audience?.rawValue ?? "")|\(store.freeFoodOnly)|\(store.events.count)|\(store.generatedAt?.timeIntervalSince1970 ?? 0)|\(account.profile.interests.sorted().joined())|\(store.favorites.count)|\(attendance.mine.count)"
+        "\(search)|\(categories.map(\.rawValue).sorted().joined())|\(store.audience?.rawValue ?? "")|\(store.freeFoodOnly)|\(store.dogsOnly)|\(store.events.count)|\(store.generatedAt?.timeIntervalSince1970 ?? 0)|\(account.profile.interests.sorted().joined())|\(store.favorites.count)|\(attendance.mine.count)"
     }
     private func recompute() {
         let smart = SmartSearch.shared
@@ -112,6 +112,7 @@ struct UpcomingScreen: View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
                 FreeFoodChip()
+                DogsChip()
                 ForEach(Category.allCases) { c in
                     let on = categories.contains(c)
                     Button {

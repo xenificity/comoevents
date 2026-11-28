@@ -26,6 +26,7 @@ struct ContentView: View {
             else { ContentUnavailableView("No home game today", systemImage: "trophy", description: Text("Game day mode turns on when Mizzou plays at home.")) }
         }
         .onChange(of: router.pendingFreeFood) { _, on in if on { store.freeFoodOnly = true; router.pendingFreeFood = false } }
+        .onChange(of: router.pendingDogs) { _, on in if on { store.dogsOnly = true; router.pendingDogs = false } }
         .sheet(item: Binding(get: { router.pendingEventID.flatMap { id in store.events.first { $0.id == id } } },
                              set: { if $0 == nil { router.pendingEventID = nil } })) { e in
             NavigationStack { EventDetailView(event: e) }

@@ -12,6 +12,7 @@ final class Router: ObservableObject {
     @Published var showFriends = false
     /// comoevents://freefood turns the Free food filter on; comoevents://gameday opens the game day plan.
     @Published var pendingFreeFood = false
+    @Published var pendingDogs = false   // comoevents://dogs
     @Published var showGameDay = false
     /// When the submit sheet opens, start with the QR scanner.
     @Published var scanOnOpen = false
@@ -30,6 +31,7 @@ final class Router: ObservableObject {
         case "friends": tab = .saved; showFriends = true
         case "places": tab = .places
         case "freefood": tab = .upcoming; pendingFreeFood = true
+        case "dogs": tab = .upcoming; pendingDogs = true
         case "gameday": tab = .map; showGameDay = true
         case "weekend": tab = .upcoming; pendingSearch = "this weekend"
         case "upcoming":

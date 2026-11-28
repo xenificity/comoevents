@@ -3,7 +3,7 @@
   --y:#FFD600;--gold:#EDAD00;--ink:#121214;--text:#111114;--muted:#6b6b74;--page:#f6f6f8;
   --glass:rgba(255,255,255,.62);--glass2:rgba(255,255,255,.8);--edge:rgba(255,255,255,.75);
   --shadow:0 10px 30px rgba(20,20,40,.12);--live:#ff3b30;--green:#34c759;
-  --party:#ff4090;--music:#8c4dff;--nightlife:#5856d6;--food:#ff453a;--arts:#00b3bf;--sports:#ff9f0a;--family:#30d158;--campus:#ffd60a;--religious:#a2845e;--community:#0a84ff;
+  --party:#ff4090;--music:#8c4dff;--nightlife:#5856d6;--food:#ff453a;--arts:#00b3bf;--sports:#ff9f0a;--family:#30d158;--campus:#ffd60a;--religious:#a2845e;--dog:#b07a4f;--community:#0a84ff;
   --tabbar:78px;
 }
 *{box-sizing:border-box}
@@ -361,6 +361,7 @@ a{color:inherit}
 
 /* ---------- 1.3: Places, Who's in?, reports, game day ---------- */
 .chip.freefood .dot{background:var(--food)}
+.chip.dogs .dot{background:var(--dog)}
 .chips .chip.small{padding:6px 12px}
 .xsheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.28)}
 .xsheet-card{width:100%;max-width:640px;max-height:86vh;overflow-y:auto;border-radius:28px 28px 0 0;padding:14px 18px calc(22px + env(safe-area-inset-bottom));background:var(--page,rgba(255,255,255,.94));animation:up .25s ease-out}

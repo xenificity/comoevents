@@ -24,6 +24,7 @@
     party: "M14.5 2l1.1 2.4L18 5.5l-2.4 1.1L14.5 9l-1.1-2.4L11 5.5l2.4-1.1zM4 22l3-10 7 7-10 3zm15-9l.8 1.7 1.7.8-1.7.8L19 18l-.8-1.7-1.7-.8 1.7-.8z",
     music: "M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z",
     nightlife: "M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z",
+    paw: "M4.5 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm4.5-4a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm6 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm4.5 4a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm-2.16 2.86c-.87-1.02-1.6-1.89-2.48-2.91-.46-.54-1.05-1.08-1.75-1.32-.11-.04-.22-.07-.33-.09-.25-.04-.52-.04-.78-.04s-.53 0-.79.05c-.11.02-.22.05-.33.09-.7.24-1.28.78-1.75 1.32-.87 1.02-1.6 1.89-2.48 2.91-1.31 1.31-2.92 2.76-2.62 4.79.29 1.02 1.02 2.03 2.33 2.32.73.15 3.06-.44 5.54-.44h.18c2.48 0 4.81.58 5.54.44 1.31-.29 2.04-1.31 2.33-2.32.31-2.04-1.3-3.49-2.61-4.8z",
     food: "M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z",
     arts: "M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9zm5.5 11c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm-3-4c-.83 0-1.5-.67-1.5-1.5S13.67 6 14.5 6s1.5.67 1.5 1.5S15.33 9 14.5 9zM5 11.5c0-.83.67-1.5 1.5-1.5S8 10.67 8 11.5 7.33 13 6.5 13 5 12.33 5 11.5zm6-4c0 .83-.67 1.5-1.5 1.5S8 8.33 8 7.5 8.67 6 9.5 6s1.5.67 1.5 1.5z",
     sports: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2c1.3 0 2.5.3 3.6.9L12 8.3 8.4 4.9C9.5 4.3 10.7 4 12 4zM4 12c0-1.9.7-3.7 1.8-5.1L9 11v2l-3.2 4.1A7.96 7.96 0 0 1 4 12zm8 8c-1.3 0-2.5-.3-3.6-.9L12 15.7l3.6 3.4c-1.1.6-2.3.9-3.6.9zm6.2-2.9L15 13v-2l3.2-4.1A7.96 7.96 0 0 1 20 12c0 1.9-.7 3.7-1.8 5.1z",
@@ -96,7 +97,7 @@
   };
   var state = {
     events: [], generatedAt: null, error: null,
-    tab: "map", window: "today", categories: new Set(), audience: "", search: "", freeFood: false,
+    tab: "map", window: "today", categories: new Set(), audience: "", search: "", freeFood: false, dogs: false,
     favorites: new Set(store.load("favorites", [])),
     profile: store.load("profile", { name: "", audience: "", interests: [] }),
     sounds: store.load("sounds", true),
@@ -174,10 +175,13 @@
     var cats = opts.categories || state.categories;
     if (cats.size && !kinds(e).some(function (k) { return cats.has(k); })) return false;
     if (("freeFood" in opts ? opts.freeFood : state.freeFood) && !isFreeFood(e)) return false;
+    if (("dogs" in opts ? opts.dogs : state.dogs) && !isDog(e)) return false;
     return true;
   }
   /** Events that mention free food (feed tag "freefood", from feed/search.json). */
   function isFreeFood(e) { return (e.tags || []).some(function (t) { return t === "freefood" || t === "freefood~"; }); }
+  /** Dog events: adoptions, pet photos, yappy hours, dog-friendly nights (feed tag "dogs"). */
+  function isDog(e) { return (e.tags || []).some(function (t) { return t === "dogs" || t === "dogs~"; }); }
   function goingCount(e) { return window.Cloud && Cloud.count ? Cloud.count(e.id).going : 0; }
   /** Filtered events. With a search: ranked best first (search.js), else by start time. */
   function query(opts) {
@@ -334,6 +338,10 @@
     ff.type = "button"; ff.style.setProperty("--c", "var(--food)"); ff.title = "Events that mention free food";
     ff.onclick = function () { state.freeFood = !state.freeFood; if (state.freeFood) track("click/free-food"); renderControls(); recompute(); };
     container.appendChild(ff);
+    var dg = el("button", "chip glass dogs" + (state.dogs ? " on" : ""), '<span class="dot">' + ic("paw") + "</span>Dogs");
+    dg.type = "button"; dg.style.setProperty("--c", "var(--dog)"); dg.title = "Dog events: adoptions, pet photos, dog-friendly nights";
+    dg.onclick = function () { state.dogs = !state.dogs; if (state.dogs) track("click/dogs"); renderControls(); recompute(); };
+    container.appendChild(dg);
     Object.keys(CATS).forEach(function (k) {
       var on = state.categories.has(k);
       var b = el("button", "chip glass" + (on ? " on" : "") + (state.categories.size && !on ? " dim" : ""), '<span class="dot">' + ic(k) + "</span>" + CATS[k].label);
@@ -1121,7 +1129,7 @@
     esc: esc, el: el, ic: ic, whenText: whenText, timeText: timeText, kind: kind, kinds: kinds, CATS: CATS, isLive: isLive,
     effectiveEnd: effectiveEnd, startOfDay: startOfDay, inWindow: inWindow, siteRoot: siteRoot, track: track,
     directionsURL: directionsURL, bigCard: bigCard, miniCard: miniCard, recompute: recompute, fmtTime: fmtTime, fmtDay: fmtDay,
-    isFreeFood: isFreeFood, store: store, renderControls: renderControls };
+    isFreeFood: isFreeFood, isDog: isDog, store: store, renderControls: renderControls };
 
   // ---------- load ----------
   if (window.SmartSearch) {

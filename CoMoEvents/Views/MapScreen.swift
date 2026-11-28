@@ -32,7 +32,7 @@ struct MapScreen: View {
     private var zoomedIn: Bool { cameraDistance <= 6000 }
     /// Everything the cached lists depend on, in one value so a single onChange covers it.
     private var inputs: String {
-        "\(window.rawValue)|\(categories.map(\.rawValue).sorted().joined())|\(store.audience?.rawValue ?? "")|\(store.freeFoodOnly)|\(store.events.count)|\(store.generatedAt?.timeIntervalSince1970 ?? 0)|\(String(format: "%.5f", cellDegrees))"
+        "\(window.rawValue)|\(categories.map(\.rawValue).sorted().joined())|\(store.audience?.rawValue ?? "")|\(store.freeFoodOnly)|\(store.dogsOnly)|\(store.events.count)|\(store.generatedAt?.timeIntervalSince1970 ?? 0)|\(String(format: "%.5f", cellDegrees))"
     }
 
     private func recompute() {
@@ -339,6 +339,32 @@ struct FreeFoodChip: View {
     }
 }
 
+/// "Dogs" toggle: adoptions, pet photos, yappy hours and dog-friendly nights.
+struct DogsChip: View {
+    @EnvironmentObject var store: EventStore
+    var compact = false
+    var body: some View {
+        let on = store.dogsOnly
+        Button {
+            SoundPlayer.tap()
+            withAnimation(.snappy(duration: 0.25)) { store.dogsOnly.toggle() }
+            if store.dogsOnly { Analytics.tap("dogs") }
+        } label: {
+            HStack(spacing: 5) {
+                Image(systemName: "pawprint.fill").font(.system(size: compact ? 11 : 12, weight: .bold)).foregroundStyle(.white)
+                    .frame(width: 22, height: 22).background(Color(red: 0.69, green: 0.48, blue: 0.31), in: Circle())
+                Text("Dogs").font(compact ? .caption2.weight(.bold) : .caption.weight(.bold))
+            }
+            .padding(.leading, 4).padding(.trailing, 10).padding(.vertical, compact ? 4 : 6)
+            .foregroundStyle(on ? Theme.ink : .primary)
+            .glass(Capsule(), tint: on ? Theme.yellow : nil, interactive: true)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Dog events only")
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+}
+
 /// Small legend so the symbols explain themselves.
 struct CategoryLegend: View {
     @Binding var selected: Set<Category>
@@ -346,6 +372,7 @@ struct CategoryLegend: View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
                 FreeFoodChip(compact: true)
+                DogsChip(compact: true)
                 ForEach(Category.allCases) { c in
                     let on = selected.contains(c)
                     Button {

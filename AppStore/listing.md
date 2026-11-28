@@ -116,5 +116,6 @@ The biggest update yet.
 
 What's New:
 Events now stay fresh. The event list updates every hour, and the app checks for new and changed events whenever you come back to it, so a time or place that changed today shows up within the hour.
+New Dogs filter: find adoption days, pet photos, yappy hours and dog-friendly events with one tap.
 
 Notes for review: no new features, permissions or data collection. The app re-downloads the public event feed (same URL as before) when it returns to the foreground and every 20 minutes while open.
