@@ -1473,6 +1473,38 @@
     "ellis library"
    ],
    "venueStrong": true
+  },
+  "dogs": {
+   "label": "Dogs",
+   "query": [
+    "dog",
+    "dogs",
+    "dog event",
+    "dog events",
+    "dog friendly",
+    "dog-friendly",
+    "puppy",
+    "puppies",
+    "pup",
+    "pets",
+    "pet",
+    "pet friendly",
+    "adopt a dog",
+    "dog adoption",
+    "yappy hour"
+   ],
+   "match": [
+    "(?<!hot )(?<!corn )(?<!chili )(?<!top )\\b(dogs?|doggy|doggie|doggos?|pupp(y|ies)|pooch(es)?|canines?)\\b",
+    "\\bpups?\\b",
+    "\\bpets? (photos?|pictures?|portraits?|parade|costume|blessing|adoption|expo|fair|friendly|welcome|are welcome|night|day)\\b",
+    "\\b(furry|four[- ]legged) (friends?|family|fam|companions?)\\b",
+    "yappy hour",
+    "bark (in|at) the park",
+    "humane society",
+    "(adoptable|rescue|shelter) (dogs?|pets?|animals?)",
+    "reading to rover",
+    "\\bpaws\\b"
+   ]
   }
  }
 }
