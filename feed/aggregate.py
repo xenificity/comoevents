@@ -1773,6 +1773,7 @@ def src_weekly(days):
 # Captions rarely name the event, so each row says how to title a night; days come from words like "tonight" or
 # "this Saturday" read against the post date, the time from "doors at 8", and "closed" posts cancel that day.
 IG_USER_ID = "17841421971247090"   # @como.event
+IG_CLOSED = {}   # venue name (lower) -> dates an account said it is closed; main() drops other listings there
 INSTAGRAM_PATH = os.path.join(HERE, "instagram.json")
 _IG_DAYS = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
 _IG_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -1951,6 +1952,8 @@ def src_instagram(days):
             else:
                 for d in ds:
                     nights.setdefault((d, ""), (p, hm, None, None))   # the newest post about a night wins
+        if a.get("kind") != "org" and a.get("venue"):
+            IG_CLOSED.setdefault(a["venue"].lower(), set()).update(closed)
         for (d, _), (p, hm, title, place) in sorted(nights.items()):
             if d in closed or d.weekday() in a.get("skip_weekdays", []):
                 continue
@@ -2510,6 +2513,11 @@ def main():
     save_json(PAGECACHE_PATH, PAGECACHE)
 
     merged = dedupe(kept, previous=previous)
+    if IG_CLOSED:   # "closed this Sunday" on a venue's Instagram cancels that day's weekly listing there too
+        before = len(merged)
+        merged = [e for e in merged if e["start"][:10] not in {str(d) for d in IG_CLOSED.get((e.get("venue") or "").lower(), ())}]
+        if len(merged) < before:
+            log(f"instagram: dropped {before - len(merged)} listing(s) on days the venue posted it is closed")
     merged = apply_user_fixes(merged)
     # Only the next two months: events further out are often placeholders and aren't taken seriously.
     horizon = now + dt.timedelta(days=HORIZON_DAYS)
