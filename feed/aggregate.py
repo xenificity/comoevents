@@ -1858,10 +1858,10 @@ def ig_event_name(caption):
     return None
 
 
-def ig_title(caption):
+def ig_title(caption, use_name=True):
     """The event's name: a Title Case event name if the caption has one, else its first real line,
     or None when it is just "come party tonight"."""
-    named = ig_event_name(caption)
+    named = ig_event_name(caption) if use_name else None
     if named:
         return named
     for line in (caption or "").split("\n"):
@@ -1937,7 +1937,7 @@ _IG_NOT_EVENT = re.compile(r"\b(thank(?:s| you)|had a blast|last night|that'?s a
 
 
 _IG_NEVER = re.compile(r"\b(sales?\b|deals?\b|% off|merch|gift cards?|(?:vendor |volunteer )?applications?|apply\b|"
-                        r"hiring|audition|election|vote\b|shop (?:local|small)|small business saturday|support (?:small|local)|"
+                        r"hiring|audition|election|vote\b|submissions?\b|submit\b|deadline|call for (?:art|artists|entries)|shop (?:local|small)|small business saturday|support (?:small|local)|"
                         r"available for adoption|up for adoption|adoptable)", re.I)
 
 
@@ -2010,6 +2010,8 @@ def src_instagram(days):
                 else:
                     place = (a.get("venue"), a.get("address"))
                 title = ig_title(cap)
+                if title and place and place[0] and title.lower() in place[0].lower():
+                    title = ig_title(cap, use_name=False)     # "Sumits Hot Yoga" is the place, not the event
                 if not place or not place[0] or not title:
                     continue          # needs a name and a place to be worth a pin
                 for d in ds:
@@ -2019,6 +2021,15 @@ def src_instagram(days):
                     nights.setdefault((d, ""), (p, hm, None, None))   # the newest post about a night wins
         if a.get("kind") != "org" and a.get("venue"):
             IG_CLOSED.setdefault(a["venue"].lower(), set()).update(closed)
+        words = lambda t: set(re.findall(r"[a-z0-9]+", (t or "").lower())) - {"the", "a", "an", "annual", "our"}
+        for (d, k) in sorted(nights, key=lambda x: -len(x[1])):
+            if (d, k) not in nights or not k:
+                continue
+            for (d2, k2) in list(nights):
+                if d2 == d and k2 and k2 != k and words(k2) <= words(k):
+                    p2, hm2, t2, pl2 = nights.pop((d2, k2))
+                    p1, hm1, t1, pl1 = nights[(d, k)]
+                    nights[(d, k)] = (p1, hm1 or hm2, t1, pl1)
         for (d, _), (p, hm, title, place) in sorted(nights.items()):
             if d in closed or d.weekday() in a.get("skip_weekdays", []):
                 continue
