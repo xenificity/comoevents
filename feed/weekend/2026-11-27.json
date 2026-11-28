@@ -735,7 +735,6 @@
    "description": "Meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye from 9 a.m. to 3 p.m. Nov. 28 and Dec. 5. Local alpaca breeders…",
    "end": "2026-11-28T15:00:00-06:00",
    "id": "5822d34724ebad5b",
-   "imageUrl": "https://comoevent.com/img/gen/c153c6b6004d3f.webp",
    "price": "Free",
    "source": "vox",
    "start": "2026-11-28T09:00:00-06:00",
@@ -808,6 +807,21 @@
    "venue": "Rebecca Peters Wellness"
   },
   {
+   "_slug": "holiday-open-house-small-business-saturday-c921b1",
+   "alsoOn": [
+    "https://allevents.in/columbia/small-business-saturday/200031158721439"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "c921b1c43b3b36d1",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9hYzM5OGJhODE2MGI0M2UwYjJmNmE2MDZkNTgyN2FiNzY3ZWQxYTljMTIyYzI5ZWI5MTBmOTQ4MzNmOTRmZmQ2LXJpbWctdzk2MC1oNTQwLWRjYjhiOGM4LWdtaXI_dj0xNzk1NzM2MDY3.avif",
+   "source": "allevents",
+   "start": "2026-11-28T10:00:00-06:00",
+   "title": "Holiday Open House | Small Business Saturday"
+  },
+  {
    "_slug": "holiday-open-house-small-business-saturday-ecf9ad",
    "categories": [
     "community"
@@ -821,12 +835,16 @@
   },
   {
    "_slug": "holiday-wreath-making-classes-ecf354",
+   "alsoOn": [
+    "https://allevents.in/columbia/holiday-wreath-making-classes-four-oaks-farm-10am/100002005206637030"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "Create a winter or Christmas wreath using seasonal greenery gathered during a wagon ride through the countryside. The class then moves to the farm store, where bows and decorative accents are provided for your wreath. Snacks, treats, and drinks are included.",
    "id": "ecf354030e4dd866",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy85NDQ2MDM2OTNkNjk1NmUxN2ZiMDdlMmIyZWYwMzE0YWVlNzkwNzJmYmQzNzg1MjY2ZDQ5NDE3YmI3NDNiNjA2LXJpbWctdzEyMDAtaDE0MjQtZGM4OGM4ZjgtZ21pci5qcGc_dj0xNzk1Mjk2NjY4.avif",
    "source": "baselocal",
    "start": "2026-11-28T10:00:00-06:00",
    "title": "Holiday Wreath Making Classes",
@@ -934,7 +952,6 @@
    "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
    "end": "2026-11-28T15:00:00-06:00",
    "id": "1d702d2c9a56066d",
-   "imageUrl": "https://comoevent.com/img/gen/b8bee4f91807ca.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-11-28T12:00:00-06:00",
@@ -1074,6 +1091,9 @@
   },
   {
    "_slug": "crafternoon-9aff57",
+   "alsoOn": [
+    "https://allevents.in/columbia/crafternoon/200031129828815"
+   ],
    "categories": [
     "arts"
    ],
@@ -1081,7 +1101,7 @@
    "description": "Crafternoon is a weekly open crafting hangout at Ladybird. Bring a project you’re already working on, browse the free craft supplies, or choose from optional paid projects. Collage Without a Cause is available each week, with magazines, scissors, glue, and other supplies for creating whatever you l…",
    "end": "2026-11-28T18:00:00-06:00",
    "id": "9aff578248593e04",
-   "imageUrl": "https://comoevent.com/img/gen/f85c81eec86e6c.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
    "source": "baselocal",
    "start": "2026-11-28T15:00:00-06:00",
    "title": "Crafternoon",
@@ -1119,9 +1139,9 @@
   {
    "_slug": "football-missouri-vs-oklahoma-9005c7",
    "alsoOn": [
+    "https://allevents.in/columbia/2026-mizzou-football-v-oklahoma/210001007536601",
     "https://baselocal.com/mo/columbia/events/#2026-mizzou-football-vs-oklahoma",
-    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/",
-    "https://allevents.in/columbia/2026-mizzou-football-v-oklahoma/210001007536601"
+    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/"
    ],
    "categories": [
     "sports"
@@ -1228,6 +1248,9 @@
   },
   {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-6ebbf8",
+   "alsoOn": [
+    "https://allevents.in/columbia/single-awareness-dinner-columbia-foodies-new-friends/100001990430837215"
+   ],
    "categories": [
     "food"
    ],
@@ -1244,6 +1267,9 @@
   },
   {
    "_slug": "live-stand-up-comedy-549b1e",
+   "alsoOn": [
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-jack-wright/100002004324431329"
+   ],
    "categories": [
     "arts"
    ],
@@ -1251,7 +1277,7 @@
    "description": "Jack Wright, named “St. Louis’ Funniest” by Helium Comedy Club in 2024, brings sharp, authentic stand-up shaped by his experiences and candid observations. He performs and hosts across the St. Louis comedy scene, including at Helium, the Funny Bone, and City Winery, and has opened for bigger-name c…",
    "end": "2026-11-28T21:00:00-06:00",
    "id": "549b1ee4bf56912b",
-   "imageUrl": "https://comoevent.com/img/gen/20050e5eb60aaf.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8wNDMzNTU0Zjg4YmM1NTBiMmQyNGQ0ZjA1MmQ3MjdjNTQxNGY3ZmNlM2VjNzdiOTRjZTU3OTI4OTdlMWNjMDcxLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTM3ODQyNTk.avif",
    "source": "baselocal",
    "start": "2026-11-28T19:30:00-06:00",
    "title": "Live Stand-Up Comedy",
@@ -1332,6 +1358,21 @@
    "venue": "Eastside Tavern"
   },
   {
+   "_slug": "saturday-night-at-the-social-room-778f24",
+   "categories": [
+    "nightlife"
+   ],
+   "category": "nightlife",
+   "description": "This Saturday💗 Take a break from GTA, and come hang at social room Doors at 8, kitchen open late Xoxo💋 (from @socialroomcomo on Instagram)",
+   "end": "2026-11-29T01:30:00-06:00",
+   "id": "778f2409eeec5c6b",
+   "imageUrl": "https://comoevent.com/img/gen/929c314e9191c6.webp",
+   "source": "instagram",
+   "start": "2026-11-28T20:00:00-06:00",
+   "title": "Saturday Night at The Social Room",
+   "venue": "The Social Room"
+  },
+  {
    "_slug": "the-last-waltz-50th-anniversary-celebration-0044f4",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#the-last-waltz-anniversary-celebration"
@@ -1369,7 +1410,8 @@
    "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/",
-    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party"
+    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party",
+    "https://baselocal.com/mo/columbia/events/#jive-turkey-dj-dance-party"
    ],
    "categories": [
     "party",
@@ -1378,11 +1420,11 @@
     "arts"
    ],
    "category": "party",
-   "description": "Keep the post-Thanksgiving fun going with a DJ dance party. After a comedy set, guests can hit the dance floor and work off some pie, whether they love dancing or need a little encouragement.",
-   "end": "2026-11-29T00:00:00-06:00",
+   "description": "This night is directly inspired by Columbia’s most legendary club — the one and only Shattered. Goth, house, rave, synthpop, new wave, industrial, disco, and everything in between, with a heavy ’80s/’90s lens. Were you there? Or have you just heard about it? Obviously this is a multigenerational gat",
+   "end": "2026-11-28T23:00:00-06:00",
    "id": "4fb158da857fc9bd",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/10/Shattered-a-Dance-Party.jpg",
-   "source": "baselocal",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8xMGFiMDI1ODMzZDQ0MDJjYTZmYWQ4MThhY2EyNmY5YzcwYWMyYTA5NGEyN2FjNmI3ODFmN2E1MTNkODE0M2ZjLXJpbWctdzEyMDAtaDE0ODktZGMwODA4MDgtZ21pcj92PTE3OTQ3ODM1MDc.avif",
+   "source": "allevents",
    "start": "2026-11-28T21:00:00-06:00",
    "title": "Jive Turkey DJ Dance Party",
    "venue": "Afterlife Lounge"
@@ -1460,6 +1502,22 @@
    "venue": "Cooper's Landing"
   },
   {
+   "_slug": "kcous-festival-752722",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "We’ve gathered bands from across the airwaves, now it’s your turn to help us decide… Head to the link in our bio and pick your top four bands before November 29. Winners will face off in the Battle of the Bands on February 6 at Rose Music Hall. One band will be crowned, and open for KCOU’s Festival ",
+   "end": "2026-11-29T14:00:00-06:00",
+   "id": "7527229eab7001a4",
+   "imageUrl": "https://comoevent.com/img/gen/889545c616868f.webp",
+   "source": "instagram",
+   "start": "2026-11-29T12:00:00-06:00",
+   "timeTBD": true,
+   "title": "KCOU’s Festival",
+   "venue": "Rose Music Hall"
+  },
+  {
    "_slug": "club-kid-b0320d",
    "categories": [
     "arts"
@@ -1507,8 +1565,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -1650,6 +1708,9 @@
   },
   {
    "_slug": "super-smash-bros-tournament-36caa1",
+   "alsoOn": [
+    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+   ],
    "categories": [
     "community"
    ],

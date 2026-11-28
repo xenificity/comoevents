@@ -681,6 +681,7 @@
  },
  "202 central st, rocheport, mo 65279": null,
  "203 central street, rocheport, mo": null,
+ "203 e broadway, ashland, mo 65010": null,
  "203 n providence rd, columbia, mo": {
   "lat": 38.9540397,
   "lng": -92.3347398,
@@ -1891,6 +1892,11 @@
  "lions club park · 120 e. sexton st., harrisburg, columbia, mo": null,
  "lions club park, columbia, mo": null,
  "live event via zoom, columbia, mo": null,
+ "lizzi & rocco's natural pet market, columbia, mo": {
+  "lat": 38.9155995,
+  "lng": -92.3317918,
+  "name": "Lizzi & Rocco's Natural Pet Market"
+ },
  "lloyd l gaines fireplace lounge university of missouri columbia missouri united states, columbia, mo": null,
  "lloyd l. gaines fireplace lounge, columbia, mo": null,
  "lloyd’s family farm, columbia, mo": null,
@@ -2097,6 +2103,7 @@
   "lng": -92.3267355,
   "name": null
  },
+ "sumits hot yoga columbia, columbia, mo": null,
  "switzler hall university of missouri columbia missouri united states, columbia, mo": null,
  "switzler hall, columbia, mo": {
   "lat": 38.9467698,
@@ -2168,6 +2175,7 @@
   "name": "The Shops at Sharp End"
  },
  "the tasting room, columbia, mo": null,
+ "the waters house, columbia, mo": null,
  "three creeks conservation area, columbia, mo": null,
  "tiny play cafe, columbia, mo": null,
  "toasty goat coffee co., columbia, mo": {
