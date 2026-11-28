@@ -1964,10 +1964,21 @@ def apply_user_fixes(events):
 AGGREGATOR_SOURCES = {"allevents", "baselocal", "macaronikid", "vox", "visitcolumbia"}
 
 
-def dedupe(events):
+def dedupe(events, previous=()):
     """Merge the same event listed by several sources: same normalized title (or one title containing the
     other) on the same local date. Showtimes from ONE source at different times stay separate (a film's
-    1 pm and 6:30 pm screenings, a matinee and an evening show)."""
+    1 pm and 6:30 pm screenings, a matinee and an evening show).
+
+    Every event keeps a STABLE id across runs, because saved events, reminders, invites and reports point at
+    it: (1) an id one of its listings had in the previous feed, else (2) the id the previous feed used for the
+    same title at the same start, else (3) the smallest of its listings' ids, so the order sources answer in does not matter.
+    An id borrowed by title is never given to two events. Until Nov 28 2026 a merged event took whichever
+    listing came first, which changed when sources answered in a different order or an aggregator dropped
+    its copy."""
+    previous_ids = {p.get("id") for p in previous}
+    prev_by_title = {}
+    for p in previous:
+        prev_by_title.setdefault((norm_key(p.get("title") or "")[:40], (p.get("start") or "")[:16]), p.get("id"))
     by_key = {}
     order = []
     for e in events:
@@ -2013,9 +2024,25 @@ def dedupe(events):
             keep["start"], keep["timeTBD"], keep["allDay"] = drop["start"], False, drop["allDay"]
         keep["alsoOn"] = list({*(a.get("alsoOn") or []), *(e.get("alsoOn") or []),
                                *( [drop["url"]] if drop.get("url") and drop["url"] != keep.get("url") else [] )})
-        keep["id"] = a["id"]
+        keep["_ids"] = {*(a.get("_ids") or {a["id"]}), *(e.get("_ids") or {e["id"]})}
         by_key[key] = keep
-    return [by_key[k] for k in order]
+    # Multi-day repeats of one listing share an id on purpose (one page with an end date), so ids that come
+    # from the listings themselves may repeat. Only an id borrowed by title (step 2) is checked for clashes.
+    groups = [(by_key[k], by_key[k].pop("_ids", None) or {by_key[k]["id"]}) for k in order]
+    ids_now = {i for _, ids in groups for i in ids}
+    borrowed, out = set(), []
+    for e, ids in groups:
+        known = sorted(ids & previous_ids)
+        same = prev_by_title.get((norm_key(e["title"])[:40], e["start"][:16]))
+        if known:
+            e["id"] = known[0]
+        elif same and same not in ids_now and same not in borrowed:
+            e["id"] = same
+            borrowed.add(same)
+        else:
+            e["id"] = min(ids)    # new event: same answer whatever order the sources came in
+        out.append(e)
+    return out
 
 # ---------- smart search tags + quality score ----------
 SEARCH_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "search.json")
@@ -2262,7 +2289,7 @@ def main():
         del PAGECACHE[url]
     save_json(PAGECACHE_PATH, PAGECACHE)
 
-    merged = dedupe(kept)
+    merged = dedupe(kept, previous=previous)
     merged = apply_user_fixes(merged)
     # Only the next two months: events further out are often placeholders and aren't taken seriously.
     horizon = now + dt.timedelta(days=HORIZON_DAYS)
