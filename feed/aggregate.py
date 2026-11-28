@@ -1773,12 +1773,7 @@ def src_weekly(days):
 # Captions rarely name the event, so each row says how to title a night; days come from words like "tonight" or
 # "this Saturday" read against the post date, the time from "doors at 8", and "closed" posts cancel that day.
 IG_USER_ID = "17841421971247090"   # @como.event
-INSTAGRAM_VENUES = {
-    "socialroomcomo": {"venue": "The Social Room", "address": "220 N 8th St, Columbia, MO 65201",
-                       "lat": 38.9536, "lng": -92.329, "time": "20:00", "hours": 5.5, "category": "nightlife",
-                       "title": "{weekday} Night at The Social Room",
-                       "skip_weekdays": [6]},   # Sundays come from weekly.json (Sloppy Sunday)
-}
+INSTAGRAM_PATH = os.path.join(HERE, "instagram.json")
 _IG_DAYS = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
 _IG_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -1799,7 +1794,8 @@ def ig_nights(caption, posted):
     dates = set()
     if re.search(r"\btonigh?t+\b|\btoday\b|\btonite\b", t):
         dates.add(day)
-    for m in re.finditer(r"\b(?:(this|next)\s+)?(mon|tues|wednes|thurs|fri|satur|sun)day(?:s)?\b", t):
+    explicit = re.search(r"\b\d{1,2}/\d{1,2}\b|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?\b", t)
+    for m in ([] if explicit else re.finditer(r"\b(?:(this|next)\s+)?(mon|tues|wednes|thurs|fri|satur|sun)day(?:s)?\b", t)):
         wd = _IG_DAYS[m.group(2) + "day"]
         d = day + dt.timedelta(days=(wd - day.weekday()) % 7)
         if m.group(1) == "next" and (d - day).days < 2:
@@ -1833,51 +1829,159 @@ def ig_nights(caption, posted):
     return sorted(dates - closed), closed, hm
 
 
+_IG_GENERIC = re.compile(r"^(?:come (?:party|hang|out|through|see us)|join us|this (?:week|weekend)|we(?:'| a)re (?:open|back|closed)|"
+                         r"closed|link in bio|happy\b|thank you|thanks|xoxo|see you|reminder|don'?t miss|new post|"
+                         r"(?:general body|gbm|exec(?:utive)? board|officer|committee) meeting|gbm\b|applications? (?:open|due))", re.I)
+_IG_CUT = re.compile(r"\s+(?:tonigh?t+|today|tomorrow|this|next|on|at|in|from|@|starting|join)\s.*$", re.I)
+_IG_DAYWORDS = re.compile(r"\b(?:tonigh?t+|today|tomorrow|this|next|(?:mon|tues|wednes|thurs|fri|satur|sun)day)\b", re.I)
+
+
+def ig_title(caption):
+    """The event's name from a caption's first real line, or None when it is just "come party tonight"."""
+    for line in (caption or "").split("\n"):
+        t = re.sub(r"[#@]\w+", "", line)
+        t = re.sub(r"[^\w\s&'’:!?.,/()+-]", " ", t)          # drop emoji
+        t = re.sub(r"\s+", " ", t).strip(" -:|.,!")
+        if len(re.sub(r"[^A-Za-z]", "", t)) < 4:
+            continue
+        core = _IG_DAYWORDS.sub("", t).strip(" -:|.,!")
+        if len(core) < 5 or _IG_GENERIC.search(core) or _IG_GENERIC.search(t):
+            return None
+        cut = _IG_CUT.sub("", t).strip(" -:|.,!")
+        if len(re.sub(r"[^A-Za-z]", "", cut)) >= 5:
+            t = cut
+        if _IG_GENERIC.search(t) or len(_IG_DAYWORDS.sub("", t).strip()) < 5:
+            return None
+        if len(t) > 80:
+            t = t[:80].rsplit(" ", 1)[0]
+        if t.isupper():
+            t = t.title()
+        return t
+    return None
+
+
+_IG_NOT_PLACE = re.compile(r"^(?:the )?(?:moment|door|doors|night|noon|midnight|time|least|most|all|once|home|bio|our|my|your|"
+                           r"(?:mon|tues|wednes|thurs|fri|satur|sun)day|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b", re.I)
+
+
+def ig_place(caption):
+    """(venue, address) named in a caption, or None. Known venues and campus buildings first."""
+    c = caption or ""
+    low = c.lower()
+    best = None
+    for vname, row in VENUES.items():
+        for cand in [vname] + row.get("aliases", []):
+            cl = cand.lower()
+            if len(cl) >= 6 and re.search(r"(?<!\w)" + re.escape(cl) + r"(?!\w)", low):
+                if not best or len(cl) > best[0]:
+                    best = (len(cl), vname, row.get("address"))
+    if best:
+        room = re.search(r"\b([A-Z]?\d{2,4}[A-Z]?)\s+" + re.escape(best[1].split()[0]), c) or \
+               re.search(re.escape(best[1].split()[0]) + r"[\w\s]{0,20}?\b(?:room\s*)?([A-Z]?\d{3,4}[A-Z]?)\b", c, re.I)
+        venue = best[1] + (f", room {room.group(1)}" if room else "")
+        return venue, best[2]
+    for rx in (r"📍\s*([^\n#]{3,70})", r"\b(?:location|where|place)\s*[:\-]\s*([^\n#]{3,70})"):
+        m = re.search(rx, c, re.I)
+        if m:
+            return m.group(1).strip(" .,!"), None
+    for m in re.finditer(r"\b(?:at|in|@)\s+((?:the\s+)?[A-Z][\w'’&.\-]*(?:\s+(?:of\s+|&\s+)?[A-Z0-9][\w'’&.\-]*){0,5})", c):
+        cand = m.group(1).strip(" .,!")
+        if not _IG_NOT_PLACE.search(cand) and not re.match(r"^\d", cand) and len(cand) >= 4:
+            return cand, None
+    return None
+
+
+def _ig_accounts():
+    try:
+        return json.load(open(INSTAGRAM_PATH)).get("accounts", [])
+    except Exception as e:
+        log("  instagram.json unreadable:", e)
+        return []
+
+
+def ig_fetch(handle, token, limit=25):
+    """Recent public posts of a Business/Creator account, newest first. Raises with Meta's message (no token)."""
+    fields = f"business_discovery.username({handle}){{username,media.limit({limit}){{caption,timestamp,permalink}}}}"
+    r = S.get(f"https://graph.facebook.com/v27.0/{IG_USER_ID}", params={"fields": fields},
+              headers={"Authorization": "OAuth " + token}, timeout=30)
+    try:
+        js = r.json()
+    except ValueError:
+        js = {}
+    if r.status_code != 200 or "error" in js:
+        err = js.get("error") or {}
+        raise RuntimeError(f"HTTP {r.status_code} code {err.get('code')}: {str(err.get('message'))[:140]}")
+    return ((js.get("business_discovery") or {}).get("media") or {}).get("data") or []
+
+
 def src_instagram(days):
     token = os.environ.get("IG_TOKEN")
     if not token:
         log("  instagram: no IG_TOKEN, skipped")
         return []
     now = dt.datetime.now(TZ)
-    out = []
-    for handle, v in INSTAGRAM_VENUES.items():
-        fields = f"business_discovery.username({handle}){{media.limit(30){{caption,timestamp,permalink}}}}"
-        r = S.get(f"https://graph.facebook.com/v27.0/{IG_USER_ID}", params={"fields": fields},
-                  headers={"Authorization": "OAuth " + token}, timeout=30)
-        if r.status_code != 200:
-            err = (r.json().get("error") or {}) if r.headers.get("content-type", "").startswith("application/json") else {}
-            raise RuntimeError(f"instagram {handle}: HTTP {r.status_code} {err.get('code')} {str(err.get('message'))[:120]}")
-        posts = ((r.json().get("business_discovery") or {}).get("media") or {}).get("data") or []
-        nights, closed = {}, set()
+    out, ok, failed = [], 0, []
+    for a in _ig_accounts():
+        handle = a["handle"]
+        try:
+            posts = ig_fetch(handle, token)
+            ok += 1
+        except Exception as e:
+            failed.append(handle)
+            log(f"  instagram @{handle}: {e}")
+            continue
+        nights, closed, n_before = {}, set(), len(out)
         for p in posts:   # newest first
             posted = dt.datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(TZ)
-            if (now - posted).days > 14:
+            if (now - posted).days > 21:
                 continue
-            ds, shut, hm = ig_nights(p.get("caption"), posted)
+            cap = p.get("caption") or ""
+            ds, shut, hm = ig_nights(cap, posted)
             closed |= shut
-            if re.search(r"\bprivate\b|\bmembers only\b|\binvite only\b", (p.get("caption") or "").lower()):
+            if re.search(r"\bprivate\b|\bmembers[ -]only\b|\binvite[ -]only\b", cap.lower()):
                 closed |= set(ds)     # a private party is not a public event
                 continue
-            for d in ds:
-                if d not in nights:     # the newest post about a night wins
-                    nights[d] = (p, hm)
-        for d, (p, hm) in sorted(nights.items()):
-            if d in closed or d.weekday() in v.get("skip_weekdays", []):
+            if a.get("kind") == "org":
+                place = ig_place(cap) or ((a.get("venue"), a.get("address")) if a.get("venue") else None)
+                title = ig_title(cap)
+                if not place or not title:
+                    continue          # a group's post needs a name and a place to be worth a pin
+                for d in ds:
+                    nights.setdefault((d, title.lower()), (p, hm, title, place))
+            else:
+                for d in ds:
+                    nights.setdefault((d, ""), (p, hm, None, None))   # the newest post about a night wins
+        for (d, _), (p, hm, title, place) in sorted(nights.items()):
+            if d in closed or d.weekday() in a.get("skip_weekdays", []):
                 continue
-            hh, mm = hm or tuple(int(x) for x in v["time"].split(":"))
+            time_tbd = False
+            if hm:
+                hh, mm = hm
+            elif a.get("time"):
+                hh, mm = (int(x) for x in a["time"].split(":"))
+            else:
+                hh, mm, time_tbd = 12, 0, True
             start = dt.datetime.combine(d, dt.time(hh, mm), TZ)
             if start < now - dt.timedelta(hours=3) or (start - now).days > days:
                 continue
-            title = v["title"].format(weekday=start.strftime("%A"))
-            caption = re.sub(r"\s+", " ", p.get("caption") or "").strip()
-            ev = make_event("instagram", v["venue"], f"{handle}|{d}", title, start,
-                            start + dt.timedelta(hours=float(v.get("hours") or 3)),
-                            venue=v["venue"], address=v["address"], lat=v["lat"], lng=v["lng"],
-                            url=p.get("permalink"), category=v.get("category") or "nightlife",
-                            description=(caption + " (from @" + handle + " on Instagram)")[:600], organizer=v["venue"])
+            cap = re.sub(r"\s+", " ", p.get("caption") or "").strip()
+            if a.get("kind") == "org":
+                venue, address = place
+                lat = lng = None
+                name = title
+            else:
+                venue, address, lat, lng = a.get("venue"), a.get("address"), a.get("lat"), a.get("lng")
+                name = (a.get("title") or "").format(weekday=start.strftime("%A")) or ig_title(cap) or f"{a['name']} night"
+            ev = make_event("instagram", a.get("name") or handle, f"{handle}|{d}|{(title or '').lower()[:40]}", name, start,
+                            start + dt.timedelta(hours=float(a.get("hours") or 2)), time_tbd=time_tbd,
+                            venue=venue, address=address, lat=lat, lng=lng, url=p.get("permalink"),
+                            category=a.get("category") or infer_category(name, cap, "community", campus_ok=bool(a.get("campus"))),
+                            description=(cap + " (from @" + handle + " on Instagram)")[:600], organizer=a.get("name") or handle)
             if ev:
                 out.append(ev)
-        log(f"  instagram @{handle}: {len(posts)} posts, {len(out)} nights, closed {sorted(str(c) for c in closed)}")
+        log(f"  instagram @{handle}: {len(posts)} posts, {len(out) - n_before} events")
+    if failed and not ok:
+        raise RuntimeError(f"instagram: every account failed ({', '.join(failed[:5])})")   # carry the last run forward
     return out
 
 

@@ -1,0 +1,27 @@
+name: Instagram probe
+# Manual check: which Instagram accounts can the feed read, and what would it pull? Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      handles:
+        description: "Instagram handles, space separated (no @). Empty = feed/instagram-candidates.txt"
+        required: false
+        default: ""
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests python-dateutil
+      - name: Probe
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          HANDLES: ${{ github.event.inputs.handles }}
+        run: |
+          if [ -n "$HANDLES" ]; then python3 scripts/instagram_probe.py $HANDLES
+          else python3 scripts/instagram_probe.py --file feed/instagram-candidates.txt; fi

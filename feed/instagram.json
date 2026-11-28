@@ -1,0 +1,8 @@
+{
+ "_readme": "Instagram accounts read by src_instagram (feed/aggregate.py) through Meta's Business Discovery API. Only Business or Creator accounts can be read. kind=venue: a fixed place, every post about a night becomes '<title>' at that place. kind=org: a group (student org, promoter); a post becomes an event only when the caption names a day AND a place (a known venue, a campus building, '📍 ...' or 'at <Place>'). title: template for venue nights ({weekday}); leave out to use the caption's first line. skip_weekdays: 0=Mon..6=Sun (covered elsewhere). Test new handles first with the 'Instagram probe' workflow.",
+ "accounts": [
+  {"handle": "socialroomcomo", "kind": "venue", "name": "The Social Room", "venue": "The Social Room",
+   "address": "220 N 8th St, Columbia, MO 65201", "lat": 38.9536, "lng": -92.329, "time": "20:00", "hours": 5.5,
+   "category": "nightlife", "title": "{weekday} Night at The Social Room", "skip_weekdays": [6]}
+ ]
+}
