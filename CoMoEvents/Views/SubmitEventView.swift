@@ -100,7 +100,7 @@ struct SubmitEventView: View {
                     }.tint(Theme.gold)
                     Link("Read the guidelines", destination: URL(string: "https://comoevent.com/guidelines.html")!).font(.subheadline)
                 } footer: {
-                    Text("Public events only. No spam, no hate, no adult content, no private parties, nothing illegal. Your event goes live on the map and in search right away. Posts can be reported, hidden and removed, and repeat offenders are blocked. Questions: xenificity@icloud.com")
+                    Text("Public events only. No spam, no hate, no adult content, no private parties, nothing illegal. Your event goes live on the map and in search right away. Posts can be reported, hidden and removed, and repeat offenders are blocked. Questions: admin@comoevent.com")
                 }
             }
             .navigationTitle("Post an event")

@@ -436,7 +436,7 @@
     var name = event.recordName || (event.id.indexOf("community:") === 0 ? event.id.slice(10) : null);
     if (!name) return Promise.resolve("Only community posts can be reported here.");
     if (!Cloud.signedIn && Cloud.session) return Cloud.api("/me/report", { eventRecordName: name, reason: reason }).then(function () { return null; }).catch(function (e) { return e.message; });
-    if (!Cloud.available) return Promise.resolve("Reporting needs you signed in; email xenificity@icloud.com instead.");
+    if (!Cloud.available) return Promise.resolve("Reporting needs you signed in; email admin@comoevent.com instead.");
     return db.saveRecords([{ recordType: "Report", fields: { eventRecordName: { value: name }, reason: { value: reason }, reporterID: { value: Cloud.userRecordName || "anonymous" } } }])
       .then(function (r) { if (r.hasErrors) throw r.errors[0]; return null; }).catch(function (e) { return err(e); });
   };

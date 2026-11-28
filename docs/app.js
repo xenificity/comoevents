@@ -651,7 +651,7 @@
     box.appendChild(el("div", "glass card pcard savedrow", ic("heart") + "<span>" + favs + " saved event" + (favs === 1 ? "" : "s") + " coming up</span>" + ic("phoneDev")));
 
     var help = el("div", "glass card pcard", "<h3>Help &amp; contact</h3>" +
-      '<a class="plink" href="mailto:xenificity@icloud.com?subject=CoMo%20Events%20feedback&body=What%20I%20liked%3A%0A%0AWhat%20was%20confusing%20or%20broken%3A%0A%0AEvents%20or%20places%20missing%3A%0A">' + ic("mail") + "Send feedback</a>" +
+      '<a class="plink" href="mailto:admin@comoevent.com?subject=CoMo%20Events%20feedback&body=What%20I%20liked%3A%0A%0AWhat%20was%20confusing%20or%20broken%3A%0A%0AEvents%20or%20places%20missing%3A%0A">' + ic("mail") + "Send feedback</a>" +
       '<a class="plink" href="https://apps.apple.com/app/id6824363992?action=write-review" target="_blank" rel="noopener">' + ic("star") + "Rate CoMo Events on the App Store</a>" +
       '<a class="plink" href="guidelines.html">' + ic("shield") + "Community guidelines</a>" +
       '<a class="plink" href="privacy.html">' + ic("lock") + "Privacy policy</a>" +
