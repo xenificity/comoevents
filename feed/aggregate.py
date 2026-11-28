@@ -1837,8 +1837,33 @@ _IG_CUT = re.compile(r"\s+(?:tonigh?t+|today|tomorrow|this|next|on|at|in|from|@|
 _IG_DAYWORDS = re.compile(r"\b(?:tonigh?t+|today|tomorrow|this|next|(?:mon|tues|wednes|thurs|fri|satur|sun)day)\b", re.I)
 
 
+_IG_NAME = re.compile(r"((?:[A-Z0-9][\w'’&!.-]*\s+){0,5}(?:Christkindlmarkt|Market|Markt|Night|Show|Showcase|Festival|Fest|Party|Gala|"
+                      r"Ball|Concert|Recital|Tournament|Expo|Bazaar|Friday|Day|Days|Sessions?|Workshop|Class|Tour|Paws|Trivia|"
+                      r"Karaoke|Bingo|Mahjong|Mixer|Social|Brunch|Crawl|Parade|Fair|Celebration|Fundraiser|Screening|Reading|"
+                      r"Open Mic|Jam|Hour|Meetup|Run|5K|Lighting|Exhibit|Exhibition|Reception|Yoga|Comedy))\b")
+_IG_NAME_WEAK = re.compile(r"^(?:(?:this|next|every|on|our|join|make|celebrate|happy|the)\s+)*"
+                           r"(?:mon|tues|wednes|thurs|fri|satur|sun)day$", re.I)
+
+
+def ig_event_name(caption):
+    """A Title Case event name in the caption ("10th Annual Christkindlmarkt", "First Friday", "Santa Paws")."""
+    for m in _IG_NAME.finditer(caption or ""):
+        name = re.sub(r"^(?:(?:Our|Join|Make|Celebrate|This|Next|Come|Don'?t Miss|The)\s+)+", "", m.group(1)).strip(" .!-")
+        words = name.split()
+        if not words or _IG_NAME_WEAK.match(name) or len(name) < 4:
+            continue
+        if len(words) == 1 and name.lower() not in ("christkindlmarkt", "trivia", "karaoke", "bingo", "mahjong", "yoga", "comedy"):
+            continue
+        return name
+    return None
+
+
 def ig_title(caption):
-    """The event's name from a caption's first real line, or None when it is just "come party tonight"."""
+    """The event's name: a Title Case event name if the caption has one, else its first real line,
+    or None when it is just "come party tonight"."""
+    named = ig_event_name(caption)
+    if named:
+        return named
     for line in (caption or "").split("\n"):
         t = re.sub(r"[#@]\w+", "", line)
         t = re.sub(r"[^\w\s&'’:!?.,/()+-]", " ", t)          # drop emoji
@@ -1887,9 +1912,12 @@ def ig_place(caption):
     for rx in (r"📍\s*([^\n#]{3,70})", r"\b(?:location|where|place)\s*[:\-]\s*([^\n#]{3,70})"):
         m = re.search(rx, c, re.I)
         if m:
-            return m.group(1).strip(" .,!"), None
+            place = re.split(r"[.|;!]\s|\s[-–]\s|\s(?:from|on|at)\s\d", m.group(1))[0].strip(" .,!")
+            if len(place) >= 3 and not re.match(r"^(?:up to|\$|\d+\s*(?:am|pm))", place, re.I):
+                return place, None
     for m in re.finditer(r"\b(?:at|in|@)\s+((?:the\s+)?[A-Z][\w'’&.\-]*(?:\s+(?:of\s+|&\s+)?[A-Z0-9][\w'’&.\-]*){0,5})", c):
-        cand = m.group(1).strip(" .,!")
+        cand = re.split(r"[.|;!]\s", m.group(1))[0].strip(" .,!")
+        cand = re.sub(r"\s+(?:Price|Tickets?|Cost|Free|Register|RSVP)\b.*$", "", cand).strip(" .,!")
         if not _IG_NOT_PLACE.search(cand) and not re.match(r"^\d", cand) and len(cand) >= 4:
             return cand, None
     return None
@@ -1908,9 +1936,16 @@ _IG_NOT_EVENT = re.compile(r"\b(thank(?:s| you)|had a blast|last night|that'?s a
                            r"featured title|recommendations|new arrivals|restock|in stock)\b", re.I)
 
 
+_IG_NEVER = re.compile(r"\b(sales?\b|deals?\b|% off|merch|gift cards?|(?:vendor |volunteer )?applications?|apply\b|"
+                        r"hiring|audition|election|vote\b|shop (?:local|small)|small business saturday|support (?:small|local)|"
+                        r"available for adoption|up for adoption|adoptable)", re.I)
+
+
 def ig_is_event(caption, hm):
     """A post that announces something to attend, not a sale, menu, recap or adoptable-pet photo."""
     c = caption or ""
+    if _IG_NEVER.search(c):
+        return False
     has_event = bool(_IG_EVENT.search(c))
     if _IG_NOT_EVENT.search(c) and not (hm and has_event):
         return False
