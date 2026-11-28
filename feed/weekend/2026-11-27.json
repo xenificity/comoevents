@@ -728,6 +728,9 @@
   },
   {
    "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
+   "alsoOn": [
+    "https://allevents.in/columbia/holiday-shopping-on-the-alpaca-farm/100002004590123020"
+   ],
    "categories": [
     "family"
    ],
@@ -809,9 +812,6 @@
   },
   {
    "_slug": "holiday-open-house-small-business-saturday-ecf9ad",
-   "alsoOn": [
-    "https://allevents.in/columbia/small-business-saturday/200031158721439"
-   ],
    "categories": [
     "community"
    ],
@@ -1130,6 +1130,7 @@
    "_slug": "football-missouri-vs-oklahoma-9005c7",
    "alsoOn": [
     "https://allevents.in/columbia/2026-mizzou-football-v-oklahoma/210001007536601",
+    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/",
     "https://baselocal.com/mo/columbia/events/#2026-mizzou-football-vs-oklahoma"
    ],
    "categories": [
@@ -1139,11 +1140,11 @@
    "description": "Mizzou Football faces Oklahoma at Faurot Field in Columbia.",
    "end": "2026-11-28T17:15:00-06:00",
    "id": "9005c7d040685dc3",
-   "imageUrl": "https://comoevent.com/img/gen/f495e081618e5a.webp",
+   "imageUrl": "https://comoevent.com/img/gen/dc0696375eb987.webp",
    "source": "mizzou",
    "start": "2026-11-28T15:15:00-06:00",
    "title": "Football - Missouri vs. Oklahoma",
-   "venue": "Faurot Field at Memorial Stadium"
+   "venue": "Champions Drive"
   },
   {
    "_slug": "club-kid-cf241e",
@@ -1203,6 +1204,19 @@
    "start": "2026-11-28T17:00:00-06:00",
    "title": "Keith Fletcher",
    "venue": "Dive Bar"
+  },
+  {
+   "_slug": "ecstatic-dance-mermix-de9926",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "de99267fd8d8fe4b",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xMjcwYjk5Y2IyYmM5OTlmZjQzMzkwZTczNDA5OTRjOWRjYjQ0MTliY2I2Njg5Zjg5NzdlMmExZGU4MWM2ZTQxLXJpbWctdzExMDEtaDg0NS1kYzA4MDgwOC1nbWlyP3Y9MTc5NDgyNzU1OQ.avif",
+   "source": "allevents",
+   "start": "2026-11-28T17:45:00-06:00",
+   "title": "Ecstatic Dance // MERMIX",
+   "venue": "Unitarian Universalist Church of Columbia, Missouri (UUCC)"
   },
   {
    "_slug": "sita-rama-pooja-bhajan-d77c21",
@@ -1384,7 +1398,8 @@
    "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party",
-    "https://allevents.in/columbia/jive-turkey-dj-dance-party/200031054362827"
+    "https://baselocal.com/mo/columbia/events/#jive-turkey-dj-dance-party",
+    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/"
    ],
    "categories": [
     "party",
@@ -1393,11 +1408,11 @@
     "arts"
    ],
    "category": "party",
-   "description": "Keep the post-Thanksgiving fun going with a DJ dance party. After a comedy set, guests can hit the dance floor and work off some pie, whether they love dancing or need a little encouragement.",
-   "end": "2026-11-29T00:00:00-06:00",
+   "description": "This night is directly inspired by Columbia’s most legendary club — the one and only Shattered. Goth, house, rave, synthpop, new wave, industrial, disco, and everything in between, with a heavy ’80s/’90s lens. Were you there? Or have you just heard about it? Obviously this is a multigenerational gat",
+   "end": "2026-11-28T23:00:00-06:00",
    "id": "4fb158da857fc9bd",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8xMGFiMDI1ODMzZDQ0MDJjYTZmYWQ4MThhY2EyNmY5YzcwYWMyYTA5NGEyN2FjNmI3ODFmN2E1MTNkODE0M2ZjLXJpbWctdzEyMDAtaDE0ODktZGMwODA4MDgtZ21pcj92PTE3OTQ3ODM1MDc.avif",
-   "source": "baselocal",
+   "source": "allevents",
    "start": "2026-11-28T21:00:00-06:00",
    "title": "Jive Turkey DJ Dance Party",
    "venue": "Afterlife Lounge"
@@ -1522,8 +1537,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -1618,6 +1633,7 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
@@ -1740,6 +1756,23 @@
    "start": "2026-11-29T20:00:00-06:00",
    "title": "Nov 29th: Columbia, MO - GIRLS NIGHT OUT AUSTRALIAN TAKEOVER at Eastside Tavern",
    "venue": "Eastside Tavern"
+  },
+  {
+   "_slug": "sloppy-sunday-at-the-social-room-a1dea4",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "category": "nightlife",
+   "description": "Weekly Sunday party at the downtown lounge and nightclub. Free pizza while it lasts (come early), $2 wells, pickle shots, tequila shots and social bombs, and local DJs. Doors at 8 PM, open until 1:30 AM. Kitchen closed on Sundays.",
+   "end": "2026-11-30T01:30:00-06:00",
+   "id": "a1dea425494eddf4",
+   "imageUrl": "https://comoevent.com/img/gen/3fcf6ff1dab284.webp",
+   "price": "Free entry, $2 drink specials",
+   "source": "weekly",
+   "start": "2026-11-29T20:00:00-06:00",
+   "title": "Sloppy Sunday at The Social Room",
+   "venue": "The Social Room"
   },
   {
    "_slug": "wild-horse-nine-3ff4e9",
