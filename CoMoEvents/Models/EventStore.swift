@@ -63,6 +63,22 @@ final class EventStore: ObservableObject {
         if let (feed, data) = await Self.decode(from: url) { apply(feed, data: data) }
     }
 
+    /// When the live feed last loaded. The feed is rebuilt every hour (social/ worker at :17).
+    private var lastRefreshed: Date?
+
+    /// Re-download the feed when the copy on screen is older than `maxAge`: called when the app comes back to the
+    /// foreground and every 20 minutes while it is open, so an app left open for days never shows old events.
+    func refreshIfStale(maxAge: TimeInterval = 15 * 60) async {
+        guard loaded, !isRefreshing else { return }
+        var maxAge = maxAge
+        #if DEBUG
+        // Testing: SIMCTL_CHILD_FEED_MAX_AGE=5 makes "old" mean 5 seconds.
+        if let s = ProcessInfo.processInfo.environment["FEED_MAX_AGE"], let v = TimeInterval(s) { maxAge = v }
+        #endif
+        if let last = lastRefreshed, Date().timeIntervalSince(last) < maxAge { return }
+        await refresh()
+    }
+
     func refresh() async {
         isRefreshing = true
         defer { isRefreshing = false }
@@ -80,6 +96,7 @@ final class EventStore: ObservableObject {
                 return
             }
             apply(feed, data: data)
+            lastRefreshed = Date()
             lastError = nil
         } catch {
             lastError = "Offline; showing the last saved events."

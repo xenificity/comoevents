@@ -13,8 +13,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install requests python-dateutil pillow
@@ -33,4 +33,14 @@ jobs:
           for d in halloween thanksgiving christmas new-years-eve valentines st-patricks fourth-of-july graduation; do
             if [ -e "docs/$d" ] || git ls-files --error-unmatch "docs/$d" >/dev/null 2>&1; then git add -A "docs/$d"; fi
           done
-          git diff --cached --quiet && echo "no change" || (git commit -m "feed: refresh events" && git push && python3 scripts/indexnow.py)
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "feed: refresh events"
+          # Another job (stats, the daily check, a person) may push while this run builds. Rebase onto it and retry;
+          # on a clash in the same file keep this run's freshly built copy (-X theirs = the commit being replayed).
+          for i in 1 2 3 4; do
+            if git push; then python3 scripts/indexnow.py; exit 0; fi
+            echo "push rejected, rebasing (try $i)"
+            sleep $((i * 5))
+            git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+          done
+          exit 1

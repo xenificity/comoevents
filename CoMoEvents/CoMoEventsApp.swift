@@ -38,6 +38,7 @@ struct CoMoEventsApp: App {
                 }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.didBecomeActiveNotification)) { _ in
                     Analytics.appOpened()
+                    Task { await store.refreshIfStale() }   // back from the background: fetch the hourly feed if ours is old
                     // Siri / Shortcuts that open the app on a tab (CoMoIntents.swift)
                     switch UserDefaults.standard.string(forKey: "pendingTab") {
                     case "map": router.tab = .map
@@ -71,6 +72,13 @@ struct CoMoEventsApp: App {
         community.onApprovedChanged = { [weak store] posts in store?.communityEvents = posts }
         await community.loadApproved()
         store.communityEvents = community.approved
+        // The event feed is rebuilt every hour: check for a newer copy every 20 minutes while the app runs.
+        Task { [weak store] in
+            while true {
+                try? await Task.sleep(nanoseconds: 20 * 60 * 1_000_000_000)
+                await store?.refreshIfStale()
+            }
+        }
         // New community posts reach everyone within a minute: refresh while the app runs.
         Task { [weak community] in
             while true {

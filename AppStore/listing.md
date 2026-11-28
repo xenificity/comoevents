@@ -111,3 +111,10 @@ The biggest update yet.
 "Version 1.3 adds no sign-in requirement. New features talk to our Cloudflare Worker without an account: 'Report a problem' sends the event id, the kind of problem, the correction typed and a random per-install id (scrambled before storage, deleted after 45 days); a listing only changes after 3 different reports agree. 'Who's in?' stores the event, the host's first name and the first names guests type on the invite web page (comoevent.com/in/), deleted a week after the event. Notifications are local (provisional authorization, no prompt): tonight's pick at 7 PM and weekend picks Thursday 6 PM and Friday 3 PM, all switchable off in Profile. To try game day mode in review, any Mizzou home game day shows the banner on the Map; Places is the third tab."
 
 **App Privacy:** add nothing new to the label if "Other User Content" (names typed on invites, report text) and "User ID" are already declared, which they are since 1.2.1. Data is not used for tracking.
+
+## 1.3.1 (22), Nov 2026
+
+What's New:
+Events now stay fresh. The event list updates every hour, and the app checks for new and changed events whenever you come back to it, so a time or place that changed today shows up within the hour.
+
+Notes for review: no new features, permissions or data collection. The app re-downloads the public event feed (same URL as before) when it returns to the foreground and every 20 minutes while open.

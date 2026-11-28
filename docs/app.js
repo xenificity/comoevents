@@ -1140,6 +1140,10 @@
         var now = new Date();
         if (!state._windowPicked) { state._windowPicked = true; if (state.events.filter(function (e) { return inWindow(e, "today", now); }).length < 3) state.window = "week"; }
         renderControls(); recompute(); renderSaved();
+        state._loadedAt = Date.now();
+        // Links like ?e=<id> or a sign-in return are handled on the first load only, not on every refresh.
+        if (state._paramsDone) return;
+        state._paramsDone = true;
         var params = new URLSearchParams(location.search);
         var want = params.get("e");
         if (want) { var e = state.events.find(function (x) { return x.id === want; }); if (e) openDetail(e); }
@@ -1219,6 +1223,11 @@
     document.addEventListener("pointerdown", function () { if (!welcomed) { welcomed = true; playSound("welcome"); } }, { once: true });
     load();
     setInterval(function () { recompute(); }, 60000);
-    setInterval(function () { load(); }, 30 * 60000);
+    // The feed is rebuilt every hour: check every 20 minutes while the page is open, and right away when a
+    // phone brings back a tab that was hidden for 15+ minutes (browsers pause timers in background tabs).
+    setInterval(function () { if (!document.hidden) load(); }, 20 * 60000);
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden && Date.now() - (state._loadedAt || 0) > 15 * 60000) load();
+    });
   });
 })();
