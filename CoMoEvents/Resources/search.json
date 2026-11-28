@@ -987,6 +987,53 @@
     "pub crawl"
    ]
   },
+  "games": {
+   "label": "Games",
+   "query": [
+    "games",
+    "game night",
+    "board games",
+    "boardgames",
+    "card games",
+    "tabletop",
+    "magic the gathering",
+    "mtg",
+    "d&d",
+    "dnd",
+    "dungeons and dragons",
+    "pokemon",
+    "warhammer",
+    "lorcana",
+    "yugioh",
+    "rpg"
+   ],
+   "match": [
+    "board games?",
+    "game night",
+    "card games?",
+    "tabletop",
+    "magic: the gathering",
+    "mtg",
+    "d&d",
+    "dungeons (&|and) dragons",
+    "pokemon",
+    "pok[eé]mon",
+    "warhammer",
+    "lorcana",
+    "yu-?gi-?oh",
+    "ygo",
+    "rpg",
+    "commander night",
+    "one-?piece tcg",
+    "riftbound",
+    "flesh and blood",
+    "star wars unlimited",
+    "pathfinder",
+    "daggerheart",
+    "blood on the clocktower",
+    "miniatures"
+   ]
+  },
   "trivia": {
    "label": "Trivia & games",
    "query": [
@@ -1349,6 +1396,28 @@
     "night bloom"
    ]
   },
+  "freefood": {
+   "label": "Free food",
+   "query": [
+    "free food",
+    "free pizza",
+    "free lunch",
+    "free dinner",
+    "free breakfast",
+    "free snacks",
+    "free meal",
+    "food provided",
+    "free eats"
+   ],
+   "match": [
+    "free (food|pizza|lunch|dinner|breakfast|brunch|snacks?|refreshments|tacos|donuts|doughnuts|cookies|ice cream|meals?|bbq|barbecue|hot dogs|burgers|popcorn|cupcakes|treats|coffee and donuts)",
+    "(food|pizza|lunch|dinner|breakfast|brunch|snacks|refreshments|light refreshments|treats|a meal|meals) (will be |is |are )?(provided|served|included)(?! for purchase)",
+    "pizza (party|night) (is )?free",
+    "free community (dinner|meal|thanksgiving dinner|lunch)",
+    "ice cream social",
+    "free thanksgiving (dinner|meal|lunch)"
+   ]
+  },
   "free": {
    "label": "Free",
    "query": [
@@ -1404,6 +1473,38 @@
     "ellis library"
    ],
    "venueStrong": true
+  },
+  "dogs": {
+   "label": "Dogs",
+   "query": [
+    "dog",
+    "dogs",
+    "dog event",
+    "dog events",
+    "dog friendly",
+    "dog-friendly",
+    "puppy",
+    "puppies",
+    "pup",
+    "pets",
+    "pet",
+    "pet friendly",
+    "adopt a dog",
+    "dog adoption",
+    "yappy hour"
+   ],
+   "match": [
+    "(?<!hot )(?<!corn )(?<!chili )(?<!top )\\b(dogs?|doggy|doggie|doggos?|pupp(y|ies)|pooch(es)?|canines?)\\b",
+    "\\bpups?\\b",
+    "\\bpets? (photos?|pictures?|portraits?|parade|costume|blessing|adoption|expo|fair|friendly|welcome|are welcome|night|day)\\b",
+    "\\b(furry|four[- ]legged) (friends?|family|fam|companions?)\\b",
+    "yappy hour",
+    "bark (in|at) the park",
+    "humane society",
+    "(adoptable|rescue|shelter) (dogs?|pets?|animals?)",
+    "reading to rover",
+    "\\bpaws\\b"
+   ]
   }
  }
 }

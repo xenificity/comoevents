@@ -116,6 +116,8 @@ The biggest update yet.
 
 What's New:
 Events now stay fresh. The event list updates every hour, and the app checks for new and changed events whenever you come back to it, so a time or place that changed today shows up within the hour.
-New Dogs filter: find adoption days, pet photos, yappy hours and dog-friendly events with one tap.
+New Dogs filter: find adoption days, puppy yoga, pet photos and dog-friendly events with one tap.
+More events from local venues, student groups and dog groups that post on Instagram.
+New help email: admin@comoevent.com.
 
-Notes for review: no new features, permissions or data collection. The app re-downloads the public event feed (same URL as before) when it returns to the foreground and every 20 minutes while open.
+Notes for review: no new permissions or data collection. New in 1.3.1: a Dogs filter chip on the Map and Upcoming tabs, and the help email in Profile is now admin@comoevent.com. The app re-downloads the public event feed (same URL as before) when it returns to the foreground and every 20 minutes while open.
