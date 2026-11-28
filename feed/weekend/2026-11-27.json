@@ -720,12 +720,27 @@
    "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market. Visit the market from 9 a.m. to noon every Saturday from November …",
    "end": "2026-11-28T12:00:00-06:00",
    "id": "531c0eee4901177f",
-   "imageUrl": "https://comoevent.com/img/gen/4ea920ec9880cf.webp",
    "price": "Free",
    "source": "vox",
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Columbia Farmers Market - Winter Season",
    "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
+  },
+  {
+   "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye from 9 a.m. to 3 p.m. Nov. 28 and Dec. 5. Local alpaca breeders…",
+   "end": "2026-11-28T15:00:00-06:00",
+   "id": "5822d34724ebad5b",
+   "imageUrl": "https://comoevent.com/img/gen/c153c6b6004d3f.webp",
+   "price": "Free",
+   "source": "vox",
+   "start": "2026-11-28T09:00:00-06:00",
+   "title": "Holiday Shopping on the Alpaca Farm",
+   "venue": "Curley Eye"
   },
   {
    "_slug": "holiday-shopping-on-the-alpaca-farm-b69e3c",
@@ -745,6 +760,18 @@
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Holiday Shopping on the Alpaca Farm",
    "venue": "Curley Eye"
+  },
+  {
+   "_slug": "oklahoma-vs-mizzou-tailgate-ddbecb",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "id": "ddbecbfc2e574aae",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84NmVkZjY5NzQ4ODVmMWMwNGIxOWQzYzBlZGI0YTM5MzEzODNlNGJhNTU0OGJkMTdkM2I2YmM4YmNhZmYyZmQ3LXJpbWctdzk2MC1oNzIwLWRjMTgxODE4LWdtaXI_dj0xNzk1ODUxNDAx.avif",
+   "source": "allevents",
+   "start": "2026-11-28T09:00:00-06:00",
+   "title": "Oklahoma vs Mizzou Tailgate"
   },
   {
    "_slug": "small-business-saturday-5b617f",
@@ -796,6 +823,23 @@
    "title": "Holiday Open House | Small Business Saturday"
   },
   {
+   "_slug": "holiday-wreath-making-classes-ecf354",
+   "alsoOn": [
+    "https://allevents.in/columbia/holiday-wreath-making-classes-four-oaks-farm-10am/100002005206637030"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Create a winter or Christmas wreath using seasonal greenery gathered during a wagon ride through the countryside. The class then moves to the farm store, where bows and decorative accents are provided for your wreath. Snacks, treats, and drinks are included.",
+   "id": "ecf354030e4dd866",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy85NDQ2MDM2OTNkNjk1NmUxN2ZiMDdlMmIyZWYwMzE0YWVlNzkwNzJmYmQzNzg1MjY2ZDQ5NDE3YmI3NDNiNjA2LXJpbWctdzEyMDAtaDE0MjQtZGM4OGM4ZjgtZ21pci5qcGc_dj0xNzk1Mjk2NjY4.avif",
+   "source": "baselocal",
+   "start": "2026-11-28T10:00:00-06:00",
+   "title": "Holiday Wreath Making Classes",
+   "venue": "Four Oaks Farm"
+  },
+  {
    "_slug": "holiday-wreath-making-classes-four-oaks-farm-10am-92d58c",
    "alsoOn": [
     "https://allevents.in/columbia/holiday-wreath-making-classes-four-oaks-farm-10am/100002005206637030",
@@ -824,7 +868,6 @@
    "description": "This all-levels yoga class takes time to explore each pose, focusing on alignment as well as mental habits and emotional responses. Variations are offered and encouraged, and the practice attends to both its physical effects and the deeper changes it can inspire in the psyche.",
    "end": "2026-11-28T11:45:00-06:00",
    "id": "52ad47f4b6c88023",
-   "imageUrl": "https://comoevent.com/img/gen/ed61721610599c.webp",
    "source": "baselocal",
    "start": "2026-11-28T10:30:00-06:00",
    "title": "Deep Stretch Yoga",
@@ -853,7 +896,6 @@
    "description": "This free, informal weekly gathering offers a relaxed, welcoming space to explore a different topic through conversation. Bring a coffee, tea, smoothie, or another drink of your choice and connect with neighbors and new friends. There is no preparation required, and you can stay as long as you like…",
    "end": "2026-11-28T12:00:00-06:00",
    "id": "9836663405106e3c",
-   "imageUrl": "https://comoevent.com/img/gen/a1450924a8c96f.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-11-28T11:00:00-06:00",
@@ -1088,8 +1130,7 @@
    "_slug": "football-missouri-vs-oklahoma-9005c7",
    "alsoOn": [
     "https://allevents.in/columbia/2026-mizzou-football-v-oklahoma/210001007536601",
-    "https://baselocal.com/mo/columbia/events/#2026-mizzou-football-vs-oklahoma",
-    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/"
+    "https://baselocal.com/mo/columbia/events/#2026-mizzou-football-vs-oklahoma"
    ],
    "categories": [
     "sports"
@@ -1098,11 +1139,11 @@
    "description": "Mizzou Football faces Oklahoma at Faurot Field in Columbia.",
    "end": "2026-11-28T17:15:00-06:00",
    "id": "9005c7d040685dc3",
-   "imageUrl": "https://comoevent.com/img/gen/dc0696375eb987.webp",
+   "imageUrl": "https://comoevent.com/img/gen/f495e081618e5a.webp",
    "source": "mizzou",
    "start": "2026-11-28T15:15:00-06:00",
    "title": "Football - Missouri vs. Oklahoma",
-   "venue": "Champions Drive"
+   "venue": "Faurot Field at Memorial Stadium"
   },
   {
    "_slug": "club-kid-cf241e",
@@ -1162,19 +1203,6 @@
    "start": "2026-11-28T17:00:00-06:00",
    "title": "Keith Fletcher",
    "venue": "Dive Bar"
-  },
-  {
-   "_slug": "ecstatic-dance-mermix-de9926",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "id": "de99267fd8d8fe4b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xMjcwYjk5Y2IyYmM5OTlmZjQzMzkwZTczNDA5OTRjOWRjYjQ0MTliY2I2Njg5Zjg5NzdlMmExZGU4MWM2ZTQxLXJpbWctdzExMDEtaDg0NS1kYzA4MDgwOC1nbWlyP3Y9MTc5NDgyNzU1OQ.avif",
-   "source": "allevents",
-   "start": "2026-11-28T17:45:00-06:00",
-   "title": "Ecstatic Dance // MERMIX",
-   "venue": "Unitarian Universalist Church of Columbia, Missouri (UUCC)"
   },
   {
    "_slug": "sita-rama-pooja-bhajan-d77c21",
@@ -1353,11 +1381,10 @@
    "venue": "The Arcade District"
   },
   {
-   "_slug": "jive-turkey-dj-dance-party-b24c0d",
+   "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party",
-    "https://baselocal.com/mo/columbia/events/#jive-turkey-dj-dance-party",
-    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/"
+    "https://allevents.in/columbia/jive-turkey-dj-dance-party/200031054362827"
    ],
    "categories": [
     "party",
@@ -1366,11 +1393,11 @@
     "arts"
    ],
    "category": "party",
-   "description": "This night is directly inspired by Columbia’s most legendary club — the one and only Shattered. Goth, house, rave, synthpop, new wave, industrial, disco, and everything in between, with a heavy ’80s/’90s lens. Were you there? Or have you just heard about it? Obviously this is a multigenerational gat",
-   "end": "2026-11-28T23:00:00-06:00",
-   "id": "b24c0d3513930424",
+   "description": "Keep the post-Thanksgiving fun going with a DJ dance party. After a comedy set, guests can hit the dance floor and work off some pie, whether they love dancing or need a little encouragement.",
+   "end": "2026-11-29T00:00:00-06:00",
+   "id": "4fb158da857fc9bd",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8xMGFiMDI1ODMzZDQ0MDJjYTZmYWQ4MThhY2EyNmY5YzcwYWMyYTA5NGEyN2FjNmI3ODFmN2E1MTNkODE0M2ZjLXJpbWctdzEyMDAtaDE0ODktZGMwODA4MDgtZ21pcj92PTE3OTQ3ODM1MDc.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-11-28T21:00:00-06:00",
    "title": "Jive Turkey DJ Dance Party",
    "venue": "Afterlife Lounge"
@@ -1495,8 +1522,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -1589,9 +1616,8 @@
    "venue": "Dive Bar"
   },
   {
-   "_slug": "collage-without-a-cause-cc69cf",
+   "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
@@ -1600,7 +1626,7 @@
    "category": "community",
    "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
    "end": "2026-11-29T18:00:00-06:00",
-   "id": "cc69cf0ff84a79c0",
+   "id": "7628cf1ec8ece3ec",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
    "source": "district",
    "start": "2026-11-29T15:00:00-06:00",
