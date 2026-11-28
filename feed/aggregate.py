@@ -1853,8 +1853,11 @@ def ig_title(caption):
             t = cut
         if _IG_GENERIC.search(t) or len(_IG_DAYWORDS.sub("", t).strip()) < 5:
             return None
-        if len(t) > 80:
-            t = t[:80].rsplit(" ", 1)[0]
+        first = re.split(r"(?<=[a-z0-9)])[.!?](?:\s|$)", t)[0].strip()
+        if len(re.sub(r"[^A-Za-z]", "", first)) >= 5:
+            t = first
+        if len(t) > 70:
+            t = t[:70].rsplit(" ", 1)[0]
         if t.isupper():
             t = t.title()
         return t
@@ -1890,6 +1893,28 @@ def ig_place(caption):
         if not _IG_NOT_PLACE.search(cand) and not re.match(r"^\d", cand) and len(cand) >= 4:
             return cand, None
     return None
+
+
+_IG_EVENT = re.compile(r"\b(live (?:music|jazz|band|dj|set|show)|band|dj\b|karaoke|trivia|bingo|open mic|comedy|stand-?up|improv|show\b|concert|"
+                       r"performance|performs?|recital|convocation|ensemble|choir|symphony|orchestra|market|bazaar|craft fair|festival|fest\b|"
+                       r"party|gala|ball\b|dance\b|tasting|class\b|workshop|lecture|talk\b|panel|tour\b|reading\b|book signing|signing|"
+                       r"meet-?up|screening|movie night|film|watch party|game night|yoga|run\b|5k|race\b|tournament|adoption (?:event|day)|"
+                       r"photos with santa|santa paws|first friday|exhibit(?:ion)?|opening reception|reception|celebration|fundraiser|benefit|"
+                       r"drive\b|mixer|social\b|potluck|friendsgiving|night\b|mahjong|paint|crafts?\b|lighting ceremony|parade|expo)", re.I)
+_IG_NOT_EVENT = re.compile(r"\b(thank(?:s| you)|had a blast|last night|that'?s a wrap|recap|throwback|tbt|hours? for|holiday hours|"
+                           r"sale\b|deals?\b|% off|merch|shop(?:ping)? (?:local|small|now|online)|order (?:now|online|ahead)|pre-?order|"
+                           r"gift cards?|applications?\b|apply\b|registration (?:is )?open|sign-?ups? (?:are )?open|audition|hiring|now hiring|"
+                           r"election|vote\b|reservations?|menu\b|now available|available for adoption|up for adoption|adoptable|"
+                           r"featured title|recommendations|new arrivals|restock|in stock)\b", re.I)
+
+
+def ig_is_event(caption, hm):
+    """A post that announces something to attend, not a sale, menu, recap or adoptable-pet photo."""
+    c = caption or ""
+    has_event = bool(_IG_EVENT.search(c))
+    if _IG_NOT_EVENT.search(c) and not (hm and has_event):
+        return False
+    return has_event or bool(hm)
 
 
 def _ig_accounts():
@@ -1942,11 +1967,16 @@ def src_instagram(days):
             if re.search(r"\bprivate\b|\bmembers[ -]only\b|\binvite[ -]only\b", cap.lower()):
                 closed |= set(ds)     # a private party is not a public event
                 continue
-            if a.get("kind") == "org":
-                place = ig_place(cap) or ((a.get("venue"), a.get("address")) if a.get("venue") else None)
+            if a.get("kind") == "org" or not a.get("title"):
+                if not ds or not ig_is_event(cap, hm):
+                    continue
+                if a.get("kind") == "org":
+                    place = ig_place(cap) or ((a.get("venue"), a.get("address")) if a.get("venue") else None)
+                else:
+                    place = (a.get("venue"), a.get("address"))
                 title = ig_title(cap)
-                if not place or not title:
-                    continue          # a group's post needs a name and a place to be worth a pin
+                if not place or not place[0] or not title:
+                    continue          # needs a name and a place to be worth a pin
                 for d in ds:
                     nights.setdefault((d, title.lower()), (p, hm, title, place))
             else:
@@ -1968,9 +1998,10 @@ def src_instagram(days):
             if start < now - dt.timedelta(hours=3) or (start - now).days > days:
                 continue
             cap = re.sub(r"\s+", " ", p.get("caption") or "").strip()
-            if a.get("kind") == "org":
+            if title:
                 venue, address = place
-                lat = lng = None
+                same = venue == a.get("venue")
+                lat, lng = (a.get("lat"), a.get("lng")) if same else (None, None)
                 name = title
             else:
                 venue, address, lat, lng = a.get("venue"), a.get("address"), a.get("lat"), a.get("lng")

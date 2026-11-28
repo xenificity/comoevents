@@ -3,13 +3,28 @@
 Runs in GitHub Actions ("Instagram probe" workflow) where the IG_TOKEN secret lives; prints a report, changes nothing.
   python3 scripts/instagram_probe.py socialroomcomo kcou881 ...      (or --file handles.txt, one per line)
 """
-import datetime as dt, importlib.util, os, sys
+import datetime as dt, importlib.util, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("agg", os.path.join(HERE, "..", "feed", "aggregate.py"))
 agg = importlib.util.module_from_spec(spec); spec.loader.exec_module(agg)
 
 args = sys.argv[1:]
+if args[:1] == ["--dry-run"]:
+    # Run the real reader on an accounts file and list the events it would add (nothing is written).
+    path = args[1]
+    agg._ig_accounts = lambda: json.load(open(path)).get("accounts", [])
+    evs = agg.src_instagram(60)
+    lines = ["| date | event | place | account |", "|---|---|---|---|"]
+    for e in sorted(evs, key=lambda e: e["start"]):
+        acct = (e.get("description") or "").rsplit("(from @", 1)[-1].split(" ")[0]
+        lines.append(f"| {e['start'][:16].replace('T', ' ')} | {e['title']} | {e.get('venue') or ''} | @{acct} |")
+        print(e["start"][:16], "|", e["title"], "|", e.get("venue"), "|", acct)
+    report = "\n".join(lines)
+    print(f"\n{len(evs)} events")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"## Dry run: {len(evs)} events\n\n" + report + "\n")
+    sys.exit(0)
 if args[:1] == ["--file"]:
     args = [l.strip().lstrip("@") for l in open(args[1]) if l.strip() and not l.startswith("#")]
 token = os.environ.get("IG_TOKEN")
