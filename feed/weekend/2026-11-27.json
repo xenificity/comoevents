@@ -1603,7 +1603,6 @@
    "description": "We’ve gathered bands from across the airwaves, now it’s your turn to help us decide… Head to the link in our bio and pick your top four bands before November 29. Winners will face off in the Battle of the Bands on February 6 at Rose Music Hall. One band will be crowned, and open for KCOU’s Festival ",
    "end": "2026-11-29T14:00:00-06:00",
    "id": "7527229eab7001a4",
-   "imageUrl": "https://comoevent.com/img/gen/889545c616868f.webp",
    "source": "instagram",
    "start": "2026-11-29T12:00:00-06:00",
    "timeTBD": true,
@@ -1657,8 +1656,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -1756,9 +1755,9 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
    ],
    "categories": [
     "community"
