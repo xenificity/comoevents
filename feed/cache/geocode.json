@@ -141,6 +141,11 @@
   "lng": -92.333095,
   "name": null
  },
+ "1011 e broadway, columbia, mo 65201": {
+  "lat": 38.951586,
+  "lng": -92.3262365,
+  "name": null
+ },
  "1011 east broadway, columbia, mo": {
   "lat": 38.951586,
   "lng": -92.3262365,
@@ -152,9 +157,19 @@
   "lng": -92.325182,
   "name": "Rose Park"
  },
+ "1016 artist alley, columbia, mo, 65201": {
+  "lat": 38.9528601,
+  "lng": -92.3258834,
+  "name": "Fretboard Coffee"
+ },
  "1016 artist alley, columbia, mo, united states, 65201": null,
  "102 s main st, ashland, mo 65010": null,
  "102 stewart hall parker auditorium university of missouri columbia missouri united states, columbia, mo": null,
+ "1020 artist alley, columbia, mo 65201": {
+  "lat": 38.9530603,
+  "lng": -92.3257403,
+  "name": null
+ },
  "1020 e broadway, columbia, mo": {
   "lat": 38.9514185,
   "lng": -92.3261487,
@@ -619,6 +634,7 @@
   "lng": -92.3334009,
   "name": null
  },
+ "1906 providence rd., ste. c., columbia, mo, 65202": null,
  "19101 n rangeline rd, centralia, mo 65240": null,
  "2 mile marker on mkt trail, columbia, mo": null,
  "200 2nd street, rocheport, mo 65279": null,
@@ -871,6 +887,11 @@
   "lng": -92.2994529,
   "name": "Trimble Road"
  },
+ "27 s. 10th st, columbia, mo, 65201": {
+  "lat": 38.9512366,
+  "lng": -92.3265455,
+  "name": null
+ },
  "2701 forum blvd, columbia, mo 65203": null,
  "2703 e broadway #230, columbia, mo 65201": null,
  "2703 e broadway suite 226, columbia, mo 65201": null,
@@ -943,6 +964,7 @@
   "lng": -92.3262491,
   "name": "Acola Coffee Company"
  },
+ "300 n 10th st. ste 100, columbia, mo": null,
  "300 n 10th st. ste 100, columbia, mo 65201": null,
  "300 s providence rd., columbia, mo": {
   "lat": 38.9488454,
@@ -1101,6 +1123,11 @@
   "lat": 38.893966,
   "lng": -92.2844374,
   "name": null
+ },
+ "3717 discovery parkway, columbia, mo, 65201": {
+  "lat": 38.8976414,
+  "lng": -92.281109,
+  "name": "Discovery Parkway"
  },
  "3717 discovery pkwy, columbia, mo": {
   "lat": 38.8976414,
@@ -1379,6 +1406,7 @@
  "55 rosco rd, lake ozark mo 65049, us": null,
  "5500 w van horn tavern rd, columbia, mo": null,
  "5500 w van horn tavern rd, columbia, mo 65203": null,
+ "5500 west van horn tavern road, columbia, mo 65203": null,
  "551 e southampton dr, columbia, mo": {
   "lat": 38.9020588,
   "lng": -92.3727329,
@@ -1487,6 +1515,16 @@
   "lat": 38.9310483,
   "lng": -92.4070332,
   "name": "West Gillespie Bridge Road"
+ },
+ "6701 w. gillespie bridge rd., columbia, mo, 65203": {
+  "lat": 38.9310483,
+  "lng": -92.4070332,
+  "name": "West Gillespie Bridge Road"
+ },
+ "7 hitt st, columbia, mo 65201": {
+  "lat": 38.9510329,
+  "lng": -92.3257821,
+  "name": "Gunter Hans"
  },
  "7 hitt street columbia, mo 65201": {
   "lat": 38.9510329,
@@ -1643,6 +1681,11 @@
   "lng": -92.3262951,
   "name": null
  },
+ "920 e broadway, columbia, mo 65201-4881": {
+  "lat": 38.9513693,
+  "lng": -92.3266606,
+  "name": "Poppy Made By Hand"
+ },
  "920 e broadway, columbia, mo 65201-4881, united states": {
   "lat": 38.9513693,
   "lng": -92.3266606,
@@ -1707,6 +1750,7 @@
  "brookthorn court, columbia, mo, united states, missouri 65203, columbia, mo": null,
  "brookthorn court, columbia, mo, united states, missouri, columbia, mo": null,
  "bubble cup tea zone – south, columbia, mo": null,
+ "burnt barrel brewery, columbia, mo": null,
  "camp takimina, columbia, mo": null,
  "campus bar & grill, columbia, mo": {
   "lat": 38.9483455,
@@ -1748,6 +1792,11 @@
  "columbia misourri, columbia, mo": null,
  "columbia public library, first floor, columbia, mo": null,
  "columbia, mo 65201": {
+  "lat": 38.951883,
+  "lng": -92.3337366,
+  "name": null
+ },
+ "columbia, mo 65203": {
   "lat": 38.951883,
   "lng": -92.3337366,
   "name": null
@@ -1901,6 +1950,7 @@
  "lloyd l. gaines fireplace lounge, columbia, mo": null,
  "lloyd’s family farm, columbia, mo": null,
  "located outside of student services w1024, university of missouri, columbia, missouri, united states": null,
+ "magelings games, columbia, mo": null,
  "manitou studios, columbia, mo": null,
  "martin luther king, jr. memorial at battle garden, columbia, mo": null,
  "masonic home of missouri museum, columbia, mo": null,
@@ -1958,6 +2008,7 @@
   "lng": -92.3033151,
   "name": null
  },
+ "mo., mizzou arena, columbia, mo": null,
  "monsanto auditorium bond life sciences center university of missouri columbia missouri united states, columbia, mo": null,
  "murry’s restaurant, columbia, mo": {
   "lat": 38.9172589,
