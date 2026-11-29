@@ -763,18 +763,13 @@
   },
   {
    "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
-   "alsoOn": [
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
-   ],
    "categories": [
-    "arts",
-    "family"
+    "arts"
    ],
    "category": "arts",
    "description": "Meet alpacas, including Captain Jack Sparrow, a new baby alpaca, and learn about the animals from local alpaca breeders. Browse local art from Brown Bear Studios and high-quality alpaca products, and enjoy children’s crafts. Admission is free.",
    "end": "2026-11-28T15:00:00-06:00",
    "id": "5822d34724ebad5b",
-   "price": "Free",
    "source": "baselocal",
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Holiday Shopping on the Alpaca Farm!",
@@ -999,18 +994,15 @@
   },
   {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-1d702d",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#friends-of-the-columbia-public-library-lobby-book-sale"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
+   "description": "Browse books at recurring sales in the library lobby. Payment is accepted by cash or check, and proceeds support library services.",
    "end": "2026-11-28T15:00:00-06:00",
    "id": "1d702d2c9a56066d",
    "price": "Free",
-   "source": "dbrl",
+   "source": "baselocal",
    "start": "2026-11-28T12:00:00-06:00",
    "title": "Friends of the Columbia Public Library Lobby Book Sale",
    "venue": "Columbia Public Library"
@@ -1494,7 +1486,6 @@
   {
    "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/",
     "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party"
    ],
    "categories": [
@@ -1507,7 +1498,6 @@
    "description": "Keep the post-Thanksgiving fun going with a DJ dance party. After a comedy set, guests can hit the dance floor and work off some pie, whether they love dancing or need a little encouragement.",
    "end": "2026-11-29T00:00:00-06:00",
    "id": "4fb158da857fc9bd",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/10/Shattered-a-Dance-Party.jpg",
    "source": "baselocal",
    "start": "2026-11-28T21:00:00-06:00",
    "title": "Jive Turkey DJ Dance Party",
@@ -1763,8 +1753,8 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
     "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
    ],
    "categories": [
@@ -1937,7 +1927,7 @@
   }
  ],
  "friday": "2026-11-27",
- "modified": "2026-11-28",
+ "modified": "2026-11-29",
  "picks": [
   "656e89edac5ba15d",
   "ad1db7d77a3bfdba",
