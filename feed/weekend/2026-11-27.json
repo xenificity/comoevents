@@ -800,7 +800,6 @@
    "description": "Celebrate Small Business Saturday by shopping local for holiday gifts. Clovers Natural Market offers a selection of gifts and a 20% discount on your total purchase, with some exclusions. The discount cannot be combined with other discounts.",
    "end": "2026-11-28T21:00:00-06:00",
    "id": "5b617fe0f6d36dc4",
-   "imageUrl": "https://comoevent.com/img/gen/813e00ccc84421.webp",
    "source": "baselocal",
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Small Business Saturday",
@@ -1343,7 +1342,6 @@
    "description": "Jack Wright, named “St. Louis’ Funniest” by Helium Comedy Club in 2024, brings sharp, authentic stand-up shaped by his experiences and candid observations. He performs and hosts across the St. Louis comedy scene, including at Helium, the Funny Bone, and City Winery, and has opened for bigger-name c…",
    "end": "2026-11-28T21:00:00-06:00",
    "id": "549b1ee4bf56912b",
-   "imageUrl": "https://comoevent.com/img/gen/20050e5eb60aaf.webp",
    "source": "baselocal",
    "start": "2026-11-28T19:30:00-06:00",
    "title": "Live Stand-Up Comedy",
@@ -1358,7 +1356,6 @@
    "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 5 PM Show is at 7:30 PM ⭐ Headliner: Jack Wright ⭐ Feature: Enzo Nitti 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fay St Suite 105 | Inside",
    "end": "2026-11-28T21:00:00-06:00",
    "id": "6adfc847231e44b1",
-   "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
    "source": "arcadedistrict",
    "start": "2026-11-28T19:30:00-06:00",
    "title": "Saturday Night Comedy at The Tokyo Club",
@@ -1646,8 +1643,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
