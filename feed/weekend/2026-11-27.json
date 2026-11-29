@@ -1653,22 +1653,17 @@
    "venue": "Magelings Games"
   },
   {
-   "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
-   "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
-   ],
+   "_slug": "lorcana-weekly-play-5a0a27",
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
+   "description": "Take part in weekly Lorcana play presented by Hexagon Alley. The event uses the Standard format, with a $5 entry fee.",
    "end": "2026-11-29T16:00:00-06:00",
    "id": "5a0a276bd4fd7a6e",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-11-29T13:00:00-06:00",
-   "title": "Hexagon Alley Lorcana Weekly Play",
+   "title": "Lorcana Weekly Play",
    "venue": "Hexagon Alley"
   },
   {
@@ -1683,7 +1678,6 @@
    "description": "At these classes, make an easy shirt using your own measurements for a perfect fit. Learn to draft a pattern, highlight a favorite fabric and sew a finished, unique shirt. This class is for beginners who know how to sew a straight seam on a sewing machine. Most supplies provided; bring a sewing mach",
    "end": "2026-11-29T15:30:00-06:00",
    "id": "fabfc633c3013532",
-   "imageUrl": "https://comoevent.com/img/gen/2d70089f46105d.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-11-29T13:30:00-06:00",
@@ -1754,9 +1748,8 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
     "community"
@@ -1803,9 +1796,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-36caa1",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
