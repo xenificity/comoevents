@@ -1459,21 +1459,16 @@
    "venue": "The Social Room"
   },
   {
-   "_slug": "the-last-waltz-50th-anniversary-celebration-0044f4",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-last-waltz-anniversary-celebration"
-   ],
+   "_slug": "the-last-waltz-anniversary-celebration-0044f4",
    "categories": [
-    "music"
+    "community"
    ],
-   "category": "music",
-   "description": "Byron Amps Presents",
+   "category": "community",
+   "description": "The Last Waltz: Anniversary Celebration is presented by Byron Amps at The Blue Note.",
    "id": "0044f458f290183b",
-   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/TheLastWaltz-TBN-WEB.jpg",
-   "source": "bluenote",
+   "source": "baselocal",
    "start": "2026-11-28T20:00:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/byron-amps-presentsthe-last-waltz-anniversary-columbia-missouri-11-28-2026/event/0600653983946CDC",
-   "title": "The Last Waltz: 50th Anniversary Celebration",
+   "title": "The Last Waltz: Anniversary Celebration",
    "venue": "The Blue Note"
   },
   {
@@ -1762,9 +1757,9 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
    ],
    "categories": [
     "community"
