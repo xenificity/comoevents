@@ -680,6 +680,24 @@
    "title": "Speakeasy @ Regulation"
   },
   {
+   "_slug": "2026-mizzou-football-vs-oklahoma-1231c3",
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/"
+   ],
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Mizzou Football faces Oklahoma at Faurot Field in Columbia.",
+   "end": "2026-11-28T20:00:00-06:00",
+   "id": "1231c396380ee6f2",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/07/Mizzou-Football-2026.png",
+   "source": "baselocal",
+   "start": "2026-11-28T00:00:00-06:00",
+   "title": "2026 Mizzou Football vs. Oklahoma",
+   "venue": "Faurot Field"
+  },
+  {
    "_slug": "back-water-at-the-tavern-af4ca8",
    "categories": [
     "community"
@@ -691,22 +709,6 @@
    "start": "2026-11-28T00:00:00-06:00",
    "timeTBD": true,
    "title": "Back Water At The Tavern"
-  },
-  {
-   "_slug": "missouri-football-vs-oklahoma-1231c3",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#2026-mizzou-football-vs-oklahoma"
-   ],
-   "categories": [
-    "sports"
-   ],
-   "category": "sports",
-   "description": "Missouri Football vs Oklahoma",
-   "id": "1231c396380ee6f2",
-   "source": "baselocal",
-   "start": "2026-11-28T00:00:00-06:00",
-   "title": "Missouri Football vs Oklahoma",
-   "venue": "Mo., Memorial Stadium"
   },
   {
    "_slug": "small-business-saturday-20628d",
@@ -743,6 +745,21 @@
    "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
+   "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye from 9 a.m. to 3 p.m. Nov. 28 and Dec. 5. Local alpaca breeders…",
+   "end": "2026-11-28T15:00:00-06:00",
+   "id": "5822d34724ebad5b",
+   "price": "Free",
+   "source": "vox",
+   "start": "2026-11-28T09:00:00-06:00",
+   "title": "Holiday Shopping on the Alpaca Farm",
+   "venue": "Curley Eye"
+  },
+  {
    "_slug": "holiday-shopping-on-the-alpaca-farm-b69e3c",
    "alsoOn": [
     "https://allevents.in/columbia/holiday-shopping-on-the-alpaca-farm/100002004590123020"
@@ -760,25 +777,6 @@
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Holiday Shopping on the Alpaca Farm",
    "venue": "Curley Eye"
-  },
-  {
-   "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
-   "alsoOn": [
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
-   ],
-   "categories": [
-    "arts",
-    "family"
-   ],
-   "category": "arts",
-   "description": "Meet alpacas, including Captain Jack Sparrow, a new baby alpaca, and learn about the animals from local alpaca breeders. Browse local art from Brown Bear Studios and high-quality alpaca products, and enjoy children’s crafts. Admission is free.",
-   "end": "2026-11-28T15:00:00-06:00",
-   "id": "5822d34724ebad5b",
-   "price": "Free",
-   "source": "baselocal",
-   "start": "2026-11-28T09:00:00-06:00",
-   "title": "Holiday Shopping on the Alpaca Farm!",
-   "venue": "Curly Eye"
   },
   {
    "_slug": "oklahoma-vs-mizzou-tailgate-ddbecb",
@@ -1000,9 +998,6 @@
   },
   {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-1d702d",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#friends-of-the-columbia-public-library-lobby-book-sale"
-   ],
    "categories": [
     "community"
    ],
@@ -1288,7 +1283,6 @@
    "category": "music",
    "end": "2026-11-28T20:00:00-06:00",
    "id": "af6c9055a20bf53c",
-   "imageUrl": "https://comoevent.com/img/gen/5d37a1ee0457e0.webp",
    "source": "divebar",
    "start": "2026-11-28T17:00:00-06:00",
    "title": "Keith Fletcher",
@@ -1304,7 +1298,6 @@
    "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
    "end": "2026-11-28T20:00:00-06:00",
    "id": "d77c21005d7d3802",
-   "imageUrl": "https://comoevent.com/img/gen/0ec8b20aab3966.webp",
    "source": "shanthimandir",
    "start": "2026-11-28T18:30:00-06:00",
    "title": "Sita Rama pooja/Bhajan",
@@ -1327,9 +1320,6 @@
   },
   {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-6ebbf8",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#single-awareness-dinner-columbia-foodies-new-friends"
-   ],
    "categories": [
     "food"
    ],
@@ -1420,9 +1410,6 @@
   },
   {
    "_slug": "karaoke-at-eastside-tavern-c9d1c3",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#karaoke-at-eastside-tavern"
-   ],
    "categories": [
     "music"
    ],
@@ -1659,8 +1646,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -1677,9 +1664,6 @@
   },
   {
    "_slug": "beginning-sewing-with-como-craftcycle-fabfc6",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#beginning-sewing-with-como-craftcycle"
-   ],
    "categories": [
     "campus"
    ],
@@ -1758,9 +1742,8 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
     "community"
