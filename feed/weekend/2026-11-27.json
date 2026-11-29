@@ -680,24 +680,6 @@
    "title": "Speakeasy @ Regulation"
   },
   {
-   "_slug": "2026-mizzou-football-vs-oklahoma-1231c3",
-   "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-football-vs-oklahoma/"
-   ],
-   "categories": [
-    "sports"
-   ],
-   "category": "sports",
-   "description": "Mizzou Football faces Oklahoma at Faurot Field in Columbia.",
-   "end": "2026-11-28T20:00:00-06:00",
-   "id": "1231c396380ee6f2",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/07/Mizzou-Football-2026.png",
-   "source": "baselocal",
-   "start": "2026-11-28T00:00:00-06:00",
-   "title": "2026 Mizzou Football vs. Oklahoma",
-   "venue": "Faurot Field"
-  },
-  {
    "_slug": "back-water-at-the-tavern-af4ca8",
    "categories": [
     "community"
@@ -709,6 +691,22 @@
    "start": "2026-11-28T00:00:00-06:00",
    "timeTBD": true,
    "title": "Back Water At The Tavern"
+  },
+  {
+   "_slug": "missouri-football-vs-oklahoma-1231c3",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#2026-mizzou-football-vs-oklahoma"
+   ],
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Missouri Football vs Oklahoma",
+   "id": "1231c396380ee6f2",
+   "source": "baselocal",
+   "start": "2026-11-28T00:00:00-06:00",
+   "title": "Missouri Football vs Oklahoma",
+   "venue": "Mo., Memorial Stadium"
   },
   {
    "_slug": "small-business-saturday-20628d",
@@ -745,21 +743,6 @@
    "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
-   "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
-   "categories": [
-    "family"
-   ],
-   "category": "family",
-   "description": "Meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye from 9 a.m. to 3 p.m. Nov. 28 and Dec. 5. Local alpaca breeders…",
-   "end": "2026-11-28T15:00:00-06:00",
-   "id": "5822d34724ebad5b",
-   "price": "Free",
-   "source": "vox",
-   "start": "2026-11-28T09:00:00-06:00",
-   "title": "Holiday Shopping on the Alpaca Farm",
-   "venue": "Curley Eye"
-  },
-  {
    "_slug": "holiday-shopping-on-the-alpaca-farm-b69e3c",
    "alsoOn": [
     "https://allevents.in/columbia/holiday-shopping-on-the-alpaca-farm/100002004590123020"
@@ -777,6 +760,25 @@
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Holiday Shopping on the Alpaca Farm",
    "venue": "Curley Eye"
+  },
+  {
+   "_slug": "holiday-shopping-on-the-alpaca-farm-5822d3",
+   "alsoOn": [
+    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
+   ],
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "Meet alpacas, including Captain Jack Sparrow, a new baby alpaca, and learn about the animals from local alpaca breeders. Browse local art from Brown Bear Studios and high-quality alpaca products, and enjoy children’s crafts. Admission is free.",
+   "end": "2026-11-28T15:00:00-06:00",
+   "id": "5822d34724ebad5b",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-11-28T09:00:00-06:00",
+   "title": "Holiday Shopping on the Alpaca Farm!",
+   "venue": "Curly Eye"
   },
   {
    "_slug": "oklahoma-vs-mizzou-tailgate-ddbecb",
@@ -997,6 +999,9 @@
   },
   {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-1d702d",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#friends-of-the-columbia-public-library-lobby-book-sale"
+   ],
    "categories": [
     "community"
    ],
@@ -1067,6 +1072,21 @@
    "start": "2026-11-28T13:00:00-06:00",
    "title": "Being Heumann",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "mu-vs-oklahoma-tailgate-no-tailgate-buffet-1ae189",
+   "categories": [
+    "sports",
+    "food"
+   ],
+   "category": "sports",
+   "description": "The Tigers face the Sooners for a game day featuring food ordered from The Kitchen’s regular menu instead of a tailgate buffet. Guests can enjoy drink specials, a game day photo booth, themed coloring sheets, and a 21-and-over mezzanine with a dedicated bar, game views, beer towers, and bucket spec…",
+   "end": "2026-11-28T19:00:00-06:00",
+   "id": "1ae18926c9a76fdf",
+   "source": "baselocal",
+   "start": "2026-11-28T13:00:00-06:00",
+   "title": "MU vs Oklahoma Tailgate | No Tailgate Buffet",
+   "venue": "The Kitchen Grill and Games"
   },
   {
    "_slug": "mu-vs-oklahoma-tailgate-no-tailgate-buffet-cbe785",
@@ -1319,6 +1339,9 @@
   },
   {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-6ebbf8",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#single-awareness-dinner-columbia-foodies-new-friends"
+   ],
    "categories": [
     "food"
    ],
@@ -1407,6 +1430,9 @@
   },
   {
    "_slug": "karaoke-at-eastside-tavern-c9d1c3",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#karaoke-at-eastside-tavern"
+   ],
    "categories": [
     "music"
    ],
@@ -1472,8 +1498,8 @@
   {
    "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/",
-    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party"
+    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party",
+    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/"
    ],
    "categories": [
     "party",
@@ -1643,8 +1669,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -1661,6 +1687,9 @@
   },
   {
    "_slug": "beginning-sewing-with-como-craftcycle-fabfc6",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#beginning-sewing-with-como-craftcycle"
+   ],
    "categories": [
     "campus"
    ],
@@ -1739,8 +1768,9 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
    ],
    "categories": [
     "community"
