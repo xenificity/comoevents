@@ -1084,7 +1084,6 @@
    "description": "The Tigers face the Sooners for a game day featuring food ordered from The Kitchen’s regular menu instead of a tailgate buffet. Guests can enjoy drink specials, a game day photo booth, themed coloring sheets, and a 21-and-over mezzanine with a dedicated bar, game views, beer towers, and bucket spec…",
    "end": "2026-11-28T19:00:00-06:00",
    "id": "cbe785f22a7ec7c2",
-   "imageUrl": "https://comoevent.com/img/gen/dd2cfcb09dbfc0.webp",
    "source": "baselocal",
    "start": "2026-11-28T13:00:00-06:00",
    "title": "MU vs Oklahoma Tailgate | No Tailgate Buffet",
@@ -1489,8 +1488,8 @@
   {
    "_slug": "jive-turkey-dj-dance-party-4fb158",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party",
-    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/"
+    "https://www.visitcolumbiamo.com/event/shattered-a-dance-party/",
+    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party"
    ],
    "categories": [
     "party",
@@ -1660,8 +1659,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-5a0a27",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -1759,9 +1758,9 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
    ],
    "categories": [
     "community"
@@ -1915,6 +1914,21 @@
    "start": "2026-11-29T20:00:00-06:00",
    "title": "Wild Horse Nine",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "its-ok-to-be-a-little-silly-cd6592",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "It’s OK to be a little silly this time of year! We are open 10-6 Mon-Sat & 12-4 on Sunday. As we get closer to Christmas, we will have expanded hours. We will keep you posted! (from @bluestemmissouri on Instagram)",
+   "end": "2026-11-30T00:00:00-06:00",
+   "id": "cd65923054104a47",
+   "imageUrl": "https://comoevent.com/img/gen/f8a4737593408d.webp",
+   "source": "instagram",
+   "start": "2026-11-29T22:00:00-06:00",
+   "title": "It’s OK to be a little silly",
+   "venue": "Bluestem Missouri Crafts"
   }
  ],
  "friday": "2026-11-27",
