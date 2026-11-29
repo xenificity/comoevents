@@ -1648,7 +1648,6 @@
    "category": "community",
    "description": "Take part in Columbia Pokémon League’s monthly Gym Leader Challenge tournament, with free entry across all age divisions. The tournament uses best-of-one Swiss rounds, and decklists are not required. Each age group’s winner will receive Series 8 prize packs. GLC is a 60-card Singleton, Monotype, No…",
    "id": "b547e53e1b2f7dbf",
-   "imageUrl": "https://comoevent.com/img/gen/d6e6ecc56ecef6.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-11-29T13:00:00-06:00",
@@ -1757,9 +1756,9 @@
   {
    "_slug": "collage-without-a-cause-7628cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co",
+    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
     "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
    ],
    "categories": [
     "community"

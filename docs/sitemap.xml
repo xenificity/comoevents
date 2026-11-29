@@ -50,6 +50,7 @@
   <url><loc>https://comoevent.com/venues/museum-of-art-and-archaeology/</loc></url>
   <url><loc>https://comoevent.com/venues/teaching-for-learning-center/</loc></url>
   <url><loc>https://comoevent.com/venues/mizzourec/</loc></url>
+  <url><loc>https://comoevent.com/venues/columbia-entertainment-company/</loc></url>
   <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
   <url><loc>https://comoevent.com/venues/hearnes-center/</loc></url>
   <url><loc>https://comoevent.com/venues/hickman-high-school/</loc></url>
@@ -66,7 +67,6 @@
   <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
   <url><loc>https://comoevent.com/venues/broadway-christian-church/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-art-league/</loc></url>
-  <url><loc>https://comoevent.com/venues/columbia-entertainment-company/</loc></url>
   <url><loc>https://comoevent.com/venues/cornell-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/facebook-live/</loc></url>
   <url><loc>https://comoevent.com/venues/ladybird-cafe/</loc></url>
@@ -373,7 +373,6 @@
   <url><loc>https://comoevent.com/e/college-night-e90787/</loc></url>
   <url><loc>https://comoevent.com/e/delight-mizzou-chapter-e51f9d/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-berlin-547abb/</loc></url>
-  <url><loc>https://comoevent.com/e/monthly-survivors-of-suicide-loss-support-group-meeting-bd5a86/</loc></url>
   <url><loc>https://comoevent.com/e/movie-buyout-hunger-games-sunrise-on-the-reaping-4b696e/</loc></url>
   <url><loc>https://comoevent.com/e/open-mic-night-a810dd/</loc></url>
   <url><loc>https://comoevent.com/e/single-awareness-dinner-columbia-foodies-new-friends-c865f9/</loc></url>
@@ -464,6 +463,7 @@
   <url><loc>https://comoevent.com/e/todd-allen-large-28cd5f/</loc></url>
   <url><loc>https://comoevent.com/e/whodunnit-weekly-game-night-b477b9/</loc></url>
   <url><loc>https://comoevent.com/e/2026-holiday-and-awards-dinner-a77e35/</loc></url>
+  <url><loc>https://comoevent.com/e/back-water-happy-hour-cafe-b-fe6b3e/</loc></url>
   <url><loc>https://comoevent.com/e/columbia-college-women-s-bowling-vs-columbia-cougar-clash-1daa91/</loc></url>
   <url><loc>https://comoevent.com/e/craft-club-at-ladybird-cafe-ae9320/</loc></url>
   <url><loc>https://comoevent.com/e/craft-night-every-friday-6260f3/</loc></url>
@@ -783,6 +783,7 @@
   <url><loc>https://comoevent.com/e/friends-of-the-columbia-public-library-lobby-book-sale-428c9b/</loc></url>
   <url><loc>https://comoevent.com/e/holiday-maker-market-072238/</loc></url>
   <url><loc>https://comoevent.com/e/holy-smokes-mobile-meats-287a40/</loc></url>
+  <url><loc>https://comoevent.com/e/locust-st-holiday-market-8f7640/</loc></url>
   <url><loc>https://comoevent.com/e/pop-up-at-second-chance-b77870/</loc></url>
   <url><loc>https://comoevent.com/e/teen-tween-fashion-lab-cf9900/</loc></url>
   <url><loc>https://comoevent.com/e/star-wars-unlimited-weekly-play-premiere-format-39f09a/</loc></url>
@@ -928,7 +929,6 @@
   <url><loc>https://comoevent.com/e/winter-band-concert-rock-bridge-high-school-70f2cf/</loc></url>
   <url><loc>https://comoevent.com/e/trivia-night-at-gunter-hans-e75696/</loc></url>
   <url><loc>https://comoevent.com/e/womens-basketball-missouri-vs-jacksonville-state-22024f/</loc></url>
-  <url><loc>https://comoevent.com/e/a-missouri-noel-by-landlocked-opera-a-blind-boone-piano-conc-a141ca/</loc></url>
   <url><loc>https://comoevent.com/e/break-dance-intermediate-869d80/</loc></url>
   <url><loc>https://comoevent.com/e/karaoke-night-5439ea/</loc></url>
   <url><loc>https://comoevent.com/e/live-jazz-thursdays-at-top-ten-wines-ba4a6e/</loc></url>
@@ -1292,6 +1292,7 @@
   <url><loc>https://comoevent.com/e/crafternoon-saturdays-a62dd9/</loc></url>
   <url><loc>https://comoevent.com/e/mens-basketball-missouri-vs-kentucky-c9f8b3/</loc></url>
   <url><loc>https://comoevent.com/e/mo-bluegrass-fest-4c0dfe/</loc></url>
+  <url><loc>https://comoevent.com/e/taskmeister-0a2d3a/</loc></url>
   <url><loc>https://comoevent.com/e/saturday-night-comedy-at-the-tokyo-club-4bee6c/</loc></url>
   <url><loc>https://comoevent.com/e/karaoke-at-eastside-tavern-987e8a/</loc></url>
   <url><loc>https://comoevent.com/e/hardcore-comedy-at-the-tokyo-club-5960c5/</loc></url>
