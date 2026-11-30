@@ -301,10 +301,10 @@
   {
    "_slug": "film-friday-the-santa-clause-c91364",
    "alsoOn": [
-    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937",
     "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-first-screening",
+    "https://tockify.com/the.district.cid/detail/1433/1796421600000",
     "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
-    "https://tockify.com/the.district.cid/detail/1433/1796421600000"
+    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937"
    ],
    "categories": [
     "arts",
@@ -520,13 +520,13 @@
   {
    "_slug": "first-friday-in-the-north-village-arts-district-7102fd",
    "alsoOn": [
-    "https://allevents.in/columbia/first-friday-at-orr-street-studios/200031066497336",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
-    "https://allevents.in/columbia/first-friday-marketplace/200030369845436",
-    "https://www.instagram.com/p/DgQFifllT0T/",
-    "https://tockify.com/the.district.cid/detail/84/1796428800000",
+    "https://tockify.com/the.district.cid/detail/1290/1796428800000",
     "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://tockify.com/the.district.cid/detail/1290/1796428800000"
+    "https://tockify.com/the.district.cid/detail/84/1796428800000",
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
+    "https://allevents.in/columbia/first-friday-at-orr-street-studios/200031066497336",
+    "https://www.instagram.com/p/DgQFifllT0T/",
+    "https://allevents.in/columbia/first-friday-marketplace/200030369845436"
    ],
    "categories": [
     "arts",
@@ -581,8 +581,8 @@
   {
    "_slug": "living-windows-festival-2026-dbeb31",
    "alsoOn": [
-    "https://allevents.in/columbia/university-concert-series-at-living-windows-in-the-district/200030928215833",
-    "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745"
+    "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745",
+    "https://allevents.in/columbia/university-concert-series-at-living-windows-in-the-district/200030928215833"
    ],
    "categories": [
     "music"
@@ -773,6 +773,23 @@
    "venue": "Fine Arts Building"
   },
   {
+   "_slug": "movie-buyout-hunger-games-sunrise-on-the-reaping-731ebd",
+   "categories": [
+    "community",
+    "arts",
+    "campus"
+   ],
+   "category": "community",
+   "description": "Secure your seat for an exclusive theater buyout of Hunger Games: Sunrise on the Reaping! Watch the action on the big screen with friends—epic moments, all yours. 🍿🔥 Free ticket, popcorn, drink, and cupcake included as well as opportunities to win free Hunger Games prizes! Find us at GQT Forum theat",
+   "end": "2026-12-04T22:00:00-06:00",
+   "id": "731ebda710c848f1",
+   "imageUrl": "https://comoevent.com/img/gen/de9819ed070ffc.webp",
+   "source": "engage",
+   "start": "2026-12-04T19:00:00-06:00",
+   "title": "Movie BuyOut: Hunger Games - Sunrise on the Reaping",
+   "venue": "GQT Forum 8"
+  },
+  {
    "_slug": "ponies-improv-elf-escapades-4fb29b",
    "categories": [
     "arts"
@@ -806,8 +823,8 @@
   {
    "_slug": "friday-night-comedy-at-the-tokyo-club-51f568",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy-at-the-tokyo-club-steven-mays",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-steven-mays/100002004738865914"
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-steven-mays/100002004738865914",
+    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy-at-the-tokyo-club-steven-mays"
    ],
    "categories": [
     "arts"
@@ -861,10 +878,10 @@
   {
    "_slug": "film-friday-the-santa-clause-d66ad7",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
+    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6",
     "https://tockify.com/the.district.cid/detail/1434/1796436000000",
-    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause",
-    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6"
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause"
    ],
    "categories": [
     "arts",
@@ -985,8 +1002,8 @@
   {
    "_slug": "breakfast-with-santa-4039bf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa",
-    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c"
+    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c",
+    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa"
    ],
    "categories": [
     "sports"
@@ -1032,10 +1049,10 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
     "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
     "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
+    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2"
    ],
    "categories": [
@@ -1052,25 +1069,27 @@
    "venue": "Presented by State Historical Society of Missouri"
   },
   {
-   "_slug": "holiday-shopping-on-the-alpaca-farm-1e955c",
+   "_slug": "holiday-shopping-1e955c",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
-    "https://baselocal.com/mo/columbia/events/#holiday-shopping"
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726"
    ],
    "categories": [
+    "arts",
     "family",
-    "arts"
+    "food"
    ],
-   "category": "family",
-   "description": "Come meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye on November 28 and December 5, 9 a.m. till 3 p.m.",
+   "category": "arts",
+   "description": "Browse local art from Brown Bear Studios and alpaca products at Curly Eye, and enjoy children’s crafts and opportunities to meet the alpacas, including baby alpaca Captain Jack Sparrow. Local alpaca breeders will be available to share information about the animals. Admission is free.",
    "end": "2026-12-05T15:00:00-06:00",
    "id": "1e955ce2b93d49bd",
-   "imageUrl": "https://comoevent.com/img/gen/80d10d588086f9.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xM2JmNTllYzllMTZlMGZlOGQ1Zjk1N2IzNzVjMDM1ZjU0NmJlMmVmM2I3MjUxMzkyMDcxYWFmYjRmZGUwYzIyLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjY.avif",
    "price": "Free",
-   "source": "macaronikid",
+   "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
-   "title": "Holiday Shopping on the Alpaca Farm!",
-   "venue": "West Gillespie Bridge Road"
+   "title": "Holiday Shopping",
+   "venue": "Curly Eye"
   },
   {
    "_slug": "jolly-jog-a03e77",
@@ -1093,9 +1112,9 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
    ],
    "categories": [
     "food"
@@ -1349,8 +1368,8 @@
   {
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
+    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
+    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd"
    ],
    "categories": [
     "arts",
@@ -2115,8 +2134,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2259,8 +2278,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
    ],
    "categories": [
     "sports",
@@ -2280,8 +2299,8 @@
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
     "family"
@@ -2485,11 +2504,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
     "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118"
    ],
    "categories": [
     "arts",
