@@ -862,6 +862,11 @@
   "lng": -92.3635554,
   "name": null
  },
+ "2601 bernadette pl, columbia, mo 65203": {
+  "lat": 38.9675008,
+  "lng": -92.3770473,
+  "name": null
+ },
  "2601 e broadway, columbia, mo": {
   "lat": 38.947105,
   "lng": -92.301625,
@@ -1505,6 +1510,11 @@
   "name": null
  },
  "605 elm st. columbia, mo columbia, mo 65201": {
+  "lat": 38.9488319,
+  "lng": -92.3303585,
+  "name": null
+ },
+ "605 elm st. columbia, mo, columbia, mo, 65201": {
   "lat": 38.9488319,
   "lng": -92.3303585,
   "name": null

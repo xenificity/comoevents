@@ -1752,30 +1752,26 @@
    "category": "community",
    "end": "2026-11-29T17:30:00-06:00",
    "id": "bc99a78388cc871f",
-   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
    "source": "divebar",
    "start": "2026-11-29T14:30:00-06:00",
    "title": "Sunday Bingo",
    "venue": "Dive Bar"
   },
   {
-   "_slug": "collage-without-a-cause-7628cf",
+   "_slug": "collage-without-a-cause-ladybird-trading-co-7628cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause",
-    "https://allevents.in/columbia/collage-without-a-cause/200031047892950",
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
+   "description": "Cut, glue, and experiment with collage using the provided supplies. Magazines, photos, paper, stickers, and other materials are welcome if you have items you would like to use. The cost is $8, and all supplies are included.",
    "end": "2026-11-29T18:00:00-06:00",
    "id": "7628cf1ec8ece3ec",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-11-29T15:00:00-06:00",
-   "title": "Collage Without a Cause",
+   "title": "Collage Without a Cause @Ladybird Trading Co.",
    "venue": "Ladybird Trading Co."
   },
   {
@@ -1809,9 +1805,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-36caa1",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
