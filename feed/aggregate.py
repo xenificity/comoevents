@@ -2229,10 +2229,38 @@ def src_pierpont(days):
     return out
 
 
+def src_moumc(days):
+    """Missouri United Methodist Church Concert Series (moumc.org/concert-series): one static page listing
+    "October 24, 2026 – Prometheus" lines for the season; every concert starts at 7 PM and is open to the public."""
+    url = "https://moumc.org/concert-series"
+    try:
+        html_ = get(url).text
+    except Exception as e:
+        log("  moumc failed:", e); return []
+    text = html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"(?is)<(script|style).*?</\1>", "", re.sub(r"(?i)<br\s*/?>|</p>|</li>|</div>", "\n", html_))))
+    now = dt.datetime.now(TZ)
+    horizon = now + dt.timedelta(days=days)
+    out = []
+    for m in re.finditer(r"([A-Z][a-z]{2,8})\.? (\d{1,2}), (20\d\d)\s*[–—-]\s*([^\n]{3,90})", text):
+        try:
+            start = dt.datetime.strptime(f"{m.group(1)[:3]} {m.group(2)} {m.group(3)} 19:00", "%b %d %Y %H:%M").replace(tzinfo=TZ)
+        except ValueError:
+            continue
+        if start < now - dt.timedelta(hours=3) or start > horizon:
+            continue
+        name = m.group(4).strip()
+        title = f"MUMC Concert Series: {name}"
+        out.append(make_event("moumc", "MUMC Concert Series", f"{name}|{start:%Y-%m-%d}", title, start,
+                              venue="Missouri United Methodist Church", address="204 S 9th St, Columbia, MO 65201",
+                              lat=38.94894, lng=-92.32709, url=url, phone="(573) 443-3111", price="Adults $20, students and children free",
+                              category="music", organizer="Missouri United Methodist Church"))
+    return out
+
+
 SOURCES = [src_mizzou, src_engage, src_visitcolumbia, src_eventbrite, src_allevents, src_baselocal, src_bluenote, src_dbrl,
            src_posh, src_tribe, src_vox, src_ics, src_extra,
            src_squarespace, src_ragtag, src_stephens, src_talkinghorse, src_mizzouarts, src_wealwaysswing, src_lyceum, src_caam,
-           src_tockify, src_ccis, src_macaronikid, src_comotickets, src_chamber, src_runsignup, src_pierpont, src_divebar, src_cps, src_weekly, src_instagram]
+           src_tockify, src_ccis, src_macaronikid, src_comotickets, src_chamber, src_runsignup, src_pierpont, src_divebar, src_cps, src_weekly, src_instagram, src_moumc]
 
 # ----------------------------------------------------------------- merge
 DEDUPE_STOP = set("the a an of at in on and or for with to vs v am pm presents presented by featuring feat ft live event "
