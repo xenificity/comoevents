@@ -776,6 +776,20 @@
    "venue": "Curly Eye"
   },
   {
+   "_slug": "holiday-shopping-on-the-alpaca-farm-d51c3c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Meet alpacas, including Captain Jack Sparrow, a new baby alpaca, and learn about the animals from local alpaca breeders. Browse local art from Brown Bear Studios and high-quality alpaca products, and enjoy children’s crafts. Admission is free.",
+   "end": "2026-11-28T15:00:00-06:00",
+   "id": "d51c3cdb7bb35634",
+   "source": "baselocal",
+   "start": "2026-11-28T09:00:00-06:00",
+   "title": "Holiday Shopping on the Alpaca Farm!",
+   "venue": "Curly Eye"
+  },
+  {
    "_slug": "oklahoma-vs-mizzou-tailgate-ddbecb",
    "categories": [
     "sports"
@@ -786,6 +800,21 @@
    "source": "allevents",
    "start": "2026-11-28T09:00:00-06:00",
    "title": "Oklahoma vs Mizzou Tailgate"
+  },
+  {
+   "_slug": "small-business-saturday-4a9d5c",
+   "categories": [
+    "food",
+    "religious"
+   ],
+   "category": "food",
+   "description": "Celebrate Small Business Saturday by shopping local for holiday gifts. Clovers Natural Market offers a selection of gifts and a 20% discount on your total purchase, with some exclusions. The discount cannot be combined with other discounts.",
+   "end": "2026-11-28T21:00:00-06:00",
+   "id": "4a9d5ce4ac152a1e",
+   "source": "baselocal",
+   "start": "2026-11-28T09:00:00-06:00",
+   "title": "Small Business Saturday",
+   "venue": "Clovers Natural Market on Chapel Hill"
   },
   {
    "_slug": "small-business-saturday-5b617f",
@@ -857,6 +886,19 @@
    "source": "allevents",
    "start": "2026-11-28T10:00:00-06:00",
    "title": "Holiday Open House | Small Business Saturday"
+  },
+  {
+   "_slug": "holiday-wreath-making-classes-618a89",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Create a winter or Christmas wreath using seasonal greenery gathered during a wagon ride through the countryside. The class then moves to the farm store, where bows and decorative accents are provided for your wreath. Snacks, treats, and drinks are included.",
+   "id": "618a8987b17c78a7",
+   "source": "baselocal",
+   "start": "2026-11-28T10:00:00-06:00",
+   "title": "Holiday Wreath Making Classes",
+   "venue": "Four Oaks Farm"
   },
   {
    "_slug": "holiday-wreath-making-classes-ecf354",
@@ -1001,6 +1043,21 @@
    "description": "Browse books at recurring sales in the library lobby. Payment is accepted by cash or check, and proceeds support library services.",
    "end": "2026-11-28T15:00:00-06:00",
    "id": "1d702d2c9a56066d",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-11-28T12:00:00-06:00",
+   "title": "Friends of the Columbia Public Library Lobby Book Sale",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-3b453c",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Browse books at recurring sales in the library lobby. Payment is accepted by cash or check, and proceeds support library services.",
+   "end": "2026-11-28T15:00:00-06:00",
+   "id": "3b453c2e70e3c5d8",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-11-28T12:00:00-06:00",
@@ -1344,6 +1401,20 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "single-awareness-dinner-columbia-foodies-new-friends-49219b",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Foodies and singles are brought together for a small-group meal and a chance to make new friends. After registering, participants receive a short questionnaire about their interests and dietary preferences, which helps coordinate a group of around four to six people and select a restaurant. The res…",
+   "end": "2026-11-28T22:00:00-06:00",
+   "id": "49219bf37bc2416e",
+   "source": "baselocal",
+   "start": "2026-11-28T19:00:00-06:00",
+   "title": "Single Awareness Dinner: Columbia | Foodies + New Friends",
+   "venue": "Restaurant of the Week"
+  },
+  {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-6ebbf8",
    "categories": [
     "food"
@@ -1366,6 +1437,20 @@
    "description": "Jack Wright, named “St. Louis’ Funniest” by Helium Comedy Club in 2024, brings sharp, authentic stand-up shaped by his experiences and candid observations. He performs and hosts across the St. Louis comedy scene, including at Helium, the Funny Bone, and City Winery, and has opened for bigger-name c…",
    "end": "2026-11-28T21:00:00-06:00",
    "id": "549b1ee4bf56912b",
+   "source": "baselocal",
+   "start": "2026-11-28T19:30:00-06:00",
+   "title": "Live Stand-Up Comedy",
+   "venue": "The Tokyo Club"
+  },
+  {
+   "_slug": "live-stand-up-comedy-e2873c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Jack Wright, named “St. Louis’ Funniest” by Helium Comedy Club in 2024, brings sharp, authentic stand-up shaped by his experiences and candid observations. He performs and hosts across the St. Louis comedy scene, including at Helium, the Funny Bone, and City Winery, and has opened for bigger-name c…",
+   "end": "2026-11-28T21:00:00-06:00",
+   "id": "e2873c4e79d1b017",
    "source": "baselocal",
    "start": "2026-11-28T19:30:00-06:00",
    "title": "Live Stand-Up Comedy",
@@ -1429,6 +1514,21 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "karaoke-at-eastside-tavern-4ef55f",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join",
+   "end": "2026-11-30T22:00:00-06:00",
+   "id": "4ef55ff7e7bca7ca",
+   "imageUrl": "https://comoevent.com/img/gen/5e01799693dfd1.webp",
+   "source": "baselocal",
+   "start": "2026-11-28T20:00:00-06:00",
+   "title": "Karaoke at Eastside Tavern",
+   "venue": "Eastside Tavern"
+  },
+  {
    "_slug": "karaoke-at-eastside-tavern-c9d1c3",
    "categories": [
     "music"
@@ -1486,6 +1586,26 @@
    "start": "2026-11-28T21:00:00-06:00",
    "title": "Friday, September 4th: DJ Night!!!",
    "venue": "The Arcade District"
+  },
+  {
+   "_slug": "jive-turkey-dj-dance-party-2b4ef6",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#shattered-a-dance-party"
+   ],
+   "categories": [
+    "party",
+    "music",
+    "nightlife",
+    "arts"
+   ],
+   "category": "party",
+   "description": "Keep the post-Thanksgiving fun going with a DJ dance party. After a comedy set, guests can hit the dance floor and work off some pie, whether they love dancing or need a little encouragement.",
+   "end": "2026-11-29T00:00:00-06:00",
+   "id": "2b4ef6eae5837916",
+   "source": "baselocal",
+   "start": "2026-11-28T21:00:00-06:00",
+   "title": "Jive Turkey DJ Dance Party",
+   "venue": "Afterlife Lounge"
   },
   {
    "_slug": "jive-turkey-dj-dance-party-4fb158",
@@ -1864,19 +1984,6 @@
    "ticketUrl": "https://www.eventbrite.com/e/australias-girls-night-out-live-experience-in-columbia-mo-tickets-1995169583934",
    "title": "Australia's Girls Night Out Live Experience in Columbia, MO!",
    "venue": "Eastside Tav"
-  },
-  {
-   "_slug": "nov-29th-columbia-mo-girls-night-out-australian-takeover-at-570ee1",
-   "categories": [
-    "nightlife"
-   ],
-   "category": "nightlife",
-   "id": "570ee1c6bd070a34",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9iM2RhN2JiZmIwZDcwOTdmOGIzZmE3Y2Y0NTBhMGQ1OTkyYTljMzc1YjQwOWIzYjU5MzFmZDBhOWY5YTUxNTY0LXJpbWctdzEyMDAtaDc4My1kY2Y4ZjhmOC1nbWlyP3Y9MTc4OTAxODA5OQ.avif",
-   "source": "allevents",
-   "start": "2026-11-29T20:00:00-06:00",
-   "title": "Nov 29th: Columbia, MO - GIRLS NIGHT OUT AUSTRALIAN TAKEOVER at Eastside Tavern",
-   "venue": "Eastside Tavern"
   },
   {
    "_slug": "sloppy-sunday-at-the-social-room-a1dea4",
