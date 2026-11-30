@@ -32,8 +32,8 @@
   <url><loc>https://comoevent.com/venues/the-blue-note/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-theatre/</loc></url>
   <url><loc>https://comoevent.com/venues/arrow-rock-lyceum-theatre/</loc></url>
-  <url><loc>https://comoevent.com/venues/serendipity-polish-pottery-gallery/</loc></url>
   <url><loc>https://comoevent.com/venues/southwell-complex/</loc></url>
+  <url><loc>https://comoevent.com/venues/serendipity-polish-pottery-gallery/</loc></url>
   <url><loc>https://comoevent.com/venues/champions-drive/</loc></url>
   <url><loc>https://comoevent.com/venues/mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/on-the-rocks/</loc></url>
@@ -70,6 +70,7 @@
   <url><loc>https://comoevent.com/venues/cornell-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/facebook-live/</loc></url>
   <url><loc>https://comoevent.com/venues/ladybird-cafe/</loc></url>
+  <url><loc>https://comoevent.com/venues/missouri-united-methodist-church/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/schnucks-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/scouting-adventure-center/</loc></url>
@@ -88,7 +89,6 @@
   <url><loc>https://comoevent.com/venues/info-tables-3-and-4-mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/international-tap-house/</loc></url>
   <url><loc>https://comoevent.com/venues/jefferson-farm/</loc></url>
-  <url><loc>https://comoevent.com/venues/missouri-united-methodist-church/</loc></url>
   <url><loc>https://comoevent.com/venues/mizzourec-complex/</loc></url>
   <url><loc>https://comoevent.com/venues/mu-health-care-pavilion-at-columbias-agriculture-park/</loc></url>
   <url><loc>https://comoevent.com/venues/murry-s/</loc></url>
@@ -220,7 +220,6 @@
   <url><loc>https://comoevent.com/weekend-guide/2026-11-13/</loc></url>
   <url><loc>https://comoevent.com/weekend-guide/2026-11-20/</loc></url>
   <url><loc>https://comoevent.com/weekend-guide/2026-11-27/</loc></url>
-  <url><loc>https://comoevent.com/e/borrowed-time-duo-861899/</loc></url>
   <url><loc>https://comoevent.com/e/night-bloom-ef3819/</loc></url>
   <url><loc>https://comoevent.com/e/keith-fletcher-af6c90/</loc></url>
   <url><loc>https://comoevent.com/e/easley-bend-37d317/</loc></url>
@@ -473,6 +472,7 @@
   <url><loc>https://comoevent.com/e/my-posse-in-effect-8aa6d4/</loc></url>
   <url><loc>https://comoevent.com/e/porch-mud-89f70b/</loc></url>
   <url><loc>https://comoevent.com/e/crafternoon-9aff57/</loc></url>
+  <url><loc>https://comoevent.com/e/tea-vinyl-ae873d/</loc></url>
   <url><loc>https://comoevent.com/e/cookies-with-santa-and-mrs-clause-286c09/</loc></url>
   <url><loc>https://comoevent.com/e/scholarship-day-95e25b/</loc></url>
   <url><loc>https://comoevent.com/e/st-nicholas-christmas-bazaar-9e35f8/</loc></url>
@@ -935,7 +935,6 @@
   <url><loc>https://comoevent.com/e/lakshmi-abhishekam-10d7f4/</loc></url>
   <url><loc>https://comoevent.com/e/passport-application-walk-in-hours-6b46de/</loc></url>
   <url><loc>https://comoevent.com/e/cookie-decorating-for-adults-of-all-abilities-f91a4b/</loc></url>
-  <url><loc>https://comoevent.com/e/30-min-tarot-readings-w-onyx-a98309/</loc></url>
   <url><loc>https://comoevent.com/e/bookmobile-stop-at-battle-crossing-e680d8/</loc></url>
   <url><loc>https://comoevent.com/e/a-christmas-carol-2026-0f5732/</loc></url>
   <url><loc>https://comoevent.com/e/device-advice-and-tech-help-drop-in-547493/</loc></url>
@@ -979,6 +978,7 @@
   <url><loc>https://comoevent.com/e/free-horse-drawn-carriage-rides-f5dffb/</loc></url>
   <url><loc>https://comoevent.com/e/visit-santa-reindeer-71d288/</loc></url>
   <url><loc>https://comoevent.com/e/the-return-of-the-unfashionables-and-mvnch-xp-5bdd7b/</loc></url>
+  <url><loc>https://comoevent.com/e/mumc-concert-series-christmas-concert-7b3329/</loc></url>
   <url><loc>https://comoevent.com/e/the-princess-bride-4127aa/</loc></url>
   <url><loc>https://comoevent.com/e/a-christmas-carol-2026-0d8fcc/</loc></url>
   <url><loc>https://comoevent.com/e/saturday-night-comedy-at-the-tokyo-club-f103ba/</loc></url>
@@ -1501,4 +1501,6 @@
   <url><loc>https://comoevent.com/e/live-jazz-thursdays-at-top-ten-wines-17f057/</loc></url>
   <url><loc>https://comoevent.com/e/pinball-league-bbeafb/</loc></url>
   <url><loc>https://comoevent.com/e/sai-bhajans-3b05b8/</loc></url>
+  <url><loc>https://comoevent.com/e/columbia-college-men-s-basketball-vs-williams-baptist-univer-6028df/</loc></url>
+  <url><loc>https://comoevent.com/e/karaoke-at-eastside-tavern-07941b/</loc></url>
 </urlset>
