@@ -910,6 +910,7 @@
   "lng": -92.2966243,
   "name": "Wingstop"
  },
+ "2703 east broadway #230, columbia, mo 65201": null,
  "2799 n garth ave, columbia, mo 65202": {
   "lat": 38.980288,
   "lng": -92.3382181,
@@ -992,6 +993,11 @@
   "lat": 38.9892403,
   "lng": -92.3246144,
   "name": "Range Line Street"
+ },
+ "308 s 9th st, columbia, mo, 65201": {
+  "lat": 38.9478131,
+  "lng": -92.3274525,
+  "name": "Wendy's"
  },
  "308 s 9th st, columbia, mo, united states, 65201": null,
  "308 s 9th street columbia, mo 65201": {
@@ -1552,6 +1558,11 @@
   "name": "Gunter Hans"
  },
  "700 1st street, , rocheport, mo, 65279": null,
+ "700 cherry st., columbia, mo": {
+  "lat": 38.9503248,
+  "lng": -92.3294259,
+  "name": null
+ },
  "700 e stadium blvd, columbia, mo": {
   "lat": 38.935501,
   "lng": -92.3301314,
@@ -1766,6 +1777,7 @@
  "bonnie view nature sanctuary, columbia, mo": null,
  "boone county vfw post 280, columbia, mo": null,
  "boone county vfw post, columbia, mo": null,
+ "bricks & minifigs columbia, columbia, mo": null,
  "brookthorn court, columbia, mo": null,
  "brookthorn court, columbia, mo, united states, missouri 65203, columbia, mo": null,
  "brookthorn court, columbia, mo, united states, missouri, columbia, mo": null,

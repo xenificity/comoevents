@@ -59,6 +59,20 @@
    "venue": "Memorial Student Union"
   },
   {
+   "_slug": "lend-learn-play-time-c4a5c9",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "See more details at https://firstchanceforchildren.org/events/",
+   "end": "2026-12-04T13:00:00-06:00",
+   "id": "c4a5c99c5048a21c",
+   "imageUrl": "https://comoevent.com/img/gen/97198c3d2e07f3.webp",
+   "source": "macaronikid",
+   "start": "2026-12-04T09:00:00-06:00",
+   "title": "Lend & Learn Play Time"
+  },
+  {
    "_slug": "12-4-christmas-walk-play-date-7aaf33",
    "categories": [
     "community"
@@ -287,10 +301,10 @@
   {
    "_slug": "film-friday-the-santa-clause-c91364",
    "alsoOn": [
+    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937",
     "https://tockify.com/the.district.cid/detail/1433/1796421600000",
-    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
     "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-first-screening",
-    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937"
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/"
    ],
    "categories": [
     "arts",
@@ -507,11 +521,11 @@
    "_slug": "first-friday-in-the-north-village-arts-district-7102fd",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
-    "https://allevents.in/columbia/first-friday-marketplace/200030369845436",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
     "https://tockify.com/the.district.cid/detail/84/1796428800000",
     "https://tockify.com/the.district.cid/detail/1290/1796428800000",
     "https://www.instagram.com/p/DgQFifllT0T/",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
+    "https://allevents.in/columbia/first-friday-marketplace/200030369845436",
     "https://allevents.in/columbia/first-friday-at-orr-street-studios/200031066497336"
    ],
    "categories": [
@@ -567,8 +581,8 @@
   {
    "_slug": "living-windows-festival-2026-dbeb31",
    "alsoOn": [
-    "https://allevents.in/columbia/university-concert-series-at-living-windows-in-the-district/200030928215833",
-    "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745"
+    "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745",
+    "https://allevents.in/columbia/university-concert-series-at-living-windows-in-the-district/200030928215833"
    ],
    "categories": [
     "music"
@@ -639,7 +653,7 @@
     "food"
    ],
    "category": "music",
-   "description": "Third Fridays, Open Mic Night at Fretboard Coffee at Fretboard Coffee on 2026-12-04 6:00 PM.",
+   "description": "Fretboard Coffee hosts an open mic night on the third Friday of each month.",
    "end": "2026-12-04T21:00:00-06:00",
    "id": "148adb3397355136",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/69c172b2701bd67becd5e21e/scaled_1152.jpg",
@@ -848,9 +862,9 @@
    "_slug": "film-friday-the-santa-clause-d66ad7",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6",
-    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
-    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-second-screening",
-    "https://tockify.com/the.district.cid/detail/1434/1796436000000"
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause",
+    "https://tockify.com/the.district.cid/detail/1434/1796436000000",
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/"
    ],
    "categories": [
     "arts",
@@ -929,6 +943,19 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "a-golden-affair-slaa-after-party-1e7434",
+   "categories": [
+    "party"
+   ],
+   "category": "party",
+   "id": "1e74349ff3d4b969",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lYjAzMzdlMC1lY2QyLTExZjEtOTdmYy00Nzc2NWZlNGMxNWItcmltZy13MTIwMC1oMTU1My1kYzc4NDgyOC1nbWlyLnBuZz92PTE3OTYwNTI2MDU.avif",
+   "source": "allevents",
+   "start": "2026-12-04T21:00:00-06:00",
+   "title": "A Golden Affair: SLAA AFTER PARTY",
+   "venue": "Shiloh Bar & Grill"
+  },
+  {
    "_slug": "cookies-with-santa-and-mrs-clause-286c09",
    "categories": [
     "community"
@@ -971,17 +998,18 @@
   {
    "_slug": "breakfast-with-santa-4039bf",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c",
     "https://baselocal.com/mo/columbia/events/#breakfast-with-santa"
    ],
    "categories": [
     "sports"
    ],
    "category": "sports",
-   "description": "Get ready to have a jolly good time at Breakfast with Santa - enjoy festive fun and delicious treats at Midway Golf & Games!",
+   "description": "Enjoy breakfast with Santa at Midway Golf & Games, with a chance to chat with him, take photos, and take part in holiday activities. The morning is suited to families looking to make festive memories together.",
    "end": "2026-12-05T10:30:00-06:00",
    "id": "4039bfd7a4b6f7c3",
-   "imageUrl": "https://comoevent.com/img/gen/7f52f96cf41397.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy80ZDJjYTE5ZjE4YTM0ZDFhN2YzMWY0MGI2MzMwYzdhODZlZWJhOGEyYTAwN2Y0ODM0MWI4Y2NjNzRkOTY5NGQ5LXJpbWctdzEyMDAtaDE1NTItZGNmOGY4ZjgtZ21pcj92PTE3OTUzNjE3ODQ.avif",
+   "source": "allevents",
    "start": "2026-12-05T08:30:00-06:00",
    "title": "Breakfast with Santa",
    "venue": "Midway Golf & Games"
@@ -1030,10 +1058,10 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
-    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
+    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
     "https://tockify.com/the.district.cid/detail/1470/1796482800000",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2"
    ],
    "categories": [
@@ -1050,25 +1078,27 @@
    "venue": "Presented by State Historical Society of Missouri"
   },
   {
-   "_slug": "holiday-shopping-on-the-alpaca-farm-1e955c",
+   "_slug": "holiday-shopping-1e955c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-shopping",
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
    ],
    "categories": [
+    "arts",
     "family",
-    "arts"
+    "food"
    ],
-   "category": "family",
-   "description": "Come meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye on November 28 and December 5, 9 a.m. till 3 p.m.",
+   "category": "arts",
+   "description": "Browse local art from Brown Bear Studios and alpaca products at Curly Eye, and enjoy children’s crafts and opportunities to meet the alpacas, including baby alpaca Captain Jack Sparrow. Local alpaca breeders will be available to share information about the animals. Admission is free.",
    "end": "2026-12-05T15:00:00-06:00",
    "id": "1e955ce2b93d49bd",
-   "imageUrl": "https://comoevent.com/img/gen/80d10d588086f9.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xM2JmNTllYzllMTZlMGZlOGQ1Zjk1N2IzNzVjMDM1ZjU0NmJlMmVmM2I3MjUxMzkyMDcxYWFmYjRmZGUwYzIyLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjY.avif",
    "price": "Free",
-   "source": "macaronikid",
+   "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
-   "title": "Holiday Shopping on the Alpaca Farm!",
-   "venue": "West Gillespie Bridge Road"
+   "title": "Holiday Shopping",
+   "venue": "Curly Eye"
   },
   {
    "_slug": "jolly-jog-a03e77",
@@ -1091,9 +1121,9 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
    ],
    "categories": [
     "food"
@@ -1775,6 +1805,21 @@
    "title": "The Daves @ Cafe Berlin"
   },
   {
+   "_slug": "grinch-photo-night-f226ab",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Enjoy a photo with the Grinch, who will collect cash or Venmo donations in exchange for photos. All donations will benefit Children’s Miracle Network and University of Missouri Children’s Hospital.",
+   "end": "2026-12-05T20:00:00-06:00",
+   "id": "f226ab28f4d9b5b1",
+   "imageUrl": "https://comoevent.com/img/gen/ae9bed12ff7308.webp",
+   "source": "baselocal",
+   "start": "2026-12-05T19:00:00-06:00",
+   "title": "Grinch Photo Night",
+   "venue": "Brookthorn Court"
+  },
+  {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
     "https://moumc.org/concert-series"
@@ -1824,6 +1869,18 @@
    "venue": "Talking Horse Productions"
   },
   {
+   "_slug": "tea-vinyl-ae873d",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "ae873d337e9f3412",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9jN2MxZWMyNDQzNDk1MmYxN2U0MjI5Mzg1NGU5YWFhZjRlNGMwZWM0Mjg0MWJlZmRlMjZjNDEzMmY1OTY5ZDY4LXJpbWctdzk2MC1oNTQxLWRjMTgxODE4LWdtaXI_dj0xNzk1NzcyODEw.avif",
+   "source": "allevents",
+   "start": "2026-12-05T19:00:00-06:00",
+   "title": "Tea & Vinyl"
+  },
+  {
    "_slug": "the-muppet-christmas-carol-7c3238",
    "categories": [
     "arts"
@@ -1840,6 +1897,9 @@
   },
   {
    "_slug": "dad-rock-royale-1683de",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
+   ],
    "categories": [
     "music"
    ],
@@ -1898,6 +1958,24 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "bret-barschak-cc4fd3",
+   "alsoOn": [
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-bret-barschak/100002003096246796"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Columbia comedian Bret Barschak brings high-energy, awkward humor shaped by everyday embarrassments. His distinctive style may leave audiences laughing while wondering if he should seek professional help. Catch him before a chance encounter with John Mulaney at a deli convinces him he has made it.",
+   "end": "2026-12-05T22:30:00-06:00",
+   "id": "cc4fd373392d89ff",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NGMyZDA1ZjZjNzEzYTRjYzFiNjBkYzcwOGNhMmE2NzFkMzQxYmE4NmJkZjdlZTdiZjUxNTJmNWY0YjJhMDE3LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTQ1MzYxMDg.avif",
+   "source": "baselocal",
+   "start": "2026-12-05T21:00:00-06:00",
+   "title": "Bret Barschak",
+   "venue": "The Tokyo Club"
+  },
+  {
    "_slug": "latin-night-como-40a607",
    "categories": [
     "party"
@@ -1927,18 +2005,15 @@
    "venue": "Rose Music Hall (Inside)"
   },
   {
-   "_slug": "saturday-night-comedy-at-the-tokyo-club-cc4fd3",
-   "alsoOn": [
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-bret-barschak/100002003096246796"
-   ],
+   "_slug": "saturday-night-comedy-at-the-tokyo-club-e7935c",
    "categories": [
     "arts"
    ],
    "category": "arts",
    "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 8:30 PM Show is at 9:00 PM ⭐ Headliner: Bret Barschak ⭐ Features: Becky Polacek & Mark West 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fay ",
    "end": "2026-12-05T22:30:00-06:00",
-   "id": "cc4fd373392d89ff",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NGMyZDA1ZjZjNzEzYTRjYzFiNjBkYzcwOGNhMmE2NzFkMzQxYmE4NmJkZjdlZTdiZjUxNTJmNWY0YjJhMDE3LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTQ1MzYxMDg.avif",
+   "id": "e7935cd317a5087b",
+   "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
    "source": "arcadedistrict",
    "start": "2026-12-05T21:00:00-06:00",
    "title": "Saturday Night Comedy at The Tokyo Club",
@@ -2068,6 +2143,7 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://hexagonalley.com/events/"
    ],
    "categories": [
@@ -2113,6 +2189,22 @@
    "source": "district",
    "start": "2026-12-06T13:30:00-06:00",
    "title": "DRUNCH at iTAP",
+   "venue": "iTAP"
+  },
+  {
+   "_slug": "drunch-896cf5",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "category": "nightlife",
+   "description": "Enjoy a lively brunch featuring LGBTQIA+ entertainment, influencers, drink specials, and three rounds of drag performances. A $12 ticket includes the performances, with soda, beer, and mixed drinks available for purchase at the cash or credit bar. This is not a BYOB event.",
+   "end": "2026-12-06T15:30:00-06:00",
+   "id": "896cf55cbb7b8936",
+   "imageUrl": "https://comoevent.com/img/gen/93bbbbb414f73e.webp",
+   "source": "baselocal",
+   "start": "2026-12-06T13:30:00-06:00",
+   "title": "Drunch",
    "venue": "iTAP"
   },
   {
@@ -2215,7 +2307,7 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
    "categories": [
@@ -2262,6 +2354,9 @@
   },
   {
    "_slug": "collage-without-a-cause-0782b1",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+   ],
    "categories": [
     "community"
    ],
@@ -2272,7 +2367,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-06T15:00:00-06:00",
-   "title": "Collage Without a Cause"
+   "title": "Collage Without a Cause",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "sarah-hanahan-quartet-fa771c",
@@ -2304,15 +2400,22 @@
   },
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
+   "alsoOn": [
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+   ],
    "categories": [
     "food"
    ],
    "category": "food",
+   "description": "Inspired by European evening markets, this winter market brings a little seasonal magic to Columbia. Browse handmade gifts from 10 local makers and vendors beneath twinkly lights, and enjoy a warm drink as you wander. There are no tickets or crowds pushing you along, so you can take your time and f…",
+   "end": "2026-12-06T20:00:00-06:00",
    "id": "0e89fea77b38f843",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YTY1NGQ0ZjY5YzFlMTc5NDc1Yjg4ZTdlZDM1MjQwOGRjZmZjNjE0MTZkZDgyZTZmMDRkYzljODY2N2JkODI0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NDAxMjQ1NQ.avif",
-   "source": "allevents",
+   "price": "Free",
+   "source": "baselocal",
    "start": "2026-12-06T16:00:00-06:00",
-   "title": "Saint Nicholas Night Market"
+   "title": "Saint Nicholas Night Market",
+   "venue": "Third Space"
   },
   {
    "_slug": "public-menorah-lighting-gelt-drop-6a05b5",
@@ -2374,6 +2477,9 @@
   },
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+   ],
    "categories": [
     "community"
    ],
@@ -2406,9 +2512,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/rsvp?id=450118",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
    ],
    "categories": [
@@ -2443,6 +2550,9 @@
   },
   {
    "_slug": "dustin-nickerson-0f12b1",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+   ],
    "categories": [
     "arts"
    ],
@@ -2482,10 +2592,10 @@
   "7102fdd64592154f",
   "2a7303a03dcabbea",
   "069cc0ea47acbca8",
-  "435d472ed358e63c",
   "29d8721e56f2a040",
   "f456274868e40cf9",
   "8aa6d4b1c8cb85d2",
+  "1e74349ff3d4b969",
   "40a607f65ae83b5e"
  ],
  "published": "2026-11-30"
