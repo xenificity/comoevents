@@ -34,6 +34,11 @@
   "lng": -92.3388666,
   "name": null
  },
+ "10 n garth ave, columbia, mo 65203": {
+  "lat": 38.9517907,
+  "lng": -92.3388666,
+  "name": null
+ },
  "10 w nifong blvd #113, columbia, mo": {
   "lat": 38.9080487,
   "lng": -92.3395249,
@@ -79,6 +84,11 @@
   "lat": 38.9421606,
   "lng": -92.3227979,
   "name": "East Rollins Street"
+ },
+ "1000 knipp st, columbia, mo 65203": {
+  "lat": 38.9659013,
+  "lng": -92.3720942,
+  "name": "Drury Inn Columbia Stadium Boulevard"
  },
  "1000 rollins st, columbia, mo": {
   "lat": 38.942098,
@@ -597,6 +607,11 @@
   "lng": -92.3640846,
   "name": null
  },
+ "1751 w ash st, columbia, mo 65203": {
+  "lat": 38.9569254,
+  "lng": -92.3640846,
+  "name": null
+ },
  "1769 w. ash columbia, mo 65203": {
   "lat": 38.9584756,
   "lng": -92.3646957,
@@ -813,6 +828,11 @@
   "name": null
  },
  "2210 n country club dr, columbia, mo": null,
+ "224 s 9th st, columbia, mo 65201": {
+  "lat": 38.9492886,
+  "lng": -92.3276686,
+  "name": null
+ },
  "23 s 8th st, columbia, missouri, 65201": {
   "lat": 38.9507968,
   "lng": -92.3289535,
@@ -1303,6 +1323,7 @@
   "name": "Formula Salon"
  },
  "4747 e elk park dr, columbia, mo": null,
+ "4747 e elk park dr, columbia, mo 65201": null,
  "4840 rangeline st., columbia": {
   "lat": 38.9678916,
   "lng": -92.3281738,
@@ -1826,6 +1847,11 @@
  "columbia misourri, columbia, mo": null,
  "columbia public library, first floor, columbia, mo": null,
  "columbia, mo 65201": {
+  "lat": 38.951883,
+  "lng": -92.3337366,
+  "name": null
+ },
+ "columbia, mo 65202": {
   "lat": 38.951883,
   "lng": -92.3337366,
   "name": null

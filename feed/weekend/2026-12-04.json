@@ -346,10 +346,11 @@
   {
    "_slug": "film-friday-the-santa-clause-c91364",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-first-screening",
-    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
     "https://tockify.com/the.district.cid/detail/1433/1796421600000",
-    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937"
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-first-screening",
+    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937",
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
+    "https://columbiamo.macaronikid.com/events/6a5987b990ec268d1de8cda9"
    ],
    "categories": [
     "arts",
@@ -595,13 +596,13 @@
   {
    "_slug": "first-friday-in-the-north-village-arts-district-7102fd",
    "alsoOn": [
-    "https://www.instagram.com/p/DgQFifllT0T/",
-    "https://tockify.com/the.district.cid/detail/84/1796428800000",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
     "https://tockify.com/the.district.cid/detail/1290/1796428800000",
-    "https://allevents.in/columbia/first-friday-at-orr-street-studios/200031066497336",
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
     "https://allevents.in/columbia/first-friday-marketplace/200030369845436",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
+    "https://www.instagram.com/p/DgQFifllT0T/",
+    "https://allevents.in/columbia/first-friday-at-orr-street-studios/200031066497336",
+    "https://tockify.com/the.district.cid/detail/84/1796428800000"
    ],
    "categories": [
     "arts",
@@ -657,10 +658,12 @@
    "_slug": "living-windows-festival-2026-dbeb31",
    "alsoOn": [
     "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745",
+    "https://columbiamo.macaronikid.com/events/6ae55e4fc11b38470ec2aa19",
     "https://allevents.in/columbia/university-concert-series-at-living-windows-in-the-district/200030928215833"
    ],
    "categories": [
-    "music"
+    "music",
+    "arts"
    ],
    "category": "music",
    "description": "The District is full of holiday spirit and ready to welcome back our annual Living Windows Festival! Join us on Dec. 4th from 6-8 pm for live performances, open houses, shopping, stunning holiday decor all through The District. Participating businesses coming soon! Remember! FREE Horse Drawn Carriag",
@@ -863,6 +866,23 @@
    "venue": "Fine Arts Building"
   },
   {
+   "_slug": "movie-buyout-hunger-games-sunrise-on-the-reaping-731ebd",
+   "categories": [
+    "community",
+    "arts",
+    "campus"
+   ],
+   "category": "community",
+   "description": "Secure your seat for an exclusive theater buyout of Hunger Games: Sunrise on the Reaping! Watch the action on the big screen with friends—epic moments, all yours. 🍿🔥 Free ticket, popcorn, drink, and cupcake included as well as opportunities to win free Hunger Games prizes! Find us at GQT Forum theat",
+   "end": "2026-12-04T22:00:00-06:00",
+   "id": "731ebda710c848f1",
+   "imageUrl": "https://comoevent.com/img/gen/de9819ed070ffc.webp",
+   "source": "engage",
+   "start": "2026-12-04T19:00:00-06:00",
+   "title": "Movie BuyOut: Hunger Games - Sunrise on the Reaping",
+   "venue": "GQT Forum 8"
+  },
+  {
    "_slug": "ponies-improv-elf-escapades-4fb29b",
    "categories": [
     "arts"
@@ -916,8 +936,8 @@
    "_slug": "the-tempest-by-william-shakespeare-f45627",
    "alsoOn": [
     "https://allevents.in/columbia/the-tempest-by-william-shakespeare/100002005295957189",
-    "https://baselocal.com/mo/columbia/events/#the-tempest-by-william-shakespeare",
-    "https://calendar.stephens.edu/event/the-tempest-by-william-shakespeare"
+    "https://calendar.stephens.edu/event/the-tempest-by-william-shakespeare",
+    "https://baselocal.com/mo/columbia/events/#the-tempest-by-william-shakespeare"
    ],
    "categories": [
     "arts"
@@ -951,10 +971,10 @@
   {
    "_slug": "film-friday-the-santa-clause-d66ad7",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
-    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause",
+    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6",
     "https://tockify.com/the.district.cid/detail/1434/1796436000000",
-    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6"
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause",
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/"
    ],
    "categories": [
     "arts",
@@ -1122,6 +1142,19 @@
    "venue": "Midway Golf & Games"
   },
   {
+   "_slug": "christmas-open-house-3b33fb",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "3b33fb96305e54c5",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy82NWQ5NWY3NTZlZDhlNzA1NTNlOWQ1YTFkMjMwOTdlZjc0Y2E5ODNlMWZjYTQ3NDE3YzJjMWEyZmI1NjMyZmUyLXJpbWctdzEwODAtaDEzNTAtZGNmOGY4ZjgtZ21pcj92PTE3OTU1NTE0NzE.avif",
+   "source": "allevents",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Christmas Open House",
+   "venue": "I-70 Exit 121 6401 Hwy 40 West, Columbia, MO, United States, Missouri 65202"
+  },
+  {
    "_slug": "first-aid-cpr-and-aed-certification-course-46934f",
    "categories": [
     "family"
@@ -1139,13 +1172,16 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
-    "https://allevents.in/columbia/christmas-open-house/200031119485751"
+    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
+    "https://tockify.com/the.district.cid/detail/1470/1796482800000"
    ],
    "categories": [
-    "community"
+    "family"
    ],
-   "category": "community",
+   "category": "family",
    "description": "Event: Holiday Open House Date: Saturday, December 5, 2026 Time: 9:00 a.m. to 2:00 p.m. Location: State Historical Society of Missouri, Center for Missouri Studies, 605 Elm St., Columbia, MO 65201 Cost: Free and open to the public Details: https://shsmo.org/events/2026/8th-annual-shsmo-holiday-open-",
    "end": "2026-12-05T14:00:00-06:00",
    "id": "08dde8a0d1ddea53",
@@ -1153,51 +1189,34 @@
    "source": "district",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Holiday Open House",
-   "venue": "I-70 Exit 121 6401 Hwy 40 West, Columbia, MO, United States, Missouri 65202"
+   "venue": "Presented by State Historical Society of Missouri"
   },
   {
-   "_slug": "holiday-open-house-1b55dc",
+   "_slug": "holiday-shopping-485850",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house"
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726"
    ],
    "categories": [
-    "community"
+    "arts",
+    "family",
+    "food"
    ],
-   "category": "community",
-   "description": "The State Historical Society of Missouri and Richard Bookstore, located inside the Center for Missouri Studies, host an annual community tradition with local vendors, makers, artisans, and small businesses. Enjoy holiday shopping, live caroling, and visits from Santa and the Grinch while browsing f…",
-   "end": "2026-12-05T14:00:00-06:00",
-   "id": "1b55dc4c48ce45e9",
-   "imageUrl": "https://comoevent.com/img/gen/33ad1ba7411626.webp",
+   "category": "arts",
+   "description": "Browse local art from Brown Bear Studios and alpaca products at Curly Eye, and enjoy children’s crafts and opportunities to meet the alpacas, including baby alpaca Captain Jack Sparrow. Local alpaca breeders will be available to share information about the animals. Admission is free.",
+   "end": "2026-12-05T15:00:00-06:00",
+   "id": "4858501f3f8e5444",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xM2JmNTllYzllMTZlMGZlOGQ1Zjk1N2IzNzVjMDM1ZjU0NmJlMmVmM2I3MjUxMzkyMDcxYWFmYjRmZGUwYzIyLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjY.avif",
    "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
-   "title": "Holiday Open House",
-   "venue": "State Historical Society of Missouri Center for Missouri Studies"
-  },
-  {
-   "_slug": "holiday-shopping-on-the-alpaca-farm-1e955c",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-shopping",
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
-   ],
-   "categories": [
-    "family",
-    "arts"
-   ],
-   "category": "family",
-   "description": "Come meet the new baby alpaca, enjoy children's crafts, and shop local at Curly Eye on November 28 and December 5, 9 a.m. till 3 p.m.",
-   "end": "2026-12-05T15:00:00-06:00",
-   "id": "1e955ce2b93d49bd",
-   "imageUrl": "https://comoevent.com/img/gen/80d10d588086f9.webp",
-   "price": "Free",
-   "source": "macaronikid",
-   "start": "2026-12-05T09:00:00-06:00",
-   "title": "Holiday Shopping on the Alpaca Farm!",
-   "venue": "West Gillespie Bridge Road"
+   "title": "Holiday Shopping",
+   "venue": "Curly Eye"
   },
   {
    "_slug": "jolly-jog-a03e77",
    "alsoOn": [
-    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824"
+    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824",
+    "https://columbiamo.macaronikid.com/events/6af70af66f1bdd8631aed6ea"
    ],
    "categories": [
     "sports",
@@ -1205,6 +1224,7 @@
    ],
    "category": "sports",
    "description": "Celebrate the holiday season with a cheerful group run or walk. Wear your own festive outfit or pick up a Santa suit for $5, then cover about 2.5 miles at your own pace. Kids can take part in a fun 1-mile run. Donuts and hot cocoa will be provided, and a Brooks representative will be present.",
+   "end": "2026-12-05T09:00:00-06:00",
    "id": "a03e7735caebf44d",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84NGRjOTQ1NDkzODU1NWIyYTEwYTU2Y2RkY2EzNzU3MWNkM2I1MWE0ZjkzMjllMzcwYmI3Njg5ODE4NmFiZjg0LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTQ0NTQ5NDQ.avif",
    "source": "baselocal",
@@ -1215,19 +1235,18 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
     "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
+    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3"
    ],
    "categories": [
     "food"
    ],
    "category": "food",
-   "description": "Experience the flavors of mid-Missouri at a producer-only farmers market featuring fresh produce, meat, farm-fresh eggs, cheese, honey, artisan goods, and more. Farmers and artisans offer the products they create, helping sustain the region. SNAP payments and matching benefits are accepted, and eac…",
+   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
    "end": "2026-12-05T12:00:00-06:00",
    "id": "3204bd63520ae4c9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xM2JmNTllYzllMTZlMGZlOGQ1Zjk1N2IzNzVjMDM1ZjU0NmJlMmVmM2I3MjUxMzkyMDcxYWFmYjRmZGUwYzIyLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjY.avif",
-   "price": "Free",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
    "source": "farmersmarket",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Saturday Market (Winter)",
@@ -1273,6 +1292,7 @@
   {
    "_slug": "4th-annual-holiday-market-8e9289",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0",
     "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538"
    ],
    "categories": [
@@ -1483,8 +1503,8 @@
   {
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
-    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd"
+    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
+    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
    ],
    "categories": [
     "arts",
@@ -1715,8 +1735,9 @@
   {
    "_slug": "6th-annual-christmas-at-pierpont-5131dd",
    "alsoOn": [
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
    ],
    "categories": [
     "family"
@@ -1899,6 +1920,20 @@
    "venue": "The District"
   },
   {
+   "_slug": "2026-stuff-the-jeep-toy-drive-5718c1",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Make a kid's holiday wish come true this season! For many children in foster care a traditional, joyful holiday isn't something they've ever known.…",
+   "end": "2026-12-05T21:00:00-06:00",
+   "id": "5718c17ea924b58b",
+   "imageUrl": "https://comoevent.com/img/gen/a3bcbd923e03cf.webp",
+   "source": "macaronikid",
+   "start": "2026-12-05T17:00:00-06:00",
+   "title": "2026 Stuff the Jeep Toy Drive"
+  },
+  {
    "_slug": "club-kid-29a558",
    "categories": [
     "arts"
@@ -2001,7 +2036,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://moumc.org/concert-series"
+    "https://moumc.org/concert-series",
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
    "categories": [
     "campus",
@@ -2010,6 +2046,7 @@
    ],
    "category": "campus",
    "description": "Holiday brass is a festive holiday concert featuring the University of Missouri School of Music brass ensembles, including horn, trumpet, trombone, and tuba/euphonium choirs.",
+   "end": "2026-12-05T19:00:00-06:00",
    "id": "a341cd61e2f2fedf",
    "imageUrl": "https://comoevent.com/img/gen/990bf7c535ee58.webp",
    "price": "Adults $20, Students & Children at No Cost",
@@ -2464,6 +2501,7 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
     "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
@@ -2534,9 +2572,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
     "family"
@@ -2785,10 +2823,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://engage.missouri.edu/rsvp?id=450118",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -2799,7 +2837,6 @@
    "end": "2026-12-06T21:30:00-06:00",
    "id": "33b4f513f297d210",
    "imageUrl": "https://comoevent.com/img/gen/26e1fc300b14e5.webp",
-   "price": "Free",
    "source": "mizzou",
    "start": "2026-12-06T19:30:00-06:00",
    "title": "Mizzou New Music Ensemble and Landlocked Opera",
@@ -2872,7 +2909,7 @@
   }
  ],
  "friday": "2026-12-04",
- "modified": "2026-11-30",
+ "modified": "2026-12-01",
  "picks": [
   "dbeb31f19b8ee0f7",
   "ae932066c3db265b",
