@@ -39,6 +39,8 @@
   "lng": -92.3388666,
   "name": null
  },
+ "10 n, garth ave., columbia, mo 65203 columbia, mo 65203": null,
+ "10 n. 4th street, columbia, mo 65201 columbia, mo 65201": null,
  "10 w nifong blvd #113, columbia, mo": {
   "lat": 38.9080487,
   "lng": -92.3395249,
@@ -192,6 +194,7 @@
   "lng": -92.3260373,
   "name": null
  },
+ "1020 e walnut st, columbia, mo 65201 columbia, mo 65201": null,
  "1020 e. walnut columbia mo 65201": {
   "lat": 38.9524561,
   "lng": -92.3261457,
@@ -342,6 +345,7 @@
   "lng": -92.3360254,
   "name": null
  },
+ "111 e broadway, columbia, mo 65203 columbia, mo 65203": null,
  "111 s 9th st #160, columbia, mo 65201": null,
  "111 s. 9th st, columbia, mo": {
   "lat": 38.951883,
@@ -393,6 +397,7 @@
   "lng": -92.321448,
   "name": null
  },
+ "1180 vandiver dr, columbia, mo 65202 columbia, mo 65202": null,
  "11805 e judy school rd, columbia, mo": {
   "lat": 39.0072096,
   "lng": -92.1523606,
@@ -865,6 +870,7 @@
   "lng": -92.3756176,
   "name": "Columbia Mall"
  },
+ "2300 bernadette drive, columbia, mo 65203 columbia, mo 65203": null,
  "25 conley rd., columbia, mo": {
   "lat": 38.9498399,
   "lng": -92.2964249,
@@ -962,6 +968,7 @@
   "lng": -92.3268207,
   "name": "Harpo's Bar & Grill"
  },
+ "29 s 10th st, columbia, mo, united states, missouri 65201 columbia, mo 65201": null,
  "29 s ninth st, ste 211, columbia, mo 65201": null,
  "29 south 10th street columbia, mo 65201": {
   "lat": 38.9506349,
@@ -1297,6 +1304,11 @@
   "lng": -92.3266026,
   "name": null
  },
+ "4200 merchant st, 65203, columbia, mo": {
+  "lat": 38.932344,
+  "lng": -92.398555,
+  "name": null
+ },
  "4200 merchant st, columbia, mo": {
   "lat": 38.932344,
   "lng": -92.398555,
@@ -1495,6 +1507,11 @@
   "lng": -92.3287576,
   "name": "East Green Meadows Road"
  },
+ "601 e green meadows rd, columbia, mo 65201": {
+  "lat": 38.9141021,
+  "lng": -92.3287576,
+  "name": "East Green Meadows Road"
+ },
  "601 rangeline st, columbia, mo": {
   "lat": 38.9580087,
   "lng": -92.3249667,
@@ -1676,6 +1693,7 @@
   "lng": -92.3284561,
   "name": null
  },
+ "808 cherry st, columbia, mo 65201 columbia, mo 65201": null,
  "813 cherry st, columbia, mo 65201": {
   "lat": 38.9505999,
   "lng": -92.3279766,
@@ -1823,6 +1841,8 @@
  "central st. · rocheport, columbia, mo": null,
  "centralia battlefield, columbia, mo": null,
  "centralia historical society museum, columbia, mo": null,
+ "century 21, columbia, mo": null,
+ "century, columbia, mo": null,
  "chance gardens, columbia, mo": null,
  "choral arts alliance of missouri, columbia, mo": null,
  "city of columbia solid waste utility  columbia mo, columbia, mo": null,
@@ -1883,6 +1903,16 @@
   "lat": 38.9511403,
   "lng": -92.3398673,
   "name": "Daniel Boone Regional Library"
+ },
+ "day 1, columbia, mo": {
+  "lat": 38.9585456,
+  "lng": -92.3940461,
+  "name": null
+ },
+ "day 2, columbia, mo": {
+  "lat": 38.9585456,
+  "lng": -92.3940461,
+  "name": null
  },
  "diventures in columbia, columbia, mo": null,
  "e. deer park rd. columbia, missouri 65205": null,
@@ -1952,6 +1982,11 @@
   "lng": -92.3252078,
   "name": "Hampton Inn & Suites Columbia (at the University of Missouri)"
  },
+ "harpo’s, columbia, mo": {
+  "lat": 38.9506349,
+  "lng": -92.3268207,
+  "name": "Harpo's Bar & Grill"
+ },
  "harry s. truman building, columbia, mo": null,
  "hartsburg hitching post, columbia, mo": null,
  "historic maplewood house at boone county history and culture center, columbia, mo": null,
@@ -1971,6 +2006,11 @@
  "jefferson farm, columbia, mo": null,
  "jesse hall auditorium, columbia, mo": null,
  "jesse hall university of missouri columbia mo 65211 united states, columbia, mo": null,
+ "joe machens toyota, columbia, mo": {
+  "lat": 38.9700128,
+  "lng": -92.3227609,
+  "name": "Joe Machens Toyota"
+ },
  "just love coffee cafe – battle crossing, columbia, mo": null,
  "ketchum auditorium w1005 lafferre hall university of missouri columbia missouri united states, columbia, mo": null,
  "ketchum auditorium, columbia, mo": null,
