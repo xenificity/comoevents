@@ -904,6 +904,7 @@
   "lng": -92.3770473,
   "name": null
  },
+ "2601 bernadette pl, columbia, mo 65203 columbia, mo 65203": null,
  "2601 e broadway, columbia, mo": {
   "lat": 38.947105,
   "lng": -92.301625,
@@ -1163,12 +1164,18 @@
   "lng": -92.3348984,
   "name": null
  },
+ "371 1 discovery pkway columbia, mo 65201": null,
  "3711 discovery parkway columbia, mo 65201": {
   "lat": 38.893966,
   "lng": -92.2844374,
   "name": null
  },
  "3711 discovery parkway, columbia, mo": {
+  "lat": 38.893966,
+  "lng": -92.2844374,
+  "name": null
+ },
+ "3711 discovery parkway, columbia, mo 65201": {
   "lat": 38.893966,
   "lng": -92.2844374,
   "name": null
@@ -2325,6 +2332,11 @@
  "the college of engineering located outside of student services w1024 university of missouri columbia missouri united sta, columbia, mo": null,
  "the college of engineering, columbia, mo": null,
  "the eyler room (s110), university of missouri, columbia, missouri, united states": null,
+ "the kitchen grill & games, columbia, mo": {
+  "lat": 38.893966,
+  "lng": -92.2844374,
+  "name": null
+ },
  "the landing at harpo's, columbia, mo": null,
  "the mark on 5th street  515 s 5th st columbia mo 65201 united states, columbia, mo": null,
  "the mark on 5th street 515 s 5th st columbia mo 65201 united states, columbia, mo": null,
