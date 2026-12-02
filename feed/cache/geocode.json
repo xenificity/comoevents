@@ -1749,6 +1749,11 @@
   "lng": -92.3275158,
   "name": null
  },
+ "901 rollins st, columbia, mo 65201, united states": {
+  "lat": 38.9422635,
+  "lng": -92.3275158,
+  "name": null
+ },
  "904 elm st, columbia, mo": {
   "lat": 38.9484086,
   "lng": -92.3274059,
@@ -2315,6 +2320,11 @@
  },
  "teaching for learning center, columbia, mo": null,
  "the arcade district, columbia, mo": null,
+ "the atrium on tenth, columbia, mo": {
+  "lat": 38.9524048,
+  "lng": -92.3260439,
+  "name": "The Atrium on Tenth"
+ },
  "the bistro, columbia, mo": null,
  "the blufftop at rocheport, columbia, mo": null,
  "the bouldering garden, columbia, mo": null,
