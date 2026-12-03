@@ -1867,6 +1867,11 @@
  "century, columbia, mo": null,
  "chance gardens, columbia, mo": null,
  "choral arts alliance of missouri, columbia, mo": null,
+ "city hall, columbia, mo": {
+  "lat": 38.9519086,
+  "lng": -92.329177,
+  "name": "Columbia City Hall"
+ },
  "city of columbia solid waste utility  columbia mo, columbia, mo": null,
  "city of columbia solid waste utility columbia mo, columbia, mo": null,
  "city of columbia solid waste utility, columbia, mo": null,
@@ -2065,6 +2070,7 @@
  "leadership auditorium 518 hitt st columbia mo 65201 united states, columbia, mo": null,
  "leadership auditorium hitt st columbia mo, columbia, mo": null,
  "leadership auditorium university of missouri columbia missouri united states, columbia, mo": null,
+ "lee's asian market c, columbia, mo": null,
  "level up entertainment, columbia, mo": {
   "lat": 38.9632361,
   "lng": -92.3740916,
@@ -2213,6 +2219,7 @@
   "name": "Range Free"
  },
  "regrowth vintage, columbia, mo": null,
+ "regulation como, columbia, mo": null,
  "rji lambert room (200a), columbia, mo": null,
  "rji lambert room 200a s 9th st reynolds journalism institute columbia mo 65201 united states, columbia, mo": null,
  "rji palmer 100 (j-school), columbia, mo": null,
