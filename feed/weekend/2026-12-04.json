@@ -393,10 +393,10 @@
   {
    "_slug": "film-friday-the-santa-clause-c91364",
    "alsoOn": [
+    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937",
     "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
     "https://tockify.com/the.district.cid/detail/1433/1796421600000",
     "https://columbiamo.macaronikid.com/events/6a5987b990ec268d1de8cda9",
-    "https://allevents.in/columbia/film-friday-the-santa-clause/200030511608937",
     "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause"
    ],
    "categories": [
@@ -644,11 +644,11 @@
    "_slug": "first-friday-in-the-north-village-arts-district-7102fd",
    "alsoOn": [
     "https://www.instagram.com/p/DgQFifllT0T/",
+    "https://tockify.com/the.district.cid/detail/84/1796428800000",
     "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
     "https://allevents.in/columbia/first-friday-at-orr-street-studios/200031066497336",
     "https://tockify.com/the.district.cid/detail/1290/1796428800000",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
-    "https://tockify.com/the.district.cid/detail/84/1796428800000"
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
    ],
    "categories": [
     "arts",
@@ -716,10 +716,11 @@
   {
    "_slug": "living-windows-festival-2026-dbeb31",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/living-windows-holiday-fest/",
+    "https://www.voxmagazine.com/calendar/living-windows-festival/event_5e37a66c-4e96-4ec0-a0c1-10d5d9315b73.html",
     "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745",
+    "https://columbiamo.macaronikid.com/events/6ae55e4fc11b38470ec2aa19",
     "https://allevents.in/columbia/university-concert-series-at-living-windows-in-the-district/200030928215833",
-    "https://columbiamo.macaronikid.com/events/6ae55e4fc11b38470ec2aa19"
+    "https://www.visitcolumbiamo.com/event/living-windows-holiday-fest/"
    ],
    "categories": [
     "arts",
@@ -730,6 +731,7 @@
    "end": "2026-12-04T20:00:00-06:00",
    "id": "dbeb31f19b8ee0f7",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/688a5c3140792e03c2a0c918/scaled_1152.jpg",
+   "price": "Free",
    "source": "district",
    "start": "2026-12-04T18:00:00-06:00",
    "title": "Living Windows Festival 2026",
@@ -966,8 +968,8 @@
   {
    "_slug": "ponies-improv-elf-escapades-4fb29b",
    "alsoOn": [
-    "https://allevents.in/columbia/ponies-improv-elf-escapades/200031183558025",
-    "https://columbiamo.macaronikid.com/events/6b0e7fd557a8319ca21e5add"
+    "https://columbiamo.macaronikid.com/events/6b0e7fd557a8319ca21e5add",
+    "https://allevents.in/columbia/ponies-improv-elf-escapades/200031183558025"
    ],
    "categories": [
     "arts"
@@ -1032,8 +1034,8 @@
   {
    "_slug": "the-tempest-by-william-shakespeare-f45627",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-tempest-by-william-shakespeare",
     "https://allevents.in/columbia/the-tempest-by-william-shakespeare/100002005295957189",
+    "https://baselocal.com/mo/columbia/events/#the-tempest-by-william-shakespeare",
     "https://calendar.stephens.edu/event/the-tempest-by-william-shakespeare"
    ],
    "categories": [
@@ -1068,10 +1070,10 @@
   {
    "_slug": "film-friday-the-santa-clause-d66ad7",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
-    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-2",
     "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6",
-    "https://tockify.com/the.district.cid/detail/1434/1796436000000"
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
+    "https://tockify.com/the.district.cid/detail/1434/1796436000000",
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-2"
    ],
    "categories": [
     "arts",
@@ -1285,9 +1287,9 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://tockify.com/the.district.cid/detail/1470/1796482800000",
     "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
     "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/"
    ],
@@ -1307,8 +1309,9 @@
   {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
     "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456"
+    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
    ],
    "categories": [
     "arts",
@@ -1320,6 +1323,7 @@
    "end": "2026-12-05T15:00:00-06:00",
    "id": "4858501f3f8e5444",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xM2JmNTllYzllMTZlMGZlOGQ1Zjk1N2IzNzVjMDM1ZjU0NmJlMmVmM2I3MjUxMzkyMDcxYWFmYjRmZGUwYzIyLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjY.avif",
+   "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Holiday Shopping",
@@ -1348,9 +1352,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
    ],
    "categories": [
     "food"
@@ -1360,6 +1365,7 @@
    "end": "2026-12-05T12:00:00-06:00",
    "id": "3204bd63520ae4c9",
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "price": "Free",
    "source": "farmersmarket",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Saturday Market (Winter)",
@@ -1417,8 +1423,8 @@
   {
    "_slug": "4th-annual-holiday-market-8e9289",
    "alsoOn": [
-    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538",
-    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0"
+    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0",
+    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538"
    ],
    "categories": [
     "food"
@@ -1511,7 +1517,8 @@
   {
    "_slug": "pop-up-at-city-of-refuge-holiday-market-b69afe",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/"
+    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/",
+    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html"
    ],
    "categories": [
     "food"
@@ -1706,6 +1713,18 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "a-latte-holiday-cheer-at-go-greek-chic-boutique-87c3aa",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "87c3aafdf6ef4704",
+   "imageUrl": "https://comoevent.com/img/gen/488ccc9b605013.webp",
+   "source": "allevents",
+   "start": "2026-12-05T12:00:00-06:00",
+   "title": "A Latte Holiday Cheer at Go Greek Chic Boutique"
+  },
+  {
    "_slug": "cranktivus-2026-84edd6",
    "categories": [
     "community"
@@ -1858,9 +1877,9 @@
   {
    "_slug": "6th-annual-christmas-at-pierpont-5131dd",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
     "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
-    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
+    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont"
    ],
    "categories": [
     "family"
@@ -2152,8 +2171,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://moumc.org/concert-series",
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
+    "https://moumc.org/concert-series"
    ],
    "categories": [
     "campus",
@@ -2508,8 +2527,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -2688,8 +2707,8 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
@@ -2939,10 +2958,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
-    "https://engage.missouri.edu/rsvp?id=450118"
+    "https://engage.missouri.edu/rsvp?id=450118",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -2953,6 +2973,7 @@
    "end": "2026-12-06T21:30:00-06:00",
    "id": "33b4f513f297d210",
    "imageUrl": "https://comoevent.com/img/gen/26e1fc300b14e5.webp",
+   "price": "Free",
    "source": "mizzou",
    "start": "2026-12-06T19:30:00-06:00",
    "title": "Mizzou New Music Ensemble and Landlocked Opera",
@@ -3030,9 +3051,9 @@
   "148adb3397355136",
   "ae932066c3db265b",
   "7102fdd64592154f",
+  "dbeb31f19b8ee0f7",
   "2a7303a03dcabbea",
   "069cc0ea47acbca8",
-  "4fb29b2c42171fc3",
   "29d8721e56f2a040",
   "f456274868e40cf9",
   "8aa6d4b1c8cb85d2",
