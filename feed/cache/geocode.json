@@ -1347,6 +1347,7 @@
   "lng": -92.355705,
   "name": null
  },
+ "4603 john garry dr. suite 1, columbia, mo": null,
  "4603 john garry drive, columbia, mo": {
   "lat": 38.8991852,
   "lng": -92.3415535,
@@ -1375,6 +1376,7 @@
   "name": "US 63"
  },
  "500 e walnut st, ste 109, columbia, missouri, 65201": null,
+ "500 u.s. route 66, lebanon, mo 65536, usa": null,
  "500 vandiver dr, columbia, mo 65202": {
   "lat": 38.97152,
   "lng": -92.331159,
@@ -1839,6 +1841,7 @@
   "name": null
  },
  "battlefield lavender, columbia, mo": null,
+ "birdie's deli, columbia, mo": null,
  "bonnie view nature sanctuary, columbia, mo": null,
  "boone county vfw post 280, columbia, mo": null,
  "boone county vfw post, columbia, mo": null,
@@ -2342,6 +2345,11 @@
  "the college of engineering located outside of student services w1024 university of missouri columbia missouri united sta, columbia, mo": null,
  "the college of engineering, columbia, mo": null,
  "the eyler room (s110), university of missouri, columbia, missouri, united states": null,
+ "the grind coffee house, columbia, mo": {
+  "lat": 38.8989986,
+  "lng": -92.3415541,
+  "name": "The Grind - South"
+ },
  "the kitchen grill & games, columbia, mo": {
   "lat": 38.893966,
   "lng": -92.2844374,
