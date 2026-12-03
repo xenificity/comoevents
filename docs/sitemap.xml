@@ -22,8 +22,8 @@
   <url><loc>https://comoevent.com/venues/eastside-tavern/</loc></url>
   <url><loc>https://comoevent.com/venues/shanthi-mandir/</loc></url>
   <url><loc>https://comoevent.com/venues/the-arcade-district/</loc></url>
-  <url><loc>https://comoevent.com/venues/dive-bar/</loc></url>
   <url><loc>https://comoevent.com/venues/jabberwocky-studios/</loc></url>
+  <url><loc>https://comoevent.com/venues/dive-bar/</loc></url>
   <url><loc>https://comoevent.com/venues/memorial-student-union/</loc></url>
   <url><loc>https://comoevent.com/venues/partner-for-better/</loc></url>
   <url><loc>https://comoevent.com/venues/cafe-berlin/</loc></url>
@@ -42,12 +42,12 @@
   <url><loc>https://comoevent.com/venues/on-the-rocks/</loc></url>
   <url><loc>https://comoevent.com/venues/sinquefield-music-center/</loc></url>
   <url><loc>https://comoevent.com/venues/the-social-room/</loc></url>
-  <url><loc>https://comoevent.com/venues/cafe-berlin-2/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-college/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-farmers-market/</loc></url>
   <url><loc>https://comoevent.com/venues/rock-bridge-high-school-performing-arts-center/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall-inside/</loc></url>
   <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
+  <url><loc>https://comoevent.com/venues/cafe-berlin-2/</loc></url>
   <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-entertainment-company/</loc></url>
   <url><loc>https://comoevent.com/venues/mizzou-arena/</loc></url>
@@ -88,7 +88,6 @@
   <url><loc>https://comoevent.com/venues/east-nifong-boulevard/</loc></url>
   <url><loc>https://comoevent.com/venues/ellis-4b12/</loc></url>
   <url><loc>https://comoevent.com/venues/info-tables-3-and-4-mu-student-center/</loc></url>
-  <url><loc>https://comoevent.com/venues/international-tap-house/</loc></url>
   <url><loc>https://comoevent.com/venues/itap/</loc></url>
   <url><loc>https://comoevent.com/venues/mu-health-care-pavilion-at-columbias-agriculture-park/</loc></url>
   <url><loc>https://comoevent.com/venues/murry-s/</loc></url>
@@ -100,7 +99,6 @@
   <url><loc>https://comoevent.com/venues/strickland-hall-room-324/</loc></url>
   <url><loc>https://comoevent.com/venues/tate-hall-101/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-and-games/</loc></url>
-  <url><loc>https://comoevent.com/venues/the-shack/</loc></url>
   <url><loc>https://comoevent.com/venues/the-sidney-larson-gallery/</loc></url>
   <url><loc>https://comoevent.com/venues/the-waters-house/</loc></url>
   <url><loc>https://comoevent.com/venues/warehouse-theatre/</loc></url>
@@ -152,6 +150,7 @@
   <url><loc>https://comoevent.com/venues/harpos/</loc></url>
   <url><loc>https://comoevent.com/venues/helmi-s-gardens/</loc></url>
   <url><loc>https://comoevent.com/venues/hickman-high-school-auditorium-1104-n-providence-rd-columbia/</loc></url>
+  <url><loc>https://comoevent.com/venues/international-tap-house/</loc></url>
   <url><loc>https://comoevent.com/venues/itap-2/</loc></url>
   <url><loc>https://comoevent.com/venues/jesse-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/joe-machens-toyota/</loc></url>
@@ -176,7 +175,6 @@
   <url><loc>https://comoevent.com/venues/natural-nail-care-salon/</loc></url>
   <url><loc>https://comoevent.com/venues/north-courts-mizzourec/</loc></url>
   <url><loc>https://comoevent.com/venues/panera-bread/</loc></url>
-  <url><loc>https://comoevent.com/venues/pcclc/</loc></url>
   <url><loc>https://comoevent.com/venues/pierpont/</loc></url>
   <url><loc>https://comoevent.com/venues/presented-by-state-historical-society-of-missouri/</loc></url>
   <url><loc>https://comoevent.com/venues/rectangle-space-mu-student-center/</loc></url>
@@ -204,6 +202,7 @@
   <url><loc>https://comoevent.com/venues/the-district-in-downtown-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/the-fieldhouse/</loc></url>
   <url><loc>https://comoevent.com/venues/the-mac-missouri-athletic-center/</loc></url>
+  <url><loc>https://comoevent.com/venues/the-shack/</loc></url>
   <url><loc>https://comoevent.com/venues/the-shack-room-2026/</loc></url>
   <url><loc>https://comoevent.com/venues/the-tiger-hotel/</loc></url>
   <url><loc>https://comoevent.com/venues/third-space/</loc></url>
@@ -244,8 +243,6 @@
   <url><loc>https://comoevent.com/e/women-s-network-holiday-party-2026-a024d6/</loc></url>
   <url><loc>https://comoevent.com/e/craft-night-every-wednesday-ladybird-8d7ce3/</loc></url>
   <url><loc>https://comoevent.com/e/steak-night-w-chip-gubera-99f4c7/</loc></url>
-  <url><loc>https://comoevent.com/e/mso-is-excited-to-announce-the-second-session-of-our-expert-6b9335/</loc></url>
-  <url><loc>https://comoevent.com/e/blood-on-the-clocktower-3241e6/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-berlin-547abb/</loc></url>
   <url><loc>https://comoevent.com/e/open-mic-night-a810dd/</loc></url>
   <url><loc>https://comoevent.com/e/single-awareness-dinner-columbia-foodies-new-friends-c865f9/</loc></url>
