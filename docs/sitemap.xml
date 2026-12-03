@@ -27,8 +27,8 @@
   <url><loc>https://comoevent.com/venues/dive-bar/</loc></url>
   <url><loc>https://comoevent.com/venues/partner-for-better/</loc></url>
   <url><loc>https://comoevent.com/venues/cafe-berlin/</loc></url>
-  <url><loc>https://comoevent.com/venues/gunter-hans/</loc></url>
   <url><loc>https://comoevent.com/venues/cooper-s-landing/</loc></url>
+  <url><loc>https://comoevent.com/venues/gunter-hans/</loc></url>
   <url><loc>https://comoevent.com/venues/the-blue-note/</loc></url>
   <url><loc>https://comoevent.com/venues/pierpont-general-store/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-theatre/</loc></url>
@@ -108,7 +108,7 @@
   <url><loc>https://comoevent.com/venues/wishflour-bakery/</loc></url>
   <url><loc>https://comoevent.com/venues/210-st-james-st/</loc></url>
   <url><loc>https://comoevent.com/venues/405-e-nifong-blvd/</loc></url>
-  <url><loc>https://comoevent.com/venues/acola-coffee-company-300-n-10th-street-columbia-mo/</loc></url>
+  <url><loc>https://comoevent.com/venues/acola-coffee-company/</loc></url>
   <url><loc>https://comoevent.com/venues/activity-recreation-center-arc/</loc></url>
   <url><loc>https://comoevent.com/venues/agriculture-science-building/</loc></url>
   <url><loc>https://comoevent.com/venues/anheuser-busch-natural-resources-building/</loc></url>
@@ -166,6 +166,7 @@
   <url><loc>https://comoevent.com/venues/love-coffee-where-love-works/</loc></url>
   <url><loc>https://comoevent.com/venues/magelings-games/</loc></url>
   <url><loc>https://comoevent.com/venues/magic-tree/</loc></url>
+  <url><loc>https://comoevent.com/venues/mcbaine-bur-oak/</loc></url>
   <url><loc>https://comoevent.com/venues/mexico-united-methodist-church/</loc></url>
   <url><loc>https://comoevent.com/venues/midway-golf-games/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-avenue/</loc></url>
@@ -177,6 +178,7 @@
   <url><loc>https://comoevent.com/venues/n201-and-n214-memorial-union/</loc></url>
   <url><loc>https://comoevent.com/venues/natural-nail-care-salon/</loc></url>
   <url><loc>https://comoevent.com/venues/north-courts-mizzourec/</loc></url>
+  <url><loc>https://comoevent.com/venues/novak-leadership-institute/</loc></url>
   <url><loc>https://comoevent.com/venues/orr-street-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/panera-bread/</loc></url>
   <url><loc>https://comoevent.com/venues/presented-by-state-historical-society-of-missouri/</loc></url>
@@ -235,7 +237,6 @@
   <url><loc>https://comoevent.com/weekend-guide/2026-12-04/</loc></url>
   <url><loc>https://comoevent.com/e/steak-night-w-chip-gubera-99f4c7/</loc></url>
   <url><loc>https://comoevent.com/e/too-much-not-enough-mfa-thesis-by-emily-smith-7a72f5/</loc></url>
-  <url><loc>https://comoevent.com/e/lend-learn-play-time-2593ab/</loc></url>
   <url><loc>https://comoevent.com/e/toddler-story-time-ba513a/</loc></url>
   <url><loc>https://comoevent.com/e/family-and-relationships-research-network-cd11ff/</loc></url>
   <url><loc>https://comoevent.com/e/toddler-story-time-0ca79d/</loc></url>
@@ -424,6 +425,7 @@
   <url><loc>https://comoevent.com/e/christmas-at-pierpont-5131dd/</loc></url>
   <url><loc>https://comoevent.com/e/crafternoon-9aff57/</loc></url>
   <url><loc>https://comoevent.com/e/ifg-x-mubc-santa-showdown-6d1e95/</loc></url>
+  <url><loc>https://comoevent.com/e/joe-lewis-band-e72cfa/</loc></url>
   <url><loc>https://comoevent.com/e/club-kid-c1d648/</loc></url>
   <url><loc>https://comoevent.com/e/biochemistry-talent-show-fc1c4c/</loc></url>
   <url><loc>https://comoevent.com/e/crafternoon-saturdays-942efb/</loc></url>
@@ -467,6 +469,7 @@
   <url><loc>https://comoevent.com/e/elsinore-b2a114/</loc></url>
   <url><loc>https://comoevent.com/e/flesh-and-blood-armory-night-d2244f/</loc></url>
   <url><loc>https://comoevent.com/e/hexagon-alley-lorcana-weekly-play-b8dbfc/</loc></url>
+  <url><loc>https://comoevent.com/e/the-big-scream-0d5d78/</loc></url>
   <url><loc>https://comoevent.com/e/drunch-at-itap-d682d7/</loc></url>
   <url><loc>https://comoevent.com/e/drunch-896cf5/</loc></url>
   <url><loc>https://comoevent.com/e/astrology-class-w-kacy-howell-0fc2f9/</loc></url>
@@ -803,7 +806,6 @@
   <url><loc>https://comoevent.com/e/candlelight-tribute-to-michael-jackson-a51dca/</loc></url>
   <url><loc>https://comoevent.com/e/matt-wilson-s-tree-o-8760a7/</loc></url>
   <url><loc>https://comoevent.com/e/little-bethlehem-interactive-nativity-1ca47c/</loc></url>
-  <url><loc>https://comoevent.com/e/yule-open-ritual-ce38e4/</loc></url>
   <url><loc>https://comoevent.com/e/candlelight-christmas-classics-f7c82f/</loc></url>
   <url><loc>https://comoevent.com/e/annual-christmas-concert-dfef9c/</loc></url>
   <url><loc>https://comoevent.com/e/drew-lynch-54c0f9/</loc></url>
@@ -1616,4 +1618,5 @@
   <url><loc>https://comoevent.com/e/journey-to-australia-0c5b02/</loc></url>
   <url><loc>https://comoevent.com/e/every-tuesday-study-day-d574f1/</loc></url>
   <url><loc>https://comoevent.com/e/deep-stretch-yoga-a35a67/</loc></url>
+  <url><loc>https://comoevent.com/e/luncheon-workshop-1-insight-thinking-like-a-marketer-1d150e/</loc></url>
 </urlset>
