@@ -59,6 +59,7 @@
   <url><loc>https://comoevent.com/venues/hickman-high-school/</loc></url>
   <url><loc>https://comoevent.com/venues/jesse-auditorium/</loc></url>
   <url><loc>https://comoevent.com/venues/lions-club-park/</loc></url>
+  <url><loc>https://comoevent.com/venues/logboat-brewing-company/</loc></url>
   <url><loc>https://comoevent.com/venues/macklanburg-playhouse/</loc></url>
   <url><loc>https://comoevent.com/venues/museum-of-art-and-archaeology/</loc></url>
   <url><loc>https://comoevent.com/venues/new-heights-church-parking-lot/</loc></url>
@@ -67,7 +68,6 @@
   <url><loc>https://comoevent.com/venues/ladybird-cafe/</loc></url>
   <url><loc>https://comoevent.com/venues/ladybird-trading-co/</loc></url>
   <url><loc>https://comoevent.com/venues/lizzi-roccos/</loc></url>
-  <url><loc>https://comoevent.com/venues/logboat-brewing-company/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-united-methodist-church/</loc></url>
   <url><loc>https://comoevent.com/venues/north-moser-s-foods-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/north-village-arts-district/</loc></url>
@@ -135,8 +135,8 @@
   <url><loc>https://comoevent.com/venues/columbia-mall/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-mall-columbia-mo/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-mall-columbia-missouri/</loc></url>
-  <url><loc>https://comoevent.com/venues/compass-inc/</loc></url>
   <url><loc>https://comoevent.com/venues/cornell-hall-015/</loc></url>
+  <url><loc>https://comoevent.com/venues/country-club-of-missouri/</loc></url>
   <url><loc>https://comoevent.com/venues/curly-eye/</loc></url>
   <url><loc>https://comoevent.com/venues/day-1/</loc></url>
   <url><loc>https://comoevent.com/venues/day-2/</loc></url>
@@ -322,7 +322,6 @@
   <url><loc>https://comoevent.com/e/porch-mud-89f70b/</loc></url>
   <url><loc>https://comoevent.com/e/club-kid-f849ea/</loc></url>
   <url><loc>https://comoevent.com/e/elsinore-a733fd/</loc></url>
-  <url><loc>https://comoevent.com/e/cookies-with-santa-and-mrs-clause-286c09/</loc></url>
   <url><loc>https://comoevent.com/e/annual-christmas-bazaar-9e35f8/</loc></url>
   <url><loc>https://comoevent.com/e/scholarship-day-95e25b/</loc></url>
   <url><loc>https://comoevent.com/e/breakfast-with-santa-4039bf/</loc></url>
@@ -558,11 +557,13 @@
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-b-d1c219/</loc></url>
   <url><loc>https://comoevent.com/e/heart-squad-meeting-e8a4a6/</loc></url>
   <url><loc>https://comoevent.com/e/mu-poets-weekly-club-meeting-fbcdc0/</loc></url>
+  <url><loc>https://comoevent.com/e/mid-missouri-board-of-realtors-and-womens-council-of-realtor-256bb8/</loc></url>
   <url><loc>https://comoevent.com/e/peace-in-the-present-a-yoga-nidra-experience-for-contentment-fb8588/</loc></url>
   <url><loc>https://comoevent.com/e/pusheen-party-f8656a/</loc></url>
   <url><loc>https://comoevent.com/e/riftbound-nexus-night-9a428e/</loc></url>
   <url><loc>https://comoevent.com/e/tabletop-miniatures-game-night-5341fb/</loc></url>
   <url><loc>https://comoevent.com/e/the-ctc-annual-celebration-member-meeting-418af3/</loc></url>
+  <url><loc>https://comoevent.com/e/voluntary-action-center-bingo-night-at-logboat-87a88c/</loc></url>
   <url><loc>https://comoevent.com/e/midweek-christmas-bash-ca2245/</loc></url>
   <url><loc>https://comoevent.com/e/college-night-08246b/</loc></url>
   <url><loc>https://comoevent.com/e/delight-mizzou-chapter-304cbf/</loc></url>
@@ -653,7 +654,6 @@
   <url><loc>https://comoevent.com/e/annual-handbell-christmas-concert-e0b463/</loc></url>
   <url><loc>https://comoevent.com/e/live-at-the-tokyo-club-echo-auctorati-improv-comedy-competit-22f411/</loc></url>
   <url><loc>https://comoevent.com/e/pearls-of-production-conference-dr-temple-grandin-keynote-6e5c8f/</loc></url>
-  <url><loc>https://comoevent.com/e/violet-s-songbird-studio-music-party-student-showcase-0bf3f1/</loc></url>
   <url><loc>https://comoevent.com/e/a-christmas-carol-2026-d1ccec/</loc></url>
   <url><loc>https://comoevent.com/e/isaac-schneider-backbone-road-24a5af/</loc></url>
   <url><loc>https://comoevent.com/e/karaoke-at-eastside-tavern-eebd75/</loc></url>
@@ -1596,7 +1596,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-d7c289/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-8fac8f/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-2c7fb5/</loc></url>
-  <url><loc>https://comoevent.com/e/gundam-organized-play-2c717c/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-gd-07-pre-release-2c717c/</loc></url>
   <url><loc>https://comoevent.com/e/shiva-abhishekam-460734/</loc></url>
   <url><loc>https://comoevent.com/e/chess-club-weekly-meeting-8cf506/</loc></url>
 </urlset>
