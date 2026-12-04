@@ -943,6 +943,11 @@
  "2701 forum blvd, columbia, mo 65203": null,
  "2703 e broadway #230, columbia, mo 65201": null,
  "2703 e broadway suite 226, columbia, mo 65201": null,
+ "2703 e broadway, columbia, mo 65201": {
+  "lat": 38.9474047,
+  "lng": -92.2966243,
+  "name": "Wingstop"
+ },
  "2703 e. broadway, columbia, mo": {
   "lat": 38.9474047,
   "lng": -92.2966243,
