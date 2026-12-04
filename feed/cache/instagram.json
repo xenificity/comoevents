@@ -1083,7 +1083,7 @@
 ]
 },
 "atriumcomo": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18153746371552673",
@@ -1238,7 +1238,7 @@
 ]
 },
 "toptenwines": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17985054234131701",
@@ -1391,7 +1391,7 @@
 ]
 },
 "tropical_liqueurs": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17981073447179335",
@@ -1854,7 +1854,7 @@
 ]
 },
 "thepeacenook": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18098738462690265",
@@ -2159,7 +2159,7 @@
 ]
 },
 "sixmileordinary": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18021062132974613",
@@ -2314,7 +2314,7 @@
 ]
 },
 "thirstyturtlecomo": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18455799115126309",
@@ -2778,7 +2778,7 @@
 ]
 },
 "yellowdogbookshop": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17971540266078068",
@@ -3398,7 +3398,7 @@
 ]
 },
 "buroakbrewing": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18158896615526407",
@@ -3861,8 +3861,14 @@
 ]
 },
 "accessarts": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
+{
+"id": "18116294606224920",
+"caption": "Registration for the January/February session opens on Monday December 7th at Noon!\n\nWe have many exciting offerings in clay & fibers - learn to make a pitcher in the Thursday Pouring Vessels class, or weave a basket on Tuesday afternoons with Rose & Marina. We look forward to seeing you in the studio! :) ☀️❄️",
+"permalink": "https://www.instagram.com/p/DgitaN8lWLL/",
+"timestamp": "2026-12-04T21:50:17+0000"
+},
 {
 "id": "18130249912930671",
 "caption": "A donation to Access Arts is an investment in our community. We show up for mid-Missouri schools all year long. Support our work here: https://www.centralmogives.com/organization/Accessarts",
@@ -4005,17 +4011,11 @@
 "caption": "Please join us today to celebrate our 2025-2026 cohort of Artists in Residence. We will be having a goodbye sale and studio visits at 1724 McAlester St basement, from 4pm-8pm!",
 "permalink": "https://www.instagram.com/p/DbODhzyFtZE/",
 "timestamp": "2026-07-25T14:42:32+0000"
-},
-{
-"id": "18116937265895586",
-"caption": "This Saturday, July 25th, is your last chance to purchase works from our current cohort of Artists-in-Residence! \n\nCome see us at 1724 McAlester from 4pm-8pm",
-"permalink": "https://www.instagram.com/p/DbD7fjdFim9/",
-"timestamp": "2026-07-21T16:19:55+0000"
 }
 ]
 },
 "mcgintyscomo": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17887620207489726",
@@ -4480,7 +4480,7 @@
 ]
 },
 "comoparks": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18667337956050979",
@@ -5249,7 +5249,7 @@
 ]
 },
 "mizzourec": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17890922409495215",
@@ -5404,8 +5404,14 @@
 ]
 },
 "mizzouesports": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
+{
+"id": "18128734189927960",
+"caption": "Tomorrow is Day 1 of the Mizzou Esports Overwatch Invitational! \n\nJoin us live on Twitch at twitch.tv/mizzouesports for an entire weekend of games between top collegiate teams at 12 schools!\n\n#mizow26",
+"permalink": "https://www.instagram.com/p/DgikveWAAhs/",
+"timestamp": "2026-12-04T20:34:32+0000"
+},
 {
 "id": "17919409587559471",
 "caption": "Our annual Overwatch invitational is back this weekend, with 12 teams (including kU) competing all weekend!\n\nCheck it out live at twitch.tv/mizzouesports starting 10am Sunday",
@@ -5549,12 +5555,6 @@
 "caption": "(A little over) 1 week until classes start, and only 5 days until Welcome Week… it’s almost time",
 "permalink": "https://www.instagram.com/p/DcCg-2CCLrK/",
 "timestamp": "2026-08-14T23:40:25+0000"
-},
-{
-"id": "17913128448430599",
-"caption": "2 weeks until Fall Semester, hope you all are making the best of it… (staying up until 2am on ranked)",
-"permalink": "https://www.instagram.com/p/DbwhrsziLwW/",
-"timestamp": "2026-08-08T00:00:12+0000"
 }
 ]
 },
@@ -5869,7 +5869,7 @@
 ]
 },
 "mizzoulbc": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18026945012945550",
@@ -6644,7 +6644,7 @@
 ]
 },
 "mizzoufsl": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17911798824584236",
@@ -6799,8 +6799,14 @@
 ]
 },
 "mizzouthon": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
+{
+"id": "17990920110120512",
+"caption": "ADOPT-A-FAM SPOTLIGHT: LSGR & ELEANOR! 💌\n\nEleanor had the sweetest time at LSGR’s holiday event! 🎄From coloring and decorating cookies to sipping hot cocoa and building gingerbread houses, there were so many fun ways to celebrate the season together!\n\nThank you, LSGR, for making the holidays extra special!",
+"permalink": "https://www.instagram.com/p/DgijYSyn7_s/",
+"timestamp": "2026-12-04T20:22:38+0000"
+},
 {
 "id": "18460785436192039",
 "caption": "WEEK 1: LET’S GET TO $2,027🪩\n\nWe’re officially kicking off our December fundraising goal! We’re excited to see what we can accomplish together.\n\nCheckout our Donor Drive to donate!",
@@ -6944,12 +6950,6 @@
 "caption": "MIZZOUTHON’S DOWNTOWN CRAWL IS BACK! \n\nGet ready to cheer on your Tigers and take over downtown Columbia! Join us October 16–17 for exclusive deals at your favorite spots, all while supporting MizzouThon!\n\n🎟️ Wristbands are only $15\n📍 Pick yours up at Speakers Circle or through the form in our bio\n\n🏈 Mizzou vs. Ole Miss — Away Game\n#gameday #downtowncrawl #mizzou #forthekids\n\nMIZZOUTHON’S DOWNTOWN CRAWL IS BACK! \n\nGet ready to cheer on your Tigers and take over downtown Columbia! Join us October 16–17 for exclusive deals at your favorite spots, all while supporting MizzouThon!\n\n🎟️ Wristbands are only $15\n📍 Pick yours up at Speakers Circle or through the form in our bio\n\n🏈 Mizzou vs. Ole Miss — Away Game\n#gameday #downtowncrawl #mizzou #forthekids\n\nOn the Ole Miss game! You won’t want to miss it :) 🏈",
 "permalink": "https://www.instagram.com/p/DeH0PdVlA4p/",
 "timestamp": "2026-10-05T18:07:42+0000"
-},
-{
-"id": "18115959215083330",
-"caption": "Main Event Date is set! 🪩\n\nMark your calendar’s now for April 10th, all day, to help support our mission:)\n\nMain Event will be filled with games, stories, goodies, merchandise and so much more, you won’t want to miss! \n\n#MainEvent #Mizzouthon #MizzouRec #Dancemarathon",
-"permalink": "https://www.instagram.com/p/DeHRFMilHZX/",
-"timestamp": "2026-10-05T13:00:02+0000"
 }
 ]
 },
@@ -7264,7 +7264,7 @@
 ]
 },
 "mizzoutheatre": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18080660198756551",
@@ -7418,7 +7418,7 @@
 ]
 },
 "mizzoumusic": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "17959806732312770",
@@ -8038,7 +8038,7 @@
 ]
 },
 "mizzouaasb": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18106999736533670",
@@ -8193,7 +8193,7 @@
 ]
 },
 "tigerpantry": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18105817682389994",
@@ -8966,8 +8966,14 @@
 ]
 },
 "cmhspets": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
+{
+"id": "18117320612114922",
+"caption": "We currently have 3 dogs that have been waiting for over a year to find a new family. Thankfully they are all in foster care while they wait, but we thought we'd put them in the spotlight today for #FosterFriday! 💚\n\nCan't adopt? You can always make a donation for their continued care via Central MO Gives! Every dollar counts as we make our way to our goal by the end of the month! 🎯 Find the link in our bio!\n\nIf any of these pups sound like a match, visit cmhspets.org/adoptable-dogs. Their bios are all at the very top! 🏠\n\n🐾 Rufus is somewhat of a local celebrity! He has been through heart surgery, recovery and now plays the role of foster uncle for other dogs! He has lots of energy, does well with training and loves to cuddle. He has been waiting 1,494 days.\n\n🐾 Glizzy is a sweet girl that also has a heart condition. Sadly her is not operable, but she doesn't let that fact slow her down! She's got an A+ in cuddling, napping and house manners. Her only boundary is that she needs to be in a 1 pet household. She has been waiting 694 days.\n\n🐾 Scuba Steve is a happy, energetic guy that has also undergone a life-changing surgery! He came in with a broken leg and has been in foster care ever since. You would never be able to tell based on how quickly this guy can run! He takes a little bit longer to warm up to people, but once you're in his circle of trust, you're gold! He has been waiting 421 days.",
+"permalink": "https://www.instagram.com/p/Dgir01VEhJC/",
+"timestamp": "2026-12-04T21:36:26+0000"
+},
 {
 "id": "18118161328848275",
 "caption": "Warm December days mean playgroup! Caption this photo of Memo (bottom), Lemon (middle) and Selena (top). 💚🐾\n\nAnd yes all 3 are available for adoption!",
@@ -9111,12 +9117,6 @@
 "caption": "We have 4 fabulous ferrets featured for #fosterfriday! Whew, that was a lot of alliteration. \n\nThese 2 pairs - Scarlet + Stella and Mikey + Cami - would love to find new homes! You can check out all their bios on our website and fill out the application to adopt! 💚🐾\n\ncmhspets.org/adoptable-small-animals",
 "permalink": "https://www.instagram.com/p/DfZ_aMDDPJS/",
 "timestamp": "2026-11-06T16:03:00+0000"
-},
-{
-"id": "17912503449306200",
-"caption": "We have to send out a huge THANK YOU to everyone that voted for us in the People's Choice Wagsies Awards! Because of your votes, we were able to win $10,000 from our friends at hillspet to help support the pets right here at CMHS! 💚🐾\n\nWe are definitely feeling the love during Animal Shelter Appreciation Week and we want to make sure our community knows how much we appreciate all the support!",
-"permalink": "https://www.instagram.com/p/DfXwwEikX7P/",
-"timestamp": "2026-11-05T19:16:27+0000"
 }
 ]
 },
@@ -9431,7 +9431,7 @@
 ]
 },
 "lizziandroccos": {
-"at": "2026-12-04T14:20:28-06:00",
+"at": "2026-12-04T17:21:43-06:00",
 "posts": [
 {
 "id": "18650769280021463",
