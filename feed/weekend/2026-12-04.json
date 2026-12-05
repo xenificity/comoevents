@@ -1493,18 +1493,17 @@
   {
    "_slug": "breakfast-with-santa-4039bf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa",
-    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c"
+    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa"
    ],
    "categories": [
     "sports"
    ],
    "category": "sports",
-   "description": "Enjoy breakfast with Santa at Midway Golf & Games, with a chance to chat with him, take photos, and take part in holiday activities. The morning is suited to families looking to make festive memories together.",
+   "description": "Get ready to have a jolly good time at Breakfast with Santa - enjoy festive fun and delicious treats at Midway Golf & Games!",
    "end": "2026-12-05T10:30:00-06:00",
    "id": "4039bfd7a4b6f7c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy80ZDJjYTE5ZjE4YTM0ZDFhN2YzMWY0MGI2MzMwYzdhODZlZWJhOGEyYTAwN2Y0ODM0MWI4Y2NjNzRkOTY5NGQ5LXJpbWctdzEyMDAtaDE1NTItZGNmOGY4ZjgtZ21pcj92PTE3OTUzNjE3ODQ.avif",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/7f52f96cf41397.webp",
+   "source": "macaronikid",
    "start": "2026-12-05T08:30:00-06:00",
    "title": "Breakfast with Santa",
    "venue": "Midway Golf & Games"
@@ -1536,18 +1535,6 @@
    "venue": "Tiger Pawn"
   },
   {
-   "_slug": "esm-2026-estate-sale-finale-in-old-hawthorne-f97459",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "f9745995e321ee3f",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy85MjRhZTZlNzVjNjUwZjM1N2VmZDVhMzVhMWE5MzI3MzQyZDUyNzhjOTZlZjVkNWMyYWU4ZWFiNjQzYzc0ZTYwLXJpbWctdzk2MC1oNTQwLWRjZjhmOGY4LWdtaXI_dj0xNzk2MzAzMTA5.avif",
-   "source": "allevents",
-   "start": "2026-12-05T09:00:00-06:00",
-   "title": "ESM ~ 2026 Estate Sale Finale in Old Hawthorne"
-  },
-  {
    "_slug": "first-aid-cpr-and-aed-certification-course-46934f",
    "categories": [
     "family"
@@ -1565,12 +1552,12 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
     "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
-    "https://tockify.com/the.district.cid/detail/1470/1796482800000"
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
+    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
+    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/"
    ],
    "categories": [
     "family"
@@ -1589,8 +1576,8 @@
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
-    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456"
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726"
    ],
    "categories": [
     "arts",
@@ -1611,8 +1598,8 @@
   {
    "_slug": "jolly-jog-a03e77",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af70af66f1bdd8631aed6ea",
-    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824"
+    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824",
+    "https://columbiamo.macaronikid.com/events/6af70af66f1bdd8631aed6ea"
    ],
    "categories": [
     "sports",
@@ -1643,10 +1630,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
     "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food"
@@ -1694,9 +1681,6 @@
   },
   {
    "_slug": "wheelchair-basketball-tournament-game-3-mizzou-vs-edinboro-eb0d9a",
-   "alsoOn": [
-    "https://engage.missouri.edu/MizzouRec/rsvp?id=453826"
-   ],
    "categories": [
     "sports",
     "campus"
@@ -1705,7 +1689,7 @@
    "description": "Get ready for an electric time on Ron Lykins Court as Mizzou Wheelchair Basketball hosts PennWest Edinboro! Come experience the fast-paced action of Mizzou Wheelchair Basketball on their home court, Brewer Court #10 at MizzouRec. Admission is free, so bring your friends and pack the stands. Entering",
    "end": "2026-12-05T10:30:00-06:00",
    "id": "eb0d9ac289f595e7",
-   "imageUrl": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2457179_MWB_Engage_Logo7_3c2a61ac-fce4-4934-a7ae-5ac3f8aad0ce_116133423.png",
+   "imageUrl": "https://comoevent.com/img/gen/75fccf25877e61.webp",
    "source": "engage",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Wheelchair Basketball Tournament - Game #3: Mizzou vs. Edinboro",
@@ -1933,9 +1917,9 @@
   {
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
     "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
-    "https://tockify.com/the.district.cid/detail/1499/1796490000000"
+    "https://tockify.com/the.district.cid/detail/1499/1796490000000",
+    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd"
    ],
    "categories": [
     "arts",
@@ -1972,9 +1956,6 @@
   },
   {
    "_slug": "wheelchair-basketball-tournament-game-4-mizzou-vs-smsu-182e23",
-   "alsoOn": [
-    "https://engage.missouri.edu/MizzouRec/rsvp?id=453827"
-   ],
    "categories": [
     "sports",
     "campus"
@@ -1983,7 +1964,7 @@
    "description": "Get ready for an electric time on Ron Lykins Court as Mizzou Wheelchair Basketball hosts Southwest Minnesota State University! Come experience the fast-paced action of Mizzou Wheelchair Basketball on their home court, Brewer Court #10 at MizzouRec. Admission is free, so bring your friends and pack t",
    "end": "2026-12-05T12:30:00-06:00",
    "id": "182e239a3b11c76e",
-   "imageUrl": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2457179_MWB_Engage_Logo7_3c2a61ac-fce4-4934-a7ae-5ac3f8aad0ce_116133423.png",
+   "imageUrl": "https://comoevent.com/img/gen/9f6e2731f7dc76.webp",
    "source": "engage",
    "start": "2026-12-05T11:00:00-06:00",
    "title": "Wheelchair Basketball Tournament - Game #4: Mizzou vs. SMSU",
@@ -2238,8 +2219,8 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
     "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
     "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
    ],
@@ -2328,13 +2309,11 @@
   },
   {
    "_slug": "biochemistry-talent-show-fc1c4c",
-   "alsoOn": [
-    "https://engage.missouri.edu/BGSO/rsvp?id=453605"
-   ],
    "categories": [
+    "community",
     "campus"
    ],
-   "category": "campus",
+   "category": "community",
    "description": "The Talent Show is a social event for graduate students, faculty, staff, and undergraduate students in the Biochemistry Department to wind down from a long week and semester of hard work. Students from other Organizations, friends, and family are also welcome to attend and have fun.",
    "end": "2026-12-05T17:00:00-06:00",
    "id": "fc1c4c1055a649d6",
@@ -2719,8 +2698,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
    ],
    "categories": [
     "music"
@@ -3193,8 +3172,8 @@
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
     "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
    ],
    "categories": [
     "sports",
@@ -3213,9 +3192,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
     "family"
@@ -3495,8 +3474,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
    ],
    "categories": [
     "community"
@@ -3560,11 +3539,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118"
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
     "arts",
