@@ -466,6 +466,21 @@
    "venue": "Günter Hans"
   },
   {
+   "_slug": "film-friday-the-santa-clause-12ec88",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "Enjoy a festive screening of The Santa Clause, following Scott Calvin’s journey to becoming Santa. This family favorite brings together humor and Christmas cheer for viewers of all ages.",
+   "end": "2026-12-04T18:00:00-06:00",
+   "id": "12ec88304b6f5efe",
+   "source": "baselocal",
+   "start": "2026-12-04T16:00:00-06:00",
+   "title": "Film Friday: The Santa Clause",
+   "venue": "Missouri Theatre"
+  },
+  {
    "_slug": "film-friday-the-santa-clause-c91364",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6a5987b990ec268d1de8cda9",
@@ -601,7 +616,6 @@
    "category": "music",
    "end": "2026-12-04T20:00:00-06:00",
    "id": "28cd5fa4dcf84f2c",
-   "imageUrl": "https://comoevent.com/img/gen/c7c02bfbb632b3.webp",
    "source": "divebar",
    "start": "2026-12-04T17:00:00-06:00",
    "title": "Todd Allen Large",
@@ -734,13 +748,13 @@
   {
    "_slug": "first-friday-1eff3b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/84/1796428800000",
-    "https://tockify.com/the.district.cid/detail/1290/1796428800000",
     "https://tockify.com/the.district.cid/detail/1480/1796428800000",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
     "https://northvillageartsdistrict.org/first-fridays/",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
     "https://tockify.com/the.district.cid/detail/1362/1796428800000",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday"
+    "https://tockify.com/the.district.cid/detail/84/1796428800000",
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
+    "https://tockify.com/the.district.cid/detail/1290/1796428800000"
    ],
    "categories": [
     "arts",
@@ -803,6 +817,9 @@
   },
   {
    "_slug": "friday-night-commander-at-hexagon-alley-314498",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander"
+   ],
    "categories": [
     "sports"
    ],
@@ -843,6 +860,25 @@
    "start": "2026-12-04T18:00:00-06:00",
    "title": "International Christian Fellowship",
    "venue": "MU Student Center"
+  },
+  {
+   "_slug": "living-windows-festival-0f013d",
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/living-windows-holiday-fest/"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Window shop and take in the winter scenes at Columbia’s annual Living Windows Festival. For more than 20 years, downtown businesses and organi…",
+   "end": "2026-12-04T20:00:00-06:00",
+   "id": "0f013d8b7410d401",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Living-Windows-in-The-District-2026.jpg",
+   "price": "Free",
+   "source": "vox",
+   "start": "2026-12-04T18:00:00-06:00",
+   "title": "Living Windows Festival",
+   "venue": "The District"
   },
   {
    "_slug": "living-windows-festival-2026-dbeb31",
@@ -990,7 +1026,6 @@
    "description": "Get ready for an electric night on Ron Lykins Court as Mizzou Wheelchair Basketball takes on Auburn University! Come experience the fast-paced action of Mizzou Wheelchair Basketball on their home court, Brewer Court #10 at MizzouRec. Admission is free, so bring your friends and pack the stands. Ente",
    "end": "2026-12-04T19:30:00-06:00",
    "id": "435d472ed358e63c",
-   "imageUrl": "https://comoevent.com/img/gen/bcc8dbe3ed9d8c.webp",
    "source": "engage",
    "start": "2026-12-04T18:00:00-06:00",
    "title": "Wheelchair Basketball Tournament - Game #2: Mizzou vs. Auburn",
@@ -1021,7 +1056,6 @@
    "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
    "end": "2026-12-04T19:30:00-06:00",
    "id": "8d0cf7247faf2e33",
-   "imageUrl": "https://comoevent.com/img/gen/b3496d30abf892.webp",
    "source": "shanthimandir",
    "start": "2026-12-04T18:30:00-06:00",
    "title": "Lakshmi Sahasranama and Kumkuma Archana",
@@ -1076,9 +1110,6 @@
   },
   {
    "_slug": "ponies-improv-elf-escapades-4fb29b",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b0e7fd557a8319ca21e5add"
-   ],
    "categories": [
     "arts"
    ],
@@ -1089,8 +1120,7 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b119f4e6b7eb123f96a3ef9/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-04T19:00:00-06:00",
-   "title": "Ponies Improv: Elf Escapades",
-   "venue": "Dogmaster Distillery"
+   "title": "Ponies Improv: Elf Escapades"
   },
   {
    "_slug": "violet-and-the-undercurrents-katy-guillen-the-drive-beth-bom-29d872",
@@ -1226,6 +1256,29 @@
    "start": "2026-12-04T20:00:00-06:00",
    "ticketUrl": "https://am.ticketmaster.com/muconcerts/buy/ism/NkNGMTIwNEU=",
    "title": "Film Friday: The Santa Clause",
+   "venue": "Missouri Theatre"
+  },
+  {
+   "_slug": "film-friday-the-santa-clause-second-screening-566126",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-2",
+    "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
+    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6"
+   ],
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "Celebrate the holiday season with a heartwarming screening of The Santa Clause. Join Scott Calvin on his journey to becoming Santa in this festive family favorite filled with humor and Christmas cheer. It’s the perfect way to kick off the season with loved ones of all ages. Join us for an evening of",
+   "end": "2026-12-04T22:00:00-06:00",
+   "id": "566126545c8116bf",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6af6333a33339b9bfdc7f027/scaled_1152.jpg",
+   "price": "Free",
+   "source": "district",
+   "start": "2026-12-04T20:00:00-06:00",
+   "ticketUrl": "https://am.ticketmaster.com/muconcerts/buy/ism/NkNGMTIwNEU=",
+   "title": "Film Friday: The Santa Clause [second screening]",
    "venue": "Missouri Theatre"
   },
   {
@@ -1386,8 +1439,8 @@
   {
    "_slug": "breakfast-with-santa-4039bf",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c",
-    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa"
+    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa",
+    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c"
    ],
    "categories": [
     "sports"
@@ -1414,6 +1467,19 @@
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Christmas Open House",
    "venue": "I-70 Exit 121 6401 Hwy 40 West, Columbia, MO, United States, Missouri 65202"
+  },
+  {
+   "_slug": "columbia-mo-surrounding-20-ribeyes-39-40-off-steak-chicken-s-ab8041",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "ab80413434f46bb0",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9mZjQwZmU2MTc2NDcyN2NiYTA0Yjg1YWYxMTliNDhhNTc1ZjhmNmM3ZTJlZTA5YjliNGNkZTVlNjU3MjJhNGYyLXJpbWctdzEyMDAtaDQ5MS1kYzA4MDgwOC1nbWlyP3Y9MTc5NjA1OTE2Mg.avif",
+   "source": "allevents",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Columbia, MO & Surrounding, 20 Ribeyes $39, 40% off Steak, Chicken, Seafood, & More! MEGA SALE!",
+   "venue": "Tiger Pawn"
   },
   {
    "_slug": "esm-2026-estate-sale-finale-in-old-hawthorne-f97459",
@@ -1445,11 +1511,11 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
     "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
     "https://tockify.com/the.district.cid/detail/1470/1796482800000"
    ],
    "categories": [
@@ -1523,10 +1589,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
+    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
    ],
    "categories": [
     "food"
@@ -1814,8 +1880,8 @@
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
-    "https://tockify.com/the.district.cid/detail/1499/1796490000000"
+    "https://tockify.com/the.district.cid/detail/1499/1796490000000",
+    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
    ],
    "categories": [
     "arts",
@@ -2118,10 +2184,10 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
-    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/"
    ],
    "categories": [
     "family"
@@ -2987,8 +3053,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
    ],
    "categories": [
     "music"
@@ -3041,8 +3107,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
     "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
@@ -3216,8 +3282,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
    ],
    "categories": [
     "food"
@@ -3409,10 +3475,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
