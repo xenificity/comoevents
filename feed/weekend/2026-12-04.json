@@ -1514,8 +1514,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-3204bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
    ],
    "categories": [
     "food"
@@ -1596,9 +1596,9 @@
   {
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/"
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2"
    ],
    "categories": [
     "family"
@@ -1616,8 +1616,8 @@
   {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
-    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726"
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
+    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
    ],
    "categories": [
     "arts",
@@ -2280,7 +2280,6 @@
    "description": "Celebrate the holiday season with photos with Santa, Christmas cookie decorating with Mrs. Claus and her elf, and festive face painting. Enjoy holiday music and lights, along with signature drinks or hot cocoa. Guests are encouraged to bring an unwrapped toy for the Toys for Tots campaign. Leashed…",
    "end": "2026-12-05T17:00:00-06:00",
    "id": "5a8fc59e0f0fee2d",
-   "imageUrl": "https://comoevent.com/img/gen/70b576ca1d8a79.webp",
    "source": "baselocal",
    "start": "2026-12-05T14:00:00-06:00",
    "title": "Christmas",
@@ -2290,8 +2289,7 @@
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
    ],
    "categories": [
     "family"
@@ -2386,7 +2384,6 @@
    "description": "The Talent Show is a social event for graduate students, faculty, staff, and undergraduate students in the Biochemistry Department to wind down from a long week and semester of hard work. Students from other Organizations, friends, and family are also welcome to attend and have fun.",
    "end": "2026-12-05T17:00:00-06:00",
    "id": "fc1c4c1055a649d6",
-   "imageUrl": "https://comoevent.com/img/gen/90168de90c93e2.webp",
    "source": "engage",
    "start": "2026-12-05T15:00:00-06:00",
    "title": "Biochemistry Talent Show",
@@ -3019,9 +3016,6 @@
   },
   {
    "_slug": "mahjong-at-the-museum-489e6c",
-   "alsoOn": [
-    "https://allevents.in/columbia/mahjong-at-the-museum-of-art-and-archaeology/200031088206005"
-   ],
    "categories": [
     "arts"
    ],
@@ -3062,6 +3056,18 @@
    "start": "2026-12-06T13:00:00-06:00",
    "title": "Barnes and Noble fundraiser",
    "venue": "Barnes & Noble (Columbia, MO)"
+  },
+  {
+   "_slug": "dec-2026-tcg-league-challenge-tournament-45ad3a",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "45ad3afdf86b26a7",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy82NzFiNzY2NzI0ZDZiNGU4ZWI5NzdhMTdlNGY3MTE0YzI2MzJiMDljZTA4YjY0YTA0NTljNDA2ZDQ4Y2I3MDk1LXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk2MTI5MzY1.avif",
+   "source": "allevents",
+   "start": "2026-12-06T13:00:00-06:00",
+   "title": "Dec. 2026 TCG League Challenge Tournament"
   },
   {
    "_slug": "elsinore-b2a114",
@@ -3205,8 +3211,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
     "music"
@@ -3259,9 +3265,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
    ],
    "categories": [
     "sports",
@@ -3280,9 +3286,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
    "categories": [
     "family"
@@ -3449,8 +3455,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
@@ -3577,8 +3583,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
    ],
    "categories": [
     "community"
@@ -3642,11 +3648,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
-    "https://engage.missouri.edu/rsvp?id=450118",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -3696,8 +3702,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
