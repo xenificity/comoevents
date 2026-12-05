@@ -617,7 +617,6 @@
    "description": "Come play social deduction games with us, this time chosen by the exec board!",
    "end": "2026-12-04T19:00:00-06:00",
    "id": "b477b96b248ca25e",
-   "imageUrl": "https://comoevent.com/img/gen/04dfc18d76b75b.webp",
    "source": "engage",
    "start": "2026-12-04T17:00:00-06:00",
    "title": "WHODUNNIT? Weekly Game Night",
@@ -735,13 +734,13 @@
   {
    "_slug": "first-friday-1eff3b",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/84/1796428800000",
+    "https://tockify.com/the.district.cid/detail/1290/1796428800000",
+    "https://tockify.com/the.district.cid/detail/1480/1796428800000",
+    "https://northvillageartsdistrict.org/first-fridays/",
     "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
     "https://tockify.com/the.district.cid/detail/1362/1796428800000",
-    "https://tockify.com/the.district.cid/detail/84/1796428800000",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://northvillageartsdistrict.org/first-fridays/",
-    "https://tockify.com/the.district.cid/detail/1480/1796428800000",
-    "https://tockify.com/the.district.cid/detail/1290/1796428800000"
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday"
    ],
    "categories": [
     "arts",
@@ -848,11 +847,11 @@
   {
    "_slug": "living-windows-festival-2026-dbeb31",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/living-windows-festival/event_5e37a66c-4e96-4ec0-a0c1-10d5d9315b73.html",
-    "https://columbiamo.macaronikid.com/events/6ae55e4fc11b38470ec2aa19",
-    "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745",
-    "https://tockify.com/the.district.cid/detail/1488/1796428800000",
     "https://www.visitcolumbiamo.com/event/living-windows-holiday-fest/",
+    "https://tockify.com/the.district.cid/detail/1488/1796428800000",
+    "https://columbiamo.macaronikid.com/events/6ae55e4fc11b38470ec2aa19",
+    "https://www.voxmagazine.com/calendar/living-windows-festival/event_5e37a66c-4e96-4ec0-a0c1-10d5d9315b73.html",
+    "https://allevents.in/columbia/living-windows-holiday-fest/200031080363745",
     "https://tockify.com/the.district.cid/detail/1487/1796428800000"
    ],
    "categories": [
@@ -1189,21 +1188,18 @@
   },
   {
    "_slug": "the-tempest-by-william-shakespeare-f45627",
-   "alsoOn": [
-    "https://calendar.stephens.edu/event/the-tempest-by-william-shakespeare"
-   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "A crew of royals are shipwrecked on a magical island and tormented by a mysterious woman and her spirit servants.",
+   "description": "The Warehouse Theatre Company proudly presents THE TEMPEST by William Shakespeare December 4 & 5 | 7:30PM December 5 & 6 | 2PM Stranded on a remote, enchanted island for twelve years, Prospero, the rightful Duke of Milan, uses his mastery of magic to conjure a violent tempest and shipwreck the treac",
    "end": "2026-12-04T21:30:00-06:00",
    "id": "f456274868e40cf9",
-   "imageUrl": "https://cdn.evbuc.com/images/1198545789/2094914785233/1/original.20261123-171841",
+   "imageUrl": "https://localist-images.azureedge.net/photos/54595329955341/huge/bea727e450c52a6d6231844d9a00ab7c81b93db8.jpg",
    "price": "$5-$12",
-   "source": "eventbrite",
+   "source": "stephens",
    "start": "2026-12-04T19:30:00-06:00",
-   "ticketUrl": "https://www.eventbrite.com/e/the-tempest-by-william-shakespeare-tickets-2005296372431",
+   "ticketUrl": "https://www.eventbrite.com/cc/season-79-2026-2027-4842546/?",
    "title": "The Tempest by William Shakespeare",
    "venue": "Warehouse Theatre"
   },
@@ -1211,11 +1207,10 @@
    "_slug": "film-friday-the-santa-clause-d66ad7",
    "alsoOn": [
     "https://mizzouarts.missouri.edu/event/film-friday-the-santa-clause/",
-    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6",
-    "https://tockify.com/the.district.cid/detail/1490/1796421600000",
+    "https://tockify.com/the.district.cid/detail/1434/1796436000000",
     "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-2",
     "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause",
-    "https://tockify.com/the.district.cid/detail/1434/1796436000000"
+    "https://columbiamo.macaronikid.com/events/6a5987ba35048452a6c1a9c6"
    ],
    "categories": [
     "arts",
@@ -1229,7 +1224,7 @@
    "price": "10-$14",
    "source": "mizzou",
    "start": "2026-12-04T20:00:00-06:00",
-   "ticketUrl": "https://am.ticketmaster.com/muconcerts/buy/ism/NkNGMTIwNEE=",
+   "ticketUrl": "https://am.ticketmaster.com/muconcerts/buy/ism/NkNGMTIwNEU=",
    "title": "Film Friday: The Santa Clause",
    "venue": "Missouri Theatre"
   },
@@ -1450,12 +1445,12 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
     "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/"
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
+    "https://tockify.com/the.district.cid/detail/1470/1796482800000"
    ],
    "categories": [
     "family"
@@ -1473,9 +1468,9 @@
   {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
     "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456"
    ],
    "categories": [
     "arts",
@@ -1528,10 +1523,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
     "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3"
    ],
    "categories": [
     "food"
@@ -1599,8 +1594,8 @@
   {
    "_slug": "4th-annual-holiday-market-8e9289",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0",
-    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538"
+    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538",
+    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0"
    ],
    "categories": [
     "food"
@@ -1818,9 +1813,9 @@
   {
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
     "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
-    "https://tockify.com/the.district.cid/detail/1499/1796490000000",
-    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd"
+    "https://tockify.com/the.district.cid/detail/1499/1796490000000"
    ],
    "categories": [
     "arts",
@@ -2123,10 +2118,10 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
-    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
    ],
    "categories": [
     "family"
@@ -2471,8 +2466,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
-    "https://moumc.org/concert-series"
+    "https://moumc.org/concert-series",
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
    "categories": [
     "campus",
@@ -2520,6 +2515,9 @@
   },
   {
    "_slug": "ponies-improv-holiday-hangover-08550c",
+   "alsoOn": [
+    "https://events.ticketleap.com/events/talkinghorse/ponies-improv-holiday-hangover"
+   ],
    "categories": [
     "arts"
    ],
@@ -2528,25 +2526,12 @@
    "end": "2026-12-05T22:00:00-06:00",
    "id": "08550c13825fd45b",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7856b7eb123f9bec195/scaled_1152.jpg",
+   "price": "$11.55",
    "source": "district",
    "start": "2026-12-05T19:00:00-06:00",
-   "title": "Ponies Improv: Holiday Hangover"
-  },
-  {
-   "_slug": "single-awareness-dinner-columbia-foodies-new-friends-3de373",
-   "categories": [
-    "food"
-   ],
-   "category": "food",
-   "description": "Celebrate your singleness and make new friends over dinner! Connect with other happily single locals and shake your fist at couples.",
-   "end": "2026-12-05T22:00:00-06:00",
-   "id": "3de3734d9fb877e8",
-   "imageUrl": "https://cdn.evbuc.com/images/1177367142/2972884566231/1/original.20260212-121923",
-   "source": "eventbrite",
-   "start": "2026-12-05T19:00:00-06:00",
-   "ticketUrl": "https://www.eventbrite.com/e/single-awareness-dinner-columbia-foodies-new-friends-tickets-1990431451051",
-   "title": "Single Awareness Dinner: Columbia | Foodies + New Friends",
-   "venue": "Restaurant of the Week"
+   "ticketUrl": "https://events.ticketleap.com/events/talkinghorse/ponies-improv-holiday-hangover",
+   "title": "Ponies Improv: Holiday Hangover",
+   "venue": "Talking Horse Productions"
   },
   {
    "_slug": "tea-vinyl-75a2c5",
@@ -2595,8 +2580,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
    ],
    "categories": [
     "music"
@@ -2703,24 +2688,6 @@
    "venue": "The Social Room"
   },
   {
-   "_slug": "bret-barschak-cc4fd3",
-   "alsoOn": [
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-bret-barschak/100002003096246796"
-   ],
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "description": "Columbia comedian Bret Barschak brings high-energy, awkward humor shaped by everyday embarrassments. His distinctive style may leave audiences laughing while wondering if he should seek professional help. Catch him before a chance encounter with John Mulaney at a deli convinces him he has made it.",
-   "end": "2026-12-05T22:30:00-06:00",
-   "id": "cc4fd373392d89ff",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NGMyZDA1ZjZjNzEzYTRjYzFiNjBkYzcwOGNhMmE2NzFkMzQxYmE4NmJkZjdlZTdiZjUxNTJmNWY0YjJhMDE3LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTQ1MzYxMDg.avif",
-   "source": "baselocal",
-   "start": "2026-12-05T21:00:00-06:00",
-   "title": "Bret Barschak",
-   "venue": "The Tokyo Club"
-  },
-  {
    "_slug": "latin-night-como-presents-perreo-university-ft-jonny-fuzion-40a607",
    "alsoOn": [
     "https://allevents.in/columbia/latin-night-como/210001487632730"
@@ -2739,6 +2706,27 @@
    "venue": "Rose Music Hall"
   },
   {
+   "_slug": "live-stand-up-comedy-at-the-tokyo-club-bret-barschak-cc4fd3",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#bret-barschak",
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-bret-barschak/100002003096246796"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Columbia’s Bret Barschak delivers sharp, truthful stand-up—by day a GIS specialist at MoDOT, by night a rising local comic chasing laughs",
+   "end": "2026-12-05T22:30:00-06:00",
+   "id": "cc4fd373392d89ff",
+   "imageUrl": "https://comoevent.com/img/gen/p-c6c3d509537f93.webp",
+   "source": "eventbrite",
+   "start": "2026-12-05T21:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/live-stand-up-comedy-at-the-tokyo-club-bret-barschak-tickets-2003096246796",
+   "title": "Live Stand-Up COMEDY at The Tokyo Club - Bret Barschak",
+   "venue": "The Tokyo Club"
+  },
+  {
    "_slug": "perreo-university-2fa53e",
    "categories": [
     "music",
@@ -2753,21 +2741,6 @@
    "ticketUrl": "https://www.ticketmaster.com/latin-night-como-columbia-missouri-12-05-2026/event/060065627DDA33AA",
    "title": "Perreo University",
    "venue": "Rose Music Hall (Inside)"
-  },
-  {
-   "_slug": "saturday-night-comedy-at-the-tokyo-club-e7935c",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 8:30 PM Show is at 9:00 PM ⭐ Headliner: Bret Barschak ⭐ Features: Becky Polacek & Mark West 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fay ",
-   "end": "2026-12-05T22:30:00-06:00",
-   "id": "e7935cd317a5087b",
-   "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
-   "source": "arcadedistrict",
-   "start": "2026-12-05T21:00:00-06:00",
-   "title": "Saturday Night Comedy at The Tokyo Club",
-   "venue": "The Arcade District"
   },
   {
    "_slug": "elsinore-b2ea77",
@@ -3068,8 +3041,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
@@ -3089,9 +3062,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3371,8 +3344,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3436,11 +3409,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -3490,8 +3463,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
