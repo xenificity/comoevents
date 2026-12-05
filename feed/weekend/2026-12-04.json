@@ -829,8 +829,8 @@
   {
    "_slug": "first-friday-in-the-north-village-arts-district-ac02c7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday"
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
    ],
    "categories": [
     "arts",
@@ -1566,11 +1566,11 @@
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
+    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
-    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
     "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
-    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823"
+    "https://tockify.com/the.district.cid/detail/1470/1796482800000"
    ],
    "categories": [
     "family"
@@ -1588,8 +1588,8 @@
   {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
     "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
    ],
    "categories": [
@@ -1644,9 +1644,9 @@
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
    ],
    "categories": [
     "food"
@@ -1714,8 +1714,8 @@
   {
    "_slug": "4th-annual-holiday-market-8e9289",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0",
-    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538"
+    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538",
+    "https://columbiamo.macaronikid.com/events/6a6ecb2bec509a3886b193e0"
    ],
    "categories": [
     "food"
@@ -1934,8 +1934,8 @@
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
     "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
-    "https://tockify.com/the.district.cid/detail/1499/1796490000000",
-    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd"
+    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
+    "https://tockify.com/the.district.cid/detail/1499/1796490000000"
    ],
    "categories": [
     "arts",
@@ -2238,9 +2238,9 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
-    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
     "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
    ],
    "categories": [
@@ -2439,19 +2439,6 @@
    "start": "2026-12-05T16:00:00-06:00",
    "title": "FREE Horse Drawn Carriage Rides",
    "venue": "The District"
-  },
-  {
-   "_slug": "santa-photos-at-lizzi-rocco-s-benefitting-the-spay-neuter-pr-a2a05a",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "a2a05aa42e008ded",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9iNThiYjFkMmNjMjIyNTIyZmIzODNhZDMzNzBmNGJmNDE5MWRiYjAyNGY4YTliNjE0OWY2MzhhZjBkYzAxODE2LXJpbWctdzEyMDAtaDE1NTMtZGMzODg4NjgtZ21pcj92PTE3OTQyMzMzMjY.avif",
-   "source": "allevents",
-   "start": "2026-12-05T17:00:00-06:00",
-   "title": "Santa Photos at Lizzi & Rocco's Benefitting The Spay Neuter Project",
-   "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
    "_slug": "stuff-the-jeep-toy-drive-at-logboat-brewing-5718c1",
@@ -2732,8 +2719,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
    ],
    "categories": [
     "music"
@@ -3042,8 +3029,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -3151,8 +3138,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
     "music"
@@ -3205,9 +3192,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
     "sports",
@@ -3226,9 +3213,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
     "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
    "categories": [
     "family"
@@ -3380,8 +3367,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
@@ -3573,11 +3560,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://engage.missouri.edu/rsvp?id=450118"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
     "arts",
@@ -3627,8 +3614,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
