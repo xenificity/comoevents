@@ -818,8 +818,8 @@
   {
    "_slug": "first-friday-in-the-north-village-arts-district-ac02c7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday"
    ],
    "categories": [
     "arts",
@@ -1148,7 +1148,6 @@
    "description": "Secure your seat for an exclusive theater buyout of Hunger Games: Sunrise on the Reaping! Watch the action on the big screen with friends—epic moments, all yours. 🍿🔥 Free ticket, popcorn, drink, and cupcake included as well as opportunities to win free Hunger Games prizes! Find us at GQT Forum theat",
    "end": "2026-12-04T22:00:00-06:00",
    "id": "4b696e6507f91a5b",
-   "imageUrl": "https://comoevent.com/img/gen/de9819ed070ffc.webp",
    "source": "engage",
    "start": "2026-12-04T19:00:00-06:00",
    "title": "Movie BuyOut: Hunger Games - Sunrise on the Reaping",
@@ -1167,25 +1166,6 @@
    "source": "district",
    "start": "2026-12-04T19:00:00-06:00",
    "title": "Ponies Improv: Elf Escapades"
-  },
-  {
-   "_slug": "violet-and-the-undercurrents-katy-guillen-the-drive-beth-bom-29d872",
-   "alsoOn": [
-    "https://rosemusichall.com/event/violet-and-the-undercurrents-katy-guillen-the-drive-beth-bombara/"
-   ],
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "description": "https://rosemusichall.com/event/violet-and-the-undercurrents-katy-guillen-the-drive-beth-bombara/",
-   "end": "2026-12-04T22:00:00-06:00",
-   "id": "29d8721e56f2a040",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b119edd6b7eb123f9655104/scaled_1152.jpg",
-   "source": "district",
-   "start": "2026-12-04T19:00:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/violet-and-the-undercurrents-katy-guillen-columbia-missouri-12-04-2026/event/06006554AD8797EB",
-   "title": "Violet and the Undercurrents + Katy Guillen & The Drive + Beth Bombara",
-   "venue": "Rose Music Hall (Inside)"
   },
   {
    "_slug": "whitmore-recital-036dca",
@@ -1210,7 +1190,6 @@
    "description": "2W Improv - Winter Showcase December 4, 2026 7:30 pm Come check out what levels 2 & 3 students have been working on! A night of laughter and making things up! Please be advised this show may contain adult language.",
    "end": "2026-12-04T21:30:00-06:00",
    "id": "ee67a6c5de5fa6a7",
-   "imageUrl": "https://comoevent.com/img/gen/150465beb1a0a4.webp",
    "source": "cec",
    "start": "2026-12-04T19:30:00-06:00",
    "title": "2W Improv Winter Showcase",
@@ -1253,7 +1232,6 @@
    "description": "After twelve years on an enchanted island, Prospero uses magic and the spirit Ariel’s help to create a tempest and bring the enemies who took his throne to the island. As illusions, trials, and an unexpected romance between Miranda and the King’s son unfold, Prospero faces a choice between revenge…",
    "end": "2026-12-04T21:30:00-06:00",
    "id": "3e1712736a901444",
-   "imageUrl": "https://comoevent.com/img/gen/9c9f0786cdc613.webp",
    "source": "baselocal",
    "start": "2026-12-04T19:30:00-06:00",
    "title": "The Tempest",
@@ -1275,6 +1253,40 @@
    "ticketUrl": "https://www.eventbrite.com/cc/season-79-2026-2027-4842546/?",
    "title": "The Tempest by William Shakespeare",
    "venue": "Warehouse Theatre"
+  },
+  {
+   "_slug": "violet-and-the-undercurrents-katy-guillen-the-drive-beth-bom-29d872",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "id": "29d8721e56f2a040",
+   "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/Violet-Katy-Beth-1200-x-600.png",
+   "source": "bluenote",
+   "start": "2026-12-04T19:30:00-06:00",
+   "ticketUrl": "https://www.ticketmaster.com/violet-and-the-undercurrents-katy-guillen-columbia-missouri-12-04-2026/event/06006554AD8797EB",
+   "title": "Violet and the Undercurrents + Katy Guillen & The Drive + Beth Bombara",
+   "venue": "Rose Music Hall (Inside)"
+  },
+  {
+   "_slug": "film-friday-the-santa-clause-79e558",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#film-friday-the-santa-clause-2"
+   ],
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "Enjoy a heartwarming holiday screening of The Santa Clause, following Scott Calvin as he embarks on an unexpected journey to becoming Santa. This festive family favorite brings together humor and Christmas cheer in a historic cinema setting.",
+   "end": "2026-12-04T22:00:00-06:00",
+   "id": "79e558218ab75f2d",
+   "price": "Free",
+   "source": "mizzouarts",
+   "start": "2026-12-04T20:00:00-06:00",
+   "ticketUrl": "https://am.ticketmaster.com/muconcerts/buy/ism/NkNGMTIwNEU=",
+   "title": "Film Friday: The Santa Clause",
+   "venue": "Missouri Theatre"
   },
   {
    "_slug": "film-friday-the-santa-clause-d66ad7",
@@ -1350,7 +1362,6 @@
    "description": "Ready for some karaoke tomorrow? Karaoke night on Saturday starts at 8. Today is teacher happy hour day. $1 off for all teachers & school employees until 6. #trops #tropicalliqueurs #karaoke (from @tropical_liqueurs on Instagram)",
    "end": "2026-12-04T22:00:00-06:00",
    "id": "15d432ce3593b901",
-   "imageUrl": "https://comoevent.com/img/gen/2988c85f26ce9f.webp",
    "source": "instagram",
    "start": "2026-12-04T20:00:00-06:00",
    "title": "Karaoke",
@@ -1373,15 +1384,11 @@
   },
   {
    "_slug": "my-posse-in-effect-8aa6d4",
-   "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1481/1796432400000"
-   ],
    "categories": [
     "music"
    ],
    "category": "music",
    "description": "A Tribute To The Beastie Boys",
-   "end": "2026-12-04T23:00:00-06:00",
    "id": "8aa6d4b1c8cb85d2",
    "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/MyPosseInEffect-TBN-WEB.jpg",
    "source": "bluenote",
@@ -1482,8 +1489,8 @@
   {
    "_slug": "breakfast-with-santa-4039bf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa",
-    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c"
+    "https://columbiamo.macaronikid.com/events/6af29f3b9e564b34482a2f1c",
+    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa"
    ],
    "categories": [
     "sports"
@@ -1554,12 +1561,12 @@
   {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
     "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://tockify.com/the.district.cid/detail/1470/1796482800000",
-    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/"
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
+    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
+    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823"
    ],
    "categories": [
     "family"
@@ -1632,10 +1639,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
     "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
+    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food"
@@ -1800,8 +1807,8 @@
   {
    "_slug": "pop-up-at-city-of-refuge-holiday-market-b69afe",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html",
-    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/"
+    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/",
+    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html"
    ],
    "categories": [
     "food"
@@ -2227,10 +2234,10 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
     "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
-    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont"
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
+    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
    ],
    "categories": [
     "family"
@@ -2591,8 +2598,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
-    "https://moumc.org/concert-series"
+    "https://moumc.org/concert-series",
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
    "categories": [
     "campus",
@@ -2721,8 +2728,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
    ],
    "categories": [
     "music"
@@ -3140,8 +3147,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
     "music"
@@ -3194,9 +3201,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
    ],
    "categories": [
     "sports",
@@ -3215,8 +3222,8 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
@@ -3369,8 +3376,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
    ],
    "categories": [
     "food"
@@ -3497,8 +3504,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3562,11 +3569,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
     "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118"
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
     "arts",
