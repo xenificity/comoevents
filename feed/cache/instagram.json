@@ -1083,7 +1083,7 @@
 ]
 },
 "atriumcomo": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18153746371552673",
@@ -1238,7 +1238,7 @@
 ]
 },
 "toptenwines": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17985054234131701",
@@ -1391,7 +1391,7 @@
 ]
 },
 "tropical_liqueurs": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17981073447179335",
@@ -1854,7 +1854,7 @@
 ]
 },
 "thepeacenook": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18098738462690265",
@@ -2159,7 +2159,7 @@
 ]
 },
 "sixmileordinary": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18064646831549986",
@@ -2314,7 +2314,7 @@
 ]
 },
 "thirstyturtlecomo": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18455799115126309",
@@ -2778,7 +2778,7 @@
 ]
 },
 "yellowdogbookshop": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17916869532475383",
@@ -3398,7 +3398,7 @@
 ]
 },
 "buroakbrewing": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18158896615526407",
@@ -3861,7 +3861,7 @@
 ]
 },
 "accessarts": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18116294606224920",
@@ -4015,7 +4015,7 @@
 ]
 },
 "mcgintyscomo": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17887620207489726",
@@ -4480,7 +4480,7 @@
 ]
 },
 "comoparks": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18667337956050979",
@@ -5249,7 +5249,7 @@
 ]
 },
 "mizzourec": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17890922409495215",
@@ -5404,8 +5404,14 @@
 ]
 },
 "mizzouesports": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
+{
+"id": "18000780930107381",
+"caption": "We’re live TODAY with Day 1 of the Mizzou Esports Overwatch Invitational! \n\nJoin us live on Twitch at twitch.tv/mizzouesports",
+"permalink": "https://www.instagram.com/reel/Dgkogh_ABX0/",
+"timestamp": "2026-12-05T15:47:48+0000"
+},
 {
 "id": "18128734189927960",
 "caption": "Tomorrow is Day 1 of the Mizzou Esports Overwatch Invitational! \n\nJoin us live on Twitch at twitch.tv/mizzouesports for an entire weekend of games between top collegiate teams at 12 schools!\n\n#mizow26",
@@ -5549,12 +5555,6 @@
 "caption": "Mizzou Gaming Lounge is located in the Southwest Neighborhood of campus, on the bottom floor of Center Hall\n\nImmediately next to Mizzou Market Southwest, our facility is easily located by the awning above the front door that reads \"Mizzou Esports\"\nEntrance into the space is only available through this door and NOT from inside Center Hall\n\nGaming Lounge Hours:\nMon-Fri: 4pm-10pm\nSat/Sun: 2pm-8pm",
 "permalink": "https://www.instagram.com/p/DcgjJsuAXe3/",
 "timestamp": "2026-08-26T15:37:04+0000"
-},
-{
-"id": "18162353122468213",
-"caption": "(A little over) 1 week until classes start, and only 5 days until Welcome Week… it’s almost time",
-"permalink": "https://www.instagram.com/p/DcCg-2CCLrK/",
-"timestamp": "2026-08-14T23:40:25+0000"
 }
 ]
 },
@@ -5869,7 +5869,7 @@
 ]
 },
 "mizzoulbc": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18026945012945550",
@@ -6644,7 +6644,7 @@
 ]
 },
 "mizzoufsl": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17911798824584236",
@@ -6799,7 +6799,7 @@
 ]
 },
 "mizzouthon": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17990920110120512",
@@ -7264,7 +7264,7 @@
 ]
 },
 "mizzoutheatre": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18080660198756551",
@@ -7418,7 +7418,7 @@
 ]
 },
 "mizzoumusic": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "17959806732312770",
@@ -8038,7 +8038,7 @@
 ]
 },
 "mizzouaasb": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18106999736533670",
@@ -8193,7 +8193,7 @@
 ]
 },
 "tigerpantry": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18105817682389994",
@@ -8966,8 +8966,14 @@
 ]
 },
 "cmhspets": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
+{
+"id": "18103360046091289",
+"caption": "Just a couple of days left to take advantage of our Buy One, Give One event with pittieclothing! You could even match your dog on Christmas morning! 🎄 \n\n🐾 For every doggy pajama, tutu or muscle tee you buy, Pittie Clothing will donate one to our shelter pups. These outfits are not only adorable 😍 —they’ll also help our adoptable dogs shine in photos and protect our pups with skin issues.\n\n💚 Your support means so much! Shop here through December 6th 👉 www.pittieclothing.com and use code CMHS26 at checkout to send a matching donation our way. (Code can’t be combined with other discounts.)",
+"permalink": "https://www.instagram.com/p/Dgks8eMyacf/",
+"timestamp": "2026-12-05T16:24:46+0000"
+},
 {
 "id": "18117320612114922",
 "caption": "We currently have 3 dogs that have been waiting for over a year to find a new family. Thankfully they are all in foster care while they wait, but we thought we'd put them in the spotlight today for #FosterFriday! 💚\n\nCan't adopt? You can always make a donation for their continued care via Central MO Gives! Every dollar counts as we make our way to our goal by the end of the month! 🎯 Find the link in our bio!\n\nIf any of these pups sound like a match, visit cmhspets.org/adoptable-dogs. Their bios are all at the very top! 🏠\n\n🐾 Rufus is somewhat of a local celebrity! He has been through heart surgery, recovery and now plays the role of foster uncle for other dogs! He has lots of energy, does well with training and loves to cuddle. He has been waiting 1,494 days.\n\n🐾 Glizzy is a sweet girl that also has a heart condition. Sadly her is not operable, but she doesn't let that fact slow her down! She's got an A+ in cuddling, napping and house manners. Her only boundary is that she needs to be in a 1 pet household. She has been waiting 694 days.\n\n🐾 Scuba Steve is a happy, energetic guy that has also undergone a life-changing surgery! He came in with a broken leg and has been in foster care ever since. You would never be able to tell based on how quickly this guy can run! He takes a little bit longer to warm up to people, but once you're in his circle of trust, you're gold! He has been waiting 421 days.",
@@ -9111,12 +9117,6 @@
 "caption": "November is Adopt a Senior Pet Month and we're celebrating all month long by waiving adoption fees on #seniorsaturdays! 💚🐾\n\nDogs 8 years and older and cats 10 years and older will be free every Saturday in November! Visit our website, browse through the seniors and adopt a friend with lots of experience!",
 "permalink": "https://www.instagram.com/p/DfarLUoDw2S/",
 "timestamp": "2026-11-06T22:25:28+0000"
-},
-{
-"id": "18470767426188348",
-"caption": "We have 4 fabulous ferrets featured for #fosterfriday! Whew, that was a lot of alliteration. \n\nThese 2 pairs - Scarlet + Stella and Mikey + Cami - would love to find new homes! You can check out all their bios on our website and fill out the application to adopt! 💚🐾\n\ncmhspets.org/adoptable-small-animals",
-"permalink": "https://www.instagram.com/p/DfZ_aMDDPJS/",
-"timestamp": "2026-11-06T16:03:00+0000"
 }
 ]
 },
@@ -9431,7 +9431,7 @@
 ]
 },
 "lizziandroccos": {
-"at": "2026-12-05T08:20:14-06:00",
+"at": "2026-12-05T11:20:10-06:00",
 "posts": [
 {
 "id": "18650769280021463",
