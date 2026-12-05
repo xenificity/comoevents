@@ -828,15 +828,10 @@
   },
   {
    "_slug": "first-friday-in-the-north-village-arts-district-ac02c7",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
-   ],
    "categories": [
     "arts",
     "family",
-    "music",
-    "food"
+    "music"
    ],
    "category": "arts",
    "description": "Monthly art walk: open studios and galleries, live music and pop-ups along Orr St, Walnut St and 10th St, 6 to 9 pm. Free.",
@@ -1519,8 +1514,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-3204bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
    ],
    "categories": [
     "food"
@@ -1601,9 +1596,9 @@
   {
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823"
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house"
    ],
    "categories": [
     "family"
@@ -1622,8 +1617,8 @@
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
     "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456"
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
+    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
    ],
    "categories": [
     "arts",
@@ -1685,9 +1680,6 @@
   },
   {
    "_slug": "the-nutcracker-tea-party-d7b78c",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afdc4d86b4a119818bce9d5"
-   ],
    "categories": [
     "family"
    ],
@@ -1698,8 +1690,7 @@
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/11/The-Nutcracker-Tea-Party-hosted-by-the-Dancearts-of-Columbia-Competition-Team.png",
    "source": "visitcolumbia",
    "start": "2026-12-05T09:00:00-06:00",
-   "title": "The Nutcracker Tea Party",
-   "venue": "Serendipity"
+   "title": "The Nutcracker Tea Party"
   },
   {
    "_slug": "wheelchair-basketball-tournament-game-3-mizzou-vs-edinboro-eb0d9a",
@@ -1804,7 +1795,6 @@
    "description": "A licensed navigator from Missouri Connections for Health will help you review eligibility, compare options and enroll in a 2027 Health Insurance Marketplace (HealthCare.gov) plan or Medicaid (MO HealthNet). Adults. Appointments are required. Call Kevin Wehner at 573-326-9104 and leave a voicemail. ",
    "end": "2026-12-05T14:00:00-06:00",
    "id": "78007efcf76efb55",
-   "imageUrl": "https://comoevent.com/img/gen/e4b5903d11a0b8.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-05T10:00:00-06:00",
@@ -1820,7 +1810,6 @@
    "description": "The Hive Coffee Truck serves Christmas Flights starting at 10 AM. Three drinks for $15. Come early for brunch!",
    "end": "2026-12-05T14:00:00-06:00",
    "id": "ce4879202938d5f4",
-   "imageUrl": "https://comoevent.com/img/gen/ab9bb366a907f1.webp",
    "source": "pierpont",
    "start": "2026-12-05T10:00:00-06:00",
    "title": "Hive Coffee",
@@ -1829,13 +1818,14 @@
   {
    "_slug": "pop-up-at-city-of-refuge-holiday-market-b69afe",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/",
     "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html"
    ],
    "categories": [
     "food"
    ],
    "category": "food",
-   "description": "There’s no better way to start your holiday shopping than supporting more than 65 local artisans and refugee-owned businesses at the City of R…",
+   "description": "City of Refuge’s Annual Holiday Market presented by Missouri Business Referrals is an outdoor, festive, locally rooted, holiday shopping event in Columbia, Missouri.",
    "end": "2026-12-05T16:00:00-06:00",
    "id": "b69afe5394aa88a9",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy83Y2E2MWY5YjZkMDcxMTYxMTAwNTZiMDk2N2RlZjEzOWI4OTgwODU4NjBmYzMxYzhhYTBlNTdhNWFmN2FiNjAwLXJpbWctdzc0Mi1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk1NjQ2NjMz.avif",
@@ -1906,6 +1896,20 @@
    "venue": "Günter Hans"
   },
   {
+   "_slug": "kids-club-saturdays-31033d",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "A kids’ club for students in kindergarten through 8th grade, with opportunities to learn new games from counselors or play favorites with friends. Magic: The Gathering, Dungeons & Dragons, and Warhammer are taught on a rotating schedule, and no prior experience is needed. Lunch is provided. The cos…",
+   "end": "2026-12-05T14:00:00-06:00",
+   "id": "31033d0fb200231b",
+   "source": "baselocal",
+   "start": "2026-12-05T11:00:00-06:00",
+   "title": "Kids Club Saturdays",
+   "venue": "Hexagon Alley"
+  },
+  {
    "_slug": "kids-club-saturdays-at-hexagon-alley-bd6dc4",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#kids-club-saturdays"
@@ -1943,31 +1947,30 @@
    "venue": "Columbia Public Library"
   },
   {
-   "_slug": "the-muppets-a-christmas-carol-3d9274",
-   "alsoOn": [
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
-   ],
+   "_slug": "the-muppets-christmas-carol-3d9274",
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Charles Dickens's \"A Christmas Carol\" meets the zany energy of The Muppets in this musical adaptation of the classic Christmas tale. On Christmas Eve, Ebenezer Scrooge (Michael Caine) is visited by The Ghost of Christmas Past, Present, and Yet to Come, and is sent on an introspective and out-of-body",
-   "end": "2026-12-05T19:00:00-06:00",
    "id": "3d92746d53284e9a",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a6116b7eb123f9b06db3/scaled_1152.jpg",
-   "source": "district",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8wNmRjM2ZhOWQ1ODJlZmRhYjRiNDAxMjg2MWI5NDEzMmRkMGY0NTFlMTQxNmFkMDIyOTcxNjhlMjc4NzAxMWI4LXJpbWctdzEyMDAtaDY3NS1kY2E4MjgyOC1nbWlyP3Y9MTc5NTEwMzk0MA.avif",
+   "source": "allevents",
    "start": "2026-12-05T11:00:00-06:00",
-   "title": "The Muppets: A Christmas Carol"
+   "title": "The Muppets Christmas Carol"
   },
   {
    "_slug": "unwrap-your-homeownership-dreams-35c8e9",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/unwrap-your-homeownership-dreams-homebuyers-class/"
    ],
-   "category": "community",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
    "description": "DW Collective offers a free homebuying class where you can learn, ask questions, and get prepared for the homebuying process.",
    "end": "2026-12-05T13:00:00-06:00",
    "id": "35c8e90726ad2d61",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Unwrap-your-Homeownership-Dreams-a-December-Homebuyers-Class.jpg",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T11:00:00-06:00",
@@ -1998,7 +2001,6 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-05T13:31:00-06:00",
    "id": "2f39f56264c574e1",
-   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
    "source": "ragtag",
    "start": "2026-12-05T11:40:00-06:00",
    "title": "Elsinore",
@@ -2021,6 +2023,17 @@
    "source": "district",
    "start": "2026-12-05T12:00:00-06:00",
    "title": "A Latte Holiday Cheer"
+  },
+  {
+   "_slug": "a-latte-holiday-cheer-at-go-greek-chic-boutique-87c3aa",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "87c3aafdf6ef4704",
+   "source": "allevents",
+   "start": "2026-12-05T12:00:00-06:00",
+   "title": "A Latte Holiday Cheer at Go Greek Chic Boutique"
   },
   {
    "_slug": "columbia-petsmart-adoption-event-e9b4ed",
@@ -2073,7 +2086,6 @@
    "description": "Mimosas and the Masters 🥂 exhibit tour and talk starts at NOON TODAY! Join us for a complimentary mimosa and the hot art history gossip, here in a few! (from @sagerreeves on Instagram)",
    "end": "2026-12-05T14:00:00-06:00",
    "id": "d0538b716fc5a348",
-   "imageUrl": "https://comoevent.com/img/gen/785d117379fe36.webp",
    "source": "instagram",
    "start": "2026-12-05T12:00:00-06:00",
    "timeTBD": true,
@@ -2108,7 +2120,6 @@
    "description": "Looking for a creative way to spend your Saturday? Drop in and Draw is tomorrow! ✏️ Join us from 12 p.m. to 2 p.m. for an afternoon of sketching in the Museum of Art and Archaeology galleries. All materials are provided, and all skill levels are welcome! Stop by anytime, find a work of art that insp",
    "end": "2026-12-05T14:00:00-06:00",
    "id": "61a1eb5c12a79185",
-   "imageUrl": "https://comoevent.com/img/gen/d9c50663d75f8f.webp",
    "source": "instagram",
    "start": "2026-12-05T12:00:00-06:00",
    "title": "Looking for a creative way to spend your Saturday",
@@ -2123,7 +2134,6 @@
    "description": "We’re ready for our Strings Concert! 🎻🎶 Join us this Saturday, December 5, at 3 p.m. at First Presbyterian Church for an afternoon of beautiful music. We look forward to seeing you there! ❤️ (from @columbiacivicorchestra on Instagram)",
    "end": "2026-12-05T14:00:00-06:00",
    "id": "0da124bd7e7a0fb0",
-   "imageUrl": "https://comoevent.com/img/gen/6d88d2b3de4c99.webp",
    "source": "instagram",
    "start": "2026-12-05T12:00:00-06:00",
    "timeTBD": true,
@@ -2266,10 +2276,25 @@
    "venue": "ARC (Activity & Recreation Center)"
   },
   {
+   "_slug": "christmas-5a8fc5",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Celebrate the holiday season with photos with Santa, Christmas cookie decorating with Mrs. Claus and her elf, and festive face painting. Enjoy holiday music and lights, along with signature drinks or hot cocoa. Guests are encouraged to bring an unwrapped toy for the Toys for Tots campaign. Leashed…",
+   "end": "2026-12-05T17:00:00-06:00",
+   "id": "5a8fc59e0f0fee2d",
+   "imageUrl": "https://comoevent.com/img/gen/70b576ca1d8a79.webp",
+   "source": "baselocal",
+   "start": "2026-12-05T14:00:00-06:00",
+   "title": "Christmas",
+   "venue": "Pierpont General Store"
+  },
+  {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
     "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
     "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
    ],
    "categories": [
@@ -2468,19 +2493,6 @@
    "venue": "The District"
   },
   {
-   "_slug": "santa-photos-at-lizzi-rocco-s-benefitting-the-spay-neuter-pr-a2a05a",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "a2a05aa42e008ded",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9iNThiYjFkMmNjMjIyNTIyZmIzODNhZDMzNzBmNGJmNDE5MWRiYjAyNGY4YTliNjE0OWY2MzhhZjBkYzAxODE2LXJpbWctdzEyMDAtaDE1NTMtZGMzODg4NjgtZ21pcj92PTE3OTQyMzMzMjY.avif",
-   "source": "allevents",
-   "start": "2026-12-05T17:00:00-06:00",
-   "title": "Santa Photos at Lizzi & Rocco's Benefitting The Spay Neuter Project",
-   "venue": "Lizzi & Rocco's Natural Pet Market"
-  },
-  {
    "_slug": "stuff-the-jeep-toy-drive-at-logboat-brewing-5718c1",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6ab68276a5fff7263fde0eec"
@@ -2629,8 +2641,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
-    "https://moumc.org/concert-series"
+    "https://moumc.org/concert-series",
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
    "categories": [
     "campus",
@@ -2790,6 +2802,22 @@
    "start": "2026-12-05T19:30:00-06:00",
    "title": "Saturday Night Comedy at The Tokyo Club",
    "venue": "The Arcade District"
+  },
+  {
+   "_slug": "the-tempest-by-william-shakespeare-e71e86",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "A crew of royals are shipwrecked on a magical island and tormented by a mysterious woman and her spirit servants.",
+   "end": "2026-12-05T21:30:00-06:00",
+   "id": "e71e866c37e3185e",
+   "imageUrl": "https://cdn.evbuc.com/images/1198545789/2094914785233/1/original.20261123-171841",
+   "source": "eventbrite",
+   "start": "2026-12-05T19:30:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/the-tempest-by-william-shakespeare-tickets-2005296647253",
+   "title": "The Tempest by William Shakespeare",
+   "venue": "Warehouse Theatre"
   },
   {
    "_slug": "club-kid-f06b25",
@@ -3193,8 +3221,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
    ],
    "categories": [
     "music"
@@ -3247,8 +3275,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
    ],
    "categories": [
     "sports",
@@ -3267,6 +3296,7 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
@@ -3435,8 +3465,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
@@ -3563,8 +3593,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
    ],
    "categories": [
     "community"
@@ -3628,10 +3658,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://engage.missouri.edu/rsvp?id=450118",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
     "arts",
@@ -3681,8 +3712,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"

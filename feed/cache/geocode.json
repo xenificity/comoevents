@@ -685,6 +685,11 @@
   "lng": -92.3377045,
   "name": "7 Brew"
  },
+ "200 portland st, columbia, mo": {
+  "lat": 38.9534472,
+  "lng": -92.2878107,
+  "name": null
+ },
  "200 providence rd s, 65203, columbia, mo": {
   "lat": 38.949434,
   "lng": -92.33409,
@@ -810,6 +815,11 @@
   "lat": 38.951355,
   "lng": -92.3330833,
   "name": null
+ },
+ "210 saint james street, columbia, mo 65201": {
+  "lat": 38.9542804,
+  "lng": -92.3237066,
+  "name": "Talking Horse Productions"
  },
  "210 st james st, columbia, mo 65201": {
   "lat": 38.9542387,
@@ -1320,6 +1330,11 @@
   "name": "South Brushwood Lake Road"
  },
  "405 e nifong blvd, columbia, mo 65201": {
+  "lat": 38.9122558,
+  "lng": -92.3329959,
+  "name": null
+ },
+ "405 east nifong boulevard, columbia, mo 65201": {
   "lat": 38.9122558,
   "lng": -92.3329959,
   "name": null
@@ -2063,6 +2078,11 @@
  "hominy creek trail, columbia, mo": {
   "lat": 38.9477455,
   "lng": -92.2865065,
+  "name": null
+ },
+ "hospital dr, columbia, mo": {
+  "lat": 38.9376651,
+  "lng": -92.3305708,
   "name": null
  },
  "hulston hall court room  university of missouri columbia missouri united states, columbia, mo": null,
