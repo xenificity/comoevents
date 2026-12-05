@@ -1568,9 +1568,9 @@
     "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
     "https://tockify.com/the.district.cid/detail/1470/1796482800000",
-    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/"
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823"
    ],
    "categories": [
     "family"
@@ -1611,8 +1611,8 @@
   {
    "_slug": "jolly-jog-a03e77",
    "alsoOn": [
-    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824",
-    "https://columbiamo.macaronikid.com/events/6af70af66f1bdd8631aed6ea"
+    "https://columbiamo.macaronikid.com/events/6af70af66f1bdd8631aed6ea",
+    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824"
    ],
    "categories": [
     "sports",
@@ -1643,10 +1643,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
     "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
    ],
    "categories": [
     "food"
@@ -1811,8 +1811,8 @@
   {
    "_slug": "pop-up-at-city-of-refuge-holiday-market-b69afe",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html",
-    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/"
+    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/",
+    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html"
    ],
    "categories": [
     "food"
@@ -1933,9 +1933,9 @@
   {
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
+    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
     "https://tockify.com/the.district.cid/detail/1499/1796490000000",
-    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
+    "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd"
    ],
    "categories": [
     "arts",
@@ -2238,10 +2238,10 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
     "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
+    "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
    ],
    "categories": [
     "family"
@@ -2602,8 +2602,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
-    "https://moumc.org/concert-series"
+    "https://moumc.org/concert-series",
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
    "categories": [
     "campus",
@@ -3205,9 +3205,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
    ],
    "categories": [
     "sports",
@@ -3226,9 +3226,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3575,8 +3575,8 @@
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
