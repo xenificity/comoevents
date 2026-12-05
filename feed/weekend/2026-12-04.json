@@ -829,8 +829,8 @@
   {
    "_slug": "first-friday-in-the-north-village-arts-district-ac02c7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday"
    ],
    "categories": [
     "arts",
@@ -1536,6 +1536,18 @@
    "venue": "Tiger Pawn"
   },
   {
+   "_slug": "esm-2026-estate-sale-finale-in-old-hawthorne-f97459",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "f9745995e321ee3f",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy85MjRhZTZlNzVjNjUwZjM1N2VmZDVhMzVhMWE5MzI3MzQyZDUyNzhjOTZlZjVkNWMyYWU4ZWFiNjQzYzc0ZTYwLXJpbWctdzk2MC1oNTQwLWRjZjhmOGY4LWdtaXI_dj0xNzk2MzAzMTA5.avif",
+   "source": "allevents",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "ESM ~ 2026 Estate Sale Finale in Old Hawthorne"
+  },
+  {
    "_slug": "first-aid-cpr-and-aed-certification-course-46934f",
    "categories": [
     "family"
@@ -1551,14 +1563,33 @@
    "venue": "Scouting Adventure Center"
   },
   {
+   "_slug": "fleet-feet-columbia-jolly-jog-2d1f10",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#jolly-jog"
+   ],
+   "categories": [
+    "family",
+    "sports"
+   ],
+   "category": "family",
+   "description": "Jolly Jog is Fleet Feet’s holiday celebration in motion. Pick up your Santa suit ($5) or wear your own festive outfit and join a whole crowd of f…",
+   "end": "2026-12-05T09:00:00-06:00",
+   "id": "2d1f10590483cb19",
+   "imageUrl": "https://comoevent.com/img/gen/b2378f66559bf7.webp",
+   "source": "macaronikid",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Fleet Feet Columbia Jolly Jog",
+   "venue": "PaPPo's Pizzaria"
+  },
+  {
    "_slug": "holiday-open-house-08dde8",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
-    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823"
+    "https://www.visitcolumbiamo.com/event/holiday-open-house-presented-by-state-historical-society-of-missouri/",
+    "https://tockify.com/the.district.cid/detail/1470/1796482800000",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/"
    ],
    "categories": [
     "family"
@@ -1576,9 +1607,9 @@
   {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
-    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456"
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726"
    ],
    "categories": [
     "arts",
@@ -1597,26 +1628,6 @@
    "venue": "Curly Eye"
   },
   {
-   "_slug": "jolly-jog-a03e77",
-   "alsoOn": [
-    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824",
-    "https://columbiamo.macaronikid.com/events/6af70af66f1bdd8631aed6ea"
-   ],
-   "categories": [
-    "sports",
-    "family"
-   ],
-   "category": "sports",
-   "description": "Celebrate the holiday season with a cheerful group run or walk. Wear your own festive outfit or pick up a Santa suit for $5, then cover about 2.5 miles at your own pace. Kids can take part in a fun 1-mile run. Donuts and hot cocoa will be provided, and a Brooks representative will be present.",
-   "end": "2026-12-05T09:00:00-06:00",
-   "id": "a03e7735caebf44d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84NGRjOTQ1NDkzODU1NWIyYTEwYTU2Y2RkY2EzNzU3MWNkM2I1MWE0ZjkzMjllMzcwYmI3Njg5ODE4NmFiZjg0LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTQ0NTQ5NDQ.avif",
-   "source": "baselocal",
-   "start": "2026-12-05T09:00:00-06:00",
-   "title": "Jolly Jog",
-   "venue": "PaPPo's Pizzaria"
-  },
-  {
    "_slug": "mu-forestry-clubs-71st-annual-tree-sale-6e0e18",
    "categories": [
     "community"
@@ -1631,10 +1642,10 @@
   {
    "_slug": "saturday-market-winter-3204bd",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
     "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3"
    ],
    "categories": [
     "food"
@@ -1796,8 +1807,8 @@
   {
    "_slug": "pop-up-at-city-of-refuge-holiday-market-b69afe",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/",
-    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html"
+    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html",
+    "https://www.visitcolumbiamo.com/event/city-of-refuge-holiday-market-2/"
    ],
    "categories": [
     "food"
@@ -1919,8 +1930,8 @@
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
-    "https://tockify.com/the.district.cid/detail/1499/1796490000000",
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
+    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
+    "https://tockify.com/the.district.cid/detail/1499/1796490000000"
    ],
    "categories": [
     "arts",
@@ -2220,9 +2231,9 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
     "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
+    "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552",
     "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
    ],
    "categories": [
@@ -2421,6 +2432,19 @@
    "venue": "The District"
   },
   {
+   "_slug": "santa-photos-at-lizzi-rocco-s-benefitting-the-spay-neuter-pr-a2a05a",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "a2a05aa42e008ded",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9iNThiYjFkMmNjMjIyNTIyZmIzODNhZDMzNzBmNGJmNDE5MWRiYjAyNGY4YTliNjE0OWY2MzhhZjBkYzAxODE2LXJpbWctdzEyMDAtaDE1NTMtZGMzODg4NjgtZ21pcj92PTE3OTQyMzMzMjY.avif",
+   "source": "allevents",
+   "start": "2026-12-05T17:00:00-06:00",
+   "title": "Santa Photos at Lizzi & Rocco's Benefitting The Spay Neuter Project",
+   "venue": "Lizzi & Rocco's Natural Pet Market"
+  },
+  {
    "_slug": "stuff-the-jeep-toy-drive-at-logboat-brewing-5718c1",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6ab68276a5fff7263fde0eec"
@@ -2569,8 +2593,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://moumc.org/concert-series",
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
+    "https://moumc.org/concert-series"
    ],
    "categories": [
     "campus",
@@ -3118,8 +3142,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
     "music"
@@ -3173,8 +3197,8 @@
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
    ],
    "categories": [
     "sports",
@@ -3193,9 +3217,8 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
    "categories": [
     "family"
@@ -3347,8 +3370,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
    ],
    "categories": [
     "food"
@@ -3541,8 +3564,8 @@
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
@@ -3594,8 +3617,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
