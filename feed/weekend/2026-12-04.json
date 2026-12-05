@@ -829,8 +829,8 @@
   {
    "_slug": "first-friday-in-the-north-village-arts-district-ac02c7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery"
+    "https://baselocal.com/mo/columbia/events/#first-friday-at-wishflour-bakery",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday"
    ],
    "categories": [
     "arts",
@@ -1517,6 +1517,26 @@
    "venue": "I-70 Exit 121 6401 Hwy 40 West, Columbia, MO, United States, Missouri 65202"
   },
   {
+   "_slug": "columbia-farmers-market-winter-season-3204bd",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
+   "end": "2026-12-05T12:00:00-06:00",
+   "id": "3204bd63520ae4c9",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "price": "Free",
+   "source": "visitcolumbia",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Columbia Farmers Market – Winter Season",
+   "venue": "Winter Season"
+  },
+  {
    "_slug": "columbia-mo-surrounding-20-ribeyes-39-40-off-steak-chicken-s-ab8041",
    "categories": [
     "community"
@@ -1550,7 +1570,6 @@
    "description": "Get Your ECSI Certification in First Aid, CPR/AED! Be prepared for the moments that matter. Our ECSI certification courses equip you with essentia…",
    "end": "2026-12-05T12:00:00-06:00",
    "id": "46934ffea5f0ebfd",
-   "imageUrl": "https://comoevent.com/img/gen/9e7de3a1f9120d.webp",
    "source": "macaronikid",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "First Aid, CPR, and AED Certification Course",
@@ -1580,11 +1599,33 @@
    "venue": "Presented by State Historical Society of Missouri"
   },
   {
+   "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
+   "alsoOn": [
+    "https://allevents.in/columbia/shsmo-holiday-open-house/200030903457823",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Join the State Historical Society of Missouri and Richard Bookstore (inside the Center for Missouri Studies) for our annual community tradition featuring unique local vendors, holiday shopping, live caroling, and a visit from Santa and the Grinch! The Holiday Open House brings together makers, artis",
+   "end": "2026-12-05T14:00:00-06:00",
+   "id": "02e039d9486b3d1c",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/11/Vintage-Holiday-Open-House-Poster.jpg",
+   "source": "visitcolumbia",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Holiday Open House – Presented by State Historical Society of Missouri",
+   "venue": "Presented by State Historical Society of Missouri"
+  },
+  {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html",
-    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456",
-    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726"
+    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
+    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
+    "https://columbiamo.macaronikid.com/events/6b00ed3c5ab6bacada004456"
    ],
    "categories": [
     "arts",
@@ -1631,28 +1672,6 @@
    "source": "allevents",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "MU Forestry Club’s 71st Annual Tree Sale"
-  },
-  {
-   "_slug": "saturday-market-winter-3204bd",
-   "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-3-2/",
-    "https://columbiamo.macaronikid.com/events/6b0dadaf2053a96495e15ac3",
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
-   ],
-   "categories": [
-    "food"
-   ],
-   "category": "food",
-   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
-   "end": "2026-12-05T12:00:00-06:00",
-   "id": "3204bd63520ae4c9",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
-   "price": "Free",
-   "source": "farmersmarket",
-   "start": "2026-12-05T09:00:00-06:00",
-   "title": "Saturday Market (Winter)",
-   "venue": "Columbia Farmers Market"
   },
   {
    "_slug": "the-day-after-the-week-after-the-day-after-thanksgiving-even-093d9d",
@@ -1840,7 +1859,6 @@
    "description": "Massively popular generated-AI tools are changing what we know and how we know. They are often powerful tools for gaining knowledge, and in many other instances, technologies that can be used to manipulate and misinform people. Fake images, video, and audio are becoming popular tools to either misle",
    "end": "2026-12-05T12:00:00-06:00",
    "id": "554af7f7c29f9471",
-   "imageUrl": "https://comoevent.com/img/gen/22999a7f923f19.webp",
    "price": "Free",
    "source": "visitcolumbia",
    "start": "2026-12-05T10:00:00-06:00",
@@ -1934,9 +1952,9 @@
   {
    "_slug": "the-muppet-christmas-carol-3d9274",
    "alsoOn": [
+    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800",
     "https://columbiamo.macaronikid.com/events/6afe00f75d0d2e48e7adf5dd",
-    "https://tockify.com/the.district.cid/detail/1499/1796490000000",
-    "https://allevents.in/columbia/the-muppets-christmas-carol/200031081154800"
+    "https://tockify.com/the.district.cid/detail/1499/1796490000000"
    ],
    "categories": [
     "arts",
@@ -2060,6 +2078,23 @@
    "start": "2026-12-05T12:00:00-06:00",
    "title": "Drop in and Draw",
    "venue": "Museum of Art and Archaeology"
+  },
+  {
+   "_slug": "exhibit-tour-d0538b",
+   "categories": [
+    "arts",
+    "music"
+   ],
+   "category": "arts",
+   "description": "Mimosas and the Masters 🥂 exhibit tour and talk starts at NOON TODAY! Join us for a complimentary mimosa and the hot art history gossip, here in a few! (from @sagerreeves on Instagram)",
+   "end": "2026-12-05T14:00:00-06:00",
+   "id": "d0538b716fc5a348",
+   "imageUrl": "https://comoevent.com/img/gen/785d117379fe36.webp",
+   "source": "instagram",
+   "start": "2026-12-05T12:00:00-06:00",
+   "timeTBD": true,
+   "title": "Exhibit Tour",
+   "venue": "Sager Reeves Gallery"
   },
   {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-2d0261",
@@ -2250,9 +2285,9 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
+    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
     "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
     "https://baselocal.com/mo/columbia/events/#christmas-at-pierpont",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951",
     "https://columbiamo.macaronikid.com/events/6af31cfe712a39a213cb1552"
    ],
    "categories": [
@@ -2599,8 +2634,8 @@
   {
    "_slug": "holiday-brass-a341cd",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7",
-    "https://moumc.org/concert-series"
+    "https://moumc.org/concert-series",
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
    "categories": [
     "campus",
@@ -2729,8 +2764,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
    ],
    "categories": [
     "music"
@@ -2965,6 +3000,9 @@
   },
   {
    "_slug": "mahjong-at-the-museum-489e6c",
+   "alsoOn": [
+    "https://allevents.in/columbia/mahjong-at-the-museum-of-art-and-archaeology/200031088206005"
+   ],
    "categories": [
     "arts"
    ],
@@ -3051,8 +3089,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3160,8 +3198,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
    ],
    "categories": [
     "music"
@@ -3235,9 +3273,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
     "family"
@@ -3404,8 +3442,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
    ],
    "categories": [
     "food"
@@ -3597,11 +3635,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/rsvp?id=450118",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
     "arts",
