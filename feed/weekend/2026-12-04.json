@@ -1510,8 +1510,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-3204bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
    ],
    "categories": [
     "food"
@@ -1592,8 +1592,8 @@
   {
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
     "https://baselocal.com/mo/columbia/events/#holiday-open-house"
    ],
    "categories": [
@@ -2736,7 +2736,6 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
     "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
    ],
    "categories": [
@@ -2744,7 +2743,6 @@
    ],
    "category": "music",
    "description": "JPS Productions and Toys For Tots Presents · Dark Below as Nickelback, Chronokinesis as Three Days Grace, Lionsnake as Seether, and Concannon as Chevelle",
-   "end": "2026-12-05T23:00:00-06:00",
    "id": "1683de10123233f8",
    "imageUrl": "https://comoevent.com/img/gen/p-50f12602eddc1d.webp",
    "source": "bluenote",
@@ -2808,7 +2806,6 @@
    "description": "Ready for some karaoke tomorrow? Karaoke night on Saturday starts at 8. Today is teacher happy hour day. $1 off for all teachers & school employees until 6. #trops #tropicalliqueurs #karaoke (from @tropical_liqueurs on Instagram)",
    "end": "2026-12-05T22:00:00-06:00",
    "id": "356adc645f2dc0d4",
-   "imageUrl": "https://comoevent.com/img/gen/2988c85f26ce9f.webp",
    "source": "instagram",
    "start": "2026-12-05T20:00:00-06:00",
    "title": "Karaoke",
@@ -3222,9 +3219,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
    ],
    "categories": [
     "sports",
@@ -3243,9 +3240,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
     "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3540,8 +3537,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3605,10 +3602,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://engage.missouri.edu/rsvp?id=450118",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
