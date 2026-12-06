@@ -1590,6 +1590,23 @@
    "venue": "Presented by State Historical Society of Missouri"
   },
   {
+   "_slug": "holiday-open-house-1b55dc",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "The State Historical Society of Missouri and Richard Bookstore, located inside the Center for Missouri Studies, host an annual community tradition with local vendors, makers, artisans, and small businesses. Enjoy holiday shopping, live caroling, and visits from Santa and the Grinch while browsing f…",
+   "end": "2026-12-05T14:00:00-06:00",
+   "id": "1b55dc4c48ce45e9",
+   "source": "baselocal",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Holiday Open House",
+   "venue": "State Historical Society of Missouri Center for Missouri Studies"
+  },
+  {
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
@@ -1611,9 +1628,6 @@
   },
   {
    "_slug": "holiday-shopping-485850",
-   "alsoOn": [
-    "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
-   ],
    "categories": [
     "arts",
     "family"
@@ -1622,7 +1636,6 @@
    "description": "Browse local art from Brown Bear Studios and alpaca products at Curly Eye, and enjoy children’s crafts and opportunities to meet the alpacas, including baby alpaca Captain Jack Sparrow. Local alpaca breeders will be available to share information about the animals. Admission is free.",
    "end": "2026-12-05T15:00:00-06:00",
    "id": "4858501f3f8e5444",
-   "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Holiday Shopping",
@@ -1694,6 +1707,20 @@
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Wheelchair Basketball Tournament - Game #3: Mizzou vs. Edinboro",
    "venue": "MizzouRec"
+  },
+  {
+   "_slug": "winter-farmers-market-5237cf",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Experience the flavors of mid-Missouri at a producer-only farmers market featuring fresh produce, meat, farm-fresh eggs, cheese, honey, artisan goods, and more. Farmers and artisans offer the products they create, helping sustain the region. SNAP payments and matching benefits are accepted, and eac…",
+   "end": "2026-12-05T12:00:00-06:00",
+   "id": "5237cff3294418eb",
+   "source": "baselocal",
+   "start": "2026-12-05T09:00:00-06:00",
+   "title": "Winter Farmers Market",
+   "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
    "_slug": "4th-annual-holiday-market-8e9289",
@@ -1835,6 +1862,21 @@
    "venue": "City of Refuge - Columbia, Missouri"
   },
   {
+   "_slug": "saturday-morning-science-d78055",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "This Saturday Morning Science presentation explores how generative AI is changing what people know and how they learn it. It considers AI as a tool for gaining knowledge, as well as its potential to spread misinformation and manipulate people through fabricated images, video, and audio. The event i…",
+   "end": "2026-12-05T11:00:00-06:00",
+   "id": "d780559e033c183b",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-05T10:00:00-06:00",
+   "title": "Saturday Morning Science",
+   "venue": "MU Bond Life Sciences Center"
+  },
+  {
    "_slug": "saturday-morning-science-because-chat-said-so-554af7",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#saturday-morning-science"
@@ -1956,17 +1998,13 @@
   },
   {
    "_slug": "unwrap-your-homeownership-dreams-35c8e9",
-   "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/unwrap-your-homeownership-dreams-homebuyers-class/"
-   ],
    "categories": [
-    "campus"
+    "community"
    ],
-   "category": "campus",
+   "category": "community",
    "description": "DW Collective offers a free homebuying class where you can learn, ask questions, and get prepared for the homebuying process.",
    "end": "2026-12-05T13:00:00-06:00",
    "id": "35c8e90726ad2d61",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Unwrap-your-Homeownership-Dreams-a-December-Homebuyers-Class.jpg",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T11:00:00-06:00",
@@ -2090,18 +2128,15 @@
   },
   {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-2d0261",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#friends-of-the-columbia-public-library-lobby-book-sale"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
+   "description": "Browse books at the Friends’ regular sales in the library lobby. Payment is accepted by cash or check, and all proceeds support library services.",
    "end": "2026-12-05T15:00:00-06:00",
    "id": "2d026123b75adc0d",
    "price": "Free",
-   "source": "dbrl",
+   "source": "baselocal",
    "start": "2026-12-05T12:00:00-06:00",
    "title": "Friends of the Columbia Public Library Lobby Book Sale",
    "venue": "Columbia Public Library"
@@ -2194,22 +2229,18 @@
    "venue": "Treats Unleashed - Columbia"
   },
   {
-   "_slug": "pet-photos-with-santa-lizzi-roccos-033c8d",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#santa-photos"
-   ],
+   "_slug": "santa-photos-033c8d",
    "categories": [
-    "family"
+    "community"
    ],
-   "category": "family",
-   "description": "Join us for photos with Santa himself on Saturday, December 5th 1-5 pm! While you’re here use a stocking to fill up and get 20% off everything that fits!",
+   "category": "community",
+   "description": "Stop by for photos with Santa, fill a stocking with items that qualify for 20% off, and write a letter to Santa Paws to place in the North Pole mailbox. Santa may fulfill your pet’s wishes.",
    "end": "2026-12-05T17:00:00-06:00",
    "id": "033c8ddef643baf5",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Pet-Photos-With-Santa-at-Lizzi-and-Roccos.jpg",
-   "source": "visitcolumbia",
+   "source": "baselocal",
    "start": "2026-12-05T13:00:00-06:00",
-   "title": "Pet Photos with Santa – Lizzi & Rocco’s",
-   "venue": "Lizzi & Rocco’s"
+   "title": "Santa Photos",
+   "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
    "_slug": "skirmish-saturday-for-tabletop-minis-bf4827",
@@ -2870,16 +2901,12 @@
   },
   {
    "_slug": "perreo-university-2fa53e",
-   "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1493/1796526000000"
-   ],
    "categories": [
     "music",
     "party"
    ],
    "category": "music",
    "description": "Latin Night CoMo Presents · ft. Jonny Fuzion",
-   "end": "2026-12-05T23:30:00-06:00",
    "id": "2fa53e61d97c9d79",
    "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/11/Black-Neon-Block-Party-Video-Flyer-1200x600-1.jpg",
    "source": "bluenote",
@@ -3053,8 +3080,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3216,9 +3243,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
    ],
    "categories": [
     "sports",
@@ -3238,8 +3265,8 @@
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
     "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3534,8 +3561,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3600,9 +3627,9 @@
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
-    "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
    ],
    "categories": [
@@ -3653,8 +3680,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"
@@ -3689,7 +3716,7 @@
   }
  ],
  "friday": "2026-12-04",
- "modified": "2026-12-05",
+ "modified": "2026-12-06",
  "picks": [
   "18d745a9683fcaee",
   "ae932066c3db265b",
