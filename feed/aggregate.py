@@ -2388,6 +2388,8 @@ def dedupe(events, previous=()):
         keep, drop = (a, e) if score(a) >= score(e) else (e, a)
         for k in ("lat", "lng", "venue", "address", "phone", "price", "imageUrl", "description", "ticketUrl", "end"):
             if keep.get(k) in (None, "") and drop.get(k):
+                if k == "end" and drop[k] <= keep["start"]:
+                    continue  # a copy's end can precede this start when the two sites disagree on AM/PM
                 keep[k] = drop[k]
         if keep.get("category") == "community" and drop.get("category") not in (None, "community"):
             keep["category"] = drop["category"]
