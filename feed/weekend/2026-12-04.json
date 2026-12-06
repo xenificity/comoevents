@@ -1482,9 +1482,6 @@
   },
   {
    "_slug": "breakfast-with-santa-4039bf",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#breakfast-with-santa"
-   ],
    "categories": [
     "sports"
    ],
@@ -1492,8 +1489,7 @@
    "description": "Enjoy breakfast with Santa at Midway Golf & Games, with a chance to chat with him, take photos, and take part in holiday activities. The morning is suited to families looking to make festive memories together.",
    "end": "2026-12-05T10:30:00-06:00",
    "id": "4039bfd7a4b6f7c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy80ZDJjYTE5ZjE4YTM0ZDFhN2YzMWY0MGI2MzMwYzdhODZlZWJhOGEyYTAwN2Y0ODM0MWI4Y2NjNzRkOTY5NGQ5LXJpbWctdzEyMDAtaDE1NTItZGNmOGY4ZjgtZ21pcj92PTE3OTUzNjE3ODQ.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-05T08:30:00-06:00",
    "title": "Breakfast with Santa",
    "venue": "Midway Golf & Games"
@@ -1514,8 +1510,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-3204bd",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food"
@@ -1597,8 +1593,8 @@
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2"
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/"
    ],
    "categories": [
     "family"
@@ -1616,19 +1612,16 @@
   {
    "_slug": "holiday-shopping-485850",
    "alsoOn": [
-    "https://allevents.in/columbia/lavender-holiday-shopping-starts-now-visit-us-saturday-at-the-columbia-farmers-market/200031176226726",
     "https://www.voxmagazine.com/calendar/holiday-shopping-on-the-alpaca-farm/event_e89d02a7-fda6-4641-9936-16d70bc4285a.html"
    ],
    "categories": [
     "arts",
-    "family",
-    "food"
+    "family"
    ],
    "category": "arts",
    "description": "Browse local art from Brown Bear Studios and alpaca products at Curly Eye, and enjoy children’s crafts and opportunities to meet the alpacas, including baby alpaca Captain Jack Sparrow. Local alpaca breeders will be available to share information about the animals. Admission is free.",
    "end": "2026-12-05T15:00:00-06:00",
    "id": "4858501f3f8e5444",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xM2JmNTllYzllMTZlMGZlOGQ1Zjk1N2IzNzVjMDM1ZjU0NmJlMmVmM2I3MjUxMzkyMDcxYWFmYjRmZGUwYzIyLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjY.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
@@ -1637,9 +1630,6 @@
   },
   {
    "_slug": "jolly-jog-2d1f10",
-   "alsoOn": [
-    "https://allevents.in/columbia/fleet-feet-columbia-jolly-jog/200031028058824"
-   ],
    "categories": [
     "sports",
     "family"
@@ -1647,7 +1637,6 @@
    "category": "sports",
    "description": "Celebrate the holiday season with a cheerful group run or walk. Wear your own festive outfit or pick up a Santa suit for $5, then cover about 2.5 miles at your own pace. Kids can take part in a fun 1-mile run. Donuts and hot cocoa will be provided, and a Brooks representative will be present.",
    "id": "2d1f10590483cb19",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84NGRjOTQ1NDkzODU1NWIyYTEwYTU2Y2RkY2EzNzU3MWNkM2I1MWE0ZjkzMjllMzcwYmI3Njg5ODE4NmFiZjg0LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTQ0NTQ5NDQ.avif",
    "source": "baselocal",
    "start": "2026-12-05T09:00:00-06:00",
    "title": "Jolly Jog",
@@ -1708,9 +1697,6 @@
   },
   {
    "_slug": "4th-annual-holiday-market-8e9289",
-   "alsoOn": [
-    "https://allevents.in/columbia/4th-annual-holiday-market/200030507326538"
-   ],
    "categories": [
     "food"
    ],
@@ -1718,7 +1704,6 @@
    "description": "Enjoy a festive outdoor market featuring goods from local and refugee artisans, food trucks, hot beverages, live entertainment, a visit from Santa, and activities for all ages. The free, public market includes more than 65 vendors.",
    "end": "2026-12-05T16:00:00-06:00",
    "id": "8e9289270aebfa19",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy81NmZjNGE0NDRkYmU0MDQ2MjE2YWFmMzQ4MmZmYTdlYjVjNzI3ZWJlZjBlMDAxNjk0NzNhOWJiNDI2MTM4NTgyLXJpbWctdzg1MS1oMzE1LWRjMDgzODI4LWdtaXI_dj0xNzg3MjI5OTY1.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T10:00:00-06:00",
@@ -1737,6 +1722,23 @@
    "start": "2026-12-05T10:00:00-06:00",
    "title": "Because Chat Said So: Knowledge, Freedom and Citizenship in the AI Era",
    "venue": "Bond Life Sciences Center"
+  },
+  {
+   "_slug": "city-of-refuge-holiday-market-889fac",
+   "alsoOn": [
+    "https://www.voxmagazine.com/calendar/city-of-refuge-holiday-market/event_99e02d38-7bec-4804-9599-27368f4f85e2.html"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "City of Refuge’s Annual Holiday Market presented by Missouri Business Referrals is an outdoor, festive, locally rooted, holiday shopping event in Columbia, Missouri.",
+   "end": "2026-12-05T16:00:00-06:00",
+   "id": "889facaa6260486b",
+   "source": "visitcolumbia",
+   "start": "2026-12-05T10:00:00-06:00",
+   "title": "City of Refuge Holiday Market",
+   "venue": "City of Refuge"
   },
   {
    "_slug": "cooke-decorating-for-kids-8ab123",
@@ -1927,9 +1929,6 @@
   },
   {
    "_slug": "mizzou-pal-ooza-story-time-d8f521",
-   "alsoOn": [
-    "https://allevents.in/columbia/mizzou-pal-ooza-story-time/200031098480736"
-   ],
    "categories": [
     "family"
    ],
@@ -1937,7 +1936,6 @@
    "description": "Trained members of Mizzou PALS will read with small groups of children and parents in four 15-minute sessions, so you can drop by any time. When you arrive, your child may pick a reading group to join; they'll hear books designed to improve reading comprehension and vocabulary. Different books will ",
    "end": "2026-12-05T12:00:00-06:00",
    "id": "d8f521b9aa0c57e5",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNDExNmUwOWRlOWZlNWMzM2Q0NGI3MTdlYmRiYjc1ZmFiZTNlOWUzNmJhMDM3NmE2OTE1YjBmYWVjNzlmYTA1Zi1yaW1nLXcxMjAwLWg2MjgtZGNhODg4NjgtZ21pcj92PTE3OTUzNjE3OTY.avif",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-05T11:00:00-06:00",
@@ -2288,8 +2286,7 @@
   {
    "_slug": "christmas-at-pierpont-5131dd",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/",
-    "https://allevents.in/columbia/christmas-at-pierpont/200031002101951"
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/"
    ],
    "categories": [
     "family"
@@ -2391,18 +2388,14 @@
   },
   {
    "_slug": "crafternoon-saturdays-942efb",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays"
-   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "Come spend the afternoon making stuff at Ladybird! Crafternoon is our weekly open crafting hangout. Bring whatever you’re working on, grab something from our cabinet of free craft supplies, or choose from the paid projects we’ll have available that week. We’ll set up Collage Without a Cause every we",
+   "description": "Spend an afternoon crafting at Ladybird with a weekly open crafting hangout. Bring a project you’re working on, browse the cabinet of free craft supplies, or choose from the paid projects available that week. Collage Without a Cause is offered every week, with magazines, scissors, glue, and other s…",
    "end": "2026-12-05T18:00:00-06:00",
    "id": "942efbb3edd778e4",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb5d2649b9323bd2fa4b22/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-05T15:00:00-06:00",
    "title": "Crafternoon Saturdays",
    "venue": "Ladybird Trading Co."
@@ -2423,9 +2416,6 @@
   },
   {
    "_slug": "seasonal-strings-columbia-civic-orchestra-fdcd2b",
-   "alsoOn": [
-    "https://allevents.in/columbia/seasonal-strings/200030974311428"
-   ],
    "categories": [
     "music"
    ],
@@ -2433,7 +2423,6 @@
    "description": "Free holiday concert by the Columbia Civic Orchestra, Columbia's community orchestra.",
    "end": "2026-12-05T16:30:00-06:00",
    "id": "fdcd2b2bf17f90e5",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy83N2NkMzBlMjQxYWU4OTY2NzAzZDZiOGQ2YzZmNDlhZmZlZGU0OWNhMTZhOGRhODcwNjZlZmNkMmVhYjExNDkzLXJpbWctdzEyMDAtaDE2MDAtZGM4ODA4MDgtZ21pcj92PTE3OTM4NjEzNjg.avif",
    "price": "Free",
    "source": "flyer",
    "start": "2026-12-05T15:00:00-06:00",
@@ -2464,7 +2453,6 @@
    "description": "Our 10th Annual Christkindlmarkt is TOMORROW! & Saturday‼️ Check out our vendor list to see some of the wonderful vendors that will be here this weekend, and which days they’ll be here, bringing along some incredible handcrafted gifts! 🎁 FRIDAY | 4pm-10pm | outside in the Biergarten • Mid-Missouri W",
    "end": "2026-12-05T18:00:00-06:00",
    "id": "94d8089d8880d02c",
-   "imageUrl": "https://comoevent.com/img/gen/1aebcffee193ce.webp",
    "source": "instagram",
    "start": "2026-12-05T16:00:00-06:00",
    "title": "10th Annual Christkindlmarkt",
@@ -2667,19 +2655,6 @@
    "start": "2026-12-05T19:00:00-06:00",
    "title": "Joint Show",
    "venue": "Leadership Auditorium"
-  },
-  {
-   "_slug": "miss-gay-city-of-columbia-america-pageant-2026-41bf52",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "41bf52f8c15bdec4",
-   "imageUrl": "https://comoevent.com/img/gen/c491f17cadea93.webp",
-   "source": "allevents",
-   "start": "2026-12-05T19:00:00-06:00",
-   "title": "Miss Gay City of Columbia America Pageant 2026",
-   "venue": "Columbia Entertainment Company"
   },
   {
    "_slug": "ponies-improv-holiday-hangover-08550c",
@@ -2889,48 +2864,31 @@
   },
   {
    "_slug": "bret-barschak-cc4fd3",
-   "alsoOn": [
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-bret-barschak/100002003096246796"
-   ],
    "categories": [
-    "arts"
+    "community"
    ],
-   "category": "arts",
+   "category": "community",
    "description": "Columbia comedian Bret Barschak brings high-energy, awkward humor shaped by everyday embarrassments. His distinctive style may leave audiences laughing while wondering if he should seek professional help. Catch him before a chance encounter with John Mulaney at a deli convinces him he has made it.",
    "end": "2026-12-05T22:30:00-06:00",
    "id": "cc4fd373392d89ff",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NGMyZDA1ZjZjNzEzYTRjYzFiNjBkYzcwOGNhMmE2NzFkMzQxYmE4NmJkZjdlZTdiZjUxNTJmNWY0YjJhMDE3LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTQ1MzYxMDg.avif",
+   "imageUrl": "https://comoevent.com/img/gen/76d39f4b25f061.webp",
    "source": "baselocal",
    "start": "2026-12-05T21:00:00-06:00",
    "title": "Bret Barschak",
    "venue": "The Tokyo Club"
   },
   {
-   "_slug": "latin-night-como-presents-perreo-university-ft-jonny-fuzion-40a607",
-   "alsoOn": [
-    "https://allevents.in/columbia/latin-night-como/210001487632730"
-   ],
-   "categories": [
-    "party"
-   ],
-   "category": "party",
-   "description": "https://rosemusichall.com/event/perreo-university/",
-   "end": "2026-12-05T23:30:00-06:00",
-   "id": "40a607f65ae83b5e",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a3c16b7eb123f998ea28/scaled_1152.jpg",
-   "source": "district",
-   "start": "2026-12-05T21:00:00-06:00",
-   "title": "Latin Night CoMo Presents Perreo University ft. Jonny Fuzion",
-   "venue": "Rose Music Hall"
-  },
-  {
    "_slug": "perreo-university-2fa53e",
+   "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1493/1796526000000"
+   ],
    "categories": [
     "music",
     "party"
    ],
    "category": "music",
    "description": "Latin Night CoMo Presents · ft. Jonny Fuzion",
+   "end": "2026-12-05T23:30:00-06:00",
    "id": "2fa53e61d97c9d79",
    "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/11/Black-Neon-Block-Party-Video-Flyer-1200x600-1.jpg",
    "source": "bluenote",
@@ -3016,6 +2974,9 @@
   },
   {
    "_slug": "mahjong-at-the-museum-489e6c",
+   "alsoOn": [
+    "https://allevents.in/columbia/mahjong-at-the-museum-of-art-and-archaeology/200031088206005"
+   ],
    "categories": [
     "arts"
    ],
@@ -3211,8 +3172,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
    ],
    "categories": [
     "music"
@@ -3265,9 +3226,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
     "sports",
@@ -3287,8 +3248,8 @@
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
     "family"
@@ -3583,8 +3544,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3648,10 +3609,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
     "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
