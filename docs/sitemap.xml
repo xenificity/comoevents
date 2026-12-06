@@ -24,8 +24,8 @@
   <url><loc>https://comoevent.com/venues/the-arcade-district/</loc></url>
   <url><loc>https://comoevent.com/venues/cooper-s-landing/</loc></url>
   <url><loc>https://comoevent.com/venues/jabberwocky-studios/</loc></url>
-  <url><loc>https://comoevent.com/venues/dive-bar/</loc></url>
   <url><loc>https://comoevent.com/venues/partner-for-better/</loc></url>
+  <url><loc>https://comoevent.com/venues/dive-bar/</loc></url>
   <url><loc>https://comoevent.com/venues/memorial-student-union/</loc></url>
   <url><loc>https://comoevent.com/venues/cafe-berlin/</loc></url>
   <url><loc>https://comoevent.com/venues/the-blue-note/</loc></url>
@@ -51,6 +51,7 @@
   <url><loc>https://comoevent.com/venues/mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall-inside/</loc></url>
   <url><loc>https://comoevent.com/venues/facebook-live/</loc></url>
+  <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/hearnes-center/</loc></url>
   <url><loc>https://comoevent.com/venues/hickman-high-school/</loc></url>
   <url><loc>https://comoevent.com/venues/jesse-auditorium/</loc></url>
@@ -62,7 +63,6 @@
   <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-games/</loc></url>
   <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
-  <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-united-methodist-church/</loc></url>
   <url><loc>https://comoevent.com/venues/security-bank-parking-lot/</loc></url>
@@ -232,7 +232,6 @@
   <url><loc>https://comoevent.com/e/the-tempest-by-william-shakespeare-60efe2/</loc></url>
   <url><loc>https://comoevent.com/e/mahjong-at-the-museum-of-art-archaeology-ba4a0f/</loc></url>
   <url><loc>https://comoevent.com/e/barnes-and-noble-fundraiser-5ff7c0/</loc></url>
-  <url><loc>https://comoevent.com/e/elsinore-b2a114/</loc></url>
   <url><loc>https://comoevent.com/e/flesh-and-blood-armory-night-d2244f/</loc></url>
   <url><loc>https://comoevent.com/e/hexagon-alley-lorcana-weekly-play-b8dbfc/</loc></url>
   <url><loc>https://comoevent.com/e/the-big-scream-0d5d78/</loc></url>
@@ -379,7 +378,6 @@
   <url><loc>https://comoevent.com/e/club-kid-ac61d7/</loc></url>
   <url><loc>https://comoevent.com/e/craft-night-every-wednesday-881da6/</loc></url>
   <url><loc>https://comoevent.com/e/december-antiques-and-collectibles-auction-d89cde/</loc></url>
-  <url><loc>https://comoevent.com/e/dennis-layne-dive-bar-steak-night-with-elza-goodlow-829c51/</loc></url>
   <url><loc>https://comoevent.com/e/ensuring-your-digital-legacy-1fb304/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-b-d1c219/</loc></url>
   <url><loc>https://comoevent.com/e/heart-squad-meeting-e8a4a6/</loc></url>
@@ -1461,7 +1459,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-d7c289/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-8fac8f/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-2c7fb5/</loc></url>
-  <url><loc>https://comoevent.com/e/gundam-organized-play-2c717c/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-gd-07-pre-release-2c717c/</loc></url>
   <url><loc>https://comoevent.com/e/shiva-abhishekam-460734/</loc></url>
   <url><loc>https://comoevent.com/e/chess-club-weekly-meeting-8cf506/</loc></url>
   <url><loc>https://comoevent.com/e/bookmobile-stop-at-sturgeon-c05b97/</loc></url>
@@ -1482,4 +1480,5 @@
   <url><loc>https://comoevent.com/e/tabletop-miniatures-game-night-8a7456/</loc></url>
   <url><loc>https://comoevent.com/e/blood-on-the-clocktower-455b88/</loc></url>
   <url><loc>https://comoevent.com/e/college-night-54a56d/</loc></url>
+  <url><loc>https://comoevent.com/e/convocation-2-mizzou-alum-joe-rulli-auditioning-and-careers-ed95de/</loc></url>
 </urlset>

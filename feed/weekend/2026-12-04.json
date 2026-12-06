@@ -2078,7 +2078,6 @@
    "description": "Barnie’s Place Feline Rescue will have adoptable cats and kittens to meet on Saturday 12:00-4:00 and Sunday 1:00-3:00 $50 ADOPTION FEE FOR SELECT…",
    "end": "2026-12-06T15:00:00-06:00",
    "id": "e9b4edb50d238f85",
-   "imageUrl": "https://comoevent.com/img/gen/62a0a20abc84c2.webp",
    "source": "macaronikid",
    "start": "2026-12-05T12:00:00-06:00",
    "title": "Columbia Petsmart Adoption Event"
@@ -3079,7 +3078,6 @@
    "description": "Flesh and Blood revolves around playing as a powerful Hero, equipped with unique weapons, armours, with a wide arsenal of skills and abilities at your disposal. Players compete in various 1v1 or multiplayer formats, where only the most hardened of heroes will emerge victorious! This is a beginner fr",
    "end": "2026-12-06T15:00:00-06:00",
    "id": "d2244fee3e4a454f",
-   "imageUrl": "https://comoevent.com/img/gen/4518aece36a390.webp",
    "source": "hexagonalley",
    "start": "2026-12-06T13:00:00-06:00",
    "title": "Flesh And Blood: Armory Night",
@@ -3251,8 +3249,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
    ],
    "categories": [
     "sports",
@@ -3438,8 +3436,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
    ],
    "categories": [
     "food"
@@ -3631,10 +3629,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/rsvp?id=450118",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
+    "https://engage.missouri.edu/rsvp?id=450118",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
     "arts",
