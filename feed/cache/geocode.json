@@ -29,6 +29,11 @@
   "lng": -92.3252124,
   "name": null
  },
+ "10 n 4th st, columbia, mo, 65215": {
+  "lat": 38.9518364,
+  "lng": -92.332863,
+  "name": null
+ },
  "10 n garth ave, columbia, mo": {
   "lat": 38.9517907,
   "lng": -92.3388666,
@@ -276,6 +281,11 @@
   "lng": -92.3277801,
   "name": null
  },
+ "110 n 10th st, columbia, mo": {
+  "lat": 38.9529298,
+  "lng": -92.3262909,
+  "name": "Dancearts of Columbia"
+ },
  "110 orr st #101, columbia, mo 65201": null,
  "110 orr st unit 102, columbia, mo": null,
  "110 orr st, columbia, mo 65201": {
@@ -397,6 +407,11 @@
   "lat": 38.8164035,
   "lng": -92.3836928,
   "name": "The Beach"
+ },
+ "1180 vandiver dr, columbia, mo": {
+  "lat": 38.9711237,
+  "lng": -92.3230257,
+  "name": null
  },
  "1180 vandiver dr, columbia, mo 65202": {
   "lat": 38.971127,
@@ -671,6 +686,11 @@
   "lng": -92.3330829,
   "name": null
  },
+ "1900 n providence rd, columbia, mo": {
+  "lat": 38.9723219,
+  "lng": -92.333159,
+  "name": null
+ },
  "1906 n providence rd, columbia, mo": {
   "lat": 38.9728212,
   "lng": -92.3334009,
@@ -821,6 +841,11 @@
   "lng": -92.3237066,
   "name": "Talking Horse Productions"
  },
+ "210 st james st, columbia, mo": {
+  "lat": 38.9542804,
+  "lng": -92.3237066,
+  "name": "Talking Horse Productions"
+ },
  "210 st james st, columbia, mo 65201": {
   "lat": 38.9542387,
   "lng": -92.3235725,
@@ -955,6 +980,11 @@
  "2615 shepard blvd, columbia, mo": {
   "lat": 38.9377166,
   "lng": -92.297759,
+  "name": null
+ },
+ "2635 s providence rd, columbia, mo": {
+  "lat": 38.9212076,
+  "lng": -92.3356239,
   "name": null
  },
  "2651 trimble road, columbia, mo 65201": {
@@ -1516,6 +1546,11 @@
  },
  "5414 clark ln #100, columbia, mo 65202": null,
  "55 rosco rd, lake ozark mo 65049, us": null,
+ "550 veterans united drive, columbia, mo, 65215": {
+  "lat": 38.9009806,
+  "lng": -92.3269019,
+  "name": "Veterans United Drive"
+ },
  "5500 w van horn tavern rd, columbia, mo": null,
  "5500 w van horn tavern rd, columbia, mo 65203": null,
  "5500 west van horn tavern road, columbia, mo 65203": null,
@@ -1707,6 +1742,11 @@
   "lng": -92.3229408,
   "name": null
  },
+ "711 n college ave, columbia, mo": {
+  "lat": 38.9465988,
+  "lng": -92.3219489,
+  "name": "South College Avenue"
+ },
  "7279 w rte k, columbia, mo": null,
  "7461 n brown station rd, columbia, mo": {
   "lat": 39.0335516,
@@ -1806,6 +1846,11 @@
   "name": null
  },
  "904 elm st, columbia, mo": {
+  "lat": 38.9484086,
+  "lng": -92.3274059,
+  "name": null
+ },
+ "904 elm st, columbia, mo 65201": {
   "lat": 38.9484086,
   "lng": -92.3274059,
   "name": null
