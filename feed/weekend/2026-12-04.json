@@ -2954,6 +2954,20 @@
    "venue": "Sager Reeves Gallery"
   },
   {
+   "_slug": "the-tempest-by-william-shakespeare-60efe2",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "60efe2b023782d02",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yNTlmYzc5MmYwZTI5MmUzOTg3OWFmMjZmMzkxYzVjZjQ2ODU4ODk3MjZmNjQwYjJiZmExYWNjM2I0YTVkZDg2LXJpbWctdzEyMDAtaDY3NS1kYzk4YzhkOC1nbWlyLmpwZz92PTE3OTU0NzIyMjg.avif",
+   "source": "allevents",
+   "start": "2026-12-06T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "The Tempest by William Shakespeare",
+   "venue": "Warehouse Theatre"
+  },
+  {
    "_slug": "yoga-at-partner-for-better-59e132",
    "categories": [
     "community"
@@ -3074,8 +3088,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3255,42 +3269,21 @@
    "venue": "Mizzou Arena"
   },
   {
-   "_slug": "the-tempest-by-william-shakespeare-60efe2",
-   "alsoOn": [
-    "https://allevents.in/columbia/the-tempest-by-william-shakespeare/100002005295957189"
-   ],
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "description": "A crew of royals are shipwrecked on a magical island and tormented by a mysterious woman and her spirit servants.",
-   "end": "2026-12-06T16:00:00-06:00",
-   "id": "60efe2b023782d02",
-   "imageUrl": "https://cdn.evbuc.com/images/1198545789/2094914785233/1/original.20261123-171841",
-   "source": "eventbrite",
-   "start": "2026-12-06T14:00:00-06:00",
-   "ticketUrl": "https://www.eventbrite.com/e/the-tempest-by-william-shakespeare-tickets-2005296398509",
-   "title": "The Tempest by William Shakespeare",
-   "venue": "Warehouse Theatre"
-  },
-  {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Get your little ones moving and stretching with a Gingerbread Man themed kids yoga session!",
+   "description": "Children can explore mindfulness and wellbeing through a playful yoga session inspired by The Gingerbread Man. With Sarah's Yoga Studio, they will stretch, breathe, and get their giggles and wiggles out during about 30 minutes of yoga. The session is followed by a LEGO Gingerbread Man build using b…",
    "end": "2026-12-06T15:30:00-06:00",
    "id": "8b2ff2528a8b4fd1",
-   "imageUrl": "https://cdn.evbuc.com/images/1198544082/904364524853/1/original.20261123-165629",
-   "source": "eventbrite",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82Y2U1NGEzZjUwYzQxOWNmZDA3YzE3ZDcxODdiMDA3YzU5OGE0YjRjMzJhNGRhY2FhYmJjOGU3MjAyMDFkNmFkLXJpbWctdzEwODAtaDEzNTAtZGNmOGI4ZTgtZ21pci5qcGc_dj0xNzk1MzA3NTI0.avif",
+   "source": "allevents",
    "start": "2026-12-06T14:30:00-06:00",
-   "ticketUrl": "https://www.eventbrite.com/e/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio-tickets-2005210613925",
    "title": "Kids Yoga at Bricks and Mini Figs with Sarah's Yoga Studio",
    "venue": "Bricks & Minifigs Columbia"
   },
@@ -3445,8 +3438,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
@@ -3573,8 +3566,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3638,10 +3631,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://engage.missouri.edu/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
     "arts",
