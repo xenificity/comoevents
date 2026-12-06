@@ -1592,9 +1592,9 @@
   {
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
     "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house"
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2"
    ],
    "categories": [
     "family"
@@ -2834,7 +2834,6 @@
    "category": "music",
    "end": "2026-12-05T23:00:00-06:00",
    "id": "38ceb56c57436559",
-   "imageUrl": "https://comoevent.com/img/gen/b9eac00e5235b8.webp",
    "source": "divebar",
    "start": "2026-12-05T20:00:00-06:00",
    "title": "Pryor Junction",
@@ -2864,7 +2863,6 @@
    "description": "Columbia comedian Bret Barschak brings high-energy, awkward humor shaped by everyday embarrassments. His distinctive style may leave audiences laughing while wondering if he should seek professional help. Catch him before a chance encounter with John Mulaney at a deli convinces him he has made it.",
    "end": "2026-12-05T22:30:00-06:00",
    "id": "cc4fd373392d89ff",
-   "imageUrl": "https://comoevent.com/img/gen/76d39f4b25f061.webp",
    "source": "baselocal",
    "start": "2026-12-05T21:00:00-06:00",
    "title": "Bret Barschak",
@@ -2899,7 +2897,6 @@
    "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 8:30 PM Show is at 9:00 PM ⭐ Headliner: Bret Barschak ⭐ Features: Becky Polacek & Mark West 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fay ",
    "end": "2026-12-05T22:30:00-06:00",
    "id": "e7935cd317a5087b",
-   "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
    "source": "arcadedistrict",
    "start": "2026-12-05T21:00:00-06:00",
    "title": "Saturday Night Comedy at The Tokyo Club",
@@ -3219,9 +3216,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
    ],
    "categories": [
     "sports",
@@ -3240,9 +3237,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
     "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
    ],
    "categories": [
     "family"
@@ -3537,8 +3534,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
    ],
    "categories": [
     "community"
@@ -3602,11 +3599,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
    ],
    "categories": [
     "arts",
@@ -3656,8 +3653,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
