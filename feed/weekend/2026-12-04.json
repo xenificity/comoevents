@@ -3085,19 +3085,14 @@
   },
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
+   "description": "This weekly Lorcana play session uses the Standard format and has a $5 entry fee.",
    "end": "2026-12-06T16:00:00-06:00",
    "id": "b8dbfcdf1579ba65",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-06T13:00:00-06:00",
    "title": "Hexagon Alley Lorcana Weekly Play",
    "venue": "Hexagon Alley"
@@ -3116,25 +3111,6 @@
    "venue": "McBaine Bur Oak"
   },
   {
-   "_slug": "drunch-at-itap-d682d7",
-   "alsoOn": [
-    "https://allevents.in/columbia/drunch-liquid-drag-brunch-musicals-itap-columbia/200031071669141"
-   ],
-   "categories": [
-    "nightlife",
-    "food"
-   ],
-   "category": "nightlife",
-   "description": "Grab your friends. Reserve a table. Come enjoy a new liquid brunch of fun coming to Columbia. Featuring some LGBTQIA+ Entertainment, Influencers, Drink Specials, and More! Your $12 ticket will get you 3 rounds of drag performances and the opportunity to purchase and sip your favorite beverages court",
-   "end": "2026-12-06T15:30:00-06:00",
-   "id": "d682d7982c626cb9",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab7f1cc47d5d2eab1083e6e/scaled_1152.jpg",
-   "source": "district",
-   "start": "2026-12-06T13:30:00-06:00",
-   "title": "DRUNCH at iTAP",
-   "venue": "iTAP"
-  },
-  {
    "_slug": "drunch-896cf5",
    "categories": [
     "nightlife",
@@ -3144,11 +3120,23 @@
    "description": "Enjoy a lively brunch featuring LGBTQIA+ entertainment, influencers, drink specials, and three rounds of drag performances. A $12 ticket includes the performances, with soda, beer, and mixed drinks available for purchase at the cash or credit bar. This is not a BYOB event.",
    "end": "2026-12-06T15:30:00-06:00",
    "id": "896cf55cbb7b8936",
-   "imageUrl": "https://comoevent.com/img/gen/93bbbbb414f73e.webp",
    "source": "baselocal",
    "start": "2026-12-06T13:30:00-06:00",
    "title": "Drunch",
    "venue": "iTAP"
+  },
+  {
+   "_slug": "drunch-liquid-drag-brunch-musicals-itap-columbia-d682d7",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "id": "d682d7982c626cb9",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8zYTY3OWQyZWJjNDI0ZDRiNDYzMGQxMjc4ZTU0YTk3MWU2NzFmYzcxMGU5NmM1ZmY0Y2NmZGM0ZjJlNDAyNWQ5LXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyP3Y9MTc5NDk5NjcwMQ.avif",
+   "source": "allevents",
+   "start": "2026-12-06T13:30:00-06:00",
+   "title": "Drunch: Liquid Drag Brunch- MUSICALS @iTAP (Columbia)",
+   "venue": "International Tap House - Columbia, MO"
   },
   {
    "_slug": "astrology-class-w-kacy-howell-0fc2f9",
@@ -3195,7 +3183,6 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
     "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
@@ -3249,8 +3236,7 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
     "sports",
@@ -3260,7 +3246,7 @@
    "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against Eastern Illinois! Tipoff is scheduled for 2:00 PM. Admission is free for all Mizzou students! Check in at the game on the Mizzou Tigers App to earn points towards Men's Basketball tickets!",
    "end": "2026-12-06T17:00:00-06:00",
    "id": "7471eb5df0d37bd6",
-   "imageUrl": "https://comoevent.com/img/gen/272f976d540b10.webp",
+   "imageUrl": "https://comoevent.com/img/gen/p-6ec984a6a90fc1.webp",
    "source": "engage",
    "start": "2026-12-06T14:00:00-06:00",
    "title": "Mizzou Women's Basketball vs Eastern Illinois",
@@ -3269,8 +3255,7 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3436,8 +3421,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
@@ -3629,9 +3614,9 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
@@ -3682,8 +3667,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"
