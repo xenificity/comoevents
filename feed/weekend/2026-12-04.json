@@ -2766,19 +2766,14 @@
   },
   {
    "_slug": "dad-rock-royale-1683de",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
-   ],
    "categories": [
-    "music"
+    "community"
    ],
-   "category": "music",
-   "description": "JPS Productions and Toys For Tots Presents · Dark Below as Nickelback, Chronokinesis as Three Days Grace, Lionsnake as Seether, and Concannon as Chevelle",
+   "category": "community",
+   "description": "Dad Rock Royale features Dark Below performing as Nickelback, Chronokinesis as Three Days Grace, Lionsnake as Seether, and Concannon as Chevelle. The show is all ages and is presented by JPS Productions and Toys For Tots.",
    "id": "1683de10123233f8",
-   "imageUrl": "https://comoevent.com/img/gen/p-50f12602eddc1d.webp",
-   "source": "bluenote",
+   "source": "baselocal",
    "start": "2026-12-05T19:30:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/jps-productions-and-toys-for-tots-columbia-missouri-12-05-2026/event/0600653E8C844AAB",
    "title": "Dad Rock Royale",
    "venue": "The Blue Note"
   },
@@ -2959,6 +2954,20 @@
    "venue": "Sager Reeves Gallery"
   },
   {
+   "_slug": "the-tempest-by-william-shakespeare-60efe2",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "60efe2b023782d02",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yNTlmYzc5MmYwZTI5MmUzOTg3OWFmMjZmMzkxYzVjZjQ2ODU4ODk3MjZmNjQwYjJiZmExYWNjM2I0YTVkZDg2LXJpbWctdzEyMDAtaDY3NS1kYzk4YzhkOC1nbWlyLmpwZz92PTE3OTU0NzIyMjg.avif",
+   "source": "allevents",
+   "start": "2026-12-06T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "The Tempest by William Shakespeare",
+   "venue": "Warehouse Theatre"
+  },
+  {
    "_slug": "yoga-at-partner-for-better-59e132",
    "categories": [
     "community"
@@ -3067,8 +3076,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-b8dbfc",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3130,18 +3139,6 @@
    "start": "2026-12-06T13:30:00-06:00",
    "title": "Drunch",
    "venue": "iTAP"
-  },
-  {
-   "_slug": "astrology-class-w-kacy-howell-0fc2f9",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "0fc2f942825d19a5",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kYTQ2NTVkMDNjMTg3OTYyNDJlYjA3ZGMwODJkYTE1Mzg1MjdiMTFkODlmZGU0OWM2YTNlZTRjNTQzNTljNzVhLXJpbWctdzgyMC1oMzEyLWRjZjhlOGU4LWdtaXI_dj0xNzk0MjMzMzI5.avif",
-   "source": "allevents",
-   "start": "2026-12-06T14:00:00-06:00",
-   "title": "Astrology Class w/ Kacy Howell"
   },
   {
    "_slug": "club-kid-68957b",
@@ -3230,8 +3227,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
-    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois"
+    "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
     "sports",
@@ -3250,8 +3247,8 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
     "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
@@ -3547,8 +3544,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
    ],
    "categories": [
     "community"
@@ -3612,10 +3609,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -3665,8 +3662,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
@@ -3675,7 +3672,7 @@
    "description": "CoMo Comedy Club Presents: · with Will O'Donnell",
    "end": "2026-12-06T22:00:00-06:00",
    "id": "0f12b1dd412e26b5",
-   "imageUrl": "https://comoevent.com/img/gen/p-50f12602eddc1d.webp",
+   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/02/DustinNickerson-Web.jpg",
    "source": "bluenote",
    "start": "2026-12-06T20:00:00-06:00",
    "ticketUrl": "https://www.ticketmaster.com/dustin-nickerson-columbia-missouri-08-09-2026/event/06006453CF3E8CCB",
