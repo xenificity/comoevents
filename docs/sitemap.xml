@@ -30,6 +30,7 @@
   <url><loc>https://comoevent.com/venues/cafe-berlin/</loc></url>
   <url><loc>https://comoevent.com/venues/the-blue-note/</loc></url>
   <url><loc>https://comoevent.com/venues/gunter-hans/</loc></url>
+  <url><loc>https://comoevent.com/venues/champions-drive/</loc></url>
   <url><loc>https://comoevent.com/venues/arrow-rock-lyceum-theatre/</loc></url>
   <url><loc>https://comoevent.com/venues/pierpont-general-store/</loc></url>
   <url><loc>https://comoevent.com/venues/southwell-complex/</loc></url>
@@ -61,11 +62,9 @@
   <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-games/</loc></url>
   <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
-  <url><loc>https://comoevent.com/venues/champions-drive/</loc></url>
   <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-united-methodist-church/</loc></url>
-  <url><loc>https://comoevent.com/venues/museum-of-art-and-archaeology/</loc></url>
   <url><loc>https://comoevent.com/venues/security-bank-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/skylark-bookshop/</loc></url>
   <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
@@ -84,8 +83,10 @@
   <url><loc>https://comoevent.com/venues/mu-health-care-pavilion-at-columbias-agriculture-park/</loc></url>
   <url><loc>https://comoevent.com/venues/murry-s/</loc></url>
   <url><loc>https://comoevent.com/venues/museum-of-anthropology/</loc></url>
+  <url><loc>https://comoevent.com/venues/museum-of-art-and-archaeology/</loc></url>
   <url><loc>https://comoevent.com/venues/rectangle-space-mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/restaurant-of-the-week/</loc></url>
+  <url><loc>https://comoevent.com/venues/rose-music-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/schnucks-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/strickland-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/strickland-hall-room-324/</loc></url>
@@ -113,6 +114,7 @@
   <url><loc>https://comoevent.com/venues/cafe-of-the-month/</loc></url>
   <url><loc>https://comoevent.com/venues/cafe-of-the-week/</loc></url>
   <url><loc>https://comoevent.com/venues/center-for-student-involvement-2500-mu-student-center/</loc></url>
+  <url><loc>https://comoevent.com/venues/century-21/</loc></url>
   <url><loc>https://comoevent.com/venues/city-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/clovers-natural-market-2100-chapel-plaza-ct-columbia-mo/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-childrens-center/</loc></url>
@@ -155,14 +157,13 @@
   <url><loc>https://comoevent.com/venues/mizzourec-south-courts/</loc></url>
   <url><loc>https://comoevent.com/venues/mu-student-center-2205ab/</loc></url>
   <url><loc>https://comoevent.com/venues/n201-and-n214-memorial-union/</loc></url>
-  <url><loc>https://comoevent.com/venues/naka-102/</loc></url>
+  <url><loc>https://comoevent.com/venues/naka-102-university-of-missouri-columbia-missouri-united-sta/</loc></url>
   <url><loc>https://comoevent.com/venues/natural-nail-care-salon/</loc></url>
   <url><loc>https://comoevent.com/venues/north-courts-mizzourec/</loc></url>
   <url><loc>https://comoevent.com/venues/novak-leadership-institute/</loc></url>
   <url><loc>https://comoevent.com/venues/pappo-s-pizzaria/</loc></url>
   <url><loc>https://comoevent.com/venues/regulation-como/</loc></url>
   <url><loc>https://comoevent.com/venues/restaurant-of-the-month/</loc></url>
-  <url><loc>https://comoevent.com/venues/rose-music-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/schlundt-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/scouting-adventure-center/</loc></url>
   <url><loc>https://comoevent.com/venues/serendipity/</loc></url>
@@ -231,8 +232,7 @@
   <url><loc>https://comoevent.com/e/dad-rock-royale-1683de/</loc></url>
   <url><loc>https://comoevent.com/e/pryor-junction-38ceb5/</loc></url>
   <url><loc>https://comoevent.com/e/bret-barschak-cc4fd3/</loc></url>
-  <url><loc>https://comoevent.com/e/yoga-at-partner-for-better-396e85/</loc></url>
-  <url><loc>https://comoevent.com/e/mahjong-at-the-museum-489e6c/</loc></url>
+  <url><loc>https://comoevent.com/e/mahjong-at-the-museum-of-art-archaeology-ba4a0f/</loc></url>
   <url><loc>https://comoevent.com/e/student-chamber-music-recital-630100/</loc></url>
   <url><loc>https://comoevent.com/e/barnes-and-noble-fundraiser-5ff7c0/</loc></url>
   <url><loc>https://comoevent.com/e/elsinore-b2a114/</loc></url>
@@ -384,7 +384,6 @@
   <url><loc>https://comoevent.com/e/club-kid-ac61d7/</loc></url>
   <url><loc>https://comoevent.com/e/craft-night-every-wednesday-881da6/</loc></url>
   <url><loc>https://comoevent.com/e/december-antiques-and-collectibles-auction-d89cde/</loc></url>
-  <url><loc>https://comoevent.com/e/dennis-layne-dive-bar-steak-night-with-elza-goodlow-829c51/</loc></url>
   <url><loc>https://comoevent.com/e/ensuring-your-digital-legacy-1fb304/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-b-d1c219/</loc></url>
   <url><loc>https://comoevent.com/e/heart-squad-meeting-e8a4a6/</loc></url>
@@ -550,7 +549,7 @@
   <url><loc>https://comoevent.com/e/tryps-theater-live-at-eleven-62b742/</loc></url>
   <url><loc>https://comoevent.com/e/pathfinder-society-smackdown-faa94b/</loc></url>
   <url><loc>https://comoevent.com/e/friends-of-the-columbia-public-library-lobby-book-sale-428c9b/</loc></url>
-  <url><loc>https://comoevent.com/e/holiday-maker-market-presented-by-second-chance-072238/</loc></url>
+  <url><loc>https://comoevent.com/e/holiday-maker-market-072238/</loc></url>
   <url><loc>https://comoevent.com/e/holy-smokes-mobile-meats-287a40/</loc></url>
   <url><loc>https://comoevent.com/e/locust-st-holiday-market-8f7640/</loc></url>
   <url><loc>https://comoevent.com/e/second-chance-shopping-event-0690c8/</loc></url>
@@ -1043,7 +1042,8 @@
   <url><loc>https://comoevent.com/e/next-stop-comedy-at-bur-oak-brewing-columbia-mo-c23277/</loc></url>
   <url><loc>https://comoevent.com/e/black-white-new-years-eve-celebration-834eac/</loc></url>
   <url><loc>https://comoevent.com/e/dead-new-years-ball-live-birdies-577e53/</loc></url>
-  <url><loc>https://comoevent.com/e/the-hooten-hallers-nye-11e06f/</loc></url>
+  <url><loc>https://comoevent.com/e/the-hooten-hallers-nye-121bec/</loc></url>
+  <url><loc>https://comoevent.com/e/the-hooten-hallers-nye-with-medicine-rope-long-gone-gabe-11e06f/</loc></url>
   <url><loc>https://comoevent.com/e/werwulf-b77495/</loc></url>
   <url><loc>https://comoevent.com/e/lakshmi-abhishekam-3d1d8a/</loc></url>
   <url><loc>https://comoevent.com/e/staci-linthacum-63592f/</loc></url>
