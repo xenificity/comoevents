@@ -2242,6 +2242,21 @@
    "venue": "Valhalla's Gate"
   },
   {
+   "_slug": "6th-annual-christmas-at-pierpont-5131dd",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "The most wonderful time of year is FINALLY HERE!! Santa’s coming back to Pierpont! Please join us for our 6th Annual Christmas at Pierpont Event and get your picture taken with Santa! Mrs. Claus and her Elf will also be there for her special Christmas Cookie decorating! And…..of course, we will have",
+   "end": "2026-12-05T17:00:00-06:00",
+   "id": "5131dd59a1552c95",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/11/Christmas-at-Pierpont.jpg",
+   "source": "visitcolumbia",
+   "start": "2026-12-05T14:00:00-06:00",
+   "title": "6th Annual Christmas at Pierpont",
+   "venue": "Pierpont"
+  },
+  {
    "_slug": "bhagwad-gita-class-4c9880",
    "categories": [
     "religious",
@@ -2281,24 +2296,6 @@
    "source": "baselocal",
    "start": "2026-12-05T14:00:00-06:00",
    "title": "Christmas",
-   "venue": "Pierpont General Store"
-  },
-  {
-   "_slug": "christmas-at-pierpont-5131dd",
-   "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/"
-   ],
-   "categories": [
-    "family"
-   ],
-   "category": "family",
-   "description": "With Stacey Swalla and Associates. Pictures with Santa, cookie decorating with Mrs. Claus, and face painting. One complimentary hot chocolate or holiday drink per person.",
-   "end": "2026-12-05T17:00:00-06:00",
-   "id": "5131dd59a1552c95",
-   "imageUrl": "https://www.pierpontstore.com/assets/patio.webp",
-   "source": "pierpont",
-   "start": "2026-12-05T14:00:00-06:00",
-   "title": "Christmas at Pierpont",
    "venue": "Pierpont General Store"
   },
   {
@@ -2613,7 +2610,6 @@
    "description": "Enjoy a photo with the Grinch, who will collect cash or Venmo donations in exchange for photos. All donations will benefit Children’s Miracle Network and University of Missouri Children’s Hospital.",
    "end": "2026-12-05T20:00:00-06:00",
    "id": "f226ab28f4d9b5b1",
-   "imageUrl": "https://comoevent.com/img/gen/ae9bed12ff7308.webp",
    "source": "baselocal",
    "start": "2026-12-05T19:00:00-06:00",
    "title": "Grinch Photo Night",
@@ -2658,16 +2654,11 @@
   },
   {
    "_slug": "mumc-concert-series-holiday-brass-488148",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
-   ],
    "categories": [
     "music",
     "religious"
    ],
    "category": "music",
-   "description": "Tickets and more info: https://moumc.org/concert-series",
-   "end": "2026-12-05T19:00:00-06:00",
    "id": "488148c6a7e5dfc6",
    "price": "Adults $20, students and children free",
    "source": "moumc",
@@ -2752,8 +2743,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
    ],
    "categories": [
     "music"
@@ -3141,18 +3132,6 @@
    "venue": "iTAP"
   },
   {
-   "_slug": "astrology-class-w-kacy-howell-0fc2f9",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "0fc2f942825d19a5",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kYTQ2NTVkMDNjMTg3OTYyNDJlYjA3ZGMwODJkYTE1Mzg1MjdiMTFkODlmZGU0OWM2YTNlZTRjNTQzNTljNzVhLXJpbWctdzgyMC1oMzEyLWRjZjhlOGU4LWdtaXI_dj0xNzk0MjMzMzI5.avif",
-   "source": "allevents",
-   "start": "2026-12-06T14:00:00-06:00",
-   "title": "Astrology Class w/ Kacy Howell"
-  },
-  {
    "_slug": "club-kid-68957b",
    "categories": [
     "arts"
@@ -3185,8 +3164,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
    ],
    "categories": [
     "music"
@@ -3239,9 +3218,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020",
     "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
    ],
    "categories": [
     "sports",
@@ -3260,9 +3239,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3429,8 +3408,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
    ],
    "categories": [
     "food"
@@ -3448,6 +3427,9 @@
   },
   {
    "_slug": "squishy-menorah-lighting-gelt-drop-6a05b5",
+   "alsoOn": [
+    "https://allevents.in/columbia/public-menorah-lighting-and-gelt-drop/200031075689542"
+   ],
    "categories": [
     "family"
    ],
@@ -3554,8 +3536,8 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more",
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000"
+    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
     "community"
@@ -3619,11 +3601,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://engage.missouri.edu/MNMI/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/rsvp?id=450118"
+    "https://engage.missouri.edu/MNMI/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -3673,8 +3655,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"
