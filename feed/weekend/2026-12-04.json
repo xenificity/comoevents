@@ -3141,6 +3141,18 @@
    "venue": "iTAP"
   },
   {
+   "_slug": "astrology-class-w-kacy-howell-0fc2f9",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "0fc2f942825d19a5",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kYTQ2NTVkMDNjMTg3OTYyNDJlYjA3ZGMwODJkYTE1Mzg1MjdiMTFkODlmZGU0OWM2YTNlZTRjNTQzNTljNzVhLXJpbWctdzgyMC1oMzEyLWRjZjhlOGU4LWdtaXI_dj0xNzk0MjMzMzI5.avif",
+   "source": "allevents",
+   "start": "2026-12-06T14:00:00-06:00",
+   "title": "Astrology Class w/ Kacy Howell"
+  },
+  {
    "_slug": "club-kid-68957b",
    "categories": [
     "arts"
@@ -3173,8 +3185,8 @@
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6",
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
+    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928",
+    "https://columbiamo.macaronikid.com/events/6b011ca84eb9a7b9ac8a5be6"
    ],
    "categories": [
     "music"
@@ -3247,9 +3259,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
+    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
    ],
    "categories": [
     "family"
@@ -3416,8 +3428,8 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435",
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market"
+    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
+    "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
@@ -3609,10 +3621,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://engage.missouri.edu/rsvp?id=450118",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
-    "https://engage.missouri.edu/rsvp?id=450118"
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
     "arts",
@@ -3662,8 +3674,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"
