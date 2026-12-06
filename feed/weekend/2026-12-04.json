@@ -1510,8 +1510,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-3204bd",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#winter-farmers-market"
+    "https://baselocal.com/mo/columbia/events/#winter-farmers-market",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food"
@@ -1592,8 +1592,9 @@
   {
    "_slug": "holiday-open-house-presented-by-state-historical-society-of-02e039",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house",
-    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2"
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house-2",
+    "https://www.visitcolumbiamo.com/event/state-historical-society-of-missouri-holiday-open-house/",
+    "https://baselocal.com/mo/columbia/events/#holiday-open-house"
    ],
    "categories": [
     "family"
@@ -1955,13 +1956,17 @@
   },
   {
    "_slug": "unwrap-your-homeownership-dreams-35c8e9",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/unwrap-your-homeownership-dreams-homebuyers-class/"
    ],
-   "category": "community",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
    "description": "DW Collective offers a free homebuying class where you can learn, ask questions, and get prepared for the homebuying process.",
    "end": "2026-12-05T13:00:00-06:00",
    "id": "35c8e90726ad2d61",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Unwrap-your-Homeownership-Dreams-a-December-Homebuyers-Class.jpg",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T11:00:00-06:00",
@@ -2280,10 +2285,13 @@
   },
   {
    "_slug": "christmas-at-pierpont-5131dd",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/christmas-at-pierpont/"
    ],
-   "category": "community",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
    "description": "With Stacey Swalla and Associates. Pictures with Santa, cookie decorating with Mrs. Claus, and face painting. One complimentary hot chocolate or holiday drink per person.",
    "end": "2026-12-05T17:00:00-06:00",
    "id": "5131dd59a1552c95",
@@ -2649,10 +2657,26 @@
    "venue": "Leadership Auditorium"
   },
   {
-   "_slug": "ponies-improv-holiday-hangover-08550c",
+   "_slug": "mumc-concert-series-holiday-brass-488148",
    "alsoOn": [
-    "https://events.ticketleap.com/events/talkinghorse/ponies-improv-holiday-hangover"
+    "https://columbiamo.macaronikid.com/events/6a74e04f458de1b0a25b9cd7"
    ],
+   "categories": [
+    "music",
+    "religious"
+   ],
+   "category": "music",
+   "description": "Tickets and more info: https://moumc.org/concert-series",
+   "end": "2026-12-05T19:00:00-06:00",
+   "id": "488148c6a7e5dfc6",
+   "price": "Adults $20, students and children free",
+   "source": "moumc",
+   "start": "2026-12-05T19:00:00-06:00",
+   "title": "MUMC Concert Series: Holiday Brass",
+   "venue": "Missouri United Methodist Church"
+  },
+  {
+   "_slug": "ponies-improv-holiday-hangover-08550c",
    "categories": [
     "arts"
    ],
@@ -2661,12 +2685,9 @@
    "end": "2026-12-05T22:00:00-06:00",
    "id": "08550c13825fd45b",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7856b7eb123f9bec195/scaled_1152.jpg",
-   "price": "$11.55",
    "source": "district",
    "start": "2026-12-05T19:00:00-06:00",
-   "ticketUrl": "https://events.ticketleap.com/events/talkinghorse/ponies-improv-holiday-hangover",
-   "title": "Ponies Improv: Holiday Hangover",
-   "venue": "Talking Horse Productions"
+   "title": "Ponies Improv: Holiday Hangover"
   },
   {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-3de373",
@@ -2731,8 +2752,8 @@
   {
    "_slug": "dad-rock-royale-1683de",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1492/1796518800000",
-    "https://baselocal.com/mo/columbia/events/#dad-rock-royale"
+    "https://baselocal.com/mo/columbia/events/#dad-rock-royale",
+    "https://tockify.com/the.district.cid/detail/1492/1796518800000"
    ],
    "categories": [
     "music"
@@ -3218,6 +3239,7 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/",
     "https://calendar.missouri.edu/athletics/event/20565-womens-basketball-missouri-vs-eastern-illinois",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454020"
    ],
@@ -3238,9 +3260,9 @@
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
    "alsoOn": [
-    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925",
     "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio",
-    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258"
+    "https://columbiamo.macaronikid.com/events/6b026f7b6893468e47d2f258",
+    "https://allevents.in/columbia/kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio/100002005210613925"
    ],
    "categories": [
     "family"
@@ -3426,9 +3448,6 @@
   },
   {
    "_slug": "squishy-menorah-lighting-gelt-drop-6a05b5",
-   "alsoOn": [
-    "https://allevents.in/columbia/public-menorah-lighting-and-gelt-drop/200031075689542"
-   ],
    "categories": [
     "family"
    ],
@@ -3600,10 +3619,11 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/rsvp?id=450118",
     "https://engage.missouri.edu/MNMI/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://engage.missouri.edu/rsvp?id=450118"
    ],
    "categories": [
     "arts",
@@ -3653,8 +3673,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
    ],
    "categories": [
     "arts"
