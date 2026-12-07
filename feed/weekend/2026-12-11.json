@@ -210,12 +210,13 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me-2",
     "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me",
     "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
-    "https://baselocal.com/mo/columbia/events/#she-loves-me"
+    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -250,8 +251,8 @@
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
     "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
-    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota",
-    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757"
+    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
+    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
    ],
    "categories": [
     "family"
@@ -284,10 +285,9 @@
    "venue": "Columbia Public Library"
   },
   {
-   "_slug": "free-cookies-photos-with-santa-d437b0",
+   "_slug": "cookies-photos-with-santa-d437b0",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
-    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
     "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/"
    ],
    "categories": [
@@ -295,15 +295,15 @@
     "food"
    ],
    "category": "family",
-   "description": "It’s the most wonderful time of the year! Bring the whole family and join us for an afternoon of holiday fun at our Cookies & Photos with Santa event!",
+   "description": "Celebrate the season at a free, family-friendly gathering featuring photo opportunities with Santa, tasty cookies, and engaging activities for kids. Expect a festive atmosphere filled with holiday spirit. The event is open to the public and welcomes families and friends to make cheerful memories to…",
    "end": "2026-12-11T19:00:00-06:00",
    "id": "d437b0a5cfe65847",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xOTU4YTljODcxM2Q5ZGRlZjgzMDc1NmQxMzU2MzM4OWUyZmI0MWVhMmRkZDQwNzQ5NGM5NWU4Yzc3MDMyMWU1LXJpbWctdzEyMDAtaDY3NS1kY2U4ZThkOC1nbWlyP3Y9MTc5MjExNjQwOA.avif",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Cookies-and-Photos-with-Santa-at-Century-21.jpg",
    "price": "Free",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-11T15:00:00-06:00",
-   "title": "✨🎅 FREE! Cookies & Photos with Santa 🍪📸🎄",
-   "venue": "Century 21"
+   "title": "Cookies & Photos with Santa",
+   "venue": "Century 21 Community"
   },
   {
    "_slug": "billy-hinsons-old-school-bbq-acb3df",
@@ -469,8 +469,8 @@
   {
    "_slug": "friday-night-commander-at-hexagon-alley-8fd13b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander",
-    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley",
+    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
    ],
    "categories": [
     "sports"
@@ -605,15 +605,21 @@
   },
   {
    "_slug": "candlelight-holiday-ae94eb",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/candlelight-holiday/200031032421404"
    ],
-   "category": "community",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Enjoy a holiday concert featuring flute and piano, a clarinet, violin, and piano trio, piano duos, organ and piano selections, and a festive work for two pianos played by eight hands. The program includes music by Edward MacDowell, Hector Berlioz, Paul Schoenfeld, Johann Strauss, Katherine Wright,…",
    "id": "ae94ebbb9659319e",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82NTJhZjk2NzE5MjYyYjM3NDc2YzkwNTg2MTMxZjMzODMxMGNmNmM4MmFkMmFjZWIzOTg0YTNkNmUyZWFlNzUzLXJpbWctdzEwMDAtaDY2Ny1kYzA4MDgwOC1nbWlyP3Y9MTc5NDQ5NjU2NA.avif",
-   "source": "allevents",
+   "price": "Free",
+   "source": "baselocal",
    "start": "2026-12-11T18:15:00-06:00",
-   "title": "Candlelight Holiday"
+   "title": "Candlelight Holiday",
+   "venue": "First Baptist Church of Columbia"
   },
   {
    "_slug": "lakshmi-sahasranama-and-kumkuma-archana-b113fe",
@@ -633,19 +639,27 @@
   },
   {
    "_slug": "annual-handbell-christmas-concert-e0b463",
+   "alsoOn": [
+    "https://allevents.in/columbia/annual-handbell-christmas-concert/200031066491814"
+   ],
    "categories": [
     "music"
    ],
    "category": "music",
+   "description": "Enjoy a Christmas concert presented by the Calvary Handbell Ensemble, featuring handbell arrangements of beloved holiday tunes. Admission is free, and donations are optional, with contributions going to the local Food Bank. A reception will follow in the narthex outside the sanctuary.",
+   "end": "2026-12-11T20:00:00-06:00",
    "id": "e0b46310f61b01db",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9hOWViZThiODU1ZDc2MzVlNjNjYjM5OTkyN2MzZmUyYTMxOGU2NDU3Y2RlNWRhNmQ4M2UyMTM0OGY5YjJjOWE2LXJpbWctdzc1NC1oOTYwLWRjMDgwODA4LWdtaXI_dj0xNzk0OTQ0NDEz.avif",
-   "source": "allevents",
+   "price": "Free",
+   "source": "baselocal",
    "start": "2026-12-11T19:00:00-06:00",
-   "title": "Annual Handbell Christmas Concert"
+   "title": "Annual Handbell Christmas Concert",
+   "venue": "Calvary Episcopal Church"
   },
   {
    "_slug": "live-at-the-tokyo-club-echo-auctorati-improv-comedy-competit-22f411",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#live-at-the-tokyo-club-echo-auctorati-improv-comedy-competition",
     "https://thearcadedistrict.org/"
    ],
    "categories": [
@@ -675,6 +689,20 @@
    "start": "2026-12-11T19:00:00-06:00",
    "title": "Pearls of Production Conference - Dr. Temple Grandin Keynote",
    "venue": "Trowbridge"
+  },
+  {
+   "_slug": "the-lion-in-winter-85bd43",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "end": "2026-12-11T21:00:00-06:00",
+   "id": "85bd430e3f0bf4ed",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-11T19:00:00-06:00",
+   "title": "The Lion in Winter"
   },
   {
    "_slug": "violet-s-songbird-studio-music-party-student-showcase-0bf3f1",
@@ -752,7 +780,8 @@
   {
    "_slug": "william-clark-green-f9c49c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b0b19f939e4e9fb46d3859b"
+    "https://columbiamo.macaronikid.com/events/6b0b19f939e4e9fb46d3859b",
+    "https://baselocal.com/mo/columbia/events/#william-clark-green"
    ],
    "categories": [
     "music"
@@ -771,7 +800,8 @@
   {
    "_slug": "hundreds-of-beavers-2dea4e",
    "alsoOn": [
-    "https://allevents.in/columbia/hundreds-of-beavers/200031191650103"
+    "https://allevents.in/columbia/hundreds-of-beavers/200031191650103",
+    "https://baselocal.com/mo/columbia/events/#hundreds-of-beavers"
    ],
    "categories": [
     "arts"
@@ -821,43 +851,23 @@
    "venue": "Fine Arts Building"
   },
   {
-   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
+   "_slug": "holiday-pet-photos-with-santa-1d2379",
+   "alsoOn": [
+    "https://allevents.in/columbia/holiday-pet-photos-with-santa-at-r-veterinary-columbia/200031112499243"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "id": "bfbf086962801b91",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
-   "source": "allevents",
-   "start": "2026-12-12T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Deep Stretch Yoga with Luna"
-  },
-  {
-   "_slug": "lavender-holiday-shopping-visit-us-saturday-at-the-columbia-488dcc",
-   "categories": [
-    "food"
-   ],
-   "category": "food",
-   "id": "488dcc908c30c373",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
-   "source": "allevents",
-   "start": "2026-12-12T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "💜 Lavender holiday shopping! Visit us Saturday at the Columbia Farmers Market 💜",
-   "venue": "Columbia Farmers Market"
-  },
-  {
-   "_slug": "holiday-pet-photos-with-santa-at-r-veterinary-columbia-1d2379",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
+   "description": "Celebrate the holidays with your pets during a cheerful morning featuring free holiday pet photos captured by Lindsey Webster Photography and a special visit from Santa. Pets of all camera-confidence levels are welcome to take part in the festive memories.",
+   "end": "2026-12-12T12:00:00-06:00",
    "id": "1d2379a29c15c09b",
-   "imageUrl": "https://comoevent.com/img/gen/4cd6aeee2b7475.webp",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/c997d843afcba7.webp",
+   "price": "Free",
+   "source": "baselocal",
    "start": "2026-12-12T08:00:00-06:00",
-   "title": "Holiday Pet Photos with Santa at R Veterinary - Columbia"
+   "title": "Holiday Pet Photos with Santa",
+   "venue": "R Veterinary"
   },
   {
    "_slug": "quizbowl-tournament-192f6e",
@@ -917,6 +927,24 @@
    "title": "Breakfast with Santa"
   },
   {
+   "_slug": "lavender-holiday-shopping-visit-us-488dcc",
+   "alsoOn": [
+    "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Browse locally grown and handcrafted lavender gifts, including aromatherapy, bath and body products, culinary creations, teas, sachets, and more. It is a chance to find holiday gifts and pick up something for yourself, too.",
+   "end": "2026-12-12T12:00:00-06:00",
+   "id": "488dcc908c30c373",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
+   "source": "baselocal",
+   "start": "2026-12-12T09:00:00-06:00",
+   "title": "Lavender holiday shopping! Visit us",
+   "venue": "Columbia Farmers Market"
+  },
+  {
    "_slug": "mizzou-open-badminton-tournament-2026-305ad9",
    "alsoOn": [
     "https://engage.missouri.edu/BadmintonClub/rsvp?id=454245"
@@ -938,8 +966,9 @@
   {
    "_slug": "saturday-market-winter-4f77f9",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food"
@@ -957,16 +986,21 @@
   },
   {
    "_slug": "submission-challenge-columbia-mo-0f82dc",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/submission-challenge-columbia-mo/200029253505257"
    ],
-   "category": "community",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Submission Challenge brings a submission-only Jiu-Jitsu tournament to Columbia, MO at The MAC Missouri Athletic Center. This open-invite event features gi and no-gi brackets in a double-elimination format designed to maximize mat time. Youth, teen, and adult competitors are welcome, with men’s and…",
+   "end": "2026-12-12T16:00:00-06:00",
    "id": "0f82dc1eb9e9d06f",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hZDJmMDBlODJjYjEwYWU2NGYzZTY4MjAwODc1ZWUwMjVmNTFiMjk3YmE4NDllNmEzOGFjNzExOTQ5OTBjNjM1LXJpbWctdzEyMDAtaDQ1MC1kYzA4MDgwOC1nbWlyP3Y9MTc5NTk5MTU4Mw.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-12T09:00:00-06:00",
    "title": "Submission Challenge Columbia , MO",
-   "venue": "The MAC (Missouri Athletic Center)"
+   "venue": "The MAC"
   },
   {
    "_slug": "winter-wonderland-at-the-scouting-adventure-center-7e35a9",
@@ -1043,17 +1077,23 @@
    "venue": "Day 1"
   },
   {
-   "_slug": "columbia-comic-toy-pokemon-show-free-event-columbia-mall-dec-5313d6",
+   "_slug": "columbia-comic-toy-pokemon-show-5313d6",
+   "alsoOn": [
+    "https://allevents.in/columbia/columbia-comic-toy-and-pokemon-show-free-event-columbia-mall-dec-12-13/200029874474734"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
+   "description": "Columbia Mall hosts a free pop culture showcase presented by Quad Con. Explore five decades of fandom in one place with vintage video games, comic books, toys, trading cards, artwork, and other collectibles. The event takes place during standard mall hours. Additional details will be shared on the…",
+   "end": "2026-12-13T16:00:00-06:00",
    "id": "5313d6c79e93506b",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNzYwZDQ0NjVjZjQwNzI1NmEzOGYxZDRhZTFiNTg0ZTYxN2ZmYzc5M2ZkYWU3ODFhYjE0MzAzNjgwNTgwMzc4NS1yaW1nLXcxMjAwLWg2MjgtZGM4ODg4ODgtZ21pcj92PTE3OTYwNTkxNjU.avif",
-   "source": "allevents",
+   "price": "Free",
+   "source": "baselocal",
    "start": "2026-12-12T10:00:00-06:00",
-   "title": "Columbia Comic, Toy, & Pokemon Show - Free Event @ Columbia Mall Dec 12-13",
-   "venue": "Columbia Mall, Columbia, Missouri"
+   "title": "Columbia Comic, Toy, & Pokemon Show",
+   "venue": "Columbia Mall"
   },
   {
    "_slug": "free-family-event-holidays-through-time-6dda1b",
@@ -1072,6 +1112,9 @@
   },
   {
    "_slug": "gentle-yoga-with-rebecca-peters-wellness-12766b",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#gentle-yoga-with-rebecca-peters-wellness"
+   ],
    "categories": [
     "community"
    ],
@@ -1103,6 +1146,9 @@
   },
   {
    "_slug": "kidsight-vision-screening-170037",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#kidsight-vision-screening"
+   ],
    "categories": [
     "family"
    ],
@@ -1119,13 +1165,19 @@
   },
   {
    "_slug": "merry-made-acola-holiday-market-99115d",
+   "alsoOn": [
+    "https://allevents.in/columbia/merry-and-made-acola-holiday-market/200031059300950"
+   ],
    "categories": [
+    "nightlife",
     "food"
    ],
-   "category": "food",
+   "category": "nightlife",
+   "description": "Explore a cozy holiday market featuring handmade goods from local artists and live performances by local musicians. Acola Coffee will provide a coffee bar, and shoppers can find last-minute holiday gifts while supporting the community.",
+   "end": "2026-12-12T14:00:00-06:00",
    "id": "99115d49764e2fec",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zNWMzY2RlOGE3ZTgxODdkYWZlYTBlZWUzZDFiYmE0MmM2Y2Y5NmQ5Njc0NDBkNzhmN2NmMTUzNzkyNWRlYjlmLXJpbWctdzcyMC1oOTExLWRjOTg2ODI4LWdtaXI_dj0xNzk0ODYyMTMw.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-12T10:00:00-06:00",
    "title": "Merry & Made Acola Holiday Market",
    "venue": "Acola Coffee Company"
@@ -1168,22 +1220,28 @@
   {
    "_slug": "visit-with-santa-67045d",
    "alsoOn": [
-    "https://allevents.in/columbia/visit-with-santa/200030981346237"
+    "https://allevents.in/columbia/visit-with-santa/200030981346237",
+    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Ho, ho, ho! Santa is coming to Hy-Vee! Bring the kiddos for a special visit with Santa, snap a festive photo and share a little holiday cheer. M…",
+   "description": "Bring the kids for a festive visit with Santa, take a holiday photo, and share some seasonal cheer. Make special holiday memories together.",
    "end": "2026-12-12T13:00:00-06:00",
    "id": "67045dd5517b5358",
-   "imageUrl": "https://comoevent.com/img/gen/7b522875dd1a53.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy82MTg3OThiODllN2M0ZWM4ZTU1MTU0NmVhZmI1YzBiODYwODM4YTViYzRlYmU3YzFkN2YxNzZhY2E4OGYzZWJjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjE5Nw.avif",
+   "source": "baselocal",
    "start": "2026-12-12T10:00:00-06:00",
-   "title": "Visit with Santa"
+   "title": "Visit with Santa",
+   "venue": "Hy-Vee"
   },
   {
    "_slug": "deep-stretch-yoga-w-luna-0d14b2",
+   "alsoOn": [
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210",
+    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna"
+   ],
    "categories": [
     "community"
    ],
@@ -1214,26 +1272,35 @@
    "venue": "Champions Drive"
   },
   {
-   "_slug": "winter-wonderland-drag-trivia-brunch-8c4497",
+   "_slug": "trivia-brunch-winter-wonderland-edition-with-nclusion-plus-h-8c4497",
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/winter-wonderland-drag-trivia-brunch/"
+   ],
    "categories": [
     "nightlife",
+    "family",
     "food"
    ],
    "category": "nightlife",
-   "description": "Frosty Fun. Fabulous Queens. Festive Trivia! Baby, it’s cold outside, but things are heating up at Hexagon Alley in Columbia! Get ready to sleigh your Saturday morning at Trivia & Drag Brunch: Winter Wonderland on December 12th, hosted by the fabulous Faye King, Miss Gay City of Columbia USoA 2025! ",
+   "description": "Enjoy a family-friendly brunch featuring winter-themed trivia and drag performances hosted by Faye King, Miss Gay City of Columbia USofA 2025, with special guests Alexxa Pro, Mid-MO Pride Youth Royalty 2025, and Amazing Grace, Miss Gay St. Louis USofA 2025. Food and drinks are available for purchas…",
    "end": "2026-12-12T13:00:00-06:00",
    "id": "8c449776cf1f719c",
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/884480266_1489296813073002_5332088116325631513_n.jpg",
-   "source": "visitcolumbia",
+   "source": "baselocal",
    "start": "2026-12-12T10:30:00-06:00",
-   "title": "Winter Wonderland: Drag Trivia & Brunch"
+   "title": "Trivia & Brunch: Winter Wonderland Edition with Nclusion Plus @Hexagon Alley (Columbia)",
+   "venue": "Hexagon Alley"
   },
   {
    "_slug": "bottomless-mimosas-at-gunter-hans-eaf238",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#bottomless-mimosas-at-g-nter-hans"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
+   "description": "Bottomless mimosas are offered at Günter Hans in Columbia, Missouri.",
    "end": "2026-12-12T13:00:00-06:00",
    "id": "eaf238a9597930a2",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6894cffde04ad459f9937f56/scaled_1152.jpg",
@@ -1245,36 +1312,47 @@
   {
    "_slug": "cookies-with-santa-20b1a8",
    "alsoOn": [
-    "https://allevents.in/columbia/cookies-with-santa/200030995093531"
+    "https://allevents.in/columbia/cookies-with-santa/200030995093531",
+    "https://columbiamo.macaronikid.com/events/6af1aae2c159917f3a42cf25"
    ],
    "categories": [
+    "music",
+    "arts",
     "family"
    ],
-   "category": "family",
-   "description": "-FREE EVENT- Join us Dec 12th 11-3pm to take pics with Santa Claus & enjoy some cookies & milk. We will have Ines with Face Painting and Gerry doin…",
+   "category": "music",
+   "description": "Enjoy free photos with Santa, cookies and milk, face painting, balloon art, and a coloring corner. Funnel cakes will also be available for purchase from Harrisburg H-Band, with proceeds supporting the band’s travel needs, equipment, and uniform upkeep.",
    "end": "2026-12-12T15:00:00-06:00",
    "id": "20b1a8180c8e18f0",
-   "imageUrl": "https://comoevent.com/img/gen/e62221c0cea06a.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xNDVjMzBmOWQ1MmZjYmM3Njk4NTIzMDhiMzFhMjk2M2ViZjdiOTExN2FjZDM0MzUyZmFiYTY5ZWMzZDZmYmEzLXJpbWctdzExOTUtaDg5Ni1kYzA4Mjg1OC1nbWlyP3Y9MTc5NDA4MDc5MQ.avif",
+   "price": "Free",
+   "source": "baselocal",
    "start": "2026-12-12T11:00:00-06:00",
-   "title": "Cookies with Santa"
+   "title": "Cookies with Santa🎅🏼"
   },
   {
    "_slug": "cousins-maine-lobster-at-lowe-s-home-improvement-columbia-mo-b00c4a",
+   "alsoOn": [
+    "https://allevents.in/columbia/cousins-maine-lobster-at-lowes-home-improvement-columbia-mo/200031104522434"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
+   "description": "Cousins Maine Lobster is bringing Maine lobster offerings to the Lowe’s in Columbia. Debit cards, credit cards, and Apple Pay are accepted. Customers can order directly at the truck, and mobile ordering may be available through the app for posted events, with availability sometimes limited.",
+   "end": "2026-12-12T19:00:00-06:00",
    "id": "b00c4ab19f5241fc",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMzg4ZjVlMTI2ODhkMjAzOTcwNGEyNDIxOGM0ZTNhZTU3OGIyZWJjNzZjODQ5ZmFiMzkxOTRjMjQ1N2ZiNDAyMC1yaW1nLXcxMjAwLWg4MDAtZGNjODM4MzgtZ21pcj92PTE3OTU0MjQzNzQ.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-12T11:00:00-06:00",
-   "title": "Cousins Maine Lobster at Lowe's Home Improvement (COLUMBIA, MO)"
+   "title": "Cousins Maine Lobster at Lowe's Home Improvement (COLUMBIA, MO)",
+   "venue": "Lowe's"
   },
   {
    "_slug": "how-the-grinch-stole-christmas-adff6a",
    "alsoOn": [
     "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959",
+    "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas",
     "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1"
    ],
    "categories": [
@@ -1293,6 +1371,9 @@
   },
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-2ff113",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays-at-hexagon-alley"
+   ],
    "categories": [
     "family"
    ],
@@ -1309,7 +1390,8 @@
   {
    "_slug": "pet-photos-with-santa-lizzi-roccos-41a98f",
    "alsoOn": [
-    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247"
+    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247",
+    "https://baselocal.com/mo/columbia/events/#santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue"
    ],
    "categories": [
     "family"
@@ -1341,6 +1423,22 @@
    "start": "2026-12-12T11:00:00-06:00",
    "title": "Pictures With Santa at The Kitchen Grill & Games",
    "venue": "The Kitchen Grill & Games"
+  },
+  {
+   "_slug": "pop-up-with-babylon-taste-e6b64d",
+   "categories": [
+    "food",
+    "religious"
+   ],
+   "category": "food",
+   "description": "Meet an Iraqi food truck based in Columbia and explore the dishes on its menu. The pop-up may be canceled if temperatures fall below 35 degrees.",
+   "end": "2026-12-12T14:00:00-06:00",
+   "id": "e6b64d7db0704487",
+   "imageUrl": "https://comoevent.com/img/gen/7318b104ec352d.webp",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Pop Up with Babylon Taste",
+   "venue": "Clovers Natural Market on Chapel Hill"
   },
   {
    "_slug": "santa-paws-32afd3",
@@ -1379,18 +1477,26 @@
   },
   {
    "_slug": "sleigh-all-day-holiday-market-5c56f7",
+   "alsoOn": [
+    "https://allevents.in/columbia/sleigh-all-day-holiday-market/200031023441153"
+   ],
    "categories": [
     "food"
    ],
    "category": "food",
+   "description": "Enjoy holiday shopping alongside great food and delicious sweet treats.",
+   "end": "2026-12-12T16:00:00-06:00",
    "id": "5c56f787175c6ed8",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9jNWViOTgwZGYyYWY1Zjk5NmQyZDI0Zjg1ZDgwMTY0NWJkNDEzMDhlOWQ3MWQ0NWU3YjFlZDNkZGUzOTJlMWUzLXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTQzOTY3NzM.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-12T11:00:00-06:00",
    "title": "Sleigh All Day Holiday Market"
   },
   {
    "_slug": "tryps-theater-live-at-eleven-62b742",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#tryps-theater-live-at-eleven"
+   ],
    "categories": [
     "arts",
     "family",
@@ -1441,12 +1547,14 @@
   {
    "_slug": "holiday-maker-market-072238",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
+    "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
     "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html",
-    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
+    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
+    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/"
    ],
    "categories": [
-    "food"
+    "food",
+    "family"
    ],
    "category": "food",
    "description": "Shop Local, Shop Handmade, Support Rescue! Join us for the Second Chance Holiday Makers Market on Saturday, December 12, from 12–4 PM at Pierpont General Store! Get holiday shopping done while supporting a great cause! We’ll have: Local handmade vendors** with unique gifts and goodies Adoptable dogs",
@@ -1461,6 +1569,9 @@
   },
   {
    "_slug": "k-k-co-winter-holiday-party-holiday-shopping-hot-cocoa-in-co-f50207",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#k-and-k-co-winter-holiday-party-holiday-shopping-hot-cocoa-and-giveaways-in-columbia-mo"
+   ],
    "categories": [
     "party",
     "nightlife"
@@ -1478,15 +1589,22 @@
   },
   {
    "_slug": "locust-st-holiday-market-8f7640",
+   "alsoOn": [
+    "https://allevents.in/columbia/locust-st-holiday-market/200031088206308"
+   ],
    "categories": [
+    "music",
     "food"
    ],
-   "category": "food",
+   "category": "music",
+   "description": "Browse local vendors and find special deals on vintage Coach bags, records, and more at the first Locust Street Holiday Market. Live music may also be part of the market.",
+   "end": "2026-12-12T19:00:00-06:00",
    "id": "8f7640c14d4d6b9e",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80YTA4NmQwNmYwOGE3MzJmZGYzYmMxNmIyNDY1Y2M0ZTJiNDU5ZTljZWI3YmQyMmFkNWRhZGM3ZWQzZjZiOWJmLXJpbWctdzEyMDAtaDE1OTYtZGMzODI4MjgtZ21pcj92PTE3OTUxODI2MDg.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-12T12:00:00-06:00",
-   "title": "LOCUST ST. HOLIDAY MARKET"
+   "title": "Locust St. Holiday Market",
+   "venue": "King Theodore Records"
   },
   {
    "_slug": "second-chance-shopping-event-0690c8",
@@ -1519,6 +1637,21 @@
    "source": "macaronikid",
    "start": "2026-12-12T12:00:00-06:00",
    "title": "Teen + Tween Fashion Lab"
+  },
+  {
+   "_slug": "intuitive-tarot-readings-w-aubrey-turner-c28604",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Aubrey Turner offers intuitive tarot readings focused on seeking clarity and guidance through life’s crossroads. Sessions can address a specific question or explore the advice and wisdom the universe may have to offer. Each reading lasts 25 minutes and costs $40. Walk-in appointments may be availab…",
+   "end": "2026-12-12T18:00:00-06:00",
+   "id": "c28604b3974b6ca9",
+   "imageUrl": "https://comoevent.com/img/gen/509a419d669ef1.webp",
+   "source": "baselocal",
+   "start": "2026-12-12T12:30:00-06:00",
+   "title": "Intuitive Tarot Readings w/ Aubrey Turner",
+   "venue": "Heart, Body, & Soul"
   },
   {
    "_slug": "star-wars-unlimited-weekly-play-premiere-format-39f09a",
@@ -1810,13 +1943,13 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
     "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
     "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026"
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
    ],
    "categories": [
     "music",
@@ -1879,6 +2012,20 @@
    "source": "allevents",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "Sister Disco @ Ladybird"
+  },
+  {
+   "_slug": "the-lion-in-winter-365d04",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "end": "2026-12-12T21:00:00-06:00",
+   "id": "365d04d90b444598",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-12T19:00:00-06:00",
+   "title": "The Lion in Winter"
   },
   {
    "_slug": "a-christmas-carol-2026-dd1529",
@@ -2284,9 +2431,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
     "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
    ],
    "categories": [
     "sports",
@@ -2370,9 +2517,9 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
    ],
    "categories": [
@@ -2390,6 +2537,18 @@
    "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
    "title": "Clara’s Nutcracker Dreams: A Missouri Christmas | The Missouri Symphony",
    "venue": "Missouri Theatre"
+  },
+  {
+   "_slug": "create-your-own-yule-log-w-brandi-880442",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "88044285fc337047",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTI2YjA5ZTEyZmQ0YWViYmMyN2ZlZTM2ZTYyY2MyZDlkNDMwYmIxY2RjOTAwOTZjNzdhYzYxNjIxMDc1ZDgxLXJpbWctdzgyMC1oMzEyLWRjOTgwODA4LWdtaXI_dj0xNzk2MjA4MDcz.avif",
+   "source": "allevents",
+   "start": "2026-12-13T14:00:00-06:00",
+   "title": "Create Your Own Yule Log w/ Brandi"
   },
   {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
@@ -2425,6 +2584,20 @@
    "ticketUrl": "https://www.eventbrite.com/o/conservatory-for-the-performing-arts-at-stephens-49667887403",
    "title": "She Loves Me",
    "venue": "Macklanburg Playhouse"
+  },
+  {
+   "_slug": "the-lion-in-winter-080d10",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "end": "2026-12-13T16:00:00-06:00",
+   "id": "080d1087fcadf985",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-13T14:00:00-06:00",
+   "title": "The Lion in Winter"
   },
   {
    "_slug": "tunes-at-two-d00424",
@@ -2549,8 +2722,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
     "arts",
@@ -2751,13 +2924,13 @@
  "picks": [
   "bd90c364036e35a2",
   "3011ba40cafa9167",
+  "ae94ebbb9659319e",
   "22f41186fb1bc4ce",
   "f9c49c985f77050a",
   "2dea4e1b9ea70669",
   "f50207b49fa1cd63",
   "5013f63196b206f5",
   "473b519093fbd047",
-  "53758345ec37ce38",
   "c47e900786092022"
  ],
  "published": "2026-12-07"

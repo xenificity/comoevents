@@ -475,6 +475,11 @@
   "lng": -92.3273494,
   "name": null
  },
+ "123 s 9th st, columbia, mo": {
+  "lat": 38.94978,
+  "lng": -92.3278233,
+  "name": "Calvary Episocopal Church"
+ },
  "124 e nifong blvd, columbia, mo 65203": {
   "lat": 38.9089614,
   "lng": -92.3372463,
@@ -729,6 +734,11 @@
   "lat": 38.8986045,
   "lng": -92.3366776,
   "name": null
+ },
+ "201 conley rd, columbia, mo": {
+  "lat": 38.9534046,
+  "lng": -92.2966034,
+  "name": "Lowe's"
  },
  "201 n stadium blvd columbia, mo 65203": {
   "lat": 38.957664,
@@ -1334,6 +1344,11 @@
   "lng": -92.334025,
   "name": null
  },
+ "400 nebraska ave, columbia, mo": {
+  "lat": 38.966085,
+  "lng": -92.331461,
+  "name": null
+ },
  "400 s 9th st, columbia, mo 65201": {
   "lat": 38.947321,
   "lng": -92.327446,
@@ -1363,6 +1378,16 @@
   "lat": 38.9126328,
   "lng": -92.4004791,
   "name": "South Brushwood Lake Road"
+ },
+ "404 tiger lane, columbia, mo": {
+  "lat": 38.9596724,
+  "lng": -92.3701659,
+  "name": null
+ },
+ "405 e nifong blvd, columbia, mo": {
+  "lat": 38.9121246,
+  "lng": -92.3335843,
+  "name": "Hy-Vee"
  },
  "405 e nifong blvd, columbia, mo 65201": {
   "lat": 38.9122558,
@@ -1450,6 +1475,11 @@
  },
  "500 e walnut st, ste 109, columbia, missouri, 65201": null,
  "500 u.s. route 66, lebanon, mo 65536, usa": null,
+ "500 vandiver dr, columbia, mo": {
+  "lat": 38.971405,
+  "lng": -92.330216,
+  "name": null
+ },
  "500 vandiver dr, columbia, mo 65202": {
   "lat": 38.97152,
   "lng": -92.331159,
@@ -1551,6 +1581,7 @@
  },
  "5414 clark ln #100, columbia, mo 65202": null,
  "55 rosco rd, lake ozark mo 65049, us": null,
+ "550 e. green meadows rd. suite 115, columbia, mo": null,
  "550 veterans united drive, columbia, mo, 65215": {
   "lat": 38.9009806,
   "lng": -92.3269019,
@@ -1758,6 +1789,7 @@
   "lng": -92.2655259,
   "name": null
  },
+ "7650 mo - highway 163": null,
  "7650 mo-163, columbia, mo 65203": {
   "lat": 38.8626355,
   "lng": -92.3147178,
@@ -1776,6 +1808,11 @@
  "801 n strawn rd, columbia, mo 65203": {
   "lat": 38.9659283,
   "lng": -92.403839,
+  "name": null
+ },
+ "804 locust st, columbia, mo": {
+  "lat": 38.9494045,
+  "lng": -92.328472,
   "name": null
  },
  "805 fairview ave, columbia, mo": {
