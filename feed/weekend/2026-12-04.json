@@ -1495,6 +1495,20 @@
    "venue": "Midway Golf & Games"
   },
   {
+   "_slug": "breakfast-with-santa-e0c3a8",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Enjoy breakfast with Santa at Midway Golf & Games, with a chance to chat with him, take photos, and take part in holiday activities. The morning is suited to families looking to make festive memories together.",
+   "end": "2026-12-05T10:30:00-06:00",
+   "id": "e0c3a849dbd6ba30",
+   "source": "baselocal",
+   "start": "2026-12-05T08:30:00-06:00",
+   "title": "Breakfast with Santa",
+   "venue": "Midway Golf & Games"
+  },
+  {
    "_slug": "christmas-open-house-3b33fb",
    "categories": [
     "community"
@@ -1738,6 +1752,21 @@
    "venue": "City of Refuge"
   },
   {
+   "_slug": "4th-annual-holiday-market-dcbceb",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Enjoy a festive outdoor market featuring goods from local and refugee artisans, food trucks, hot beverages, live entertainment, a visit from Santa, and activities for all ages. The free, public market includes more than 65 vendors.",
+   "end": "2026-12-05T16:00:00-06:00",
+   "id": "dcbcebdbfe2bf0e6",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-05T10:00:00-06:00",
+   "title": "4th Annual Holiday Market",
+   "venue": "City of Refuge"
+  },
+  {
    "_slug": "because-chat-said-so-knowledge-freedom-and-citizenship-in-th-38e129",
    "categories": [
     "campus"
@@ -1932,6 +1961,20 @@
    "description": "Bottomless mimosas are available at Günter Hans in Columbia, Missouri.",
    "end": "2026-12-05T13:00:00-06:00",
    "id": "1585982ce6de8bc2",
+   "source": "baselocal",
+   "start": "2026-12-05T11:00:00-06:00",
+   "title": "Bottomless Mimosas at Günter Hans",
+   "venue": "Günter Hans"
+  },
+  {
+   "_slug": "bottomless-mimosas-at-gunter-hans-8d69a9",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Bottomless mimosas are available at Günter Hans in Columbia, Missouri.",
+   "end": "2026-12-05T13:00:00-06:00",
+   "id": "8d69a9ef4741d7f1",
    "source": "baselocal",
    "start": "2026-12-05T11:00:00-06:00",
    "title": "Bottomless Mimosas at Günter Hans",
@@ -2134,6 +2177,21 @@
    "description": "Browse books at the Friends’ regular sales in the library lobby. Payment is accepted by cash or check, and all proceeds support library services.",
    "end": "2026-12-05T15:00:00-06:00",
    "id": "2d026123b75adc0d",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-05T12:00:00-06:00",
+   "title": "Friends of the Columbia Public Library Lobby Book Sale",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-3b453c",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Browse books at the Friends’ regular sales in the library lobby. Payment is accepted by cash or check, and all proceeds support library services.",
+   "end": "2026-12-05T15:00:00-06:00",
+   "id": "3b453c2e70e3c5d8",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-05T12:00:00-06:00",
@@ -2412,6 +2470,20 @@
    "start": "2026-12-05T15:00:00-06:00",
    "title": "Biochemistry Talent Show",
    "venue": "Stotler Lounge in Memorial Union"
+  },
+  {
+   "_slug": "crafternoon-saturdays-87df06",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Spend an afternoon crafting at Ladybird with a weekly open crafting hangout. Bring a project you’re working on, browse the cabinet of free craft supplies, or choose from the paid projects available that week. Collage Without a Cause is offered every week, with magazines, scissors, glue, and other s…",
+   "end": "2026-12-05T18:00:00-06:00",
+   "id": "87df063ab73f00bf",
+   "source": "baselocal",
+   "start": "2026-12-05T15:00:00-06:00",
+   "title": "Crafternoon Saturdays",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "crafternoon-saturdays-942efb",
@@ -2880,6 +2952,20 @@
    "venue": "The Social Room"
   },
   {
+   "_slug": "bret-barschak-b5a2a8",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Columbia comedian Bret Barschak brings high-energy, awkward humor shaped by everyday embarrassments. His distinctive style may leave audiences laughing while wondering if he should seek professional help. Catch him before a chance encounter with John Mulaney at a deli convinces him he has made it.",
+   "end": "2026-12-05T22:30:00-06:00",
+   "id": "b5a2a8d79e657379",
+   "source": "baselocal",
+   "start": "2026-12-05T21:00:00-06:00",
+   "title": "Bret Barschak",
+   "venue": "The Tokyo Club"
+  },
+  {
    "_slug": "bret-barschak-cc4fd3",
    "categories": [
     "community"
@@ -3182,9 +3268,6 @@
   },
   {
    "_slug": "msc-fall-concert-2026-a6b3e0",
-   "alsoOn": [
-    "https://allevents.in/columbia/msc-fall-concert-2026/200031066494928"
-   ],
    "categories": [
     "music"
    ],
@@ -3254,9 +3337,6 @@
   },
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-yoga-at-bricks-and-mini-figs-with-sarahs-yoga-studio"
-   ],
    "categories": [
     "family"
    ],
@@ -3264,8 +3344,7 @@
    "description": "Children can explore mindfulness and wellbeing through a playful yoga session inspired by The Gingerbread Man. With Sarah's Yoga Studio, they will stretch, breathe, and get their giggles and wiggles out during about 30 minutes of yoga. The session is followed by a LEGO Gingerbread Man build using b…",
    "end": "2026-12-06T15:30:00-06:00",
    "id": "8b2ff2528a8b4fd1",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82Y2U1NGEzZjUwYzQxOWNmZDA3YzE3ZDcxODdiMDA3YzU5OGE0YjRjMzJhNGRhY2FhYmJjOGU3MjAyMDFkNmFkLXJpbWctdzEwODAtaDEzNTAtZGNmOGI4ZTgtZ21pci5qcGc_dj0xNzk1MzA3NTI0.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-06T14:30:00-06:00",
    "title": "Kids Yoga at Bricks and Mini Figs with Sarah's Yoga Studio",
    "venue": "Bricks & Minifigs Columbia"
@@ -3292,7 +3371,6 @@
    "category": "community",
    "end": "2026-12-06T17:30:00-06:00",
    "id": "aec6d2f49bca854b",
-   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
    "source": "divebar",
    "start": "2026-12-06T14:30:00-06:00",
    "title": "Sunday Bingo",
@@ -3329,6 +3407,20 @@
    "source": "district",
    "start": "2026-12-06T15:00:00-06:00",
    "title": "Collage Without a Cause",
+   "venue": "Ladybird Trading Co."
+  },
+  {
+   "_slug": "collage-without-a-cause-ladybird-trading-co-64e0c1",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Explore collage-making by combining magazines and other materials in your own way. Supplies are provided, and you may also bring magazines, photos, paper, stickers, or other materials you would like to use. Participation costs $8.",
+   "end": "2026-12-06T18:00:00-06:00",
+   "id": "64e0c1b7c6844cac",
+   "source": "baselocal",
+   "start": "2026-12-06T15:00:00-06:00",
+   "title": "Collage Without a Cause @Ladybird Trading Co.",
    "venue": "Ladybird Trading Co."
   },
   {
@@ -3423,7 +3515,6 @@
    "description": "Mahjong at the Museum is almost here! 🀄 Join us Sunday, December 6, from noon to 4 PM for a special event hosted in conjunction with the Museum of Art & Archaeology’s exhibition Game On!: Board Games from Antiquity to Today. Stop by anytime to: 🀄 Play Mahjong in the galleries (free, but registration",
    "end": "2026-12-06T18:00:00-06:00",
    "id": "2c858d0167a64842",
-   "imageUrl": "https://comoevent.com/img/gen/9ea76d049dea84.webp",
    "source": "instagram",
    "start": "2026-12-06T16:00:00-06:00",
    "title": "Mahjong",
@@ -3637,9 +3728,9 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://engage.missouri.edu/rsvp?id=450118",
     "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
@@ -3690,8 +3781,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"
