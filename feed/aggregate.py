@@ -2257,10 +2257,53 @@ def src_moumc(days):
     return out
 
 
+def src_boonehistory(days):
+    """Boone County History & Culture Center (boonehistory.org/events): a short listing page, one WordPress page per
+    event with date, place and "5pm - 6:30pm" in the header block. Membership meetings are skipped (members only)."""
+    base = "https://boonehistory.org/events/"
+    try:
+        listing = get(base).text
+    except Exception as e:
+        log("  boonehistory failed:", e); return []
+    links = list(dict.fromkeys(re.findall(r'href="(https://boonehistory\.org/events/[a-z0-9-]+-20\d\d-\d\d-\d\d/)"', listing)))
+    now = dt.datetime.now(TZ)
+    horizon = now + dt.timedelta(days=days)
+    out = []
+    for link in links[:25]:
+        try:
+            page = get(link).text
+            title = html.unescape(re.sub(r"<[^>]+>", "", re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S).group(1))).strip()
+            day = re.search(r'startDate="(\d{4}-\d\d-\d\d)"', page).group(1)
+        except Exception as e:
+            log("  boonehistory page failed:", link, e); continue
+        if re.search(r"(?i)membership meeting|board meeting", title):
+            continue
+        tm = re.search(r'class="time">(.*?)</p>', page, re.S)
+        times = re.findall(r"(\d{1,2})(?::(\d\d))?\s*([ap])m", re.sub(r"<[^>]+>", "", tm.group(1)), re.I) if tm else []
+        def at(t):
+            h, mi, ap = int(t[0]) % 12, int(t[1] or 0), t[2].lower()
+            return dt.datetime.fromisoformat(day).replace(hour=h + (12 if ap == "p" else 0), minute=mi, tzinfo=TZ)
+        start = at(times[0]) if times else dt.datetime.fromisoformat(day).replace(hour=10, tzinfo=TZ)
+        end = at(times[1]) if len(times) > 1 else None
+        if start < now - dt.timedelta(hours=3) or start > horizon:
+            continue
+        place = re.search(r'class="location">.*?</i>\s*([^<]*)<', page, re.S)
+        desc = re.search(r"<h3>About</h3>(.*?)</div>", page, re.S)
+        img = re.search(r'property="og:image" content="([^"]+)"', page)
+        cat = "music" if re.search(r"(?i)concert|music|opera", title) else ("family" if re.search(r"(?i)kids|youth|family", title) else "community")
+        out.append(make_event("boonehistory", "Boone County History & Culture Center", link, title, start, end=end,
+                              time_tbd=not times, venue="Boone County History & Culture Center",
+                              address="3801 Ponderosa St, Columbia, MO 65201", lat=None, lng=None, url=link,
+                              phone="(573) 443-8936", category=cat, image=img.group(1) if img else None,
+                              description=strip_html(desc.group(1))[:600] if desc else None,
+                              organizer="Boone County Historical Society"))
+    return [e for e in out if e]
+
+
 SOURCES = [src_mizzou, src_engage, src_visitcolumbia, src_eventbrite, src_allevents, src_baselocal, src_bluenote, src_dbrl,
            src_posh, src_tribe, src_vox, src_ics, src_extra,
            src_squarespace, src_ragtag, src_stephens, src_talkinghorse, src_mizzouarts, src_wealwaysswing, src_lyceum, src_caam,
-           src_tockify, src_ccis, src_macaronikid, src_comotickets, src_chamber, src_runsignup, src_pierpont, src_divebar, src_cps, src_weekly, src_instagram, src_moumc]
+           src_tockify, src_ccis, src_macaronikid, src_comotickets, src_chamber, src_runsignup, src_pierpont, src_divebar, src_cps, src_weekly, src_instagram, src_moumc, src_boonehistory]
 
 # ----------------------------------------------------------------- merge
 DEDUPE_STOP = set("the a an of at in on and or for with to vs v am pm presents presented by featuring feat ft live event "

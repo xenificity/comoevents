@@ -197,3 +197,11 @@ Read README.md first. Short version:
   with the "Instagram probe" workflow (handles, or 'dry-run'); don't run it repeatedly or the hourly feed loses its quota. Never scrape Instagram pages or
   use Ajay's own login for this. Feed also refreshes hourly (worker at :17); ids are kept stable across runs in `dedupe`.
 - Dec 2026 sources (week of Nov 30): added `src_moumc` (Missouri United Methodist Church Concert Series, moumc.org/concert-series: static Squarespace page, "October 24, 2026 – Prometheus" lines, all at 7 PM; page lists the season, so new season text each fall). Existing readers: `posh` (myhouse-1) returned 403 from the cloud runner (possible bot block, not investigated further), `pierpont` and `caam` return 0 (caam: no concerts posted). Not added: fbc-columbia.org (Ekklesia360, no feed found), trinityumcwc.org (that is West Columbia SC), cpra.org ics (a California calendar), buroakbrewing.com / columbiamo.gov / mudoc.org / events.columbiamissourian.com (unreachable from the runner), gocolumbiamo.com (403 bot block), columbiamissourian.com/calendar (404).
+- Dec 2026 sources (week of Dec 7): added `src_boonehistory` (boonehistory.org/events: listing page links to one WordPress page per event; date from the
+  add-to-calendar `startDate`, times from `p.time` ("5pm - 6:30pm", none = time TBD), membership/board meetings skipped; venue in venues.json). Only ~3
+  events at a time. Existing readers fine (posh/caam/pierpont still 0 or carry-forward as noted before). Not added: mdc.mo.gov/events (robots.txt disallows
+  Claude-Web/anthropic-ai agents, 273 statewide events), happeningnext.com and bandsintown.com (aggregators of others' listings; bandsintown 403),
+  kettleworks.com / buroakbrewing.com / northvillageartdistrict.org / cmgcolumbia.org (unreachable from the runner), logboatbrewing.com and
+  discoverthedistrict.com (no event JSON-LD; District already read via Tockify), comomag.com/events (magazine articles, no calendar), shelterinsurance.com
+  gardens (403). Tribe REST / .ics guesses on ~25 more Columbia domains (rosemusichall, mojoscolumbia, columbiaculturalaffairs, missouridance, etc.) found nothing open.
+
