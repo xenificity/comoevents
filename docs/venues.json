@@ -828,5 +828,18 @@
     "address": "12847 W Hwy BB, Rocheport, MO 65279",
     "lat": 38.96849,
     "lng": -92.53293
+  },
+  "Boone County History & Culture Center": {
+    "aliases": [
+      "boone county history and culture center",
+      "boone county historical society",
+      "walters-boone county historic museum",
+      "montminy art gallery"
+    ],
+    "address": "3801 Ponderosa St",
+    "lat": 38.9073291,
+    "lng": -92.2938112,
+    "phone": "(573) 443-8936",
+    "website": "https://boonehistory.org"
   }
 }
