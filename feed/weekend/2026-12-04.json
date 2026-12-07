@@ -3282,6 +3282,21 @@
    "venue": "Missouri United Methodist Church (MUMC)"
   },
   {
+   "_slug": "msc-fall-concert-2026-b83500",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join us for the Missouri Symphony Conservatory's Fall 2026 Concert on Sunday, December 6, at 2:00 PM at Missouri United Methodist Church! Celebrate the hard work, dedication, and musical growth of our talented MSC students as they take the stage for an afternoon of music. This concert showcases the ",
+   "end": "2026-12-06T16:00:00-06:00",
+   "id": "b835006321b256ab",
+   "imageUrl": "https://comoevent.com/img/gen/p-40ae99699cd29d.webp",
+   "source": "mosy",
+   "start": "2026-12-06T14:00:00-06:00",
+   "title": "MSC Fall Concert 2026",
+   "venue": "Missouri United Methodist Church (MUMC)"
+  },
+  {
    "_slug": "missouri-string-project-recital-54ec7a",
    "categories": [
     "family",
@@ -3317,23 +3332,18 @@
    "venue": "Missouri United Methodist Church"
   },
   {
-   "_slug": "mizzou-women-s-basketball-vs-eastern-illinois-7471eb",
-   "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-eastern-illinois/"
-   ],
+   "_slug": "mizzou-womens-basketball-vs-eastern-illinois-7471eb",
    "categories": [
-    "sports",
-    "campus"
+    "sports"
    ],
    "category": "sports",
-   "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against Eastern Illinois! Tipoff is scheduled for 2:00 PM. Admission is free for all Mizzou students! Check in at the game on the Mizzou Tigers App to earn points towards Men's Basketball tickets!",
-   "end": "2026-12-06T17:00:00-06:00",
+   "end": "2026-12-06T16:00:00-06:00",
    "id": "7471eb5df0d37bd6",
    "imageUrl": "https://comoevent.com/img/gen/p-6ec984a6a90fc1.webp",
-   "source": "engage",
+   "source": "visitcolumbia",
    "start": "2026-12-06T14:00:00-06:00",
-   "title": "Mizzou Women's Basketball vs Eastern Illinois",
-   "venue": "Mizzou Arena"
+   "title": "Mizzou Women’s Basketball vs. Eastern Illinois",
+   "venue": "Champions Drive"
   },
   {
    "_slug": "kids-yoga-at-bricks-and-mini-figs-with-sarah-s-yoga-studio-8b2ff2",
@@ -3644,6 +3654,9 @@
   },
   {
    "_slug": "nashville-s-wild-bill-and-the-bruisers-cafe-b-a45db5",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
+   ],
    "categories": [
     "community"
    ],
@@ -3721,9 +3734,9 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
     "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
+    "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html"
    ],
    "categories": [
     "arts",
