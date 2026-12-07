@@ -27,6 +27,20 @@
    "venue": "Memorial Student Union"
   },
   {
+   "_slug": "lend-learn-play-time-1be4ee",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "See more details at https://firstchanceforchildren.org/events/",
+   "end": "2026-12-11T13:00:00-06:00",
+   "id": "1be4ee311ceddf89",
+   "imageUrl": "https://comoevent.com/img/gen/97198c3d2e07f3.webp",
+   "source": "macaronikid",
+   "start": "2026-12-11T09:00:00-06:00",
+   "title": "Lend & Learn Play Time"
+  },
+  {
    "_slug": "norm-stewart-classic-2026-7e5ac5",
    "categories": [
     "sports"
@@ -184,11 +198,11 @@
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
-    "https://calendar.stephens.edu/event/she-loves-me",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
     "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://baselocal.com/mo/columbia/events/#she-loves-me"
+    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me",
+    "https://calendar.stephens.edu/event/she-loves-me"
    ],
    "categories": [
     "arts"
@@ -222,9 +236,9 @@
   {
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota",
     "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
-    "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
-    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
+    "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512"
    ],
    "categories": [
     "family"
@@ -259,8 +273,8 @@
   {
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
     "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
+    "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
     "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c"
    ],
    "categories": [
@@ -911,8 +925,8 @@
   {
    "_slug": "saturday-market-winter-4f77f9",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/"
    ],
    "categories": [
     "food"
@@ -1333,8 +1347,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-f18ba3",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afc15171196c4e0c44a47cd",
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
+    "https://columbiamo.macaronikid.com/events/6afc15171196c4e0c44a47cd"
    ],
    "categories": [
     "family"
@@ -1414,9 +1428,9 @@
   {
    "_slug": "holiday-maker-market-072238",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
     "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
-    "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html",
-    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
+    "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html"
    ],
    "categories": [
     "food"
@@ -1605,8 +1619,8 @@
   {
    "_slug": "she-loves-me-c3e519",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/"
    ],
    "categories": [
     "arts"
@@ -1698,18 +1712,6 @@
    "title": "Christmas Celebration in The Arcade District"
   },
   {
-   "_slug": "compass-folk-singers-showcase-a368d9",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "a368d99d7dc767d0",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85OGZhZGEwYmM1OWQ1YWE5MDI4YjM3NTZlMjJlZTI3NzRmZmUzYmIyNDc4NTU4NjE2MjlmNDc0OTAyMjVjNDczLXJpbWctdzEyMDAtaDgwMC1kY2Q4MDgwOC1nbWlyP3Y9MTc5NjIwODA3Mw.avif",
-   "source": "allevents",
-   "start": "2026-12-12T17:00:00-06:00",
-   "title": "Compass Folk Singers Showcase"
-  },
-  {
    "_slug": "kenyan-night-celebration-caa850",
    "categories": [
     "family",
@@ -1795,13 +1797,13 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
     "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://www.themosy.org/calendar/clarasnutcrackerdreams",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
    ],
    "categories": [
     "music",
@@ -2219,6 +2221,21 @@
    "title": "Jingle Bells Event"
   },
   {
+   "_slug": "zydecos-cajun-kitchen-f9d67c",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "@ If you’re craving Cajun, head to Cooper’s Landing for Zydeco Cajun Kitchen and treat yourself to mouthwatering flavors right on the riverfront. https://www.facebook.com/zydecosco",
+   "end": "2026-12-13T20:00:00-06:00",
+   "id": "f9d67cbe65802a66",
+   "imageUrl": "https://cooperslandingmo.com/wp-content/uploads/2024/11/Zydeco-Cajun-Kitchen-food-truck-shrimp-po-boy.jpg",
+   "source": "cooperslanding",
+   "start": "2026-12-13T12:00:00-06:00",
+   "title": "Zydeco’s Cajun Kitchen",
+   "venue": "Cooper's Landing"
+  },
+  {
    "_slug": "flesh-and-blood-armory-night-06c248",
    "categories": [
     "community"
@@ -2254,9 +2271,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
     "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
    ],
    "categories": [
     "sports",
@@ -2289,6 +2306,19 @@
    "start": "2026-12-13T13:00:00-06:00",
    "title": "The Apartment",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "the-worts-holiday-pub-crawl-ef4a67",
+   "categories": [
+    "nightlife"
+   ],
+   "category": "nightlife",
+   "id": "ef4a67c53298ff1e",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lYjY4YjQwZTllNmJmMDEzNDFhYmYyNjkzNDQzNzhlYTdjODk0OWY3ZTA3Mjk5MDU1Nzc4NDdlNzdhNjBmOWM1LXJpbWctdzEwMjQtaDQ1OS1kYzA4MDgwOC1nbWlyP3Y9MTc5NjYzNzQ3MQ.avif",
+   "source": "allevents",
+   "start": "2026-12-13T13:00:00-06:00",
+   "title": "The Worts Holiday Pub Crawl",
+   "venue": "Flat Branch Pub & Brewing"
   },
   {
    "_slug": "a-christmas-carol-2026-4bc9d8",
@@ -2328,9 +2358,9 @@
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://tockify.com/the.district.cid/detail/1338/1797192000000",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
    ],
    "categories": [
     "music",
@@ -2506,8 +2536,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
     "arts",
