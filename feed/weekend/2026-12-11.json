@@ -196,10 +196,12 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
     "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
+    "https://calendar.stephens.edu/event/she-loves-me",
     "https://baselocal.com/mo/columbia/events/#she-loves-me",
-    "https://calendar.stephens.edu/event/she-loves-me"
+    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -233,9 +235,9 @@
   {
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
     "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
-    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
+    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota",
+    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757"
    ],
    "categories": [
     "family"
@@ -270,9 +272,9 @@
   {
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
+    "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
     "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
-    "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/"
+    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa"
    ],
    "categories": [
     "family",
@@ -453,8 +455,8 @@
   {
    "_slug": "friday-night-commander-at-hexagon-alley-8fd13b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander",
-    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley",
+    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
    ],
    "categories": [
     "sports"
@@ -805,6 +807,19 @@
    "venue": "Fine Arts Building"
   },
   {
+   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "bfbf086962801b91",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
+   "source": "allevents",
+   "start": "2026-12-12T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Deep Stretch Yoga with Luna"
+  },
+  {
    "_slug": "sister-disco-ladybird-c5970b",
    "categories": [
     "community"
@@ -922,6 +937,7 @@
   {
    "_slug": "saturday-market-winter-4f77f9",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/"
    ],
    "categories": [
@@ -932,6 +948,7 @@
    "end": "2026-12-12T12:00:00-06:00",
    "id": "4f77f9be3e0b4657",
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "price": "Free",
    "source": "farmersmarket",
    "start": "2026-12-12T09:00:00-06:00",
    "title": "Saturday Market (Winter)",
@@ -1423,6 +1440,7 @@
   {
    "_slug": "holiday-maker-market-072238",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html",
     "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
     "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/"
    ],
@@ -1434,6 +1452,7 @@
    "end": "2026-12-12T16:00:00-06:00",
    "id": "072238d9c1d8dd8b",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mOGU4Y2U1OTQ5ZjEwNzYzZTBlYzE0YjUwOGE4NjFkN2I2ZmZiNTgxYzg0ZDFiNWM1N2ZiNWZmMzhmOWY4NGIzLXJpbWctdzg1MS1oMzE1LWRjZjhmOGU4LWdtaXI_dj0xNzk0MDEyNDUz.avif",
+   "price": "Free",
    "source": "allevents",
    "start": "2026-12-12T12:00:00-06:00",
    "title": "Holiday Maker Market",
@@ -1627,7 +1646,8 @@
   {
    "_slug": "she-loves-me-c3e519",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/"
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -1787,29 +1807,31 @@
    "title": "Local 955 Holiday Party"
   },
   {
-   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
+   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
     "https://tockify.com/the.district.cid/detail/1337/1797105600000",
-    "https://calendar.missouri.edu/missouri-theatre/event/18708-claras-nutcracker-dreams-a-missouri-christmas-the",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026"
    ],
    "categories": [
     "music",
-    "family",
-    "arts"
+    "arts",
+    "family"
    ],
    "category": "music",
-   "description": "The Missouri Symphony’s 2026–2027 season invites audiences into a year of live music shaped by celebration, tradition, storytelling, and connection. From American masterworks and family-friendly favorites to holiday music, dramatic orchestral works, large-scale choral sound, and popular favorites, t",
-   "end": "2026-12-13T14:00:00-06:00",
+   "description": "A Missouri holiday tradition, reimagined with a full live orchestra.",
+   "end": "2026-12-12T21:00:00-06:00",
    "id": "53758345ec37ce38",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/651b2f0288813d7ab79e7fb5/1796403985429-GVHCT4X2BIP9HJ01BI3D/CBallet+x+MOSY+Collab+Posts.png",
+   "imageUrl": "https://comoevent.com/img/gen/fd9c1e93a51084.webp",
    "price": "Ticket Prices & Fees:; All concerts at the Missouri Theatre have three tiers of reserved seating.; Tier 1 Seating: $59; Tier 2 Seating: $49",
-   "source": "mosy",
+   "source": "mizzou",
    "start": "2026-12-12T19:00:00-06:00",
    "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
-   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas, Presented by: Shelter Insurance",
+   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas | The Missouri Symphony",
    "venue": "Missouri Theatre"
   },
   {
@@ -2300,26 +2322,28 @@
    "title": "Afternoon Tea at the Gallery"
   },
   {
-   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-bf058b",
+   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://calendar.missouri.edu/missouri-theatre/event/18709-claras-nutcracker-dreams-a-missouri-christmas-the",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026"
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
    ],
    "categories": [
     "music",
     "arts"
    ],
    "category": "music",
-   "description": "A Missouri holiday tradition, reimagined with full live orchestra. MOSY brings the warmth and wonder of the season to the Missouri Theatre with Clara’s Nutcracker Dreams: A Missouri Christmas, a holiday concert experience featuring classical and popular holiday music, Nutcracker-inspired storytellin",
-   "end": "2026-12-13T14:00:00-06:00",
+   "description": "A Missouri holiday tradition, reimagined with a full live orchestra.",
+   "end": "2026-12-13T16:00:00-06:00",
    "id": "bf058be949f7190f",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab55afe47d5d2eab1457bd4/scaled_1152.jpg",
+   "imageUrl": "https://comoevent.com/img/gen/fd9c1e93a51084.webp",
    "price": "Ticket Prices & Fees:; All concerts at the Missouri Theatre have three tiers of reserved seating.; Tier 1 Seating: $59; Tier 2 Seating: $49",
-   "source": "district",
+   "source": "mizzou",
    "start": "2026-12-13T14:00:00-06:00",
    "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas",
-   "venue": "The Missouri Theater"
+   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas | The Missouri Symphony",
+   "venue": "Missouri Theatre"
   },
   {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
@@ -2479,8 +2503,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
     "arts",
@@ -2662,6 +2686,18 @@
    "start": "2026-12-13T20:00:00-06:00",
    "title": "Sloppy Sunday at The Social Room",
    "venue": "The Social Room"
+  },
+  {
+   "_slug": "dec-2026-vgc-go-league-challenge-tournaments-6061c0",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "6061c03678219466",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kODg1MWQ5Zjk5OTU4ZDk4YzhjNDEwOWU4N2I3ZGQ2OWQxOWVmMDY5ZWJmYmRjNjA5ZTU4MzY5NzQ0OWUwYjc0LXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk2MTI5MzYz.avif",
+   "source": "allevents",
+   "start": "2026-12-13T23:00:00-06:00",
+   "title": "Dec 2026 VGC & GO League Challenge Tournaments"
   }
  ],
  "friday": "2026-12-11",
