@@ -2506,6 +2506,11 @@
   "lng": -92.3260439,
   "name": "The Atrium on Tenth"
  },
+ "the atrium, columbia, mo": {
+  "lat": 38.9524048,
+  "lng": -92.3260439,
+  "name": "The Atrium on Tenth"
+ },
  "the bistro, columbia, mo": null,
  "the blufftop at rocheport, columbia, mo": null,
  "the bouldering garden, columbia, mo": null,
@@ -2520,6 +2525,11 @@
   "name": "The UPS Store"
  },
  "the broadway hotel - a doubletree by hilton, columbia, mo": null,
+ "the broadway hotel, columbia, mo": {
+  "lat": 38.9517703,
+  "lng": -92.3246444,
+  "name": "The Broadway Columbia"
+ },
  "the college of engineering located outside of student services w1024 university of missouri columbia missouri united sta, columbia, mo": null,
  "the college of engineering, columbia, mo": null,
  "the eyler room (s110), university of missouri, columbia, missouri, united states": null,

@@ -27,6 +27,19 @@
    "title": "Creative Morning Presents: A vintage Christmas craft morning for December’s theme: Gönül"
   },
   {
+   "_slug": "gonul-f62f1e",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "f62f1e7d72a8281d",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80YTRkNGVhZGVkMjU2YjFhZTA5NTE2YjE1NTk5NTczYzc0NWRkODEwMDJmNTY5MTc3MTE3MDY1NjQzMjcxMjlkLXJpbWctdzk2MC1oNDc3LWRjZjg0ODQ4LWdtaXI_dj0xNzk2MzAyNjkz.avif",
+   "source": "allevents",
+   "start": "2026-12-11T08:00:00-06:00",
+   "title": "Gonul",
+   "venue": "Orr Street Studios"
+  },
+  {
    "_slug": "passport-walk-in-hours-ba3256",
    "categories": [
     "campus"
@@ -211,12 +224,12 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
     "https://baselocal.com/mo/columbia/events/#she-loves-me",
     "https://baselocal.com/mo/columbia/events/#she-loves-me-2",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
     "https://calendar.stephens.edu/event/she-loves-me"
    ],
    "categories": [
@@ -319,8 +332,8 @@
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
-    "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
-    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa"
+    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
+    "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c"
    ],
    "categories": [
     "family",
@@ -668,8 +681,8 @@
   {
    "_slug": "odyssey-chamber-music-series-candlelight-holiday-ae94eb",
    "alsoOn": [
-    "https://allevents.in/columbia/candlelight-holiday/200031032421404",
-    "https://baselocal.com/mo/columbia/events/#candlelight-holiday"
+    "https://baselocal.com/mo/columbia/events/#candlelight-holiday",
+    "https://allevents.in/columbia/candlelight-holiday/200031032421404"
    ],
    "categories": [
     "music"
@@ -1318,8 +1331,8 @@
   {
    "_slug": "visit-with-santa-67045d",
    "alsoOn": [
-    "https://allevents.in/columbia/visit-with-santa/200030981346237",
-    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1"
+    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1",
+    "https://allevents.in/columbia/visit-with-santa/200030981346237"
    ],
    "categories": [
     "family"
@@ -1452,8 +1465,8 @@
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1536/1797094800000",
     "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas",
-    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
-    "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959"
+    "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959",
+    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1"
    ],
    "categories": [
     "arts",
@@ -1909,8 +1922,8 @@
   {
    "_slug": "she-loves-me-c3e519",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/"
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -2154,14 +2167,14 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1533/1797123600000",
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
     "https://www.themosy.org/calendar/clarasnutcrackerdreams",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
     "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
+    "https://tockify.com/the.district.cid/detail/1533/1797123600000"
    ],
    "categories": [
     "music",
@@ -2371,8 +2384,8 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/",
-    "https://tockify.com/the.district.cid/detail/1538/1797123600000"
+    "https://tockify.com/the.district.cid/detail/1538/1797123600000",
+    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/"
    ],
    "categories": [
     "music"
@@ -2488,6 +2501,25 @@
    "start": "2026-12-13T09:30:00-06:00",
    "title": "Candlelight: Tribute to Michael Jackson | Columbia",
    "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia// 65201"
+  },
+  {
+   "_slug": "free-photos-with-santa-claus-028b61",
+   "alsoOn": [
+    "https://allevents.in/columbia/free-photos-with-santa-at-the-atrium/200031237444452"
+   ],
+   "categories": [
+    "nightlife",
+    "family"
+   ],
+   "category": "nightlife",
+   "description": "Santa Claus is coming to The Atrium! Join us for a festive morning at The Atrium on Tenth for our Holiday Open House & Photos with Santa! Bring the whole family, make some holiday memories, and explore our beautiful event space. Complimentary photos with SantaHot chocolate & cash bar available Explo",
+   "end": "2026-12-13T11:30:00-06:00",
+   "id": "028b61c21c3a1fc9",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b173683c16125e625976ebd/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-13T09:30:00-06:00",
+   "title": "Free Photos with Santa Claus",
+   "venue": "The Atrium"
   },
   {
    "_slug": "santa-claus-is-coming-to-the-atrium-1219cd",
@@ -2693,9 +2725,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -2714,7 +2746,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-apartment/200031191650303"
+    "https://allevents.in/columbia/the-apartment/200031191650303",
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
    ],
    "categories": [
     "arts"
@@ -2728,19 +2761,6 @@
    "start": "2026-12-13T13:00:00-06:00",
    "title": "The Apartment",
    "venue": "Ragtag Cinema"
-  },
-  {
-   "_slug": "the-worts-holiday-pub-crawl-ef4a67",
-   "categories": [
-    "nightlife"
-   ],
-   "category": "nightlife",
-   "id": "ef4a67c53298ff1e",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lYjY4YjQwZTllNmJmMDEzNDFhYmYyNjkzNDQzNzhlYTdjODk0OWY3ZTA3Mjk5MDU1Nzc4NDdlNzdhNjBmOWM1LXJpbWctdzEwMjQtaDQ1OS1kYzA4MDgwOC1nbWlyP3Y9MTc5NjYzNzQ3MQ.avif",
-   "source": "allevents",
-   "start": "2026-12-13T13:00:00-06:00",
-   "title": "The Worts Holiday Pub Crawl",
-   "venue": "Flat Branch Pub & Brewing"
   },
   {
    "_slug": "a-christmas-carol-2026-4bc9d8",
@@ -2779,10 +2799,10 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
     "https://tockify.com/the.district.cid/detail/1533/1797210000000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
    ],
    "categories": [
@@ -3085,6 +3105,7 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
