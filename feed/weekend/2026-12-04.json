@@ -3523,19 +3523,18 @@
   {
    "_slug": "saint-nicholas-night-market-0e89fe",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#saint-nicholas-night-market",
     "https://allevents.in/columbia/saint-nicholas-night-market/200030990707435"
    ],
    "categories": [
     "food"
    ],
    "category": "food",
-   "description": "Inspired by the evening markets of Europe. Enjoy a little winter magic, right here in Columbia. 10 local makers & vendors 1 room full of twinkly lights ∞ warm drinks to wander with Handmade gifts for the people you love. Maybe one for you, too. No tickets. No rush. No crowds pushing you along. Just ",
+   "description": "Inspired by European evening markets, this winter market brings a little seasonal magic to Columbia. Browse handmade gifts from 10 local makers and vendors beneath twinkly lights, and enjoy a warm drink as you wander. There are no tickets or crowds pushing you along, so you can take your time and f…",
    "end": "2026-12-06T20:00:00-06:00",
    "id": "0e89fea77b38f843",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a9036b7eb123f9ce3c66/scaled_1152.jpg",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YTY1NGQ0ZjY5YzFlMTc5NDc1Yjg4ZTdlZDM1MjQwOGRjZmZjNjE0MTZkZDgyZTZmMDRkYzljODY2N2JkODI0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NDAxMjQ1NQ.avif",
    "price": "Free",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-06T16:00:00-06:00",
    "title": "Saint Nicholas Night Market",
    "venue": "Third Space"
@@ -3579,7 +3578,6 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-06T18:57:00-06:00",
    "id": "d81ccdc827187909",
-   "imageUrl": "https://comoevent.com/img/gen/dc686b87170283.webp",
    "source": "ragtag",
    "start": "2026-12-06T17:00:00-06:00",
    "title": "Wild Horse Nine",
@@ -3728,10 +3726,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
     "https://engage.missouri.edu/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
     "arts",
