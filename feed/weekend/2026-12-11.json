@@ -196,9 +196,9 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#she-loves-me",
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585"
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me"
    ],
    "categories": [
     "arts"
@@ -233,8 +233,8 @@
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
-    "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
-    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
+    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota",
+    "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512"
    ],
    "categories": [
     "family"
@@ -269,8 +269,8 @@
   {
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
     "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
+    "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
     "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/"
    ],
    "categories": [
@@ -452,8 +452,8 @@
   {
    "_slug": "friday-night-commander-at-hexagon-alley-8fd13b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley",
-    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
+    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander",
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
    ],
    "categories": [
     "sports"
@@ -769,6 +769,9 @@
   },
   {
    "_slug": "hundreds-of-beavers-2dea4e",
+   "alsoOn": [
+    "https://allevents.in/columbia/hundreds-of-beavers/200031191650103"
+   ],
    "categories": [
     "arts"
    ],
@@ -1784,11 +1787,11 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
     "https://calendar.missouri.edu/missouri-theatre/event/18708-claras-nutcracker-dreams-a-missouri-christmas-the",
     "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339"
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000"
    ],
    "categories": [
     "music",
@@ -2214,8 +2217,8 @@
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
    ],
    "categories": [
     "sports",
@@ -2286,8 +2289,8 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-bf058b",
    "alsoOn": [
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://calendar.missouri.edu/missouri-theatre/event/18709-claras-nutcracker-dreams-a-missouri-christmas-the"
+    "https://calendar.missouri.edu/missouri-theatre/event/18709-claras-nutcracker-dreams-a-missouri-christmas-the",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026"
    ],
    "categories": [
     "music",
@@ -2304,18 +2307,6 @@
    "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
    "title": "Clara’s Nutcracker Dreams: A Missouri Christmas",
    "venue": "The Missouri Theater"
-  },
-  {
-   "_slug": "create-your-own-yule-log-w-brandi-880442",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "88044285fc337047",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTI2YjA5ZTEyZmQ0YWViYmMyN2ZlZTM2ZTYyY2MyZDlkNDMwYmIxY2RjOTAwOTZjNzdhYzYxNjIxMDc1ZDgxLXJpbWctdzgyMC1oMzEyLWRjOTgwODA4LWdtaXI_dj0xNzk2MjA4MDcz.avif",
-   "source": "allevents",
-   "start": "2026-12-13T14:00:00-06:00",
-   "title": "Create Your Own Yule Log w/ Brandi"
   },
   {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
@@ -2644,10 +2635,10 @@
   "3011ba40cafa9167",
   "22f41186fb1bc4ce",
   "f9c49c985f77050a",
+  "2dea4e1b9ea70669",
   "5013f63196b206f5",
   "473b519093fbd047",
   "53758345ec37ce38",
-  "48e91938d7791761",
   "c47e900786092022",
   "716df214d99c1796"
  ],
