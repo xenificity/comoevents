@@ -3651,7 +3651,6 @@
    "description": "Nashville’s Wild Bill and the Bruisers bring a lively performance to the cafe stage, blending soulful music with the Nashville sound and a striking bass-playing stunt performed in the air.",
    "end": "2026-12-06T21:00:00-06:00",
    "id": "a45db5cc64240100",
-   "imageUrl": "https://comoevent.com/img/gen/177c3883bf8606.webp",
    "source": "baselocal",
    "start": "2026-12-06T18:00:00-06:00",
    "title": "Nashville's Wild Bill and the Bruisers @Cafe B",
@@ -3660,7 +3659,6 @@
   {
    "_slug": "wild-bill-and-the-bruisers-w-ty-toomsen-and-the-twang-city-s-61a51e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1509/1796601600000",
     "https://baselocal.com/mo/columbia/events/#wild-bill-and-the-bruisers-and-more"
    ],
    "categories": [
@@ -3686,7 +3684,6 @@
    "description": "\"We Always Swing\" Jazz Series Sarah Hanahan Quartet Sarah Hanahan is a dynamic and soulful alto saxophonist rapidly emerging as one of the most compelling new voices in jazz. A graduate of both the Jackie McLean Institute of Jazz and The Juilliard School, Hanahan fuses the deep-rooted swing and bebo",
    "end": "2026-12-06T20:30:00-06:00",
    "id": "627f559a08b1a8b8",
-   "imageUrl": "https://comoevent.com/img/gen/8564347ba54c58.webp",
    "source": "wealwaysswing",
    "start": "2026-12-06T18:30:00-06:00",
    "title": "Sarah Hanahan Quartet",
@@ -3701,7 +3698,6 @@
    "description": "Lots of events coming up this weekend! Dec. 4 | 7PM | Whitmore Recital Hall Hitt Street Harmony - Select Jazz Ensemble Jade Leung & Melissa Montoya, conductors $6 suggested donation Dec. 5 | 7PM | Missouri United Methodist Church Holiday Brass $20 - free for students and children Dec. 6 | 12:30PM | ",
    "end": "2026-12-06T21:00:00-06:00",
    "id": "7ef07ef79c960592",
-   "imageUrl": "https://comoevent.com/img/gen/1aeaca4c992521.webp",
    "source": "instagram",
    "start": "2026-12-06T19:00:00-06:00",
    "title": "Whitmore Recital",
@@ -3725,10 +3721,10 @@
   {
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/rsvp?id=450118"
+    "https://engage.missouri.edu/rsvp?id=450118",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
    ],
    "categories": [
     "arts",
@@ -3778,8 +3774,8 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#dustin-nickerson",
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000"
+    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
+    "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
     "arts"
