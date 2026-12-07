@@ -50,7 +50,6 @@
   <url><loc>https://comoevent.com/venues/mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall-inside/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-games/</loc></url>
-  <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/facebook-live/</loc></url>
   <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/hearnes-center/</loc></url>
@@ -63,9 +62,10 @@
   <url><loc>https://comoevent.com/venues/north-moser-s-foods-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/prenger-foods/</loc></url>
   <url><loc>https://comoevent.com/venues/security-bank-parking-lot/</loc></url>
-  <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
-  <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
   <url><loc>https://comoevent.com/venues/skylark-bookshop/</loc></url>
+  <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
+  <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
+  <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
   <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
   <url><loc>https://comoevent.com/venues/1600-w-broadway/</loc></url>
   <url><loc>https://comoevent.com/venues/artlandish-gallery/</loc></url>
@@ -129,7 +129,7 @@
   <url><loc>https://comoevent.com/venues/east-nifong-boulevard/</loc></url>
   <url><loc>https://comoevent.com/venues/el-chaparral/</loc></url>
   <url><loc>https://comoevent.com/venues/faurot-field/</loc></url>
-  <url><loc>https://comoevent.com/venues/first-christian-church-disciples-of-christ-columbia-missouri/</loc></url>
+  <url><loc>https://comoevent.com/venues/flat-branch-pub-brewing/</loc></url>
   <url><loc>https://comoevent.com/venues/forum-christian-church/</loc></url>
   <url><loc>https://comoevent.com/venues/gradhub-townsend-111f/</loc></url>
   <url><loc>https://comoevent.com/venues/greg-hardwick-gallery/</loc></url>
@@ -161,6 +161,7 @@
   <url><loc>https://comoevent.com/venues/natural-nail-care-salon/</loc></url>
   <url><loc>https://comoevent.com/venues/north-courts-mizzourec/</loc></url>
   <url><loc>https://comoevent.com/venues/novak-leadership-institute/</loc></url>
+  <url><loc>https://comoevent.com/venues/orr-street-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/pappo-s-pizzaria/</loc></url>
   <url><loc>https://comoevent.com/venues/regulation-como/</loc></url>
   <url><loc>https://comoevent.com/venues/restaurant-of-the-month/</loc></url>
@@ -420,6 +421,7 @@
   <url><loc>https://comoevent.com/e/you-can-see-everything-7ca9b0/</loc></url>
   <url><loc>https://comoevent.com/e/wild-horse-nine-b4ce3e/</loc></url>
   <url><loc>https://comoevent.com/e/fall-2026-classwork-ends-bce13a/</loc></url>
+  <url><loc>https://comoevent.com/e/gonul-f62f1e/</loc></url>
   <url><loc>https://comoevent.com/e/passport-walk-in-hours-ba3256/</loc></url>
   <url><loc>https://comoevent.com/e/norm-stewart-classic-2026-7e5ac5/</loc></url>
   <url><loc>https://comoevent.com/e/international-student-workshop-optional-practical-training-2afaa4/</loc></url>
@@ -528,7 +530,6 @@
   <url><loc>https://comoevent.com/e/crafternoon-saturdays-c39934/</loc></url>
   <url><loc>https://comoevent.com/e/free-horse-drawn-carriage-rides-d25f11/</loc></url>
   <url><loc>https://comoevent.com/e/christmas-celebration-in-the-arcade-district-dfe568/</loc></url>
-  <url><loc>https://comoevent.com/e/compass-folk-singers-showcase-a368d9/</loc></url>
   <url><loc>https://comoevent.com/e/trade-night-11e3c7/</loc></url>
   <url><loc>https://comoevent.com/e/ashland-christmas-parade-4b104a/</loc></url>
   <url><loc>https://comoevent.com/e/little-bethlehem-interactive-nativity-eb813e/</loc></url>
@@ -548,6 +549,7 @@
   <url><loc>https://comoevent.com/e/cat-yoga-at-bertha-s-beans-cat-cafe-31d561/</loc></url>
   <url><loc>https://comoevent.com/e/yoga-at-partner-for-better-9bfa46/</loc></url>
   <url><loc>https://comoevent.com/e/candlelight-tribute-to-michael-jackson-columbia-3b04dd/</loc></url>
+  <url><loc>https://comoevent.com/e/free-photos-with-santa-at-the-atrium-028b61/</loc></url>
   <url><loc>https://comoevent.com/e/santa-claus-is-coming-to-the-atrium-1219cd/</loc></url>
   <url><loc>https://comoevent.com/e/were-just-one-week-away-e97840/</loc></url>
   <url><loc>https://comoevent.com/e/abc-kids-christmas-program-d4add2/</loc></url>
@@ -562,10 +564,10 @@
   <url><loc>https://comoevent.com/e/hexagon-alley-lorcana-weekly-play-0b7773/</loc></url>
   <url><loc>https://comoevent.com/e/mizzou-women-s-basketball-vs-saint-louis-8a164c/</loc></url>
   <url><loc>https://comoevent.com/e/the-apartment-6e490b/</loc></url>
+  <url><loc>https://comoevent.com/e/the-worts-holiday-pub-crawl-ef4a67/</loc></url>
   <url><loc>https://comoevent.com/e/a-christmas-carol-2026-4bc9d8/</loc></url>
   <url><loc>https://comoevent.com/e/afternoon-tea-at-the-gallery-0959c4/</loc></url>
   <url><loc>https://comoevent.com/e/claras-nutcracker-dreams-a-missouri-christmas-bf058b/</loc></url>
-  <url><loc>https://comoevent.com/e/create-your-own-yule-log-w-brandi-880442/</loc></url>
   <url><loc>https://comoevent.com/e/pat-kay-upstairs-at-coopers-e8705c/</loc></url>
   <url><loc>https://comoevent.com/e/she-loves-me-abf0b0/</loc></url>
   <url><loc>https://comoevent.com/e/tunes-at-two-d00424/</loc></url>
@@ -594,7 +596,6 @@
   <url><loc>https://comoevent.com/e/baby-story-play-time-d50d34/</loc></url>
   <url><loc>https://comoevent.com/e/every-tuesday-study-day-2f0847/</loc></url>
   <url><loc>https://comoevent.com/e/deep-stretch-yoga-26e7fd/</loc></url>
-  <url><loc>https://comoevent.com/e/minifig-ornament-class-ecb982/</loc></url>
   <url><loc>https://comoevent.com/e/knowledge-boost-access-human-subjects-research-resources-23e4a2/</loc></url>
   <url><loc>https://comoevent.com/e/study-abroad-101-2535b4/</loc></url>
   <url><loc>https://comoevent.com/e/magic-monday-night-casual-commander-at-hexagon-alley-fc0243/</loc></url>
@@ -660,6 +661,7 @@
   <url><loc>https://comoevent.com/e/steak-night-with-penn-pals-900b35/</loc></url>
   <url><loc>https://comoevent.com/e/tabletop-miniatures-game-night-448377/</loc></url>
   <url><loc>https://comoevent.com/e/hundreds-of-beavers-57a9ed/</loc></url>
+  <url><loc>https://comoevent.com/e/new-romantics-as-we-fall-through-time-by-claire-north-0c187d/</loc></url>
   <url><loc>https://comoevent.com/e/blood-on-the-clocktower-41d503/</loc></url>
   <url><loc>https://comoevent.com/e/college-night-8bc3a1/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-berlin-4d21fd/</loc></url>
@@ -728,7 +730,6 @@
   <url><loc>https://comoevent.com/e/traveller-rpg-open-play-dfb51f/</loc></url>
   <url><loc>https://comoevent.com/e/lakshmi-sahasranama-and-kumkuma-archana-51c3be/</loc></url>
   <url><loc>https://comoevent.com/e/columbia-social-club-monthly-foodies-new-friends-8e32e9/</loc></url>
-  <url><loc>https://comoevent.com/e/mmtd-contra-dance-at-the-first-christian-church-of-columbia-bac03c/</loc></url>
   <url><loc>https://comoevent.com/e/movie-night-5c01ce/</loc></url>
   <url><loc>https://comoevent.com/e/merry-ol-missouri-c6171b/</loc></url>
   <url><loc>https://comoevent.com/e/paint-your-date-b63c97/</loc></url>
@@ -849,6 +850,7 @@
   <url><loc>https://comoevent.com/e/card-game-social-ec2998/</loc></url>
   <url><loc>https://comoevent.com/e/crisis-protocol-open-play-85bf9e/</loc></url>
   <url><loc>https://comoevent.com/e/riftbound-nexus-night-organized-play-2ca630/</loc></url>
+  <url><loc>https://comoevent.com/e/christmas-eve-candlelight-service-bb189f/</loc></url>
   <url><loc>https://comoevent.com/e/trivia-night-at-gunter-hans-9ce919/</loc></url>
   <url><loc>https://comoevent.com/e/break-dance-intermediate-0302d8/</loc></url>
   <url><loc>https://comoevent.com/e/karaoke-night-d0852a/</loc></url>
