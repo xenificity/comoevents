@@ -27,19 +27,6 @@
    "title": "Creative Morning Presents: A vintage Christmas craft morning for December’s theme: Gönül"
   },
   {
-   "_slug": "gonul-f62f1e",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "f62f1e7d72a8281d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80YTRkNGVhZGVkMjU2YjFhZTA5NTE2YjE1NTk5NTczYzc0NWRkODEwMDJmNTY5MTc3MTE3MDY1NjQzMjcxMjlkLXJpbWctdzk2MC1oNDc3LWRjZjg0ODQ4LWdtaXI_dj0xNzk2MzAyNjkz.avif",
-   "source": "allevents",
-   "start": "2026-12-11T08:00:00-06:00",
-   "title": "Gonul",
-   "venue": "Orr Street Studios"
-  },
-  {
    "_slug": "passport-walk-in-hours-ba3256",
    "categories": [
     "campus"
@@ -224,13 +211,13 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
-    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
-    "https://baselocal.com/mo/columbia/events/#she-loves-me-2",
-    "https://baselocal.com/mo/columbia/events/#she-loves-me",
-    "https://calendar.stephens.edu/event/she-loves-me",
     "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
+    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me-2",
+    "https://calendar.stephens.edu/event/she-loves-me"
    ],
    "categories": [
     "arts"
@@ -265,8 +252,8 @@
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
     "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
-    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota",
-    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757"
+    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
+    "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
    ],
    "categories": [
     "family"
@@ -299,11 +286,41 @@
    "venue": "Columbia Public Library"
   },
   {
+   "_slug": "elsinore-7bc29e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-11T16:21:00-06:00",
+   "id": "7bc29e467c01febf",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-11T14:30:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "josephine-6187b8",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-11T17:01:00-06:00",
+   "id": "6187b8144d5e3d87",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-11T15:00:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
+    "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
     "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
-    "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/"
+    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa"
    ],
    "categories": [
     "family",
@@ -401,6 +418,21 @@
    "venue": "South College Avenue"
   },
   {
+   "_slug": "elsinore-7c4dc9",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-11T19:21:00-06:00",
+   "id": "7c4dc94d483d9810",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-11T17:30:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "boombox-bingo-e32871",
    "alsoOn": [
     "https://allevents.in/columbia/boombox-bingo/200031129827658"
@@ -484,8 +516,8 @@
   {
    "_slug": "friday-night-commander-at-hexagon-alley-8fd13b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander",
-    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley",
+    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
    ],
    "categories": [
     "sports"
@@ -513,6 +545,21 @@
    "source": "district",
    "start": "2026-12-11T18:00:00-06:00",
    "title": "Hatha Yoga plus Sound bath at Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "josephine-f438fb",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-11T20:01:00-06:00",
+   "id": "f438fbdaa82b3bb1",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-11T18:00:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "mpt-presents-a-night-of-ten-minute-plays-6069d6",
@@ -621,8 +668,8 @@
   {
    "_slug": "odyssey-chamber-music-series-candlelight-holiday-ae94eb",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#candlelight-holiday",
-    "https://allevents.in/columbia/candlelight-holiday/200031032421404"
+    "https://allevents.in/columbia/candlelight-holiday/200031032421404",
+    "https://baselocal.com/mo/columbia/events/#candlelight-holiday"
    ],
    "categories": [
     "music"
@@ -803,9 +850,9 @@
   {
    "_slug": "william-clark-green-f9c49c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#william-clark-green",
+    "https://tockify.com/the.district.cid/detail/1524/1797037200000",
     "https://columbiamo.macaronikid.com/events/6b0b19f939e4e9fb46d3859b",
-    "https://tockify.com/the.district.cid/detail/1524/1797037200000"
+    "https://baselocal.com/mo/columbia/events/#william-clark-green"
    ],
    "categories": [
     "music"
@@ -823,10 +870,25 @@
    "venue": "The Blue Note"
   },
   {
+   "_slug": "club-kid-3798bb",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-11T22:32:00-06:00",
+   "id": "3798bb40c4408202",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-11T20:30:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "hundreds-of-beavers-2dea4e",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1528/1797044400000",
     "https://allevents.in/columbia/hundreds-of-beavers/200031191650103",
+    "https://tockify.com/the.district.cid/detail/1528/1797044400000",
     "https://baselocal.com/mo/columbia/events/#hundreds-of-beavers"
    ],
    "categories": [
@@ -942,15 +1004,22 @@
   },
   {
    "_slug": "breakfast-with-santa-72897b",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/breakfast-with-santa/200031098478524"
    ],
-   "category": "community",
+   "categories": [
+    "family",
+    "religious"
+   ],
+   "category": "family",
+   "description": "Saturday, December 12th 9:00 to 11:00 am Sacred Heart Church Activity Building 105 Waugh St., Columbia, MO 65201 Adults………………………….$10 Children….……………………$5 https://givebutter.com/breakfast-with-santa-bohjoz Deadline to order tickets is December 8th. Bring the whole family to enjoy a wonderful breakfa",
+   "end": "2026-12-12T11:00:00-06:00",
    "id": "72897b1bfb3150d3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy80ZDJjYTE5ZjE4YTM0ZDFhN2YzMWY0MGI2MzMwYzdhODZlZWJhOGEyYTAwN2Y0ODM0MWI4Y2NjNzRkOTY5NGQ5LXJpbWctdzEyMDAtaDE1NTItZGNmOGY4ZjgtZ21pcj92PTE3OTUzNjE3ODQ.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b1723e4c16125e625d2a344/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-12T09:00:00-06:00",
-   "title": "Breakfast with Santa"
+   "title": "Breakfast with Santa",
+   "venue": "Sacred Heart Catholic Church"
   },
   {
    "_slug": "lavender-holiday-shopping-visit-us-488dcc",
@@ -992,9 +1061,9 @@
   {
    "_slug": "saturday-market-winter-4f77f9",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food"
@@ -1249,8 +1318,8 @@
   {
    "_slug": "visit-with-santa-67045d",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1",
-    "https://allevents.in/columbia/visit-with-santa/200030981346237"
+    "https://allevents.in/columbia/visit-with-santa/200030981346237",
+    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1"
    ],
    "categories": [
     "family"
@@ -1268,8 +1337,8 @@
   {
    "_slug": "deep-stretch-yoga-w-luna-0d14b2",
    "alsoOn": [
-    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210",
-    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna"
+    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna",
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210"
    ],
    "categories": [
     "community"
@@ -1303,8 +1372,8 @@
   {
    "_slug": "trivia-brunch-winter-wonderland-edition-w-nclusion-plus-8c4497",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#trivia-and-brunch-winter-wonderland-edition-with-nclusion-plus-hexagon-alley-columbia",
-    "https://www.visitcolumbiamo.com/event/winter-wonderland-drag-trivia-brunch/"
+    "https://www.visitcolumbiamo.com/event/winter-wonderland-drag-trivia-brunch/",
+    "https://baselocal.com/mo/columbia/events/#trivia-and-brunch-winter-wonderland-edition-with-nclusion-plus-hexagon-alley-columbia"
    ],
    "categories": [
     "nightlife",
@@ -1342,8 +1411,8 @@
   {
    "_slug": "cookies-with-santa-20b1a8",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af1aae2c159917f3a42cf25",
-    "https://allevents.in/columbia/cookies-with-santa/200030995093531"
+    "https://allevents.in/columbia/cookies-with-santa/200030995093531",
+    "https://columbiamo.macaronikid.com/events/6af1aae2c159917f3a42cf25"
    ],
    "categories": [
     "music",
@@ -1381,9 +1450,10 @@
   {
    "_slug": "how-the-grinch-stole-christmas-adff6a",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1536/1797094800000",
+    "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas",
     "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
-    "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959",
-    "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas"
+    "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959"
    ],
    "categories": [
     "arts",
@@ -1559,6 +1629,21 @@
    "venue": "Valhalla's Gate"
   },
   {
+   "_slug": "elsinore-943dcf",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T13:51:00-06:00",
+   "id": "943dcf6c7b0773bf",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T12:00:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-428c9b",
    "categories": [
     "community"
@@ -1577,8 +1662,8 @@
   {
    "_slug": "holiday-maker-market-072238",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
     "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html",
+    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
     "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
     "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
    ],
@@ -1731,6 +1816,21 @@
    "venue": "Valhalla's Gate"
   },
   {
+   "_slug": "josephine-6977e5",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T15:41:00-06:00",
+   "id": "6977e56651c0178b",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T13:40:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "a-christmas-carol-2026-049679",
    "categories": [
     "arts",
@@ -1793,6 +1893,20 @@
    "title": "Holiday Treats Workshop"
   },
   {
+   "_slug": "meditative-sound-bath-e49df6",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Cost: $25 Slow down and give your nervous system a chance to reset. Join us for a guided Sound Bath Healing Session designed to promote deep relaxation, support recovery, and create space for stillness. During this session, you’ll rest comfortably while soothing sound frequencies from crystal singin",
+   "end": "2026-12-12T15:00:00-06:00",
+   "id": "e49df6ac71c22074",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b17266dc16125e625eb8e69/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-12T14:00:00-06:00",
+   "title": "Meditative Sound Bath"
+  },
+  {
    "_slug": "she-loves-me-c3e519",
    "alsoOn": [
     "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
@@ -1845,6 +1959,21 @@
    "venue": "Columbia Public Library"
   },
   {
+   "_slug": "club-kid-2f22fb",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T16:47:00-06:00",
+   "id": "2f22fbab4631d804",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T14:45:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "crafternoon-saturdays-c39934",
    "categories": [
     "arts"
@@ -1872,6 +2001,21 @@
    "start": "2026-12-12T16:00:00-06:00",
    "title": "FREE Horse Drawn Carriage Rides",
    "venue": "The District"
+  },
+  {
+   "_slug": "josephine-792358",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T18:31:00-06:00",
+   "id": "7923584dc3b92648",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T16:30:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "christmas-celebration-in-the-arcade-district-dfe568",
@@ -1916,6 +2060,21 @@
    "venue": "El Chaparral"
   },
   {
+   "_slug": "elsinore-4f12bf",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T19:31:00-06:00",
+   "id": "4f12bf308b7ad33c",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T17:40:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "ashland-christmas-parade-4b104a",
    "categories": [
     "family"
@@ -1929,6 +2088,22 @@
    "start": "2026-12-12T18:00:00-06:00",
    "title": "Ashland Christmas Parade",
    "venue": "Ashland"
+  },
+  {
+   "_slug": "dj-party-575404",
+   "categories": [
+    "party",
+    "music"
+   ],
+   "category": "party",
+   "description": "On Saturday, Dec. 12, we’ll be gathering to celebrate the year in communal fashion. We envision grounding ourselves in the stars while dancing to skintime’s tunes. We’re also taking this opportunity to do a little fundraising for Nightjar! Door opens @ 8 p.m. Cover: $5-$10. We would love to see you.",
+   "end": "2026-12-12T20:00:00-06:00",
+   "id": "57540494ed163501",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ae8fa17581a5a50258ca58c/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-12T18:00:00-06:00",
+   "title": "DJ party",
+   "venue": "Nightjar Arts Collective"
   },
   {
    "_slug": "little-bethlehem-interactive-nativity-eb813e",
@@ -1959,27 +2134,34 @@
    "venue": "Mexico United Methodist Church"
   },
   {
-   "_slug": "local-955-holiday-party-473b51",
+   "_slug": "sierra-club-mmg-holiday-party-and-potluck-473b51",
+   "alsoOn": [
+    "https://allevents.in/columbia/local-955-holiday-party/200031176225322"
+   ],
    "categories": [
     "party"
    ],
    "category": "party",
+   "description": "Register here, Registration helpful but not required https://act.sierraclub.org/events/details... You are invited. You do not need to be a paid member to attend. Join us for our annual Holiday Party. Thursday, December 12, 6:00 PM Orr Street Studios, 106 Orr Street, Columbia, MO 65201 Potluck Dinner",
+   "end": "2026-12-12T20:30:00-06:00",
    "id": "473b519093fbd047",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lMTc4ZWFhMDczMjUzNTRjOTIxNTBlYjBjMWZiMDU0OTI4YmFlZDZiNjdlYzBmOTQ4OTNjMDlkMGMwZGY3NjhkLXJpbWctdzk2MC1oNTAzLWRjZjhmOGY4LWdtaXI_dj0xNzk2MDU5MTYx.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b1725eac16125e625e60fb1/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-12T18:30:00-06:00",
-   "title": "Local 955 Holiday Party"
+   "title": "Sierra Club MMG Holiday Party and Potluck",
+   "venue": "Orr Street Studios"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1533/1797123600000",
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
     "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://www.themosy.org/calendar/clarasnutcrackerdreams"
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
    ],
    "categories": [
     "music",
@@ -2043,7 +2225,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b1722f9c16125e625c9a484/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-12T19:00:00-06:00",
-   "title": "Rogue Segue Live with Monsterya"
+   "title": "Rogue Segue Live with Monsterya",
+   "venue": "Cafe Berlin"
   },
   {
    "_slug": "sister-disco-ladybird-c5970b",
@@ -2070,6 +2253,21 @@
    "source": "district",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "The Lion in Winter"
+  },
+  {
+   "_slug": "josephine-adc106",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T21:21:00-06:00",
+   "id": "adc106a788c66386",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T19:20:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "a-christmas-carol-2026-dd1529",
@@ -2153,11 +2351,15 @@
   },
   {
    "_slug": "last-podcast-on-the-left-side-stories-36435d",
+   "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1539/1797123600000"
+   ],
    "categories": [
     "music"
    ],
    "category": "music",
    "description": "with Ed Larson and Henry Zebrowski",
+   "end": "2026-12-12T23:00:00-06:00",
    "id": "36435dc0c077172d",
    "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/08/38785f77-00bf-439f-8bb8-cb57862acb53_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "source": "bluenote",
@@ -2169,7 +2371,8 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/"
+    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/",
+    "https://tockify.com/the.district.cid/detail/1538/1797123600000"
    ],
    "categories": [
     "music"
@@ -2184,6 +2387,21 @@
    "ticketUrl": "https://www.ticketmaster.com/funky-butt-brass-band-columbia-missouri-12-12-2026/event/060065419D37C146",
    "title": "The Funky Butt Brass Band",
    "venue": "Rose Music Hall (Inside)"
+  },
+  {
+   "_slug": "club-kid-5cd765",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-12T22:22:00-06:00",
+   "id": "5cd765bb0e120995",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-12T20:20:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "hardcore-comedy-at-the-tokyo-club-99cfbc",
@@ -2270,18 +2488,6 @@
    "start": "2026-12-13T09:30:00-06:00",
    "title": "Candlelight: Tribute to Michael Jackson | Columbia",
    "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia// 65201"
-  },
-  {
-   "_slug": "free-photos-with-santa-at-the-atrium-028b61",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "028b61c21c3a1fc9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy80OTk1OWE1MjAwYWM2ZDc2NjJjMzVkN2Y0Y2I2Yjg5Y2Q2ODQxOWExYWI2MWE5ZGRmMTRiZDkwY2I3ODg0MzI1LXJpbWctdzEwODAtaDEzNTAtZGNkOGU4ZjgtZ21pcj92PTE3OTY2Mzc0NzI.avif",
-   "source": "allevents",
-   "start": "2026-12-13T09:30:00-06:00",
-   "title": "Free Photos with Santa at The Atrium"
   },
   {
    "_slug": "santa-claus-is-coming-to-the-atrium-1219cd",
@@ -2487,9 +2693,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
    ],
    "categories": [
     "sports",
@@ -2575,8 +2781,9 @@
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
+    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
    ],
    "categories": [
     "music",
@@ -2595,16 +2802,19 @@
    "venue": "Missouri Theatre"
   },
   {
-   "_slug": "create-your-own-yule-log-w-brandi-880442",
+   "_slug": "josephine-001d25",
    "categories": [
-    "community"
+    "arts"
    ],
-   "category": "community",
-   "id": "88044285fc337047",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTI2YjA5ZTEyZmQ0YWViYmMyN2ZlZTM2ZTYyY2MyZDlkNDMwYmIxY2RjOTAwOTZjNzdhYzYxNjIxMDc1ZDgxLXJpbWctdzgyMC1oMzEyLWRjOTgwODA4LWdtaXI_dj0xNzk2MjA4MDcz.avif",
-   "source": "allevents",
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-13T16:01:00-06:00",
+   "id": "001d2548e9aabebe",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
    "start": "2026-12-13T14:00:00-06:00",
-   "title": "Create Your Own Yule Log w/ Brandi"
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
@@ -2778,8 +2988,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
     "arts",
@@ -2814,6 +3024,21 @@
    "venue": "The Kitchen Grill and Games"
   },
   {
+   "_slug": "elsinore-447f93",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-13T17:36:00-06:00",
+   "id": "447f9376f3dc11a8",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-13T15:45:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "super-smash-bros-tournament-e47027",
    "categories": [
     "community"
@@ -2841,6 +3066,21 @@
    "start": "2026-12-13T16:30:00-06:00",
    "title": "Candlelight: Tribute to Michael Jackson",
    "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia, 65201, Columbia, US"
+  },
+  {
+   "_slug": "josephine-7007db",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-13T19:01:00-06:00",
+   "id": "7007dbc7c566965a",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-13T17:00:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
@@ -2888,6 +3128,21 @@
    "title": "A Musical Christmas at Midway Locust Grove"
   },
   {
+   "_slug": "como-comedy-club-presents-drew-lynch-4adfe0",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "https://thebluenote.com/event/drew-lynch/",
+   "end": "2026-12-13T22:00:00-06:00",
+   "id": "4adfe0ed94425775",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b172d69c16125e6253404ec/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-13T18:00:00-06:00",
+   "title": "CoMo Comedy Club Presents: Drew Lynch",
+   "venue": "The Blue Note"
+  },
+  {
    "_slug": "little-bethlehem-interactive-nativity-1ca47c",
    "categories": [
     "community"
@@ -2898,6 +3153,21 @@
    "source": "allevents",
    "start": "2026-12-13T18:00:00-06:00",
    "title": "Little Bethlehem- Interactive Nativity"
+  },
+  {
+   "_slug": "elsinore-c0ad9b",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-13T20:21:00-06:00",
+   "id": "c0ad9bf6ab2bd1bb",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-13T18:30:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "candlelight-christmas-classics-f7c82f",
@@ -2958,6 +3228,21 @@
    "venue": "Missouri Theatre"
   },
   {
+   "_slug": "club-kid-43acf6",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-13T22:02:00-06:00",
+   "id": "43acf6330aea1fc1",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-13T20:00:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "sloppy-sunday-at-the-social-room-9072a4",
    "categories": [
     "nightlife",
@@ -2973,18 +3258,6 @@
    "start": "2026-12-13T20:00:00-06:00",
    "title": "Sloppy Sunday at The Social Room",
    "venue": "The Social Room"
-  },
-  {
-   "_slug": "dec-2026-vgc-go-league-challenge-tournaments-6061c0",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "6061c03678219466",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kODg1MWQ5Zjk5OTU4ZDk4YzhjNDEwOWU4N2I3ZGQ2OWQxOWVmMDY5ZWJmYmRjNjA5ZTU4MzY5NzQ0OWUwYjc0LXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk2MTI5MzYz.avif",
-   "source": "allevents",
-   "start": "2026-12-13T23:00:00-06:00",
-   "title": "Dec 2026 VGC & GO League Challenge Tournaments"
   }
  ],
  "friday": "2026-12-11",
