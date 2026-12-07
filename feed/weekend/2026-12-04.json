@@ -3722,9 +3722,8 @@
    "_slug": "mizzou-new-music-ensemble-and-landlocked-opera-33b4f5",
    "alsoOn": [
     "https://www.voxmagazine.com/calendar/music/mizzou-new-music-ensemble-and-landlocked-opera/event_61a9cf55-aead-4e1a-9792-f49d1cac4aad.html",
-    "https://engage.missouri.edu/rsvp?id=450118",
-    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera",
-    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/"
+    "https://www.visitcolumbiamo.com/event/mizzou-new-music-ensemble-and-landlocked-opera/",
+    "https://baselocal.com/mo/columbia/events/#mizzou-new-music-ensemble-and-landlocked-opera"
    ],
    "categories": [
     "arts",
@@ -3734,12 +3733,11 @@
    "description": "Join the Mizzou New Music Ensemble in collaboration with Show Me Opera for an evening of new dramatic works!",
    "end": "2026-12-06T21:30:00-06:00",
    "id": "33b4f513f297d210",
-   "imageUrl": "https://comoevent.com/img/gen/26e1fc300b14e5.webp",
    "price": "Free",
-   "source": "mizzou",
+   "source": "engage",
    "start": "2026-12-06T19:30:00-06:00",
    "title": "Mizzou New Music Ensemble and Landlocked Opera",
-   "venue": "Sheryl Crow Hall, Sinquefield Music Center, University of Missouri, Columbia, Missouri, United States"
+   "venue": "Sheryl Crow Hall"
   },
   {
    "_slug": "opera-double-feature-6197dc",
@@ -3774,7 +3772,6 @@
   {
    "_slug": "dustin-nickerson-0f12b1",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1503/1796605200000",
     "https://baselocal.com/mo/columbia/events/#dustin-nickerson"
    ],
    "categories": [
@@ -3782,7 +3779,6 @@
    ],
    "category": "arts",
    "description": "CoMo Comedy Club Presents: · with Will O'Donnell",
-   "end": "2026-12-06T22:00:00-06:00",
    "id": "0f12b1dd412e26b5",
    "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/02/DustinNickerson-Web.jpg",
    "source": "bluenote",
