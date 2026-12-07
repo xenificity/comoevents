@@ -196,10 +196,10 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#she-loves-me",
-    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585"
+    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me"
    ],
    "categories": [
     "arts"
@@ -233,8 +233,8 @@
   {
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
-    "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
     "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
+    "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
     "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
    ],
    "categories": [
@@ -270,8 +270,8 @@
   {
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
     "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
+    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
     "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c"
    ],
    "categories": [
@@ -395,7 +395,7 @@
    ],
    "category": "community",
    "id": "d031a6e2e4c03657",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9mNWQ5M2U5MC1mMTdjLTExZjEtODEzMy0wM2U0MWQ1M2ZlZmQtcmltZy13MTIwMC1oMTYwMC1kY2U4ZThkOC1nbWlyLnBuZz92PTE3OTY1NjU0NDI.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80ODgwM2IyMC1mMjFlLTExZjEtOTU3MS0xNzAzOTVjODY3OTEtcmltZy13MTIwMC1oMTYwMC1kY2U4ZThkOC1nbWlyLnBuZz92PTE3OTY2MzQ3MzA.avif",
    "source": "allevents",
    "start": "2026-12-11T18:00:00-06:00",
    "title": "Cozy Sessions | An Intimate Showcase",
@@ -1256,8 +1256,8 @@
   {
    "_slug": "how-the-grinch-stole-christmas-adff6a",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
-    "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959"
+    "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959",
+    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1"
    ],
    "categories": [
     "arts",
@@ -1421,8 +1421,8 @@
   {
    "_slug": "holiday-maker-market-072238",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
-    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
+    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
+    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/"
    ],
    "categories": [
     "food"
@@ -1770,11 +1770,11 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
     "https://calendar.missouri.edu/missouri-theatre/event/18708-claras-nutcracker-dreams-a-missouri-christmas-the",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026"
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339"
    ],
    "categories": [
     "music",
@@ -2199,8 +2199,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
     "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
    ],
    "categories": [
@@ -2272,8 +2272,8 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-bf058b",
    "alsoOn": [
-    "https://calendar.missouri.edu/missouri-theatre/event/18709-claras-nutcracker-dreams-a-missouri-christmas-the",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026"
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://calendar.missouri.edu/missouri-theatre/event/18709-claras-nutcracker-dreams-a-missouri-christmas-the"
    ],
    "categories": [
     "music",
@@ -2449,8 +2449,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
     "arts",
