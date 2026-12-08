@@ -1264,6 +1264,11 @@
   "lng": -92.2844374,
   "name": null
  },
+ "3711 discovery pkwy, columbia, mo": {
+  "lat": 38.893966,
+  "lng": -92.2844374,
+  "name": null
+ },
  "3711 discovery pkwy, columbia, mo 65201": {
   "lat": 38.893966,
   "lng": -92.2844374,
@@ -2439,6 +2444,11 @@
   "name": "Southside Pizza & Pub"
  },
  "st louis union station hotel 1820 market st  st louis mo 63103 united states, columbia, mo": null,
+ "st. charles, mo., columbia, mo": {
+  "lat": 38.9487927,
+  "lng": -92.2873577,
+  "name": "Saint Charles Road"
+ },
  "st. louis union station hotel, columbia, mo": null,
  "stadium blvd, columbia, mo": {
   "lat": 38.9604991,
