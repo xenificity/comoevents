@@ -32,9 +32,9 @@
   <url><loc>https://comoevent.com/venues/gunter-hans/</loc></url>
   <url><loc>https://comoevent.com/venues/champions-drive/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-theatre/</loc></url>
-  <url><loc>https://comoevent.com/venues/pierpont-general-store/</loc></url>
   <url><loc>https://comoevent.com/venues/southwell-complex/</loc></url>
   <url><loc>https://comoevent.com/venues/arrow-rock-lyceum-theatre/</loc></url>
+  <url><loc>https://comoevent.com/venues/pierpont-general-store/</loc></url>
   <url><loc>https://comoevent.com/venues/on-the-rocks/</loc></url>
   <url><loc>https://comoevent.com/venues/rebecca-peters-wellness/</loc></url>
   <url><loc>https://comoevent.com/venues/rock-bridge-high-school-performing-arts-center/</loc></url>
@@ -48,7 +48,6 @@
   <url><loc>https://comoevent.com/venues/sinquefield-music-center/</loc></url>
   <url><loc>https://comoevent.com/venues/the-social-room/</loc></url>
   <url><loc>https://comoevent.com/venues/mu-student-center/</loc></url>
-  <url><loc>https://comoevent.com/venues/skylark-bookshop/</loc></url>
   <url><loc>https://comoevent.com/venues/facebook-live/</loc></url>
   <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
@@ -73,6 +72,7 @@
   <url><loc>https://comoevent.com/venues/orr-street-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/schnucks-parking-lot/</loc></url>
+  <url><loc>https://comoevent.com/venues/skylark-bookshop/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-and-games/</loc></url>
   <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
   <url><loc>https://comoevent.com/venues/1600-w-broadway/</loc></url>
@@ -158,7 +158,6 @@
   <url><loc>https://comoevent.com/venues/mizzourec-complex/</loc></url>
   <url><loc>https://comoevent.com/venues/mizzourec-south-courts/</loc></url>
   <url><loc>https://comoevent.com/venues/moonyoga/</loc></url>
-  <url><loc>https://comoevent.com/venues/mu-student-center-2205ab/</loc></url>
   <url><loc>https://comoevent.com/venues/mumford-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/museum-of-art-and-archaeology/</loc></url>
   <url><loc>https://comoevent.com/venues/natural-nail-care-salon/</loc></url>
@@ -174,6 +173,7 @@
   <url><loc>https://comoevent.com/venues/sacred-heart-catholic-church/</loc></url>
   <url><loc>https://comoevent.com/venues/scouting-adventure-center/</loc></url>
   <url><loc>https://comoevent.com/venues/shakespeare-s-pizza-south/</loc></url>
+  <url><loc>https://comoevent.com/venues/shelter-gardens/</loc></url>
   <url><loc>https://comoevent.com/venues/south-college-avenue/</loc></url>
   <url><loc>https://comoevent.com/venues/south-farm/</loc></url>
   <url><loc>https://comoevent.com/venues/st-charles-mo/</loc></url>
@@ -225,7 +225,6 @@
   <url><loc>https://comoevent.com/e/preschool-story-time-fe9581/</loc></url>
   <url><loc>https://comoevent.com/e/parents-as-teachers-b5f5ce/</loc></url>
   <url><loc>https://comoevent.com/e/preschool-story-time-250efc/</loc></url>
-  <url><loc>https://comoevent.com/e/brain-breaks-68daea/</loc></url>
   <url><loc>https://comoevent.com/e/bookmobile-stop-at-hallsville-95b92a/</loc></url>
   <url><loc>https://comoevent.com/e/2026-fall-undergraduate-research-day-58b7af/</loc></url>
   <url><loc>https://comoevent.com/e/device-advice-and-tech-help-drop-in-f19b5a/</loc></url>
@@ -235,10 +234,8 @@
   <url><loc>https://comoevent.com/e/chess-play-learn-7ccaed/</loc></url>
   <url><loc>https://comoevent.com/e/winter-craft-88c193/</loc></url>
   <url><loc>https://comoevent.com/e/american-heart-association-columbia-mo-bls-healthcare-provid-653e2c/</loc></url>
-  <url><loc>https://comoevent.com/e/board-game-night-b5e561/</loc></url>
   <url><loc>https://comoevent.com/e/columbia-mo-adult-child-infant-cpr-aed-first-aid-class-0f1d3c/</loc></url>
   <url><loc>https://comoevent.com/e/open-play-mahjong-1b2674/</loc></url>
-  <url><loc>https://comoevent.com/e/riftbound-sealed-league-a585c6/</loc></url>
   <url><loc>https://comoevent.com/e/tap-beginner-ii-763792/</loc></url>
   <url><loc>https://comoevent.com/e/trivia-night-with-lets-get-trivial-fbcf28/</loc></url>
   <url><loc>https://comoevent.com/e/uzbek-art-night-657130/</loc></url>
@@ -250,7 +247,6 @@
   <url><loc>https://comoevent.com/e/ygo-advanced-constructed-7dc5af/</loc></url>
   <url><loc>https://comoevent.com/e/air-force-band-mid-america-concert-free-admission-5a3ff8/</loc></url>
   <url><loc>https://comoevent.com/e/december-holiday-book-exchange-dungeon-crawler-carl-408d62/</loc></url>
-  <url><loc>https://comoevent.com/e/mizzou-forte-winter-concert-f87c35/</loc></url>
   <url><loc>https://comoevent.com/e/nightcap-session-5-monthly-music-circle-58888f/</loc></url>
   <url><loc>https://comoevent.com/e/on-the-rocks-industry-night-e2a33a/</loc></url>
   <url><loc>https://comoevent.com/e/tap-beginner-i-6e427a/</loc></url>
@@ -279,6 +275,7 @@
   <url><loc>https://comoevent.com/e/you-can-see-everything-cd5efd/</loc></url>
   <url><loc>https://comoevent.com/e/a-light-for-the-season-144c4e/</loc></url>
   <url><loc>https://comoevent.com/e/problem-identification-and-assessment-methods-ad34ee/</loc></url>
+  <url><loc>https://comoevent.com/e/shelter-garden-winter-wonderland-ec8cb1/</loc></url>
   <url><loc>https://comoevent.com/e/not-your-mama-s-paint-and-sip-b027d5/</loc></url>
   <url><loc>https://comoevent.com/e/club-kid-ac61d7/</loc></url>
   <url><loc>https://comoevent.com/e/craft-night-every-wednesday-881da6/</loc></url>
@@ -1575,4 +1572,5 @@
   <url><loc>https://comoevent.com/e/unity-concert-8a05b4/</loc></url>
   <url><loc>https://comoevent.com/e/battle-of-the-bands-0c7f5d/</loc></url>
   <url><loc>https://comoevent.com/e/karaoke-at-eastside-tavern-718772/</loc></url>
+  <url><loc>https://comoevent.com/e/rewind-2000s-rave-aa165f/</loc></url>
 </urlset>
