@@ -143,18 +143,16 @@
   },
   {
    "_slug": "feed-the-roar-2e343c",
-   "alsoOn": [
-    "https://engage.missouri.edu/CampusActivities/rsvp?id=448376"
-   ],
    "categories": [
-    "campus",
-    "food"
+    "community",
+    "food",
+    "campus"
    ],
-   "category": "campus",
+   "category": "community",
    "description": "Good food, good vibes, great grades—stop by for a free brunch and give yourself the boost you deserve before finals begin. Find us at Rectangle Space in the MUSC from 10am-1pm.",
    "end": "2026-12-11T13:00:00-06:00",
    "id": "2e343cece7654fe8",
-   "imageUrl": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2507018_Feed_the_2_4b79c913-6070-4bd5-b8d4-91a812e3ebd4_122144023.png",
+   "imageUrl": "https://comoevent.com/img/gen/824b282ca7631f.webp",
    "source": "engage",
    "start": "2026-12-11T10:00:00-06:00",
    "title": "Feed the Roar",
@@ -224,13 +222,13 @@
   {
    "_slug": "she-loves-me-00399b",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://baselocal.com/mo/columbia/events/#she-loves-me",
-    "https://baselocal.com/mo/columbia/events/#she-loves-me-2",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
     "https://calendar.stephens.edu/event/she-loves-me",
-    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html"
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens/",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://www.voxmagazine.com/calendar/performing_arts/she-loves-me/event_c10d275c-d23f-4214-b802-391cc7aa27eb.html",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me",
+    "https://baselocal.com/mo/columbia/events/#she-loves-me-2"
    ],
    "categories": [
     "arts"
@@ -277,8 +275,8 @@
   {
    "_slug": "5th-annual-cookies-with-santa-at-joe-machens-toyota-cf2409",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
     "https://allevents.in/columbia/5th-annual-cookies-with-santa-event-at-joe-machens-toyota/200031066491512",
+    "https://columbiamo.macaronikid.com/events/6b0081fd9c21745f52c0f757",
     "https://baselocal.com/mo/columbia/events/#5th-annual-cookies-with-santa-event-at-joe-machens-toyota"
    ],
    "categories": [
@@ -344,9 +342,9 @@
   {
    "_slug": "free-cookies-photos-with-santa-d437b0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa",
     "https://www.visitcolumbiamo.com/event/cookies-photos-with-santa-at-century-21/",
-    "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c"
+    "https://columbiamo.macaronikid.com/events/6ac5982070608f1b6fdf6e8c",
+    "https://baselocal.com/mo/columbia/events/#cookies-and-photos-with-santa"
    ],
    "categories": [
     "family",
@@ -394,19 +392,6 @@
    "venue": "East Nifong Boulevard"
   },
   {
-   "_slug": "back-water-trio-free-happy-hour-show-at-birdie-s-in-como-d2db23",
-   "categories": [
-    "nightlife"
-   ],
-   "category": "nightlife",
-   "id": "d2db234c538c824c",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wYzI4Y2JhZDlkMzY4M2UzOTM5ZGEyOTFhODYzZDdjNWE5MjI3YThmODQ2YzYwNzE2ODk4MTcwNmRiMzc4MGUzLXJpbWctdzkwMi1oOTYwLWRjZjhmOGU4LWdtaXI_dj0xNzk2ODE2NzI3.avif",
-   "source": "allevents",
-   "start": "2026-12-11T17:00:00-06:00",
-   "title": "Back Water Trio - Free Happy Hour show at Birdie's in Como",
-   "venue": "Birdie's Deli"
-  },
-  {
    "_slug": "christmas-party-9f2bef",
    "categories": [
     "party"
@@ -434,17 +419,15 @@
   },
   {
    "_slug": "whodunnit-blood-on-the-clocktower-night-170c98",
-   "alsoOn": [
-    "https://engage.missouri.edu/WSDC/rsvp?id=452206"
-   ],
    "categories": [
+    "community",
     "campus"
    ],
-   "category": "campus",
+   "category": "community",
    "description": "Come play Blood on the Clocktower with us, a game where death isn't the end and every role matters!",
    "end": "2026-12-11T19:00:00-06:00",
    "id": "170c98f2b7eb9081",
-   "imageUrl": "https://comoevent.com/img/gen/0b93553a52cbba.webp",
+   "imageUrl": "https://comoevent.com/img/gen/b52a027b7dcd51.webp",
    "source": "engage",
    "start": "2026-12-11T17:00:00-06:00",
    "title": "WHODUNNIT? Blood on the Clocktower Night",
@@ -564,8 +547,8 @@
   {
    "_slug": "friday-night-commander-at-hexagon-alley-8fd13b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander",
-    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley",
+    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
    ],
    "categories": [
     "sports"
@@ -719,8 +702,8 @@
   {
    "_slug": "odyssey-chamber-music-series-candlelight-holiday-ae94eb",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#candlelight-holiday",
-    "https://allevents.in/columbia/candlelight-holiday/200031032421404"
+    "https://allevents.in/columbia/candlelight-holiday/200031032421404",
+    "https://baselocal.com/mo/columbia/events/#candlelight-holiday"
    ],
    "categories": [
     "music"
@@ -888,9 +871,9 @@
   {
    "_slug": "william-clark-green-f9c49c",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1524/1797037200000",
     "https://columbiamo.macaronikid.com/events/6b0b19f939e4e9fb46d3859b",
-    "https://baselocal.com/mo/columbia/events/#william-clark-green",
-    "https://tockify.com/the.district.cid/detail/1524/1797037200000"
+    "https://baselocal.com/mo/columbia/events/#william-clark-green"
    ],
    "categories": [
     "music"
@@ -926,8 +909,8 @@
    "_slug": "hundreds-of-beavers-2dea4e",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1528/1797044400000",
-    "https://allevents.in/columbia/hundreds-of-beavers/200031191650103",
-    "https://baselocal.com/mo/columbia/events/#hundreds-of-beavers"
+    "https://baselocal.com/mo/columbia/events/#hundreds-of-beavers",
+    "https://allevents.in/columbia/hundreds-of-beavers/200031191650103"
    ],
    "categories": [
     "arts"
@@ -962,17 +945,15 @@
   },
   {
    "_slug": "late-night-breakfast-eed432",
-   "alsoOn": [
-    "https://engage.missouri.edu/CDS/rsvp?id=454248"
-   ],
    "categories": [
+    "community",
     "campus"
    ],
-   "category": "campus",
+   "category": "community",
    "description": "Join us for late night yummy eats. The Mark on 5th Friday, December 11th from 10pm-12am Menu: Plain pancakes Chocolate chip pancakes Assorted toppings Scrambled eggs Sausage patties Hashbrown casserole Breakfast pizzas Assorted fresh fruit Accepting taps, dining dollars, tiger/gold cash, credit/debi",
    "end": "2026-12-12T00:00:00-06:00",
    "id": "eed432e7468cdeef",
-   "imageUrl": "https://comoevent.com/img/gen/p-71ca6cdca1266e.webp",
+   "imageUrl": "https://comoevent.com/img/gen/5eb784320ed3a3.webp",
    "source": "engage",
    "start": "2026-12-11T22:00:00-06:00",
    "title": "Late Night Breakfast",
@@ -1097,9 +1078,6 @@
   },
   {
    "_slug": "mizzou-open-badminton-tournament-2026-305ad9",
-   "alsoOn": [
-    "https://engage.missouri.edu/BadmintonClub/rsvp?id=454245"
-   ],
    "categories": [
     "sports",
     "campus"
@@ -1108,7 +1086,7 @@
    "description": "The Mizzou Badminton Club is excited to host the Mizzou Badminton Open Tournament 2026, bringing competitive badminton back to the University of Missouri after several years. Join us for an exciting day of competition, sportsmanship, and community engagement. The tournament welcomes both Mizzou and ",
    "end": "2026-12-12T17:00:00-06:00",
    "id": "305ad9fc03de38d1",
-   "imageUrl": "https://comoevent.com/img/gen/p-03a52399baf2f5.webp",
+   "imageUrl": "https://comoevent.com/img/gen/c3046d41c40a9e.webp",
    "source": "engage",
    "start": "2026-12-12T09:00:00-06:00",
    "title": "Mizzou Open Badminton Tournament 2026",
@@ -1117,9 +1095,9 @@
   {
    "_slug": "saturday-market-winter-4f77f9",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/"
    ],
    "categories": [
     "food"
@@ -1380,8 +1358,8 @@
   {
    "_slug": "visit-with-santa-67045d",
    "alsoOn": [
-    "https://allevents.in/columbia/visit-with-santa/200030981346237",
-    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1"
+    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1",
+    "https://allevents.in/columbia/visit-with-santa/200030981346237"
    ],
    "categories": [
     "family"
@@ -1511,10 +1489,10 @@
   {
    "_slug": "how-the-grinch-stole-christmas-adff6a",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
-    "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas",
     "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959",
-    "https://tockify.com/the.district.cid/detail/1536/1797094800000"
+    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
+    "https://tockify.com/the.district.cid/detail/1536/1797094800000",
+    "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas"
    ],
    "categories": [
     "arts",
@@ -1551,8 +1529,8 @@
   {
    "_slug": "pet-photos-with-santa-lizzi-roccos-41a98f",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue",
-    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247"
+    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247",
+    "https://baselocal.com/mo/columbia/events/#santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue"
    ],
    "categories": [
     "family"
@@ -1743,10 +1721,10 @@
   {
    "_slug": "holiday-maker-market-072238",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
+    "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html",
     "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
     "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
-    "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html"
+    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
    ],
    "categories": [
     "food",
@@ -1956,8 +1934,8 @@
   {
    "_slug": "columbia-milk-and-cookies-2026-7894e2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-milk-and-cookies-2026",
-    "https://columbiamo.macaronikid.com/events/6b0190c695b58bde67d1cf98"
+    "https://columbiamo.macaronikid.com/events/6b0190c695b58bde67d1cf98",
+    "https://baselocal.com/mo/columbia/events/#columbia-milk-and-cookies-2026"
    ],
    "categories": [
     "family"
@@ -1973,9 +1951,6 @@
   },
   {
    "_slug": "crafternoon-327934",
-   "alsoOn": [
-    "https://allevents.in/columbia/crafternoon/200031129828815"
-   ],
    "categories": [
     "arts"
    ],
@@ -1983,7 +1958,7 @@
    "description": "Spend an afternoon crafting at Ladybird. Bring a project of your own, use the free craft supplies, or choose from drop-in activities such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are also available to make there or take home. You can work on o…",
    "end": "2026-12-12T19:00:00-06:00",
    "id": "3279349349f3c6b3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
+   "imageUrl": "https://comoevent.com/img/gen/66ab3e4556986a.webp",
    "source": "baselocal",
    "start": "2026-12-12T14:00:00-06:00",
    "title": "Crafternoon"
@@ -2270,15 +2245,15 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://tockify.com/the.district.cid/detail/1533/1797123600000",
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026"
+    "https://tockify.com/the.district.cid/detail/1533/1797123600000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000"
    ],
    "categories": [
     "music",
@@ -2635,9 +2610,6 @@
   },
   {
    "_slug": "free-photos-with-santa-claus-028b61",
-   "alsoOn": [
-    "https://allevents.in/columbia/free-photos-with-santa-at-the-atrium/200031237444452"
-   ],
    "categories": [
     "nightlife",
     "family"
@@ -2857,8 +2829,7 @@
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -2868,7 +2839,7 @@
    "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against in-state foe Saint Louis on Residence Hall Association Day and Alumni Day! Enjoy free ice cream and a scarf giveaway for Mizzou students courtesy of the Mizzou Residence Hall Association, help us welcome back our Mizzou W",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "8a164cd6c832d412",
-   "imageUrl": "https://comoevent.com/img/gen/p-355c208cd36f30.webp",
+   "imageUrl": "https://comoevent.com/img/gen/8cafa6e7cc9b32.webp",
    "source": "engage",
    "start": "2026-12-13T13:00:00-06:00",
    "title": "Mizzou Women's Basketball vs Saint Louis",
@@ -3152,8 +3123,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
     "arts",
@@ -3436,13 +3407,13 @@
  "modified": "2026-12-09",
  "picks": [
   "9f2bef8ec79c884c",
-  "d2db234c538c824c",
   "1df8e9313ed44dcd",
   "3011ba40cafa9167",
   "22f41186fb1bc4ce",
   "f9c49c985f77050a",
   "2dea4e1b9ea70669",
   "3ee46412374ac0ba",
+  "072238d9c1d8dd8b",
   "5013f63196b206f5",
   "c47e900786092022"
  ],
