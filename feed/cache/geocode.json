@@ -962,6 +962,11 @@
   "lng": -92.3746347,
   "name": null
  },
+ "2525 n stadium blvd, columbia, mo, 65202": {
+  "lat": 38.9813192,
+  "lng": -92.3746347,
+  "name": null
+ },
  "2600 forum blvd, columbia, mo": {
   "lat": 38.9288904,
   "lng": -92.3635554,
@@ -1024,6 +1029,7 @@
   "name": "Wingstop"
  },
  "2703 e. broadway suite 230, columbia, mo": null,
+ "2703 e. broadway suite 230, columbia, mo, united states": null,
  "2703 e. broadway, columbia, mo": {
   "lat": 38.9474047,
   "lng": -92.2966243,
