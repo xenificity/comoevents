@@ -2444,6 +2444,8 @@ def dedupe(events, previous=()):
             keep["categories"].remove("community")
         if keep["timeTBD"] and not drop["timeTBD"]:
             keep["start"], keep["timeTBD"], keep["allDay"] = drop["start"], False, drop["allDay"]
+            # the placeholder end (TBD noon + hours) no longer fits the real start: take the copy's end, or none
+            keep["end"] = drop.get("end") if drop.get("end") and drop["end"] > keep["start"] else None
         keep["alsoOn"] = list({*(a.get("alsoOn") or []), *(e.get("alsoOn") or []),
                                *( [drop["url"]] if drop.get("url") and drop["url"] != keep.get("url") else [] )})
         keep["_ids"] = {*(a.get("_ids") or {a["id"]}), *(e.get("_ids") or {e["id"]})}
