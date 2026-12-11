@@ -205,7 +205,7 @@ Read README.md first. Short version:
   discoverthedistrict.com (no event JSON-LD; District already read via Tockify), comomag.com/events (magazine articles, no calendar), shelterinsurance.com
   gardens (403). Tribe REST / .ics guesses on ~25 more Columbia domains (rosemusichall, mojoscolumbia, columbiaculturalaffairs, missouridance, etc.) found nothing open.
 
-- Version 1.4.0 (Dec 2026), iOS:
+- Version 2.0 (Dec 2026, build 23), iOS:
   - Voice search: `Support/VoiceCommand.swift` (pure parser: time, live, near me, place, kind, free food, dogs, audience; known
     place names passed in win over kind words, so "Rose Music Hall" is a place), `Support/SpeechListener.swift` (SFSpeechRecognizer,
     on-device first, server fallback if the on-device model fails, stops 1.6 s after the last word), `Views/VoiceSheet.swift`, and

@@ -122,7 +122,7 @@ New help email: admin@comoevent.com.
 
 Notes for review: no new permissions or data collection. New in 1.3.1: a Dogs filter chip on the Map and Upcoming tabs, and the help email in Profile is now admin@comoevent.com. The app re-downloads the public event feed (same URL as before) when it returns to the foreground and every 20 minutes while open.
 
-## 1.4.0 (23), Dec 2026
+## 2.0 (23), Dec 2026
 
 What's New:
 Ask by voice. Tap the yellow mic on the Map and say "parties near me right now", "what's at Dive Bar tonight" or "free food on campus tomorrow". The map jumps to the answer. You can also type.
@@ -132,6 +132,6 @@ Photos from past nights. Event and place pages show photos from earlier events a
 Prices at a glance. Paid events show the price range or cover, and places show what they usually charge.
 Christmas is here. Snow, Santa flying across the map (tap him for a surprise pick), and new looks for Halloween, Thanksgiving, Diwali, Eid, New Year and the Fourth of July. Switch it off or preview the looks in Profile.
 
-Notes for review: 1.4.0 adds microphone and speech recognition permissions, used only by the voice search on the Map tab (yellow mic button, top right). The app asks for them the first time the button is tapped. Audio is turned into text by Apple's Speech framework (on-device when the iPhone supports it) and is not recorded, stored or sent to us. Only the resulting text is used, on the phone, to filter the map. People who decline can type the same request in the same sheet ("Type instead"). Photos on event and place pages come from the event listings and from the venues' own public Instagram posts read through Meta's official API, each with a link to its source. Place card photos come from Apple Maps. To try it: Map tab, tap the mic, then tap "What's at Dive Bar tonight" or say it. Tap Santa on the map for the Christmas surprise.
+Notes for review: 2.0 adds microphone and speech recognition permissions, used only by the voice search on the Map tab (yellow mic button, top right). The app asks for them the first time the button is tapped. Audio is turned into text by Apple's Speech framework (on-device when the iPhone supports it) and is not recorded, stored or sent to us. Only the resulting text is used, on the phone, to filter the map. People who decline can type the same request in the same sheet ("Type instead"). Photos on event and place pages come from the event listings and from the venues' own public Instagram posts read through Meta's official API, each with a link to its source. Place card photos come from Apple Maps. To try it: Map tab, tap the mic, then tap "What's at Dive Bar tonight" or say it. Tap Santa on the map for the Christmas surprise.
 
 **App Privacy:** no change. Speech is processed by Apple, not collected by us. No new data types.
