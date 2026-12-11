@@ -2922,11 +2922,6 @@
 0,
 "2027-01-19"
 ],
-"an introduction to 3d printing|2027-01-11": [
-0,
-0,
-"2027-01-11"
-],
 "android basics|2027-01-27": [
 0,
 0,
@@ -2961,6 +2956,11 @@
 0,
 0,
 "2027-02-08"
+],
+"brighter beginnings|2027-01-11": [
+0,
+0,
+"2027-01-11"
 ],
 "coding with fiero|2027-02-05": [
 0,
@@ -4954,6 +4954,13 @@
 "name": "Flat Branch Pub & Brewing",
 "photos": [
 {
+"d": "2026-12-13",
+"l": "https://allevents.in/columbia/the-worts-holiday-pub-crawl/200031237444151",
+"s": "AllEvents (Facebook & more)",
+"t": "The Worts Holiday Pub Crawl",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lYjY4YjQwZTllNmJmMDEzNDFhYmYyNjkzNDQzNzhlYTdjODk0OWY3ZTA3Mjk5MDU1Nzc4NDdlNzdhNjBmOWM1LXJpbWctdzEwMjQtaDQ1OS1kYzA4MDgwOC1nbWlyP3Y9MTc5NjYzNzQ3MQ.avif"
+},
+{
 "d": "2026-11-19",
 "l": "https://www.eventbrite.com/e/hell-yes-women-in-tech-and-entrepreneurship-tickets-2004232090134",
 "s": "Eventbrite",
@@ -5839,6 +5846,11 @@
 5,
 "2027-02-08"
 ],
+"hexagon alley lorcana weekly play|2026-12-13": [
+5,
+5,
+"2026-12-13"
+],
 "hexagon alley lorcana weekly play|2026-12-20": [
 5.0,
 5.0,
@@ -5878,11 +5890,6 @@
 22.75,
 22.75,
 "2027-01-31"
-],
-"mtg pauper weekly play|2026-12-13": [
-5.0,
-5.0,
-"2026-12-13"
 ],
 "mtg pauper weekly play|2026-12-20": [
 5.0,
@@ -14529,6 +14536,11 @@
 5.0,
 5.0,
 "2027-02-02"
+],
+"mtg commander night|2027-02-09": [
+5,
+5,
+"2027-02-09"
 ],
 "pathfinder society smackdown|2026-12-12": [
 5.0,
