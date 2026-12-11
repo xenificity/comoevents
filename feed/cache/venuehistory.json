@@ -869,6 +869,11 @@
 ],
 "prices": {}
 },
+"big barn": {
+"name": "The big barn",
+"photos": [],
+"prices": {}
+},
 "billiards on broadway": {
 "name": "Billiards on Broadway",
 "photos": [
@@ -891,6 +896,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "DEAD NEW YEAR’S BALL ~ LIVE @ BIRDIE’S!",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8yNDkzNWIzZDBlM2UwNDE1MzUyMTExZWJkMzMwMjJkZTg2ODFiOWU4NDgzNjE3ZTI4ZWE1MzQyY2RkMzUxNzIwLXJpbWctdzc1MC1oMTMzNC1kYzA4MDgwOC1nbWlyP3Y9MTc5Mzg4MTc4NA.avif"
+},
+{
+"d": "2026-12-11",
+"l": "https://allevents.in/columbia/back-water-trio-free-happy-hour-show-at-birdies-in-como/200031253297827",
+"s": "AllEvents (Facebook & more)",
+"t": "Back Water Trio - Free Happy Hour show at Birdie's in Como",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wYzI4Y2JhZDlkMzY4M2UzOTM5ZGEyOTFhODYzZDdjNWE5MjI3YThmODQ2YzYwNzE2ODk4MTcwNmRiMzc4MGUzLXJpbWctdzkwMi1oOTYwLWRjZjhmOGU4LWdtaXI_dj0xNzk2ODE2NzI3.avif"
 },
 {
 "d": "2026-12-05",
@@ -948,6 +960,13 @@
 "blue note": {
 "name": "The Blue Note",
 "photos": [
+{
+"d": "2027-02-06",
+"l": "https://thebluenote.com/event/rewind-2000s-rave/",
+"s": "The Blue Note",
+"t": "Rewind: 2000’s Rave",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/12/TheMightyPines-TBN-Web.jpg"
+},
 {
 "d": "2027-02-05",
 "l": "https://thebluenote.com/event/the-mighty-pines/",
@@ -1108,13 +1127,6 @@
 "s": "The Blue Note",
 "t": "Dope Ass Sneakers",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/IntergenerationalChoir-TBN-WEB.jpg"
-},
-{
-"d": "2026-11-27",
-"l": "https://www.visitcolumbiamo.com/event/dope-ass-sneakers-the-blue-note/",
-"s": "Visit Columbia",
-"t": "Dope Ass Sneakers – The Blue Note",
-"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/09/Dope-Ass-Sneakers-live-at-The-Blue-Note.jpg"
 }
 ],
 "prices": {
@@ -1265,11 +1277,25 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iZjE5ZjIyNDRjYjhjMzA0NDdlNmQ4ZTQ3ZDRhNmZiNDFkOTM4YzVjOTU1YTdkYjU5Y2RkMmU1ZWM5NzM5M2E4LXJpbWctdzEyMDAtaDYzMC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5NDg2MjEyNA.avif"
 },
 {
+"d": "2026-12-14",
+"l": "https://allevents.in/columbia/minifig-ornament-class/200031237445358",
+"s": "AllEvents (Facebook & more)",
+"t": "Minifig Ornament Class!",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Minifig+Ornament+Class%21+&date=Mon+Dec+14+2026+at+11%3A00+am&bg=4"
+},
+{
 "d": "2026-12-11",
 "l": "https://allevents.in/columbia/make-and-take-all-day-long/200031223539208",
 "s": "AllEvents (Facebook & more)",
 "t": "Make and Take - all day long!",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy81MjRmNGYzMjJjNzdlYjVhMzNjZGZmNjRkZTJiZDk2YjgxMzUxYjM1YWEwYjdmNzg0ZDZhY2Q0Y2JkNWY5MDRjLXJpbWctdzg1MS1oMzE1LWRjMDhhOGQ4LWdtaXI_dj0xNzk2NTE4MzI4.avif"
+},
+{
+"d": "2026-12-11",
+"l": "https://allevents.in/columbia/lets-build-an-ornament/200031243421408",
+"s": "AllEvents (Facebook & more)",
+"t": "Let's Build an Ornament",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+11+2026+at+12%3A00+pm&bg=4"
 },
 {
 "d": "2026-12-09",
@@ -1712,6 +1738,11 @@
 0.0,
 "2027-01-13"
 ],
+"geeks who drink trivia at café berlin|2027-01-20": [
+0,
+0,
+"2027-01-20"
+],
 "jazz combo concert|2026-10-29": [
 0.0,
 0.0,
@@ -1720,6 +1751,11 @@
 "john d'agostino's blues jam every 2nd thursday at cafe berli|2026-12-10": [
 0.0,
 0.0,
+"2026-12-10"
+],
+"john d’agostino’s blues jam|2026-12-10": [
+0,
+0,
 "2026-12-10"
 ],
 "rogue segue live with monsterya|2026-12-12": [
@@ -1763,6 +1799,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Spencer Camp Live At Cafe Berlin Happy Hour.",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9mM2ZiZDAyZTI5YTE4MjgwMTNmNWQzM2E2ZDc2MDQ4ZDkwZWZlOGUzZjc1OWYwYmU2NDg0YjU2NTRlNjUxZTEwLXJpbWctdzEwODYtaDE0NDgtZGMwODA4MDgtZ21pcj92PTE3OTUxODI2MDE.avif"
+},
+{
+"d": "2026-12-11",
+"l": "https://allevents.in/columbia/cozy-sessions-an-intimate-showcase/200031259069500",
+"s": "AllEvents (Facebook & more)",
+"t": "Cozy Sessions: An Intimate Showcase",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8wMDVlNjA3ZTMwODkxNDViMDI4ZDZiYTU3OGQyZDZmNDk3YTY5MWI3ZjcxM2U3MzNjMWU1NjcxODQxZDU4YTg1LXJpbWctdzEyMDAtaDYwMC1kY2U4ZThkOC1nbWlyP3Y9MTc5Njg2ODk2MA.avif"
 },
 {
 "d": "2026-11-13",
@@ -2874,405 +2917,405 @@
 }
 ],
 "prices": {
-"baby story & play time|2026-12-07": [
-0.0,
-0.0,
-"2026-12-07"
+"american red cross blood drive|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
-"baby story & play time|2026-12-14": [
-0.0,
-0.0,
-"2026-12-14"
+"an introduction to 3d printing|2027-01-11": [
+0,
+0,
+"2027-01-11"
 ],
-"brighter beginnings|2026-12-17": [
-0.0,
-0.0,
-"2026-12-17"
+"android basics|2027-01-27": [
+0,
+0,
+"2027-01-27"
 ],
-"chess: play & learn|2026-12-08": [
-0.0,
-0.0,
-"2026-12-08"
+"around the campfire poetry reading & open mic|2027-01-20": [
+0,
+0,
+"2027-01-20"
 ],
-"cookie decorating for adults of all abilities|2026-12-18": [
-0.0,
-0.0,
-"2026-12-18"
+"baby story & play time|2027-01-11": [
+0,
+0,
+"2027-01-11"
 ],
-"crafting + movie|2026-12-07": [
-0.0,
-0.0,
-"2026-12-07"
+"baby story & play time|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
-"dbrl board meeting|2026-12-10": [
-0.0,
-0.0,
-"2026-12-10"
+"baby story & play time|2027-01-25": [
+0,
+0,
+"2027-01-25"
 ],
-"device advice and tech help drop-in|2026-12-01": [
-0.0,
-0.0,
-"2026-12-01"
+"baby story & play time|2027-02-01": [
+0,
+0,
+"2027-02-01"
 ],
-"device advice and tech help drop-in|2026-12-04": [
-0.0,
-0.0,
-"2026-12-04"
+"baby story & play time|2027-02-08": [
+0,
+0,
+"2027-02-08"
 ],
-"device advice and tech help drop-in|2026-12-08": [
-0.0,
-0.0,
-"2026-12-08"
+"coding with fiero|2027-02-05": [
+0,
+0,
+"2027-02-05"
 ],
-"device advice and tech help drop-in|2026-12-11": [
-0.0,
-0.0,
-"2026-12-11"
+"craft supply swap|2027-01-16": [
+0,
+0,
+"2027-01-16"
 ],
-"device advice and tech help drop-in|2026-12-15": [
-0.0,
-0.0,
-"2026-12-15"
+"crafternoon|2027-01-21": [
+0,
+0,
+"2027-01-21"
 ],
-"device advice and tech help drop-in|2026-12-18": [
-0.0,
-0.0,
-"2026-12-18"
+"crafternoon|2027-02-06": [
+0,
+0,
+"2027-02-06"
 ],
-"device advice and tech help drop-in|2026-12-22": [
-0.0,
-0.0,
-"2026-12-22"
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
-"device advice and tech help drop-in|2026-12-29": [
-0.0,
-0.0,
-"2026-12-29"
+"device advice and tech help drop-in|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
-"diy digital archiving lab|2026-12-02": [
-0.0,
-0.0,
-"2026-12-02"
+"device advice and tech help drop-in|2027-01-15": [
+0,
+0,
+"2027-01-15"
 ],
-"diy digital archiving lab|2026-12-03": [
-0.0,
-0.0,
-"2026-12-03"
+"device advice and tech help drop-in|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
-"diy digital archiving lab|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
+"device advice and tech help drop-in|2027-01-22": [
+0,
+0,
+"2027-01-22"
 ],
-"diy digital archiving lab|2026-12-10": [
-0.0,
-0.0,
-"2026-12-10"
+"device advice and tech help drop-in|2027-01-26": [
+0,
+0,
+"2027-01-26"
 ],
-"diy digital archiving lab|2026-12-16": [
-0.0,
-0.0,
-"2026-12-16"
+"device advice and tech help drop-in|2027-01-29": [
+0,
+0,
+"2027-01-29"
 ],
-"diy digital archiving lab|2026-12-17": [
-0.0,
-0.0,
-"2026-12-17"
+"device advice and tech help drop-in|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
-"diy digital archiving lab|2026-12-30": [
-0.0,
-0.0,
-"2026-12-30"
+"discovery time|2027-01-26": [
+0,
+0,
+"2027-01-26"
 ],
-"drop-in genealogy help|2026-12-12": [
-0.0,
-0.0,
-"2026-12-12"
+"diy digital archiving lab|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
-"easy english café|2026-12-17": [
-0.0,
-0.0,
-"2026-12-17"
+"diy digital archiving lab|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
-"ensuring your digital legacy|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
+"diy digital archiving lab|2027-01-20": [
+0,
+0,
+"2027-01-20"
 ],
-"family and relationships research network|2026-12-03": [
-0.0,
-0.0,
-"2026-12-03"
+"diy digital archiving lab|2027-01-21": [
+0,
+0,
+"2027-01-21"
 ],
-"family game day|2026-12-22": [
-0.0,
-0.0,
-"2026-12-22"
+"diy digital archiving lab|2027-01-27": [
+0,
+0,
+"2027-01-27"
 ],
-"family game day|2026-12-29": [
-0.0,
-0.0,
-"2026-12-29"
+"diy digital archiving lab|2027-01-28": [
+0,
+0,
+"2027-01-28"
 ],
-"first thursday book discussion|2026-12-03": [
-0.0,
-0.0,
-"2026-12-03"
+"diy digital archiving lab|2027-02-04": [
+0,
+0,
+"2027-02-04"
 ],
-"first thursday book discussion|2027-01-07": [
-0.0,
-0.0,
-"2027-01-07"
+"drop-in genealogy help|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
-"first wednesday book sale|2026-12-02": [
-0.0,
-0.0,
-"2026-12-02"
+"drop-in genealogy help|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
-"friends of the columbia public library lobby book sale|2026-12-05": [
-0.0,
-0.0,
-"2026-12-05"
+"easy english café|2027-01-21": [
+0,
+0,
+"2027-01-21"
 ],
-"friends of the columbia public library lobby book sale|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
+"family and relationships research network|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
-"friends of the columbia public library lobby book sale|2026-12-12": [
-0.0,
-0.0,
-"2026-12-12"
+"first thursday book discussion|2027-02-04": [
+0,
+0,
+"2027-02-04"
 ],
-"friends of the columbia public library lobby book sale|2026-12-16": [
-0.0,
-0.0,
-"2026-12-16"
+"fix-it fair|2027-01-30": [
+0,
+0,
+"2027-01-30"
 ],
-"friends of the columbia public library lobby book sale|2026-12-19": [
-0.0,
-0.0,
-"2026-12-19"
+"free magazine day|2027-01-23": [
+0,
+0,
+"2027-01-23"
 ],
-"friends of the columbia public library lobby book sale|2026-12-23": [
-0.0,
-0.0,
-"2026-12-23"
+"friends first wednesday book sale|2027-02-03": [
+0,
+0,
+"2027-02-03"
 ],
-"friends of the columbia public library lobby book sale|2026-12-26": [
-0.0,
-0.0,
-"2026-12-26"
+"friends of the columbia public library lobby book sale|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
-"friends of the columbia public library lobby book sale|2026-12-30": [
-0.0,
-0.0,
-"2026-12-30"
+"friends of the columbia public library lobby book sale|2027-01-16": [
+0,
+0,
+"2027-01-16"
 ],
-"friends of the columbia public library lobby book sale|2027-01-02": [
-0.0,
-0.0,
-"2027-01-02"
+"friends of the columbia public library lobby book sale|2027-01-20": [
+0,
+0,
+"2027-01-20"
 ],
-"google docs and sheets|2026-12-01": [
-0.0,
-0.0,
-"2026-12-01"
+"friends of the columbia public library lobby book sale|2027-01-23": [
+0,
+0,
+"2027-01-23"
 ],
-"handprint calendars|2026-12-04": [
-0.0,
-0.0,
-"2026-12-04"
+"friends of the columbia public library lobby book sale|2027-01-27": [
+0,
+0,
+"2027-01-27"
 ],
-"health insurance marketplace & medicaid|2026-12-01": [
-0.0,
-0.0,
-"2026-12-01"
+"friends of the columbia public library lobby book sale|2027-01-30": [
+0,
+0,
+"2027-01-30"
 ],
-"health insurance marketplace & medicaid|2026-12-05": [
-0.0,
-0.0,
-"2026-12-05"
-],
-"health insurance marketplace & medicaid|2026-12-07": [
-0.0,
-0.0,
-"2026-12-07"
-],
-"health insurance marketplace & medicaid|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
-],
-"health insurance marketplace & medicaid|2026-12-12": [
-0.0,
-0.0,
-"2026-12-12"
-],
-"health insurance marketplace & medicaid|2026-12-14": [
-0.0,
-0.0,
-"2026-12-14"
-],
-"health insurance marketplace & medicaid|2027-01-06": [
-0.0,
-0.0,
-"2027-01-06"
-],
-"health insurance marketplace & medicaid|2027-01-09": [
-0.0,
-0.0,
-"2027-01-09"
+"friends of the columbia public library lobby book sale|2027-02-06": [
+0,
+0,
+"2027-02-06"
 ],
 "health insurance marketplace & medicaid|2027-01-13": [
 0.0,
 0.0,
 "2027-01-13"
 ],
-"hinkebein & watson concert|2026-12-10": [
-0.0,
-0.0,
-"2026-12-10"
+"introduction to generative ai|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
-"how to discord|2026-12-14": [
-0.0,
-0.0,
-"2026-12-14"
+"is your child on track?|2027-01-16": [
+0,
+0,
+"2027-01-16"
 ],
-"is your child on track?|2026-12-04": [
-0.0,
-0.0,
-"2026-12-04"
+"is your child on track?|2027-02-03": [
+0,
+0,
+"2027-02-03"
 ],
-"is your child on track?|2026-12-19": [
-0.0,
-0.0,
-"2026-12-19"
+"is your child on track?|2027-02-06": [
+0,
+0,
+"2027-02-06"
 ],
-"kidsight vision screening|2026-12-12": [
-0.0,
-0.0,
-"2026-12-12"
+"kidsight vision screening|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
-"lunch & learn: a republic, if you can keep it|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
+"learn to be a library catalog power user|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
-"medicare open enrollment assistance|2026-12-02": [
-0.0,
-0.0,
-"2026-12-02"
+"lifelong learning resources|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
-"mizzou pal-ooza story time|2026-12-05": [
-0.0,
-0.0,
-"2026-12-05"
+"lunch & learn: missouri's budget and funding our schools|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
-"parents as teachers: parenting resources table|2026-12-08": [
-0.0,
-0.0,
-"2026-12-08"
+"mario party for adults of all abilities|2027-01-27": [
+0,
+0,
+"2027-01-27"
 ],
-"parents as teachers|2026-12-08": [
-0.0,
-0.0,
-"2026-12-08"
+"mizzou pal-ooza story time|2027-01-30": [
+0,
+0,
+"2027-01-30"
 ],
-"pokémon club|2026-12-16": [
-0.0,
-0.0,
-"2026-12-16"
+"parents as teachers|2027-02-01": [
+0,
+0,
+"2027-02-01"
 ],
-"preschool story time|2026-12-01": [
-0.0,
-0.0,
-"2026-12-01"
+"pokémon club|2027-01-20": [
+0,
+0,
+"2027-01-20"
 ],
-"preschool story time|2026-12-08": [
-0.0,
-0.0,
-"2026-12-08"
+"preschool story time|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
-"preschool story time|2026-12-15": [
-0.0,
-0.0,
-"2026-12-15"
+"preschool story time|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
-"pusheen party|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
+"preschool story time|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
-"read harder challenge finale|2026-12-08": [
-0.0,
-0.0,
-"2026-12-08"
+"quilting fun: sew prepared|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
-"reading to rover|2026-12-14": [
-0.0,
-0.0,
-"2026-12-14"
+"read harder challenge 2027 kickoff|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
-"resources for health and medicine|2026-12-07": [
-0.0,
-0.0,
-"2026-12-07"
+"reading to rover|2027-01-11": [
+0,
+0,
+"2027-01-11"
 ],
-"sensory-friendly story time|2026-12-16": [
-0.0,
-0.0,
-"2026-12-16"
+"reading to rover|2027-02-08": [
+0,
+0,
+"2027-02-08"
 ],
-"silent book club|2026-12-15": [
-0.0,
-0.0,
-"2026-12-15"
+"sensory-friendly exploration stations|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
-"stories and activities for adults of all abilities|2026-12-11": [
-0.0,
-0.0,
-"2026-12-11"
+"sensory-friendly story time|2027-01-20": [
+0,
+0,
+"2027-01-20"
 ],
-"stuffie snuggle party|2026-12-09": [
-0.0,
-0.0,
-"2026-12-09"
+"sherry mcbride-brown volunteer fair|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
-"toddler story time|2026-12-03": [
-0.0,
-0.0,
-"2026-12-03"
+"silent book club|2027-01-26": [
+0,
+0,
+"2027-01-26"
 ],
-"toddler story time|2026-12-10": [
-0.0,
-0.0,
-"2026-12-10"
+"spring garden planning|2027-01-27": [
+0,
+0,
+"2027-01-27"
 ],
-"toddler story time|2026-12-17": [
-0.0,
-0.0,
-"2026-12-17"
+"steam story time|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
-"tryps theater: live at eleven|2026-12-12": [
-0.0,
-0.0,
-"2026-12-12"
+"stories & stem|2027-02-03": [
+0,
+0,
+"2027-02-03"
 ],
-"tunes at two|2026-12-13": [
-0.0,
-0.0,
-"2026-12-13"
+"take your child to the library day|2027-02-06": [
+0,
+0,
+"2027-02-06"
 ],
-"using google drive|2026-12-03": [
-0.0,
-0.0,
-"2026-12-03"
+"taste of true/false & how to fest|2027-01-24": [
+0,
+0,
+"2027-01-24"
 ],
-"vaccination clinic: covid & flu|2026-12-01": [
-0.0,
-0.0,
-"2026-12-01"
+"the odyssey: an ancient poem for all times|2027-01-26": [
+0,
+0,
+"2027-01-26"
+],
+"toddler story time|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
+"toddler story time|2027-01-21": [
+0,
+0,
+"2027-01-21"
+],
+"toddler story time|2027-01-28": [
+0,
+0,
+"2027-01-28"
+],
+"toddler story time|2027-02-04": [
+0,
+0,
+"2027-02-04"
+],
+"winter garden forum|2027-02-07": [
+0,
+0,
+"2027-02-07"
+],
+"writing compelling characters|2027-02-06": [
+0,
+0,
+"2027-02-06"
 ]
 }
 },
@@ -3363,6 +3406,11 @@
 "u": "https://cdn.evbuc.com/images/1199009877/3022733919062/1/original.20261201-192800"
 }
 ],
+"prices": {}
+},
+"compass health network": {
+"name": "Compass Health Network",
+"photos": [],
 "prices": {}
 },
 "compass inc": {
@@ -4717,6 +4765,16 @@
 0.0,
 "2026-11-01"
 ],
+"meng-chieh liu, guest artist piano master class|2027-02-07": [
+0,
+0,
+"2027-02-07"
+],
+"meng-chieh liu, guest artist piano recital|2027-02-08": [
+0,
+6,
+"2027-02-08"
+],
 "patrick ferguson, trumpet & natalia bolshakova, piano - reci|2026-11-02": [
 0.0,
 0.0,
@@ -4903,6 +4961,11 @@
 "u": "https://cdn.evbuc.com/images/1197080337/3016769776274/1/original.20261102-141909"
 }
 ],
+"prices": {}
+},
+"fleet feet columbia": {
+"name": "Fleet Feet Columbia",
+"photos": [],
 "prices": {}
 },
 "fleet feet fort wayne north": {
@@ -5444,6 +5507,11 @@
 ],
 "prices": {}
 },
+"health sciences library room 213": {
+"name": "Health Sciences Library Room 213",
+"photos": [],
+"prices": {}
+},
 "hearnes center": {
 "name": "Hearnes Center",
 "photos": [
@@ -5598,6 +5666,13 @@
 "s": "Hexagon Alley",
 "t": "One-Piece TCG Organized Play",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8wNzVkOTg1NzNjYzJiNDYwODI3ZjE3YmI0MWM3MWUyZjc5YTU1ZjA5MTFkNmIwZTk3M2JjNDA5MGU4YWM2ZDZkLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZThjOC1nbWlyP3Y9MTc5NjEyOTM5OQ.avif"
+},
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/holiday-party-columbia-atheist-w-white-elephant-fun/200031247329949",
+"s": "AllEvents (Facebook & more)",
+"t": "Holiday Party - Columbia Atheist w/ White Elephant fun!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy85NmI5OTNjZDQzNTJmMTAyODZmMDUxYzAxYjIyMWE1NDFkMzFiNzZjMWUyMGE2ODcxODMyOTk0YThlNjVkZmQ2LXJpbWctdzk2MC1oNjE1LWRjYjg5ODY4LWdtaXI_dj0xNzk2NzU5MTQ5.avif"
 },
 {
 "d": "2026-12-12",
@@ -5759,10 +5834,10 @@
 5.0,
 "2027-02-01"
 ],
-"hexagon alley lorcana weekly play|2026-12-13": [
-5.0,
-5.0,
-"2026-12-13"
+"gundam organized play|2027-02-08": [
+5,
+5,
+"2027-02-08"
 ],
 "hexagon alley lorcana weekly play|2026-12-20": [
 5.0,
@@ -5844,6 +5919,11 @@
 5.0,
 "2027-01-31"
 ],
+"mtg pauper weekly play|2027-02-07": [
+5,
+5,
+"2027-02-07"
+],
 "mtg: casual commander|2026-12-14": [
 5.0,
 5.0,
@@ -5884,10 +5964,10 @@
 5.0,
 "2027-02-01"
 ],
-"mtg: commander|2026-12-11": [
-5.0,
-5.0,
-"2026-12-11"
+"mtg: casual commander|2027-02-08": [
+5,
+5,
+"2027-02-08"
 ],
 "mtg: commander|2026-12-18": [
 5.0,
@@ -6014,16 +6094,6 @@
 5.0,
 "2027-02-04"
 ],
-"sing-along brunch: holiday edition|2026-12-12": [
-10.0,
-15.0,
-"2026-12-12"
-],
-"star wars unlimited: weekly play: premiere format|2026-12-12": [
-5.0,
-5.0,
-"2026-12-12"
-],
 "star wars unlimited: weekly play: premiere format|2026-12-19": [
 5.0,
 5.0,
@@ -6058,6 +6128,11 @@
 5.0,
 5.0,
 "2027-01-30"
+],
+"star wars unlimited: weekly play: premiere format|2027-02-06": [
+5,
+5,
+"2027-02-06"
 ],
 "ygo: advanced constructed|2026-12-15": [
 5.0,
@@ -6286,6 +6361,11 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80NzQzZGFlN2ZiYjM2Y2U3MzIwYWU0MjFlMTFiNWU3MDYxNGU3ZjVlMWJiZjE1OTVjMDA0MjU0YTkzMmU5N2I5LXJpbWctdzExNTctaDE0NTEtZGNmOGY4ZjgtZ21pcj92PTE3OTI5Njc0NTI.avif"
 }
 ],
+"prices": {}
+},
+"hollywood theaters 2800 goodwin pointe columbia mo": {
+"name": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO",
+"photos": [],
 "prices": {}
 },
 "hospital dr": {
@@ -6570,6 +6650,11 @@
 65.0,
 73.0,
 "2027-01-27"
+],
+"nemo all-district jazz band concert|2027-02-06": [
+0,
+0,
+"2027-02-06"
 ],
 "nutcracker! magical christmas ballet|2026-12-10": [
 48.0,
@@ -6892,6 +6977,11 @@
 30.0,
 "2026-10-24"
 ],
+"pictures with santa at the kitchen grill & games|2026-12-12": [
+0,
+0,
+"2026-12-12"
+],
 "trivia night - thursdays at 6:30pm|2026-12-03": [
 0.0,
 0.0,
@@ -7038,6 +7128,11 @@
 0.0,
 0.0,
 "2026-11-24"
+],
+"santa's on his way! free pictures at the kitchen|2026-12-12": [
+0,
+0,
+"2026-12-12"
 ]
 }
 },
@@ -7072,7 +7167,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9mMjdmNGM0NzE3ZWZlNmQwZDNjODExNmQ1NWFlN2I5NmFjYzA1YWU5MjU2NjcxMjEwMTVmNTIzZDhkY2IxODE0LXJpbWctdzEyMDAtaDY3NS1kY2E4ODg2OC1nbWlyP3Y9MTc5NDIzMzM0OQ.avif"
 }
 ],
-"prices": {}
+"prices": {
+"columbia reptile expo|2026-12-13": [
+20,
+20,
+"2026-12-13"
+]
+}
 },
 "kuhlman court": {
 "name": "Kuhlman Court",
@@ -7480,6 +7581,17 @@
 "photos": [],
 "prices": {}
 },
+"live event via zoom": {
+"name": "Live event via Zoom",
+"photos": [],
+"prices": {
+"stuart stotts concert|2027-01-14": [
+0,
+0,
+"2027-01-14"
+]
+}
+},
 "living canvas tattoo & body piercing": {
 "name": "Living Canvas Tattoo & Body Piercing",
 "photos": [
@@ -7516,6 +7628,13 @@
 "lizzi & roccos natural pet market": {
 "name": "Lizzi & Rocco's Natural Pet Market",
 "photos": [
+{
+"d": "2026-12-13",
+"l": "https://allevents.in/columbia/santa-pictures-at-lizzi-and-roccos-benefiting-second-chance/200031253298128",
+"s": "AllEvents (Facebook & more)",
+"t": "Santa Pictures at Lizzi & Rocco's Benefiting Second Chance",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8yZmY4YzAyZTk3MmFkMzQ2MGY2OTJjN2M4MTQ1MmYwZTFiYmRlYmI1MGIxMWE5ZWNkOWI5NmE5NDk2Mzg4YWY2LXJpbWctdzc0Mi1oOTYwLWRjZDhmODk4LWdtaXI_dj0xNzk2ODE2NzI3.avif"
+},
 {
 "d": "2026-12-12",
 "l": "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247",
@@ -8586,6 +8705,11 @@
 6.0,
 "2026-11-07"
 ],
+"romeo & juliet: a valentine’s concert | the missouri symphon|2027-02-07": [
+49,
+59,
+"2027-02-07"
+],
 "spider-man: brand new day|2026-11-13": [
 10.0,
 14.0,
@@ -8666,6 +8790,11 @@
 0.0,
 20.0,
 "2026-12-19"
+],
+"project homeless connect|2027-01-28": [
+0,
+0,
+"2027-01-28"
 ],
 "whitmore recital|2026-12-04": [
 0.0,
@@ -8929,6 +9058,13 @@
 "moonyoga": {
 "name": "MoonYoga",
 "photos": [
+{
+"d": "2026-12-12",
+"l": "https://allevents.in/columbia/power-yoga-club/200031243420805",
+"s": "AllEvents (Facebook & more)",
+"t": "Power Yoga Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8zYzVmMDBkYzMwZDY4MjhiNDljZTc5N2FjNmMwMjFhZTQ1OWY4ZjQzN2M2ODBjYzAzYmQ5NDI3NWQ1NzAzYjY1LXJpbWctdzEyMDAtaDE2MDAtZGNmOGY4ZTgtZ21pcj92PTE3OTY3MjQxMjQ.avif"
+},
 {
 "d": "2026-11-22",
 "l": "https://allevents.in/columbia/prenatal-yoga-pop-up/200031018157139",
@@ -9196,6 +9332,11 @@
 },
 "mumford hall": {
 "name": "Mumford Hall",
+"photos": [],
+"prices": {}
+},
+"mumford hall 133": {
+"name": "Mumford Hall 133",
 "photos": [],
 "prices": {}
 },
@@ -9834,9 +9975,22 @@
 "s": "AllEvents (Facebook & more)",
 "t": "New Year’s Eve Party",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9hODk5OGFhMjA4ZmQ0NTYzNTFkNWQ0ZDk4MjkzYWE0ZmE0OGVhMTc5N2UxNTZlNWFkOWJlZDNhMjIzNGM0OTk0LXJpbWctdzk2MC1oODU3LWRjMDgwODA4LWdtaXI_dj0xNzk2NjM3NDcz.avif"
+},
+{
+"d": "2026-12-31",
+"l": "https://www.eventbrite.ca/e/columbia-new-years-eve-party-2027-1-nye-bar-crawl-the-countdown-crawl-tickets-2004694330708",
+"s": "Eventbrite",
+"t": "Columbia New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl",
+"u": "https://cdn.evbuc.com/images/1197741268/1328730326083/1/original.20261111-034303"
 }
 ],
-"prices": {}
+"prices": {
+"columbia new year's eve party 2027 | #1 nye bar crawl | the |2026-12-31": [
+0,
+0,
+"2026-12-31"
+]
+}
 },
 "on the rocks": {
 "name": "On The Rocks",
@@ -9944,6 +10098,17 @@
 0.0,
 0.0,
 "2026-11-20"
+]
+}
+},
+"orr street studios gallery": {
+"name": "Orr Street Studios Gallery",
+"photos": [],
+"prices": {
+"free and open to the public|2026-12-15": [
+0,
+0,
+"2026-12-15"
 ]
 }
 },
@@ -10140,6 +10305,11 @@
 0.0,
 0.0,
 "2026-12-12"
+],
+"second chance holiday makers market|2026-12-12": [
+0,
+0,
+"2026-12-12"
 ]
 }
 },
@@ -10325,6 +10495,20 @@
 "ragtag cinema": {
 "name": "Ragtag Cinema",
 "photos": [
+{
+"d": "2026-12-19",
+"l": "https://ragtagcinema.org/film/the-princess-bride/",
+"s": "Ragtag Cinema",
+"t": "The Princess Bride",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xYmNhMTBiNWNjNzdkNDQxNzJhOWI4ZTg4YmE3Y2QxYzJkYmNiMGJmMDgyY2QzZThkMDAxMDExN2Q2ODY2ODNiLXJpbWctdzEyMDAtaDY3NS1kYzQ4NzhhOC1nbWlyP3Y9MTc5Njc4NDA2MA.avif"
+},
+{
+"d": "2026-12-18",
+"l": "https://ragtagcinema.org/film/rex-a-dinosaurs-story/",
+"s": "Ragtag Cinema",
+"t": "Rex: A Dinosaur's Story",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzk2MC1oNTQwLWRjYzg2ODc4LWdtaXI_dj0xNzk2NzY3NzY2.avif"
+},
 {
 "d": "2026-12-15",
 "l": "https://ragtagcinema.org/film/take-me-home/",
@@ -10964,6 +11148,11 @@
 "photos": [],
 "prices": {}
 },
+"rock bridge hy vee": {
+"name": "Rock Bridge Hy-Vee",
+"photos": [],
+"prices": {}
+},
 "rock bridge memorial state park special use area": {
 "name": "Rock Bridge Memorial State Park - Special Use Area",
 "photos": [
@@ -11166,6 +11355,13 @@
 "name": "Rose Music Hall (Inside)",
 "photos": [
 {
+"d": "2027-02-06",
+"l": "https://rosemusichall.com/event/battle-of-the-bands/",
+"s": "Rose Music Hall",
+"t": "Battle Of The Bands",
+"u": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/03/RadkeyRewind-BE-WebRes-087-of-100-1-scaled-e1773671435596.jpg"
+},
+{
 "d": "2027-02-05",
 "l": "https://rosemusichall.com/event/radkey-3/",
 "s": "Rose Music Hall",
@@ -11322,6 +11518,11 @@
 0.0,
 0.0,
 "2026-10-20"
+],
+"“calcium at the intersection of metabolism and embryo develo|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ]
 }
 },
@@ -11394,8 +11595,22 @@
 },
 "samadhi yoga & wellness": {
 "name": "Samadhi Yoga & Wellness",
-"photos": [],
-"prices": {}
+"photos": [
+{
+"d": "2026-12-12",
+"l": "https://tockify.com/the.district.cid/detail/1535/1797105600000",
+"s": "The District",
+"t": "Meditative Sound Bath",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b17266dc16125e625eb8e69/scaled_1152.jpg"
+}
+],
+"prices": {
+"meditative sound bath|2026-12-12": [
+25,
+25,
+"2026-12-12"
+]
+}
 },
 "sawdust studios": {
 "name": "Sawdust Studios",
@@ -11927,6 +12142,13 @@
 "name": "Shelter Gardens",
 "photos": [
 {
+"d": "2026-12-11",
+"l": "https://allevents.in/columbia/shelter-garden-winter-wonderland/200031249632458",
+"s": "AllEvents (Facebook & more)",
+"t": "Shelter Garden Winter Wonderland",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy82NGZkNzAxZGM0NmU0OWNjODU0NGZmZDdhMWM4MTFmYWIyOGY3NDY5MjdjYmU4NjBhZTY2ZTVhMzQ5ZTYwZjU0LXJpbWctdzEyMDAtaDEzOTUtZGMwODA4MDgtZ21pcj92PTE3OTY3ODQwNTg.avif"
+},
+{
 "d": "2026-12-03",
 "l": "https://allevents.in/columbia/shelter-garden-winter-wonderland/200031191653716",
 "s": "AllEvents (Facebook & more)",
@@ -12182,6 +12404,11 @@
 6.0,
 "2026-10-24"
 ],
+"dominic armstrong guest artist recital|2027-02-07": [
+0,
+6,
+"2027-02-07"
+],
 "douglas schaedler, trumpet & natalia bolshakova - recital|2026-10-31": [
 0.0,
 0.0,
@@ -12261,6 +12488,11 @@
 0.0,
 0.0,
 "2026-12-06"
+],
+"pete zambito faculty recital|2027-02-01": [
+0,
+6,
+"2027-02-01"
 ],
 "professor valerie malvinni faculty recital|2027-01-24": [
 0.0,
@@ -12511,6 +12743,13 @@
 "name": "Soundcheck Practice Studios",
 "photos": [
 {
+"d": "2027-01-12",
+"l": "https://allevents.in/columbia/nightcap-session-6-monthly-music-circle/100002006081749515",
+"s": "AllEvents (Facebook & more)",
+"t": "Nightcap Session 6 | Monthly Music Circle",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iOGZhNmFmOTYyNWU5MzU3ODBlOGI5ZWFjMzc1ZDRhNjlhOWM0Yjk3NTAzOWRiZGM2NDZhZDI1ZDMzNzBmYmIwLXJpbWctdzEyMDAtaDY3My1kYzk4Nzg2OC1nbWlyLmpwZz92PTE3OTY2ODU1NDM.avif"
+},
+{
 "d": "2026-12-08",
 "l": "https://allevents.in/columbia/nightcap-session-5-monthly-music-circle/100002004721383624",
 "s": "AllEvents (Facebook & more)",
@@ -12646,6 +12885,11 @@
 },
 "speckled frog toys & books": {
 "name": "Speckled Frog Toys & Books",
+"photos": [],
+"prices": {}
+},
+"st charles mo": {
+"name": "St. Charles, Mo.",
 "photos": [],
 "prices": {}
 },
@@ -13266,6 +13510,13 @@
 "name": "The Tasting Room",
 "photos": [
 {
+"d": "2026-12-18",
+"l": "https://www.visitcolumbiamo.com/event/dave-max-at-the-tasting-room/",
+"s": "Visit Columbia",
+"t": "Dave & Max at The Tasting Room",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/TRAD1218.png"
+},
+{
 "d": "2026-11-13",
 "l": "https://www.visitcolumbiamo.com/event/holiday-open-house-at-the-blufftop/",
 "s": "Visit Columbia",
@@ -13474,6 +13725,13 @@
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6af60e9f33339b9bfd543075/scaled_1152.jpg"
 },
 {
+"d": "2026-12-17",
+"l": "https://allevents.in/columbia/holiday-party-in-the-vault/200031248026819",
+"s": "AllEvents (Facebook & more)",
+"t": "Holiday Party in The Vault",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8wZDE2YmY0MWNjOTM4OTU4M2U0YWVjNjg3ZWI2Y2NmOGQ3NjJjMzJlYjg5MzA1NDM4YWIyZjkzNWI1ODI2MjU2LXJpbWctdzk2MC1oNjQ1LWRjYTgyODM4LWdtaXI_dj0xNzk2NzY3ODE4.avif"
+},
+{
 "d": "2026-11-20",
 "l": "https://baselocal.com/mo/columbia/events/#candlelight-tribute-to-fleetwood-mac",
 "s": "Base Local",
@@ -13550,6 +13808,27 @@
 "tokyo club": {
 "name": "The Tokyo Club",
 "photos": [
+{
+"d": "2027-01-02",
+"l": "https://www.eventbrite.com/e/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe-tickets-2006225680015",
+"s": "Eventbrite",
+"t": "LIVE HARDCORE COMEDY at The Tokyo Club!!! Columbia's Own LADY MOE JOE!",
+"u": "https://cdn.evbuc.com/images/1199438727/1544611459373/1/original.20261208-211923"
+},
+{
+"d": "2027-01-01",
+"l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-nathan-timmell/100002006225384130",
+"s": "AllEvents (Facebook & more)",
+"t": "Live Stand-Up COMEDY at The Tokyo Club - Nathan Timmell!!!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lZjgzN2JmOWE3ZGIzMmE4MTI2ZmFmODk3YTA2YzRlYTNmNjM1ZDJkYjY1NTFhMDVkMjgwZjZlZTY2OTRiZDQ1LXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTY3ODcxODY.avif"
+},
+{
+"d": "2026-12-31",
+"l": "https://www.eventbrite.com/e/live-stand-up-comedy-new-years-eve-epic-comedy-showcase-tickets-2006402068598",
+"s": "Eventbrite",
+"t": "Live Stand-Up Comedy - New Year's Eve Epic Comedy Showcase!!!",
+"u": "https://cdn.evbuc.com/images/1199561107/1544611459373/1/original.20261210-164037"
+},
 {
 "d": "2026-12-12",
 "l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-jb-buchanan/100002004828744744",
@@ -14400,6 +14679,13 @@
 "name": "Vera Chiropractic",
 "photos": [
 {
+"d": "2027-01-09",
+"l": "https://www.eventbrite.com/e/birth-foundations-january-2-session-class-registration-2005992105387",
+"s": "Eventbrite",
+"t": "Birth Foundations - January 2-session class",
+"u": "https://cdn.evbuc.com/images/1199596183/3001153746935/1/original.20261211-024758"
+},
+{
 "d": "2026-11-08",
 "l": "https://www.eventbrite.com/e/birth-foundations-november-class-tickets-1988926922967",
 "s": "Eventbrite",
@@ -14652,6 +14938,19 @@
 ]
 }
 },
+"westbury senior living": {
+"name": "The Westbury Senior Living",
+"photos": [
+{
+"d": "2026-12-20",
+"l": "https://allevents.in/columbia/brunch-with-santa/200031246733247",
+"s": "AllEvents (Facebook & more)",
+"t": "Brunch with Santa",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy82MTNkZjcwODA5NzQwNjhkNjQwY2MzZmRkYzQ2ODdkOTE5N2RmMGU3MzQ3YzMyMWRmYzk3MjI1YjI3NjMyOTE5LXJpbWctdzEyMDAtaDE1NTAtZGNmOGY4ZTgtZ21pcj92PTE3OTY3NTMyNjc.avif"
+}
+],
+"prices": {}
+},
 "whitmore recital hall": {
 "name": "Whitmore Recital Hall",
 "photos": [
@@ -14681,6 +14980,13 @@
 "wilsons fitness forum": {
 "name": "Wilson's Fitness (Forum)",
 "photos": [
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/holiday-sound-bath-kriya-breathwork/200031248024043",
+"s": "AllEvents (Facebook & more)",
+"t": "Holiday Sound Bath + Kriya Breathwork",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lOWEyYTQxMWNmZTFmMWJlNzhlMjJkNDVhOWU5ODUzN2FmMjNkYjlhMWU2ZjQwZjUzOWQwZDFjMWZjZmI0NzFlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5Njc2Nzc4Mg.avif"
+},
 {
 "d": "2026-12-09",
 "l": "https://allevents.in/columbia/peace-in-the-present-a-yoga-nidra-experience-for-contentment/200031121903508",
