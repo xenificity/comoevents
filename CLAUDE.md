@@ -205,3 +205,21 @@ Read README.md first. Short version:
   discoverthedistrict.com (no event JSON-LD; District already read via Tockify), comomag.com/events (magazine articles, no calendar), shelterinsurance.com
   gardens (403). Tribe REST / .ics guesses on ~25 more Columbia domains (rosemusichall, mojoscolumbia, columbiaculturalaffairs, missouridance, etc.) found nothing open.
 
+- Version 1.4.0 (Dec 2026), iOS:
+  - Voice search: `Support/VoiceCommand.swift` (pure parser: time, live, near me, place, kind, free food, dogs, audience; known
+    place names passed in win over kind words, so "Rose Music Hall" is a place), `Support/SpeechListener.swift` (SFSpeechRecognizer,
+    on-device first, server fallback if the on-device model fails, stops 1.6 s after the last word), `Views/VoiceSheet.swift`, and
+    `MapScreen.run(_:fromVoice:)` which filters the map. The simulator has no speech models ("Failed to initialize recognizer"):
+    test the parser with `CoMoEventsTests` and real speech only on an iPhone. Debug env `VOICE_FILE` recognizes an audio file.
+  - Unit tests: `CoMoEventsTests/` (scheme CoMoEvents → test). `xcodebuild ... test`.
+  - Prices: aggregate.py `add_prices()` writes `priceMin`/`priceMax` (drink specials ignored, "free for students" = unknown).
+  - Venue photos/prices: `scripts/build_venueinfo.py` → docs/venueinfo.json + app snapshot (history in feed/cache/venuehistory.json,
+    `--backfill` replays git). Only listing images and venues' own Instagram via the official API. Never scrape Google/Facebook/sites.
+  - Places ranking: `scripts/rank_places.py` → docs/places2.json + app snapshot (places.json + OpenStreetMap Overpass, cached 7 days,
+    ODbL credit in Places footer). Score is a proxy (events seen, upcoming, Instagram activity, kind, distance to downtown/campus).
+  - Map search: `Views/PlaceSearch.swift` (areas, our places, feed venues, Apple completer filtered to Missouri). A picked place opens
+    `PlaceSheet` after the search/voice sheet's onDismiss (a sheet can't present while another is closing). Venue pins
+    (`HotspotSheet`) show the same photo grid and usual price. iOS 18: Apple POIs on the map are tappable (`SelectableMap`).
+  - Festive looks: `Support/Festival.swift` (dates: Thanksgiving rule, Eid via islamicUmmAlQura, Diwali table to update yearly;
+    overlaps go to the festival whose own day is closest). Profile picker key `festive.mode` (auto/off/<festival>), Debug env
+    `FESTIVAL=halloween` to preview.

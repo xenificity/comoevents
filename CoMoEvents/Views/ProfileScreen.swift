@@ -18,6 +18,7 @@ struct ProfileScreen: View {
     @State private var loginProviders: [String] = []
     @State private var soundsOn = SoundPlayer.enabled
     @FocusState private var nameFocused: Bool
+    @AppStorage(FestiveSetting.key) private var festiveMode = "auto"
 
     var body: some View {
         NavigationStack {
@@ -30,6 +31,7 @@ struct ProfileScreen: View {
                         aboutYou
                         interestsCard
                         notificationsCard
+                        festiveCard
                         communityCard
                         savedCard
                         if account.isSignedIn { accountCard }
@@ -279,6 +281,28 @@ struct ProfileScreen: View {
                 }
             }.tint(Theme.gold)
             .onChange(of: soundsOn) { _, on in SoundPlayer.enabled = on; if on { SoundPlayer.shared.play(.favorite) } }
+        }
+        .padding(16).frame(maxWidth: .infinity, alignment: .leading)
+        .glass(RoundedRectangle(cornerRadius: 24, style: .continuous))
+    }
+
+    /// Festive looks: on by the calendar, off, or a preview of any festival.
+    private var festiveCard: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                Text("Festive themes").font(.headline)
+                Spacer()
+                if let f = Festival.current { Text(f.emoji + " " + f.name).font(.caption.weight(.bold)).foregroundStyle(.secondary) }
+            }
+            Picker("Festive themes", selection: $festiveMode) {
+                Text("Follow the calendar").tag("auto")
+                Text("Off").tag("off")
+                ForEach(Festival.allCases) { f in Text("Preview \(f.emoji) \(f.name)").tag(f.rawValue) }
+            }
+            .pickerStyle(.menu)
+            .tint(Theme.gold)
+            Text("Santa and snow at Christmas, bats at Halloween, falling leaves at Thanksgiving, lamps for Diwali, lanterns for Eid and fireworks at New Year. Tap Santa (or the turkey, or the lanterns) on the map for a surprise.")
+                .font(.caption).foregroundStyle(.secondary)
         }
         .padding(16).frame(maxWidth: .infinity, alignment: .leading)
         .glass(RoundedRectangle(cornerRadius: 24, style: .continuous))

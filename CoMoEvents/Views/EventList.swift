@@ -50,6 +50,8 @@ struct EventList: View {
     @EnvironmentObject var store: EventStore
     let events: [Event]
     var emptyText: String = "No events."
+    /// Optional content above the day sections (place photos).
+    var top: AnyView? = nil
 
     // A plain ScrollView + LazyVStack instead of List: List's self-sizing collection-view cells
     // cost ~25 ms each during the sheet animation (seen as a 373 ms hang on device).
@@ -57,6 +59,7 @@ struct EventList: View {
         let groups = store.groupedByDay(events)
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 0, pinnedViews: .sectionHeaders) {
+                if let top { top }
                 if events.isEmpty {
                     ContentUnavailableView(emptyText, systemImage: "calendar.badge.exclamationmark").padding(.top, 40)
                 }

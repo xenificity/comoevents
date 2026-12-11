@@ -9,6 +9,7 @@ struct EventDetailView: View {
     @EnvironmentObject var account: AccountManager
     @Environment(\.openURL) private var openURL
     let event: Event
+    @ObservedObject private var venueInfo = VenueInfoStore.shared
     @State private var shareItems: [Any]?
     @State private var showCalendar = false
     @State private var calendarDenied = false
@@ -42,6 +43,9 @@ struct EventDetailView: View {
                             .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(.white.opacity(0.3), lineWidth: 0.8))
                             .onTapGesture { openDirections() }
                         }
+                        let g = venueInfo.photos(for: event)
+                        VenueGallery(title: "Photos from \(event.venue ?? "this place")", photos: g.photos, similar: g.similar,
+                                     instagram: g.similar ? nil : venueInfo.info(for: event.venue)?.instagram)
                         if let d = event.description, !d.isEmpty {
                             Text(d).font(.body).lineSpacing(3)
                                 .padding(16)
@@ -84,6 +88,7 @@ struct EventDetailView: View {
         }
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { Analytics.eventOpened(event); TasteProfile.shared.learn(event, 1); SoundPlayer.tap() }
+        .task { await VenueInfoStore.shared.refresh() }
         .toolbarBackground(.hidden, for: .navigationBar)
         .toolbar(.hidden, for: .tabBar)
         .toolbar {
@@ -287,12 +292,38 @@ struct EventDetailView: View {
         VStack(alignment: .leading, spacing: 12) {
             fact("clock.fill", event.whenText)
             if !event.placeText.isEmpty { fact("mappin.and.ellipse", event.placeText) }
-            if let p = event.price { fact("tag.fill", p) }
+            priceFact
             if let ph = event.phone { fact("phone.fill", ph) }
         }
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
         .glass(RoundedRectangle(cornerRadius: 22, style: .continuous))
+    }
+
+    /// "$10–14" from the feed's range, the listing's own words when they say more, and what this place
+    /// usually charges (venueinfo.json) so people know the cover before they go.
+    @ViewBuilder private var priceFact: some View {
+        let usual = venueInfo.info(for: event.venue)?.price?.usualText
+        let range = event.priceMin.flatMap { lo in event.priceMax.map { Event.priceRange(lo, $0) } }
+        if range != nil || event.price != nil || usual != nil {
+            HStack(alignment: .top, spacing: 12) {
+                Image(systemName: "tag.fill").foregroundStyle(Theme.gold).frame(width: 22)
+                VStack(alignment: .leading, spacing: 3) {
+                    if let range {
+                        Text(range == "Free" ? "Free" : "Price \(range)").font(.subheadline.weight(.bold))
+                    }
+                    if let p = event.price, p != range, p.lowercased() != "free" || range == nil {
+                        Text(p).font(range == nil ? .subheadline.weight(.medium) : .caption).foregroundStyle(range == nil ? .primary : .secondary)
+                    }
+                    if range == nil && event.price == nil {
+                        Text("Price not listed").font(.subheadline.weight(.medium))
+                    }
+                    if let usual, let v = event.venue {
+                        Text("\(usual) at \(v), going by past events").font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
     }
 
     private func fact(_ symbol: String, _ text: String) -> some View {

@@ -36,6 +36,9 @@ struct Event: Codable, Identifiable, Hashable {
     var badge: String? = nil
     /// iCloud user record name of the poster, community posts only. Used for blocking.
     var submitterID: String? = nil
+    /// Price range in dollars read by the feed (aggregate.price_range): 0/0 = free, 0/20 = "free for kids, $20".
+    var priceMin: Double? = nil
+    var priceMax: Double? = nil
 
     // Parsed once at decode time; not part of the JSON.
     private(set) var startDate: Date = .distantPast
@@ -48,6 +51,7 @@ struct Event: Codable, Identifiable, Hashable {
     enum CodingKeys: String, CodingKey {
         case id, source, sourceName, title, start, end, allDay, timeTBD, venue, address, lat, lng
         case url, ticketUrl, phone, price, category, imageUrl, description, organizer, alsoOn, audience, categories, tags, score, badge
+        case priceMin, priceMax
     }
 
     /// Last line of defence against source junk like "<p> $6 </p>" or "&amp;": strips tags, decodes
@@ -100,6 +104,8 @@ struct Event: Codable, Identifiable, Hashable {
         tags = try c.decodeIfPresent([String].self, forKey: .tags) ?? []
         score = try c.decodeIfPresent(Int.self, forKey: .score)
         badge = try c.decodeIfPresent(String.self, forKey: .badge)
+        priceMin = try c.decodeIfPresent(Double.self, forKey: .priceMin)
+        priceMax = try c.decodeIfPresent(Double.self, forKey: .priceMax)
         startDate = Event.parse(start) ?? .distantPast
         endDate = end.flatMap(Event.parse)
         kinds = categories.compactMap(Category.init(rawValue:))
@@ -127,6 +133,24 @@ struct Event: Codable, Identifiable, Hashable {
     }
 
     var isCommunity: Bool { source == "community" }
+
+    /// Short price for cards and pins: "Free", "$10", "$10–15", "Free–$20". Falls back to the source's own
+    /// text when it is short; long ticket blurbs stay on the detail page only.
+    var priceBadge: String? {
+        if let lo = priceMin, let hi = priceMax { return Event.priceRange(lo, hi) }
+        if let p = price, p.count <= 16 { return p }
+        return nil
+    }
+    var isFree: Bool { priceMax == 0 }
+
+    static func dollars(_ v: Double) -> String {
+        v == v.rounded() ? "$\(Int(v))" : String(format: "$%.2f", v)
+    }
+    static func priceRange(_ lo: Double, _ hi: Double) -> String {
+        if hi <= 0 { return "Free" }
+        let a = lo <= 0 ? "Free" : dollars(lo)
+        return abs(hi - lo) < 0.01 ? dollars(hi) : "\(a)–\(dollars(hi))"
+    }
     /// Mentions free food (feed tag "freefood", from feed/search.json; "~" = only the description says so).
     var isFreeFood: Bool { tags.contains("freefood") || tags.contains("freefood~") }
     /// Dog events: adoptions, pet photos, yappy hours, dog-friendly nights (feed tag "dogs", feed/search.json).

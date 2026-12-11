@@ -10,8 +10,8 @@ settings:
     SWIFT_VERSION: "5.0"
     DEVELOPMENT_TEAM: TU583LSD8W
     CODE_SIGN_STYLE: Automatic
-    MARKETING_VERSION: "1.3.1"
-    CURRENT_PROJECT_VERSION: "22"
+    MARKETING_VERSION: "1.4.0"
+    CURRENT_PROJECT_VERSION: "23"
 targets:
   CoMoEvents:
     type: application
@@ -46,6 +46,8 @@ targets:
         NSPhotoLibraryUsageDescription: CoMo Events lets you pick a photo for an event you post, a flyer to scan, or your profile picture.
         NSPhotoLibraryAddUsageDescription: CoMo Events saves the Story picture you made to your photos.
         NSContactsUsageDescription: CoMo Events shows your contacts so you can pick who to invite. Nothing is uploaded.
+        NSMicrophoneUsageDescription: CoMo Events listens only while the voice search is open, to hear what you are looking for. Nothing is recorded or kept.
+        NSSpeechRecognitionUsageDescription: CoMo Events turns your voice search into words to find events. On newer iPhones this happens on the phone itself.
         NSCalendarsWriteOnlyAccessUsageDescription: CoMo Events adds the event you chose to your calendar. It never reads your calendar.
         UIBackgroundModes: [fetch]
         BGTaskSchedulerPermittedIdentifiers: [com.xenificity.comoevents.refresh]
@@ -60,3 +62,30 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ENABLE_PREVIEWS: true
         GENERATE_INFOPLIST_FILE: false
+  CoMoEventsTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: CoMoEventsTests
+    dependencies:
+      - target: CoMoEvents
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: com.xenificity.comoevents.tests
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/CoMoEvents.app/CoMoEvents
+        BUNDLE_LOADER: $(TEST_HOST)
+schemes:
+  CoMoEvents:
+    build:
+      targets:
+        CoMoEvents: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - CoMoEventsTests
+    archive:
+      config: Release

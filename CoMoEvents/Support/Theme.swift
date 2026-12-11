@@ -6,11 +6,13 @@ enum Theme {
     static let ink = Color(red: 0.07, green: 0.07, blue: 0.08)
 
     /// Page background: a soft wash so glass has something to blur.
+    /// In a festival (Festival.current) the two washes take its colours: red and green at Christmas.
     static var page: some View {
-        ZStack {
+        let f = Festival.current
+        return ZStack {
             Color(.systemBackground)
-            RadialGradient(colors: [yellow.opacity(0.28), .clear], center: .topLeading, startRadius: 0, endRadius: 520)
-            RadialGradient(colors: [Color.purple.opacity(0.14), .clear], center: .bottomTrailing, startRadius: 0, endRadius: 520)
+            RadialGradient(colors: [(f?.wash.0 ?? yellow).opacity(f == nil ? 0.28 : 0.20), .clear], center: .topLeading, startRadius: 0, endRadius: 520)
+            RadialGradient(colors: [(f?.wash.1 ?? Color.purple).opacity(f == nil ? 0.14 : 0.16), .clear], center: .bottomTrailing, startRadius: 0, endRadius: 520)
         }
         .ignoresSafeArea()
     }

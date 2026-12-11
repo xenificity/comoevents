@@ -14,6 +14,15 @@ struct Place: Codable, Identifiable, Hashable {
     let blurb: String?
     let imageUrl: String?
     let tags: [String]?
+    // places2.json (scripts/rank_places.py): how lively the place is, 0-100, and its rank in town.
+    var score: Int? = nil
+    var rank: Int? = nil
+    var popular: Bool? = nil
+    var kind: String? = nil
+    var upcoming: Int? = nil
+    var instagram: String? = nil
+    var hours: String? = nil
+    var source: String? = nil
 
     var coordinate: CLLocationCoordinate2D { CLLocationCoordinate2D(latitude: lat, longitude: lng) }
     var group: PlaceGroup { PlaceGroup(rawValue: category) ?? .fun }
@@ -25,7 +34,7 @@ struct Place: Codable, Identifiable, Hashable {
 }
 
 enum PlaceGroup: String, CaseIterable, Identifiable {
-    case fun, outdoors, culture, coffee, nightlife, shopping
+    case nightlife, food, fun, culture, coffee, outdoors, shopping
     var id: String { rawValue }
     var label: String {
         switch self {
@@ -33,7 +42,8 @@ enum PlaceGroup: String, CaseIterable, Identifiable {
         case .outdoors: return "Parks & trails"
         case .culture: return "Museums & arts"
         case .coffee: return "Coffee & hangouts"
-        case .nightlife: return "Bars & breweries"
+        case .nightlife: return "Bars & clubs"
+        case .food: return "Restaurants"
         case .shopping: return "Shopping"
         }
     }
@@ -44,6 +54,7 @@ enum PlaceGroup: String, CaseIterable, Identifiable {
         case .culture: return "building.columns.fill"
         case .coffee: return "cup.and.saucer.fill"
         case .nightlife: return "wineglass.fill"
+        case .food: return "fork.knife"
         case .shopping: return "bag.fill"
         }
     }
@@ -54,6 +65,7 @@ enum PlaceGroup: String, CaseIterable, Identifiable {
         case .culture: return Category.arts.color
         case .coffee: return Category.religious.color
         case .nightlife: return Category.nightlife.color
+        case .food: return Category.food.color
         case .shopping: return Category.sports.color
         }
     }
@@ -61,7 +73,8 @@ enum PlaceGroup: String, CaseIterable, Identifiable {
 
 private struct PlacesFile: Codable { let places: [Place] }
 
-/// The bundled places snapshot, refreshed from comoevent.com/places.json (rebuilt from Visit Columbia's directory).
+/// Every place in town, ranked by how lively it is: the bundled places2.json snapshot, refreshed from
+/// comoevent.com/places2.json (scripts/rank_places.py: Visit Columbia's directory, our list, OpenStreetMap).
 @MainActor
 final class PlacesStore: ObservableObject {
     static let shared = PlacesStore()
@@ -69,17 +82,32 @@ final class PlacesStore: ObservableObject {
     private var loadedRemote = false
 
     private init() {
-        if let u = Bundle.main.url(forResource: "places", withExtension: "json"),
-           let d = try? Data(contentsOf: u), let f = try? JSONDecoder().decode(PlacesFile.self, from: d) { places = f.places }
+        for name in ["places2", "places"] where places.isEmpty {
+            if let u = Bundle.main.url(forResource: name, withExtension: "json"),
+               let d = try? Data(contentsOf: u), let f = try? JSONDecoder().decode(PlacesFile.self, from: d) { places = f.places }
+        }
     }
 
     func refresh() async {
-        guard !loadedRemote, let u = URL(string: "https://comoevent.com/places.json") else { return }
+        guard !loadedRemote, let u = URL(string: "https://comoevent.com/places2.json") else { return }
         var req = URLRequest(url: u); req.timeoutInterval = 15; req.cachePolicy = .reloadRevalidatingCacheData
         if let (d, r) = try? await URLSession.shared.data(for: req), (r as? HTTPURLResponse)?.statusCode == 200,
            let f = try? JSONDecoder().decode(PlacesFile.self, from: d), !f.places.isEmpty {
             places = f.places; loadedRemote = true
         }
+    }
+
+    /// The place a venue name or a map point is: same name (either inside the other), else the nearest within 40 m.
+    func match(name: String?, near c: CLLocationCoordinate2D?) -> Place? {
+        let k = VenueInfoStore.key(name).replacingOccurrences(of: " ", with: "")
+        if k.count >= 4, let p = places.first(where: { p in
+            let pk = VenueInfoStore.key(p.name).replacingOccurrences(of: " ", with: "")
+            return pk == k || (k.count > 6 && pk.contains(k)) || (pk.count > 6 && k.contains(pk))
+        }) { return p }
+        guard let c else { return nil }
+        let here = CLLocation(latitude: c.latitude, longitude: c.longitude)
+        return places.map { ($0, CLLocation(latitude: $0.lat, longitude: $0.lng).distance(from: here)) }
+            .filter { $0.1 < 40 }.min { $0.1 < $1.1 }?.0
     }
 
     /// Upcoming events in the same building (within 35 m) or with the same name.
@@ -114,6 +142,7 @@ struct PlacesScreen: View {
             let hay = SmartSearch.norm("\(p.name) \(p.blurb ?? "") \(p.group.label) \((p.tags ?? []).joined(separator: " "))")
             return q.split(separator: " ").allSatisfy { hay.contains($0) }
         }
+        .sorted { ($0.score ?? 0) != ($1.score ?? 0) ? ($0.score ?? 0) > ($1.score ?? 0) : $0.name < $1.name }
     }
 
     var body: some View {
@@ -127,7 +156,7 @@ struct PlacesScreen: View {
                             ContentUnavailableView("Nothing here. Try another word or filter.", systemImage: "safari").padding(.top, 50)
                         }
                         ForEach(shown) { p in PlaceCard(place: p, events: PlacesStore.events(at: p, in: store.events)) }
-                        Text("Places come from Visit Columbia's directory and our own list. Check hours before you go.")
+                        Text("Places come from Visit Columbia's directory, our own list and © OpenStreetMap contributors. Sorted by how lively each place is: events we have seen there, events coming up, its Instagram, and whether it is downtown. Check hours before you go.")
                             .font(.caption).foregroundStyle(.secondary).padding(.vertical, 12)
                     }
                     .padding(.horizontal, 16)
@@ -200,9 +229,29 @@ struct PlaceCard: View {
                     .frame(width: 40, height: 40).background(place.group.color, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(place.name).font(.headline)
-                    Text(([place.group.label] + (place.tags ?? []).compactMap { Self.tagLabels[$0] }).joined(separator: " · "))
+                    Text(([place.kind ?? place.group.label] + (place.tags ?? []).compactMap { Self.tagLabels[$0] }).joined(separator: " · "))
                         .font(.caption).foregroundStyle(.secondary)
                 }
+                Spacer(minLength: 4)
+                if place.popular == true, let r = place.rank {
+                    Label("#\(r)", systemImage: "flame.fill").font(.caption.weight(.heavy)).foregroundStyle(Theme.ink)
+                        .padding(.horizontal, 8).padding(.vertical, 4).background(Theme.yellow, in: Capsule())
+                        .accessibilityLabel("Number \(r) most lively place in Columbia")
+                }
+            }
+            if let usual = VenueInfoStore.shared.info(for: place.name)?.price?.usualText {
+                Label(usual + ", going by past events", systemImage: "tag.fill").font(.caption.weight(.semibold)).foregroundStyle(.secondary)
+            }
+            let pics = VenueInfoStore.shared.info(for: place.name)?.allPhotos ?? []
+            if !pics.isEmpty {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 4) {
+                        ForEach(pics.prefix(8)) { p in
+                            RemoteImage(url: p.url, size: 90).frame(width: 84, height: 84)
+                                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                        }
+                    }.padding(.horizontal, 16)
+                }.padding(.horizontal, -16)
             }
             if let b = place.blurb, !b.isEmpty { Text(b).font(.subheadline).fixedSize(horizontal: false, vertical: true) }
             if let a = place.address { Label(a, systemImage: "mappin").font(.caption).foregroundStyle(.secondary) }

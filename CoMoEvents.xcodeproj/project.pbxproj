@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		094C71D4E8AA18D776247297 /* CoMoIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E478B8685E6E1B7E9DEB722 /* CoMoIntents.swift */; };
+		1630BEBEBC44CD72F8140324 /* Festival.swift in Sources */ = {isa = PBXBuildFile; fileRef = 969EA4C3EB64E70DB74CA33F /* Festival.swift */; };
 		1EED7452FBE1A04A7522DB48 /* ShareAndCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ED89341A39084952FECB9CA /* ShareAndCalendar.swift */; };
 		1EEE651D130BE15BFA136099 /* ContentFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB57E9BB840EDE45833BC510 /* ContentFilter.swift */; };
 		20B41AEB72069FAB1DCB3E2C /* Hotspot.swift in Sources */ = {isa = PBXBuildFile; fileRef = C13C07CB447BF6803BD94112 /* Hotspot.swift */; };
@@ -16,13 +17,17 @@
 		283C2DD9AC85402578CD816C /* EventExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27560A08552F0399178904F9 /* EventExtras.swift */; };
 		2C61478A94147D32FEF15D38 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 466EB52C7EDEB647B64D7BDA /* LocationManager.swift */; };
 		30EC3F9647DD8FE2E67F85BD /* FriendsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6691C2FA41EA70797F58A89D /* FriendsStore.swift */; };
+		321239A09AA8DA52F3A24DDB /* VoiceSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA37C1E5CC46249C2971372D /* VoiceSheet.swift */; };
 		44E9E7386917D7A0E610E7D5 /* venues.json in Resources */ = {isa = PBXBuildFile; fileRef = 4EC8B9A7577C6A98985E205A /* venues.json */; };
 		4CD21F9DEA95E27D05365E7A /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F839F290D9DD3AB3D1C3C1C /* AppLinks.swift */; };
+		4DFBCDC1C64F2B7D16501A1D /* VenueInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F5929BECAA0CF8BFC5D650 /* VenueInfo.swift */; };
 		512C547348223C2B1B0F547C /* MoreIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6FFAE7DEEC69CBAA1BFBFEF /* MoreIntents.swift */; };
 		51D69B4D63C571BED44FBDF9 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FC3F1B8022237EEC7BC0379 /* Router.swift */; };
+		53DD1AAFC8719D7562AD9CBC /* PlaceSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = F379293F5C4D264E5A43A1D7 /* PlaceSearch.swift */; };
 		545557563B9B078F79D4E79C /* places.json in Resources */ = {isa = PBXBuildFile; fileRef = F5520E6AE4004A4BA282408C /* places.json */; };
 		546FBDB63B532D90EA0AB7DB /* SmartSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 906D5180B039308976EE3848 /* SmartSearch.swift */; };
 		5588FF9E56BF79E50B3F40F7 /* CoMoAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E1C71216D857C3C1DC21AC7 /* CoMoAPI.swift */; };
+		562D914A71AD5252A46D4544 /* SpeechListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0856631BA5AF8F9E8DD0252E /* SpeechListener.swift */; };
 		5CD12019CF8062D165327BC4 /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD776B73BF8407921FE3E7E4 /* SoundPlayer.swift */; };
 		5CF1840A78AD4CD321B5A655 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3F8C85C6DCAD73C800D171D /* MapScreen.swift */; };
 		5E82F4EA33081A9E05666BEF /* EventCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B83EAA017F2446BC532059B3 /* EventCard.swift */; };
@@ -33,9 +38,11 @@
 		72D8488E2E070B0300A9B7A9 /* VenueLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04475B5572A08EA8C793484E /* VenueLookup.swift */; };
 		72DEF17BC34F9BDE77A39DCA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD31C3A5F062C71645A158A /* ContentView.swift */; };
 		7614AC1DCA958A0203BA6958 /* SavedScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7251B2012231BC23D61629F8 /* SavedScreen.swift */; };
+		775EA9BBF73FB52F42E3FF2D /* places2.json in Resources */ = {isa = PBXBuildFile; fileRef = 98AEBF5FA43FE5BF417CE9B6 /* places2.json */; };
 		7F9E7061CB18ED942217B628 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D084E4854C1F7B5CC4594C0 /* Event.swift */; };
 		8A50468FBB3116B177E586D3 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED912DEDB9BE3D2F2ABF127 /* Theme.swift */; };
 		8FAEE391BFF796D5FC6403AC /* events.json in Resources */ = {isa = PBXBuildFile; fileRef = 6567DC9C10C49E155A08BBFA /* events.json */; };
+		9E1B48F79611CA56E116E734 /* VoiceCommandTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBB491B3A55D1F5664BC0493 /* VoiceCommandTests.swift */; };
 		9E4027851A0F22372D3EF1D1 /* FriendsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDE406C3CA3CD41CA21D590 /* FriendsScreen.swift */; };
 		9EA558C7FAD49D640C769CC9 /* SocialConnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992C3EBD8133D4C87F0E74CA /* SocialConnect.swift */; };
 		9EC434A4E01A81D57DEF523B /* FlyerScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0B7E8E129EFFB5212FD945 /* FlyerScanner.swift */; };
@@ -47,6 +54,7 @@
 		B636F1418EB66E64D2809776 /* CoMoEventsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5717CC84A215533058E7FB50 /* CoMoEventsApp.swift */; };
 		C25A160DF40CF79F89962303 /* UsageCounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12248080FFF812BF8FACADB5 /* UsageCounter.swift */; };
 		CB80D98FB626AFF24827FF80 /* SubmitEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10070D58ECBD247C1F8F02B9 /* SubmitEventView.swift */; };
+		CC8352639AFD30A34D358D18 /* FestivalAndPriceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45DA16841A27E004F72E0DF0 /* FestivalAndPriceTests.swift */; };
 		D27BC47CA1A5C07E589E15D0 /* CommunityStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0EA88088E79B7E0A40576B /* CommunityStore.swift */; };
 		D39AE27C1A35F206817546B8 /* PlacesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8DAD4DC1C680A35A22A0FF /* PlacesScreen.swift */; };
 		D4D071D9C6AB594730237C74 /* SpotlightIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A6770C54F38582069D268B2 /* SpotlightIndexer.swift */; };
@@ -57,15 +65,29 @@
 		E3C7D8773F7DD22CB4482752 /* ProfileScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545FA8220F66F5EF2E8E8EC3 /* ProfileScreen.swift */; };
 		E51BDE5F11A51DE34325A433 /* Analytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C5B1FD22EFCCC6184888FD /* Analytics.swift */; };
 		E8B6B3C7C45E8F08A2EAE4AB /* EventStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1F1ACC851399B6DFB89308 /* EventStore.swift */; };
+		EF40A2B72AE31A1716BFA9FC /* VoiceCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0809A8EF84A727D4E1ADFD1 /* VoiceCommand.swift */; };
+		EF586011FE85AA9C89689384 /* venueinfo.json in Resources */ = {isa = PBXBuildFile; fileRef = BC52D24475021C3FE95D31B9 /* venueinfo.json */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		27809671E1C6C849DF6ED62A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1EC65E1CAE5FC57389A5C6CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDB38C1BABC350DA92584BAC;
+			remoteInfo = CoMoEvents;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		01AF03E452CC0D5877D0F5B0 /* CoMoEvents.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CoMoEvents.entitlements; sourceTree = "<group>"; };
 		04475B5572A08EA8C793484E /* VenueLookup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenueLookup.swift; sourceTree = "<group>"; };
 		07C5B1FD22EFCCC6184888FD /* Analytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Analytics.swift; sourceTree = "<group>"; };
+		0856631BA5AF8F9E8DD0252E /* SpeechListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechListener.swift; sourceTree = "<group>"; };
 		0B27324C567D5E0AC83B1280 /* ExtrasAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtrasAPI.swift; sourceTree = "<group>"; };
 		0DDE406C3CA3CD41CA21D590 /* FriendsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendsScreen.swift; sourceTree = "<group>"; };
 		10070D58ECBD247C1F8F02B9 /* SubmitEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubmitEventView.swift; sourceTree = "<group>"; };
+		11F5929BECAA0CF8BFC5D650 /* VenueInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenueInfo.swift; sourceTree = "<group>"; };
 		12248080FFF812BF8FACADB5 /* UsageCounter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageCounter.swift; sourceTree = "<group>"; };
 		1618B4B15A095A2A85752FE6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		1DEE98ED596B6A9C2D4D6E8D /* CoMoEvents.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CoMoEvents.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -74,6 +96,7 @@
 		2CD31C3A5F062C71645A158A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		2F839F290D9DD3AB3D1C3C1C /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
 		3E8DAD4DC1C680A35A22A0FF /* PlacesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesScreen.swift; sourceTree = "<group>"; };
+		45DA16841A27E004F72E0DF0 /* FestivalAndPriceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FestivalAndPriceTests.swift; sourceTree = "<group>"; };
 		466EB52C7EDEB647B64D7BDA /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
 		4EC8B9A7577C6A98985E205A /* venues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = venues.json; sourceTree = "<group>"; };
 		4FC3F1B8022237EEC7BC0379 /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
@@ -97,18 +120,26 @@
 		8A6770C54F38582069D268B2 /* SpotlightIndexer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotlightIndexer.swift; sourceTree = "<group>"; };
 		906D5180B039308976EE3848 /* SmartSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartSearch.swift; sourceTree = "<group>"; };
 		93B51B69E81EC16E60089C76 /* AttendanceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttendanceStore.swift; sourceTree = "<group>"; };
+		969EA4C3EB64E70DB74CA33F /* Festival.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Festival.swift; sourceTree = "<group>"; };
+		98AEBF5FA43FE5BF417CE9B6 /* places2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = places2.json; sourceTree = "<group>"; };
 		992C3EBD8133D4C87F0E74CA /* SocialConnect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialConnect.swift; sourceTree = "<group>"; };
 		9D084E4854C1F7B5CC4594C0 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		A0809A8EF84A727D4E1ADFD1 /* VoiceCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCommand.swift; sourceTree = "<group>"; };
 		AB57E9BB840EDE45833BC510 /* ContentFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentFilter.swift; sourceTree = "<group>"; };
 		AC5BC8F47418CC9EB86E8A42 /* TimeWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeWindow.swift; sourceTree = "<group>"; };
 		B46A87631AFC0C227D42AC37 /* search.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = search.json; sourceTree = "<group>"; };
 		B83EAA017F2446BC532059B3 /* EventCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCard.swift; sourceTree = "<group>"; };
+		BA37C1E5CC46249C2971372D /* VoiceSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSheet.swift; sourceTree = "<group>"; };
+		BC52D24475021C3FE95D31B9 /* venueinfo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = venueinfo.json; sourceTree = "<group>"; };
 		BED912DEDB9BE3D2F2ABF127 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		C13C07CB447BF6803BD94112 /* Hotspot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotspot.swift; sourceTree = "<group>"; };
 		CB86AEFE35325A9F60C65D59 /* EventList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventList.swift; sourceTree = "<group>"; };
 		D6FFAE7DEEC69CBAA1BFBFEF /* MoreIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreIntents.swift; sourceTree = "<group>"; };
+		DBB491B3A55D1F5664BC0493 /* VoiceCommandTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCommandTests.swift; sourceTree = "<group>"; };
 		E361E619397E4616B87260CE /* UpcomingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpcomingScreen.swift; sourceTree = "<group>"; };
+		E50DB1B71EC220F5A46A3619 /* CoMoEventsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CoMoEventsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED0B7E8E129EFFB5212FD945 /* FlyerScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlyerScanner.swift; sourceTree = "<group>"; };
+		F379293F5C4D264E5A43A1D7 /* PlaceSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceSearch.swift; sourceTree = "<group>"; };
 		F3DDA08FB8045CE557E0A4B1 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
 		F3F8C85C6DCAD73C800D171D /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
 		F5520E6AE4004A4BA282408C /* places.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = places.json; sourceTree = "<group>"; };
@@ -128,6 +159,7 @@
 				77DEAE03921526A9495EDAB5 /* ContactsInvite.swift */,
 				AB57E9BB840EDE45833BC510 /* ContentFilter.swift */,
 				0B27324C567D5E0AC83B1280 /* ExtrasAPI.swift */,
+				969EA4C3EB64E70DB74CA33F /* Festival.swift */,
 				ED0B7E8E129EFFB5212FD945 /* FlyerScanner.swift */,
 				6691C2FA41EA70797F58A89D /* FriendsStore.swift */,
 				466EB52C7EDEB647B64D7BDA /* LocationManager.swift */,
@@ -137,10 +169,13 @@
 				906D5180B039308976EE3848 /* SmartSearch.swift */,
 				992C3EBD8133D4C87F0E74CA /* SocialConnect.swift */,
 				FD776B73BF8407921FE3E7E4 /* SoundPlayer.swift */,
+				0856631BA5AF8F9E8DD0252E /* SpeechListener.swift */,
 				8A6770C54F38582069D268B2 /* SpotlightIndexer.swift */,
 				BED912DEDB9BE3D2F2ABF127 /* Theme.swift */,
 				12248080FFF812BF8FACADB5 /* UsageCounter.swift */,
+				11F5929BECAA0CF8BFC5D650 /* VenueInfo.swift */,
 				04475B5572A08EA8C793484E /* VenueLookup.swift */,
+				A0809A8EF84A727D4E1ADFD1 /* VoiceCommand.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -149,6 +184,7 @@
 			isa = PBXGroup;
 			children = (
 				1DEE98ED596B6A9C2D4D6E8D /* CoMoEvents.app */,
+				E50DB1B71EC220F5A46A3619 /* CoMoEventsTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -177,14 +213,25 @@
 				0DDE406C3CA3CD41CA21D590 /* FriendsScreen.swift */,
 				51FC2FB66695BB90F56D2A8D /* GameDay.swift */,
 				F3F8C85C6DCAD73C800D171D /* MapScreen.swift */,
+				F379293F5C4D264E5A43A1D7 /* PlaceSearch.swift */,
 				3E8DAD4DC1C680A35A22A0FF /* PlacesScreen.swift */,
 				545FA8220F66F5EF2E8E8EC3 /* ProfileScreen.swift */,
 				803CCFA2A4AA6CB86087411C /* QRScanView.swift */,
 				7251B2012231BC23D61629F8 /* SavedScreen.swift */,
 				10070D58ECBD247C1F8F02B9 /* SubmitEventView.swift */,
 				E361E619397E4616B87260CE /* UpcomingScreen.swift */,
+				BA37C1E5CC46249C2971372D /* VoiceSheet.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		88939DDAD7B587C90598BB1F /* CoMoEventsTests */ = {
+			isa = PBXGroup;
+			children = (
+				45DA16841A27E004F72E0DF0 /* FestivalAndPriceTests.swift */,
+				DBB491B3A55D1F5664BC0493 /* VoiceCommandTests.swift */,
+			);
+			path = CoMoEventsTests;
 			sourceTree = "<group>";
 		};
 		D6EF5C8DEB940BE728713636 /* Intents */ = {
@@ -217,7 +264,9 @@
 			children = (
 				6567DC9C10C49E155A08BBFA /* events.json */,
 				F5520E6AE4004A4BA282408C /* places.json */,
+				98AEBF5FA43FE5BF417CE9B6 /* places2.json */,
 				B46A87631AFC0C227D42AC37 /* search.json */,
+				BC52D24475021C3FE95D31B9 /* venueinfo.json */,
 				4EC8B9A7577C6A98985E205A /* venues.json */,
 			);
 			path = Resources;
@@ -227,6 +276,7 @@
 			isa = PBXGroup;
 			children = (
 				DE586C9C64510D106C40A578 /* CoMoEvents */,
+				88939DDAD7B587C90598BB1F /* CoMoEventsTests */,
 				328A9C3A5B4F525BA82F1A48 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -234,6 +284,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		98CB4D3B8118B23024306240 /* CoMoEventsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E21EF26423870C6E58B6D584 /* Build configuration list for PBXNativeTarget "CoMoEventsTests" */;
+			buildPhases = (
+				E2056AEFE765492D47C2028C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7BD770FE699A13E782C6D25 /* PBXTargetDependency */,
+			);
+			name = CoMoEventsTests;
+			packageProductDependencies = (
+			);
+			productName = CoMoEventsTests;
+			productReference = E50DB1B71EC220F5A46A3619 /* CoMoEventsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		DDB38C1BABC350DA92584BAC /* CoMoEvents */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1B9D6ABF80C6D13E21B339E2 /* Build configuration list for PBXNativeTarget "CoMoEvents" */;
@@ -261,6 +329,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					98CB4D3B8118B23024306240 = {
+						DevelopmentTeam = TU583LSD8W;
+						ProvisioningStyle = Automatic;
+					};
 					DDB38C1BABC350DA92584BAC = {
 						DevelopmentTeam = TU583LSD8W;
 						ProvisioningStyle = Automatic;
@@ -282,6 +354,7 @@
 			projectRoot = "";
 			targets = (
 				DDB38C1BABC350DA92584BAC /* CoMoEvents */,
+				98CB4D3B8118B23024306240 /* CoMoEventsTests */,
 			);
 		};
 /* End PBXProject section */
@@ -294,7 +367,9 @@
 				68A19BDC7989BA8C4C8FC18A /* Assets.xcassets in Resources */,
 				8FAEE391BFF796D5FC6403AC /* events.json in Resources */,
 				545557563B9B078F79D4E79C /* places.json in Resources */,
+				775EA9BBF73FB52F42E3FF2D /* places2.json in Resources */,
 				651603F5604373BFEE49E2CE /* search.json in Resources */,
+				EF586011FE85AA9C89689384 /* venueinfo.json in Resources */,
 				44E9E7386917D7A0E610E7D5 /* venues.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -325,6 +400,7 @@
 				E0E56298A5E53588EB84AB84 /* EventList.swift in Sources */,
 				E8B6B3C7C45E8F08A2EAE4AB /* EventStore.swift in Sources */,
 				A95B781742E4E3D93263C945 /* ExtrasAPI.swift in Sources */,
+				1630BEBEBC44CD72F8140324 /* Festival.swift in Sources */,
 				9EC434A4E01A81D57DEF523B /* FlyerScanner.swift in Sources */,
 				9E4027851A0F22372D3EF1D1 /* FriendsScreen.swift in Sources */,
 				30EC3F9647DD8FE2E67F85BD /* FriendsStore.swift in Sources */,
@@ -334,6 +410,7 @@
 				5CF1840A78AD4CD321B5A655 /* MapScreen.swift in Sources */,
 				512C547348223C2B1B0F547C /* MoreIntents.swift in Sources */,
 				A6925D37DE0D47FCF70F3D78 /* NotificationService.swift in Sources */,
+				53DD1AAFC8719D7562AD9CBC /* PlaceSearch.swift in Sources */,
 				D39AE27C1A35F206817546B8 /* PlacesScreen.swift in Sources */,
 				E3C7D8773F7DD22CB4482752 /* ProfileScreen.swift in Sources */,
 				DC943E2F4807509BF143901C /* QRScanView.swift in Sources */,
@@ -343,6 +420,7 @@
 				546FBDB63B532D90EA0AB7DB /* SmartSearch.swift in Sources */,
 				9EA558C7FAD49D640C769CC9 /* SocialConnect.swift in Sources */,
 				5CD12019CF8062D165327BC4 /* SoundPlayer.swift in Sources */,
+				562D914A71AD5252A46D4544 /* SpeechListener.swift in Sources */,
 				D4D071D9C6AB594730237C74 /* SpotlightIndexer.swift in Sources */,
 				CB80D98FB626AFF24827FF80 /* SubmitEventView.swift in Sources */,
 				8A50468FBB3116B177E586D3 /* Theme.swift in Sources */,
@@ -350,11 +428,31 @@
 				A2788463541C619471DBF3B6 /* UpcomingScreen.swift in Sources */,
 				C25A160DF40CF79F89962303 /* UsageCounter.swift in Sources */,
 				DDF276469D866CA54E77E046 /* UserProfile.swift in Sources */,
+				4DFBCDC1C64F2B7D16501A1D /* VenueInfo.swift in Sources */,
 				72D8488E2E070B0300A9B7A9 /* VenueLookup.swift in Sources */,
+				EF40A2B72AE31A1716BFA9FC /* VoiceCommand.swift in Sources */,
+				321239A09AA8DA52F3A24DDB /* VoiceSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2056AEFE765492D47C2028C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC8352639AFD30A34D358D18 /* FestivalAndPriceTests.swift in Sources */,
+				9E1B48F79611CA56E116E734 /* VoiceCommandTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D7BD770FE699A13E782C6D25 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDB38C1BABC350DA92584BAC /* CoMoEvents */;
+			targetProxy = 27809671E1C6C849DF6ED62A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		2419C2FBB040E34A223DC851 /* Debug */ = {
@@ -392,7 +490,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 22;
+				CURRENT_PROJECT_VERSION = 23;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = TU583LSD8W;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -412,7 +510,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.3.1;
+				MARKETING_VERSION = 1.4.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -501,7 +599,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 22;
+				CURRENT_PROJECT_VERSION = 23;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = TU583LSD8W;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -515,7 +613,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.3.1;
+				MARKETING_VERSION = 1.4.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -525,6 +623,42 @@
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
+		};
+		C20BF0BD5B065DFA3755B778 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xenificity.comoevents.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CoMoEvents.app/CoMoEvents";
+			};
+			name = Release;
+		};
+		CDE27EDA0E93DBFA2E65BDA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xenificity.comoevents.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CoMoEvents.app/CoMoEvents";
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -543,6 +677,15 @@
 			buildConfigurations = (
 				2419C2FBB040E34A223DC851 /* Debug */,
 				88D7A136AD9356FF3FB758C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E21EF26423870C6E58B6D584 /* Build configuration list for PBXNativeTarget "CoMoEventsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDE27EDA0E93DBFA2E65BDA0 /* Debug */,
+				C20BF0BD5B065DFA3755B778 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

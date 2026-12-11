@@ -5,6 +5,7 @@ struct ContentView: View {
     @EnvironmentObject var store: EventStore
     @EnvironmentObject var router: Router
     @Environment(\.requestReview) private var requestReview
+    @AppStorage(FestiveSetting.key) private var festiveMode = "auto"
 
     var body: some View {
         TabView(selection: $router.tab) {
@@ -15,7 +16,8 @@ struct ContentView: View {
                 .badge(store.favoriteEvents.filter { $0.effectiveEnd >= Date() }.count).tag(AppTab.saved)
             ProfileScreen().tabItem { Label("Profile", systemImage: "person.crop.circle.fill") }.tag(AppTab.profile)
         }
-        .tint(Theme.gold)
+        .tint(festiveTint)
+        .id(festiveMode)   // a new festive look redraws every page wash at once
         .onAppear { SoundPlayer.shared.play(.welcome) }
         .onChange(of: router.tab) { _, _ in SoundPlayer.tap() }
         .onChange(of: store.favorites.count) { old, new in askForRatingIfDue(old: old, new: new) }
@@ -31,6 +33,11 @@ struct ContentView: View {
                              set: { if $0 == nil { router.pendingEventID = nil } })) { e in
             NavigationStack { EventDetailView(event: e) }
         }
+    }
+
+    private var festiveTint: Color {
+        _ = festiveMode
+        return Festival.current?.tint ?? Theme.gold
     }
 
     /// Ask for an App Store rating once, the moment someone saves their third event:

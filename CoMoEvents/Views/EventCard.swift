@@ -27,7 +27,7 @@ struct EventCard: View {
                 HStack(spacing: 8) {
                     TimePill(text: dayAndTime)
                     if event.isHappeningNow { NowBadge() }
-                    if let p = event.price {
+                    if let p = event.priceBadge {
                         Text(p).font(.caption.weight(.semibold)).foregroundStyle(.white)
                             .padding(.horizontal, 8).padding(.vertical, 4).glass(Capsule())
                     }
@@ -114,7 +114,7 @@ struct EventRow: View {
                 HStack(spacing: 6) {
                     TimePill(text: event.timeText)
                     if event.isHappeningNow { NowBadge() }
-                    if let p = event.price { Text(p).font(.caption).foregroundStyle(.secondary) }
+                    if let p = event.priceBadge { Text(p).font(.caption).foregroundStyle(.secondary) }
                 }
                 Text(event.title).font(.subheadline.weight(.semibold)).lineLimit(2)
                 if let v = event.venue ?? event.address {
