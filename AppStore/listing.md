@@ -122,12 +122,12 @@ New help email: admin@comoevent.com.
 
 Notes for review: no new permissions or data collection. New in 1.3.1: a Dogs filter chip on the Map and Upcoming tabs, and the help email in Profile is now admin@comoevent.com. The app re-downloads the public event feed (same URL as before) when it returns to the foreground and every 20 minutes while open.
 
-## 2.0 (23), Dec 2026
+## 2.0 (23), Dec 2026 (submitted Dec 11, 4:40 PM; ASC What's New has no emoji: ASC rejects them)
 
 What's New:
 Ask by voice. Tap the yellow mic on the Map and say "parties near me right now", "what's at Dive Bar tonight" or "free food on campus tomorrow". The map jumps to the answer. You can also type.
 Search any place. Find a bar, a street, a park or "downtown" from the search bar on the Map and see what's on there now and later.
-Every place, ranked. Bars, clubs, restaurants and hangouts now show on the map even when they have no events listed, and the liveliest places get a 🔥 rank.
+Every place, ranked. Bars, clubs, restaurants and hangouts now show on the map even when they have no events listed, and the liveliest places get a rank.
 Photos from past nights. Event and place pages show photos from earlier events at the same place and from the place's own Instagram.
 Prices at a glance. Paid events show the price range or cover, and places show what they usually charge.
 Christmas is here. Snow, Santa flying across the map (tap him for a surprise pick), and new looks for Halloween, Thanksgiving, Diwali, Eid, New Year and the Fourth of July. Switch it off or preview the looks in Profile.
