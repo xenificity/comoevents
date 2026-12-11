@@ -11,4 +11,6 @@ cp feed/venues.json docs/venues.json
 cp feed/search.json CoMoEvents/Resources/search.json
 cp feed/search.json docs/search.json
 python3 scripts/build_event_pages.py
+python3 scripts/build_venueinfo.py   # venue photos + usual prices (docs/venueinfo.json)
+python3 scripts/rank_places.py      # all places, ranked by how lively (docs/places2.json)
 echo "Copied feed into CoMoEvents/Resources/events.json and docs/events.json"

@@ -1,0 +1,4527 @@
+{
+ "at": 1797024545.620969,
+ "elements": [
+  {
+   "id": 1486437904,
+   "lat": 38.9069698,
+   "lon": -92.3302804,
+   "tags": {
+    "amenity": "restaurant"
+   },
+   "type": "node"
+  },
+  {
+   "id": 2698587383,
+   "lat": 38.9206823,
+   "lon": -92.3080635,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2513",
+    "addr:postcode": "65201",
+    "addr:street": "Old 63 South",
+    "amenity": "restaurant",
+    "cuisine": "sandwich",
+    "name": "Pickleman's Gourmet Cafe",
+    "phone": "+15738862300",
+    "website": "https://www.picklemans.com/locations/columbia-mo-old-63.php"
+   },
+   "type": "node"
+  },
+  {
+   "id": 2757730410,
+   "lat": 38.9321751,
+   "lon": -92.3989891,
+   "tags": {
+    "addr:housenumber": "2101",
+    "addr:street": "Corona Road",
+    "amenity": "restaurant",
+    "contact:phone": "+1-573-446-7779",
+    "cuisine": "pizza",
+    "name": "Kostaki's Pizzeria",
+    "website": "http://kostakispizzeria.menufy.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 3509935169,
+   "lat": 38.9483455,
+   "lon": -92.3274644,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Campus Bar & Grill"
+   },
+   "type": "node"
+  },
+  {
+   "id": 3509935171,
+   "lat": 38.9480904,
+   "lon": -92.3274613,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "304",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "cafe",
+    "branch": "9th & Elm",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "phone": "+1 573-442-5802",
+    "ref": "8121",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.com/store-locator/store/8121/9th-elm-304-south-9th-street-columbia-mo-652015007-us"
+   },
+   "type": "node"
+  },
+  {
+   "id": 3509935172,
+   "lat": 38.950803,
+   "lon": -92.3253621,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "10",
+    "addr:state": "MO",
+    "addr:street": "Hitt Street",
+    "amenity": "cinema",
+    "name": "Ragtag Cinema",
+    "website": "https://ragtagcinema.org",
+    "wikidata": "Q7283241"
+   },
+   "type": "node"
+  },
+  {
+   "id": 3509935173,
+   "lat": 38.9508338,
+   "lon": -92.3253623,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "10",
+    "addr:state": "MO",
+    "addr:street": "Hitt Street",
+    "amenity": "cafe",
+    "name": "Uprise Bakery",
+    "website": "https://www.uprisebakery.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 4546287752,
+   "lat": 38.9568661,
+   "lon": -92.3838168,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3101",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "101",
+    "amenity": "restaurant",
+    "cuisine": "chinese;indian",
+    "name": "Curry-osity",
+    "phone": "+1-573-777-3101",
+    "website": "https://www.curryositycomo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 4813543785,
+   "lat": 38.9884042,
+   "lon": -92.325371,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sports_bar",
+    "name": "5th Down",
+    "outdoor_seating": "yes"
+   },
+   "type": "node"
+  },
+  {
+   "id": 4813891555,
+   "lat": 38.9530314,
+   "lon": -92.3256219,
+   "tags": {
+    "amenity": "arts_centre",
+    "name": "Resident Arts"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5013154543,
+   "lat": 38.9486418,
+   "lon": -92.3278387,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "225",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "cuisine": "pizza",
+    "delivery": "yes",
+    "name": "Shakespeare's Pizza",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-449-2454",
+    "start_date": "1973",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://shakespeares.com/location/downtown/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5063058216,
+   "lat": 38.9503714,
+   "lon": -92.3274453,
+   "tags": {
+    "amenity": "bar",
+    "name": "The Shot Bar"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5063058217,
+   "lat": 38.9503842,
+   "lon": -92.3280166,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "111",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "addr:unit": "10",
+    "amenity": "cafe",
+    "bar": "yes",
+    "cuisine": "sandwich;coffee_shop;tea",
+    "email": "contact@hexagonalley.com",
+    "internet_access": "yes",
+    "name": "Hexagon Alley",
+    "outdoor_seating": "no",
+    "phone": "+1-573-227-2213",
+    "website": "https://hexagonalley.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5084901627,
+   "lat": 38.9511161,
+   "lon": -92.3295633,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "12",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 7th Street",
+    "amenity": "bar",
+    "name": "Snapper's"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5084901628,
+   "lat": 38.9513991,
+   "lon": -92.3294143,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "704",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "pub",
+    "name": "CJ's In Tiger Country"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5084913651,
+   "lat": 38.9513481,
+   "lon": -92.3259063,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1014",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "name": "El Rancho",
+    "website": "https://wayline.co/el-rancho"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5087444452,
+   "lat": 38.9516536,
+   "lon": -92.3260792,
+   "tags": {
+    "amenity": "bar",
+    "name": "On The Rocks"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5087444506,
+   "lat": 38.9517459,
+   "lon": -92.3240264,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1201",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Gumby's Pizza",
+    "website": "https://gumbyscolumbia.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5087591917,
+   "lat": 38.9609714,
+   "lon": -92.3729967,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Pancheros",
+    "brand:wikidata": "Q7130313",
+    "cuisine": "mexican",
+    "name": "Pancheros Mexican Grill"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5106520157,
+   "lat": 38.947594,
+   "lon": -92.3270589,
+   "tags": {
+    "amenity": "bar",
+    "name": "International Tap House"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5256957152,
+   "lat": 38.9103847,
+   "lon": -92.3320333,
+   "tags": {
+    "addr:state": "MO",
+    "amenity": "restaurant",
+    "brand": "Buffalo Wild Wings",
+    "brand:wikidata": "Q509255",
+    "cuisine": "wings",
+    "name": "Buffalo Wild Wings"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5280302748,
+   "lat": 38.9167994,
+   "lon": -92.3338184,
+   "tags": {
+    "craft": "winery",
+    "name": "Macadoodles"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5280302749,
+   "lat": 38.9169468,
+   "lon": -92.3339105,
+   "tags": {
+    "craft": "winery",
+    "name": "Wine Cellar"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5285198802,
+   "lat": 38.8995552,
+   "lon": -92.3405377,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "10",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Southampton Drive",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/lasmargaritascorporatelake/",
+    "cuisine": "mexican",
+    "email": "lasmargaritasmayas@gmail.com",
+    "name": "Las Margaritas",
+    "outdoor_seating": "yes",
+    "phone": "+15734427500",
+    "takeaway": "yes",
+    "toilets": "yes"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5286200443,
+   "lat": 38.9112266,
+   "lon": -92.3380608,
+   "tags": {
+    "amenity": "pub",
+    "check_date": "2026-11-30",
+    "name": "Deuce"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5290593974,
+   "lat": 38.9674642,
+   "lon": -92.3631355,
+   "tags": {
+    "amenity": "ice_cream",
+    "name": "VooDoo Shaved Ice"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5290833090,
+   "lat": 38.9495873,
+   "lon": -92.3274272,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "name": "El Rey Cocina Y Cantina"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5294903846,
+   "lat": 38.9485787,
+   "lon": -92.2972323,
+   "tags": {
+    "amenity": "ice_cream",
+    "brand": "Andy's Frozen Custard",
+    "brand:wikidata": "Q4760327",
+    "name": "Andy's Frozen Custard",
+    "short_name": "Andy's"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5296604083,
+   "lat": 38.9572781,
+   "lon": -92.3224841,
+   "tags": {
+    "amenity": "bar"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660087,
+   "lat": 38.9484269,
+   "lon": -92.327013,
+   "tags": {
+    "amenity": "restaurant"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660090,
+   "lat": 38.9482198,
+   "lon": -92.327459,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "name": "Bud's Classic BBQ"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660092,
+   "lat": 38.9508259,
+   "lon": -92.3277382,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "21",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "ice_cream",
+    "contact:facebook": "https://www.facebook.com/sparkyshomemade/",
+    "email": "scottysouthwick@gmail.com",
+    "name": "Sparky's Homemade Ice Cream",
+    "note": "Hours may vary on holidays",
+    "opening_hours": "Mo-Su 14:00-21:00",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-443-7400",
+    "short_name": "Sparky's",
+    "takeaway": "yes",
+    "website": "https://sparkyshomemadeicecream.wordpress.com/",
+    "website:menu": "https://sparkyshomemadeicecream.wordpress.com/menu/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660093,
+   "lat": 38.9509381,
+   "lon": -92.3277324,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "15",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "bar",
+    "name": "Broadway Brewery Taproom on 9th",
+    "website": "https://www.broadwaybrewery.com/taproom-on-9th"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660094,
+   "lat": 38.9512229,
+   "lon": -92.3279987,
+   "tags": {
+    "amenity": "bar",
+    "name": "Broadway Brewery"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660096,
+   "lat": 38.9516919,
+   "lon": -92.3266359,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "929",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "nightclub",
+    "name": "Nash Vegas",
+    "website": "http://www.nashvegasbar.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660097,
+   "lat": 38.9516857,
+   "lon": -92.3267076,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "923",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "name": "El Fogón Veracruzano"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5298660098,
+   "lat": 38.9516857,
+   "lon": -92.3263121,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1007",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "check_date": "2026-03-28",
+    "cuisine": "ramen;sushi",
+    "name": "Hokkaido Ramen & Sushi Bar",
+    "website": "https://www.hokkaidoramencolumbia.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5321287865,
+   "lat": 38.9609731,
+   "lon": -92.2844932,
+   "tags": {
+    "amenity": "cafe",
+    "cuisine": "breakfast",
+    "name": "Big Mama's Cafe"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5334383416,
+   "lat": 38.9554494,
+   "lon": -92.3811993,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2901",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "117",
+    "amenity": "cafe",
+    "branch": "Broadway & Fairview",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "phone": "+1 573-445-0367",
+    "ref": "6845",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.com/store-locator/store/6845/broadway-fairview-2901-w-broadway-suite-117-columbia-mo-652030669-us"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5334383418,
+   "lat": 38.9556875,
+   "lon": -92.3839423,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3103",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "105",
+    "amenity": "restaurant",
+    "cuisine": "pizza;sandwich",
+    "name": "Pickleman’s",
+    "website": "https://www.picklemans.com/location/west-broadway/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5334383419,
+   "lat": 38.9534902,
+   "lon": -92.3864972,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Shakesphere's Pizza"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5334383420,
+   "lat": 38.9534454,
+   "lon": -92.3863336,
+   "tags": {
+    "amenity": "pub",
+    "name": "Truman's Bar and Grill"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5404139380,
+   "lat": 38.9452069,
+   "lon": -92.3282061,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Jesse Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5419367545,
+   "lat": 38.9410091,
+   "lon": -92.3251453,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Vida Coffee Co"
+   },
+   "type": "node"
+  },
+  {
+   "id": 5604494921,
+   "lat": 38.9510329,
+   "lon": -92.3257821,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "7",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Hitt Street",
+    "amenity": "pub",
+    "cuisine": "german",
+    "name": "Gunter Hans",
+    "website": "https://www.gunterhans.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 6879547193,
+   "lat": 38.9559776,
+   "lon": -92.3642154,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1729",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "amenity": "cafe",
+    "branch": "Gerbes Columbia 124",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "phone": "+1 573-445-9433",
+    "ref": "1014194",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.com/store-locator/store/1014194/gerbes-columbia-124-1729-w-broadway-columbia-mo-65203-us"
+   },
+   "type": "node"
+  },
+  {
+   "id": 6970675709,
+   "lat": 38.9976962,
+   "lon": -92.2792841,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "4600",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Paris Road",
+    "addr:unit": "102",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "cuisine": "steak_house",
+    "diet:meat": "yes",
+    "name": "Como Smoke and Fire",
+    "opening_hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-20:00",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-443-3473",
+    "website": "https://www.comosmokeandfire.com/",
+    "wheelchair": "yes"
+   },
+   "type": "node"
+  },
+  {
+   "id": 7440137597,
+   "lat": 38.9546616,
+   "lon": -92.3259611,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1009",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Park Avenue",
+    "amenity": "restaurant",
+    "cuisine": "asian;ramen",
+    "email": "dennis@lebaoeatery.com",
+    "name": "Le Bao Asian Eatery",
+    "opening_hours": "Tu-Th 11:00-20:00; Fr-Sa 11:00-20:30",
+    "phone": "+1-573-443-2867",
+    "website": "https://www.lebaoeatery.com/",
+    "website:menu": "https://www.lebaoeatery.com/menu"
+   },
+   "type": "node"
+  },
+  {
+   "id": 9879172028,
+   "lat": 38.9655361,
+   "lon": -92.3456403,
+   "tags": {
+    "addr:housenumber": "600",
+    "addr:postcode": "65203",
+    "addr:street": "Business Loop 70 West",
+    "amenity": "restaurant",
+    "check_date": "2026-06-16",
+    "check_date:opening_hours": "2026-06-16",
+    "cuisine": "mediterranean",
+    "name": "Shawarma Star At The Syrian Kitchen",
+    "opening_hours": "We-Mo 11:00-21:00",
+    "phone": "+1-573-476-6168",
+    "self_service": "no",
+    "website": "https://order.toasttab.com/online/syrian-kitchen-600-business-loop-70-west?diningOption=takeout",
+    "website:menu": "https://order.toasttab.com/online/syrian-kitchen-600-business-loop-70-west"
+   },
+   "type": "node"
+  },
+  {
+   "id": 10035430253,
+   "lat": 38.9477853,
+   "lon": -92.2974224,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Cicis",
+    "brand:wikidata": "Q2972189",
+    "cuisine": "pizza;buffet",
+    "name": "Cicis",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   },
+   "type": "node"
+  },
+  {
+   "id": 10065473817,
+   "lat": 38.9513843,
+   "lon": -92.3284957,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "800",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "email": "sycamore.restaurant@gmail.com",
+    "name": "Sycamore",
+    "opening_hours": "Mo-Sa 11:00-21:00",
+    "phone": "+1-573-874-8090",
+    "website": "http://sycamorerestaurant.com"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11341792679,
+   "lat": 39.0195088,
+   "lon": -92.2731587,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "6307",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Leupold Court",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/p/D-D-Pub-Grub-100039890756146/",
+    "name": "D & D Pub & Grub",
+    "phone": "+1 573 442 7302"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620213,
+   "lat": 38.9534764,
+   "lon": -92.3249028,
+   "tags": {
+    "amenity": "restaurant",
+    "diet:gluten_free": "yes",
+    "name": "Range Free"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620215,
+   "lat": 38.9542387,
+   "lon": -92.3235725,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "210",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Saint James Street",
+    "craft": "distillery",
+    "name": "Dogmaster Distillery",
+    "phone": "+15737776768",
+    "website": "https://dogmasterdistillery.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620216,
+   "lat": 38.9542804,
+   "lon": -92.3237066,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "210",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Saint James Street",
+    "amenity": "theatre",
+    "name": "Talking Horse Productions",
+    "website": "https://www.talkinghorseproductions.org/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620238,
+   "lat": 38.9567813,
+   "lon": -92.3224888,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1204",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Hinkson Avenue",
+    "amenity": "restaurant",
+    "cuisine": "southern",
+    "name": "Ozark Mountain Biscuit & Bar",
+    "website": "https://ozarkbiscuits.com/menus"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620239,
+   "lat": 38.9565748,
+   "lon": -92.3224969,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1207",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Rogers Street",
+    "addr:unit": "Suite 106",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/pastalafata/",
+    "cuisine": "italian",
+    "email": "info@pastalafata.net",
+    "name": "Pasta La Fata",
+    "opening_hours": "Tu-Fr 11:00-19:00; Sa-Su 10:00-15:00",
+    "phone": "+1-573-554-5466",
+    "website": "https://www.pastalafata.net/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620264,
+   "lat": 38.9582914,
+   "lon": -92.3221911,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1214",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Eugenia Street",
+    "contact:facebook": "https://www.facebook.com/WitchesAndWizardsArcade/",
+    "email": "witchesandwizardsarcade@gmail.com",
+    "leisure": "amusement_arcade",
+    "name": "Witches & Wizards Arcade",
+    "note": "18+ after 21:00",
+    "opening_hours": "Tu 17:00-21:00; We 16:00-23:00; Th 04:00-23:00; Fr 16:00-24:00; Sa 15:00-24:00, Su 14:00-20:00",
+    "website": "https://witchesandwizardsarcade.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620318,
+   "lat": 38.9508555,
+   "lon": -92.3349182,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Bertha's Beans Cat Cafe"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620370,
+   "lat": 38.9505999,
+   "lon": -92.3279766,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "813",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Cherry Street",
+    "amenity": "bar",
+    "name": "The Understudy",
+    "website": "https://theunderstudybar.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620375,
+   "lat": 38.9513405,
+   "lon": -92.3260774,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1010",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "addr:unit": "102",
+    "amenity": "restaurant",
+    "name": "A Little More Poke Bowl & Hibachi Express"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620376,
+   "lat": 38.9513436,
+   "lon": -92.3258309,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1016",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "bar",
+    "name": "Eastside Tavern"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620488,
+   "lat": 38.9524042,
+   "lon": -92.334371,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Szechuan House"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11352620558,
+   "lat": 38.9519537,
+   "lon": -92.3370881,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Barred Owl Butcher & Table"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11532541468,
+   "lat": 38.9135705,
+   "lon": -92.3013438,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Scooter's Coffee",
+    "brand:wikidata": "Q117280308",
+    "cuisine": "coffee_shop",
+    "name": "Scooter's Coffee",
+    "takeaway": "yes"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11689223915,
+   "lat": 38.913383,
+   "lon": -92.3221242,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1205",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Grindstone Parkway",
+    "addr:unit": "121",
+    "amenity": "restaurant",
+    "brand": "McAlister's Deli",
+    "brand:wikidata": "Q17020829",
+    "cuisine": "sandwich",
+    "name": "McAlister's Deli"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11689223917,
+   "lat": 38.9168374,
+   "lon": -92.3374051,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3111",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Green Meadows Way",
+    "amenity": "cafe",
+    "branch": "South",
+    "cuisine": "coffee_shop",
+    "drive_through": "yes",
+    "name": "Lakota Coffee Company South",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "outdoor_seating": "yes",
+    "phone": "+1 573-499-9901",
+    "website": "https://lakotacoffee.com/locations/#south"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11762123618,
+   "lat": 38.9637887,
+   "lon": -92.3255413,
+   "tags": {
+    "amenity": "bar",
+    "name": "The Thirsty Turtle"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11823182562,
+   "lat": 38.9080487,
+   "lon": -92.3395249,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "10",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Nifong Boulevard",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "PaPPo's Pizzaria"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11823182565,
+   "lat": 38.9116943,
+   "lon": -92.3320893,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "503",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Nifong Boulevard",
+    "addr:unit": "L",
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "China Kitchen"
+   },
+   "type": "node"
+  },
+  {
+   "id": 11984781514,
+   "lat": 38.9546634,
+   "lon": -92.3262491,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "300",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 10th Street",
+    "addr:unit": "Suite 100",
+    "amenity": "cafe",
+    "name": "Acola Coffee Company"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12148567807,
+   "lat": 38.9556707,
+   "lon": -92.3838041,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3103",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "109",
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "name": "The Pasta Factory",
+    "phone": "+1-573-449-3948",
+    "website": "https://thepastafactorymo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12181010912,
+   "lat": 38.9172589,
+   "lon": -92.3373668,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3107",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Green Meadows Way",
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "name": "Murry's",
+    "opening_hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00",
+    "phone": "+15734424969",
+    "reservation": "no",
+    "website": "https://www.murrysrestaurant.net/",
+    "website:menu": "https://www.murrysrestaurant.net/menu"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12189090927,
+   "lat": 38.9476403,
+   "lon": -92.2999694,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Quickway Hibachi",
+    "website": "https://www.quickwayhibachicolumbia.com/order"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12313718851,
+   "lat": 38.9609702,
+   "lon": -92.3726188,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "First Watch",
+    "brand:wikidata": "Q5454064",
+    "cuisine": "american;breakfast",
+    "name": "First Watch",
+    "official_name": "First Watch The Daytime Cafe"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12313760780,
+   "lat": 38.9353478,
+   "lon": -92.3599049,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "name": "La Terraza Mexican Grill"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12313760781,
+   "lat": 38.9353301,
+   "lon": -92.3600849,
+   "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "The Grind Coffeehouse"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12313760782,
+   "lat": 38.9354686,
+   "lon": -92.3600497,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Dickey's Barbecue Pit",
+    "brand:wikidata": "Q19880747",
+    "cuisine": "barbecue",
+    "name": "Dickey's Barbecue Pit"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12313760791,
+   "lat": 38.9361808,
+   "lon": -92.3586665,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Chris McD's Restaurant & Wine Bar"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12392580289,
+   "lat": 38.9668698,
+   "lon": -92.3453714,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Taj Mahal Indian Cuisine"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12392580294,
+   "lat": 38.9668659,
+   "lon": -92.3456652,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Sub Shop"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12616338318,
+   "lat": 38.9563691,
+   "lon": -92.3320202,
+   "tags": {
+    "amenity": "theatre",
+    "theatre:type": "amphi"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12640968831,
+   "lat": 38.9444584,
+   "lon": -92.3270074,
+   "tags": {
+    "amenity": "events_venue",
+    "indoor": "room",
+    "level": "0",
+    "name": "Ellis Auditorium",
+    "operator": "University of Missouri",
+    "ref": "15 Ellis Library",
+    "room": "lecture_hall"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12640968834,
+   "lat": 38.944585,
+   "lon": -92.326036,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "520",
+    "addr:postcode": "65211",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "level": "0",
+    "museum": "art",
+    "name": "Museum of Art & Archaeology",
+    "operator": "University of Missouri",
+    "operator:type": "university",
+    "phone": "+1-573-882-3591",
+    "tourism": "museum",
+    "website": "https://maa.missouri.edu/",
+    "wikidata": "Q6940759",
+    "wikipedia": "en:Museum of Art and Archaeology"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12640968835,
+   "lat": 38.944499,
+   "lon": -92.3260334,
+   "tags": {
+    "level": "0",
+    "name": "Museum of Anthropology",
+    "operator": "University of Missouri",
+    "operator:type": "university",
+    "tourism": "museum"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12640968854,
+   "lat": 38.9457579,
+   "lon": -92.3259292,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Rhynsberger Theatre",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12643514926,
+   "lat": 38.9458408,
+   "lon": -92.3260251,
+   "tags": {
+    "name": "Bingham Gallery",
+    "operator": "University of Missouri",
+    "tourism": "gallery"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12643817492,
+   "lat": 38.9434014,
+   "lon": -92.3250788,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Studio 4 Theater",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101328,
+   "lat": 38.950612,
+   "lon": -92.3277304,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "29",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "cafe",
+    "check_date:currency:XBT": "2026-09-20",
+    "contact:facebook": "https://www.facebook.com/ShortwaveCoffee9thStreet/",
+    "contact:instagram": "https://www.instagram.com/shortwavecoffee/",
+    "cuisine": "coffee_shop",
+    "currency:XBT": "yes",
+    "name": "Shortwave Coffee",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "payment:lightning": "yes",
+    "payment:lightning:operator": "square",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "no",
+    "phone": "+1-573-214-0880",
+    "website": "https://shortwave.coffee/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101329,
+   "lat": 38.9505986,
+   "lon": -92.32808,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "811",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Cherry Street",
+    "amenity": "restaurant",
+    "cuisine": "thai",
+    "name": "Bangkok Gardens",
+    "website": "https://bangkokgardens.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101338,
+   "lat": 38.9513659,
+   "lon": -92.3272562,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "904",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "check_date": "2026-07-01",
+    "check_date:opening_hours": "2026-07-01",
+    "cuisine": "thai",
+    "name": "Kinkao",
+    "opening_hours": "Su-Mo, We-Fr 11:00-14:00, 17:00-21:00",
+    "phone": "+1-573-777-9573",
+    "website": "https://kinkaothai.com/",
+    "website:menu": "http://kinkaomo.smiledining.com"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101340,
+   "lat": 38.9510619,
+   "lon": -92.3271559,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "907",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Alley A",
+    "amenity": "restaurant",
+    "cuisine": "japanese;sushi",
+    "name": "Kampai",
+    "website": "https://kampaialley.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101341,
+   "lat": 38.951027,
+   "lon": -92.3269657,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "915",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Alley A",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Shortwave Coffee"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101345,
+   "lat": 38.9507731,
+   "lon": -92.3274359,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "24",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Lakota Coffee Company- Downtown"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101346,
+   "lat": 38.9507125,
+   "lon": -92.3274374,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "26",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Bamboo Terrace",
+    "website": "http://bambooterracecomo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101349,
+   "lat": 38.9507661,
+   "lon": -92.3277399,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "23",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "Bubblecup Tea Zone",
+    "website": "https://www.bcteazone.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101354,
+   "lat": 38.951374,
+   "lon": -92.3277249,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "820",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "name": "Tellers Gallery & Bar",
+    "website": "https://tellerscomo.com/lunch-menu/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685101358,
+   "lat": 38.9513868,
+   "lon": -92.3283913,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "804",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "Geisha Sushi Bar",
+    "website": "https://geishasushibar.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685188288,
+   "lat": 38.9539244,
+   "lon": -92.3265724,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "205",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 10th Street",
+    "amenity": "bar",
+    "name": "Klik's LLC"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685188289,
+   "lat": 38.9529613,
+   "lon": -92.3276761,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "107",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "pub",
+    "name": "Endwell Taverna",
+    "website": "https://www.endwelltaverna.com/menu"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685188291,
+   "lat": 38.9524989,
+   "lon": -92.3284608,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "38",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 8th Street",
+    "amenity": "restaurant",
+    "name": "Room 38 Restaurant & Lounge",
+    "website": "https://room-38.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685188292,
+   "lat": 38.9520016,
+   "lon": -92.331131,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "7",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 6th Street",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Wise Guys Pizza",
+    "website": "https://www.toasttab.com/mcnallys-7-north-6th-street/v3/?mode=fulfillment"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217736,
+   "lat": 38.9497856,
+   "lon": -92.3274913,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "122",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "leisure": "amusement_arcade",
+    "name": "Silverball Arcade & Bar",
+    "website": "https://www.silverballbar.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217738,
+   "lat": 38.9501123,
+   "lon": -92.3274624,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "114",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "restaurant",
+    "brand": "D.P. Dough",
+    "brand:wikidata": "Q22008973",
+    "cuisine": "calzone",
+    "name": "D.P. Dough",
+    "website": "https://www.dpdough.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217740,
+   "lat": 38.9501526,
+   "lon": -92.3277728,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "111",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "bar",
+    "name": "Top Ten Wines",
+    "website": "https://www.toptenwines.biz/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217744,
+   "lat": 38.9506372,
+   "lon": -92.3288015,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "29",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 8th Street",
+    "amenity": "restaurant",
+    "name": "Glenn's Cafe",
+    "website": "https://www.glennscafe.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217745,
+   "lat": 38.9509334,
+   "lon": -92.3288084,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "23",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 8th Street",
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "name": "Twain: Missouri BBQ & Taproom",
+    "website": "https://www.twainbbq.com/menu/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217746,
+   "lat": 38.9508365,
+   "lon": -92.3288211,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "23",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 8th Street",
+    "amenity": "bar",
+    "name": "Vault"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217751,
+   "lat": 38.9506309,
+   "lon": -92.3293088,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "709",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Cherry Street",
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "name": "Addison's- An American Grill"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217756,
+   "lat": 38.951991,
+   "lon": -92.3277464,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "11",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "cafe",
+    "name": "Sage- Columbia, MO"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217757,
+   "lat": 38.9522786,
+   "lon": -92.3277014,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "21",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "restaurant",
+    "name": "44 Canteen",
+    "opening_hours": "Mo-Sa 11:00-21:00",
+    "phone": "+1-573-777-8730",
+    "website": "https://44canteen.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217758,
+   "lat": 38.9521377,
+   "lon": -92.3274079,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "16",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "bar",
+    "name": "Son of a Gun"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217759,
+   "lat": 38.9522006,
+   "lon": -92.3273869,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "22",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "name": "Krustaceans Seafood",
+    "website": "https://www.krustaceanscomo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217770,
+   "lat": 38.9516558,
+   "lon": -92.3255663,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1101",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "India's House",
+    "website": "http://indiashousecomo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217771,
+   "lat": 38.9516403,
+   "lon": -92.3251771,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1107",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "pub",
+    "name": "FieldHouse",
+    "website": "https://www.fieldhousecomo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217772,
+   "lat": 38.9516316,
+   "lon": -92.3249583,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1109",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "pub",
+    "name": "Willie's",
+    "website": "https://fieldhousecomo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217773,
+   "lat": 38.9518731,
+   "lon": -92.3246218,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1111",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "name": "The Roof",
+    "website": "https://www.thebroadwaycolumbia.com/the-roof/?SEO_id=GMB--R-COUTBDT-2"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217774,
+   "lat": 38.9516437,
+   "lon": -92.3245838,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1111",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "name": "Eleven Eleven"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217775,
+   "lat": 38.951731,
+   "lon": -92.324149,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1201",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "cafe",
+    "name": "Nourish Café & Market",
+    "website": "https://nourishcafemarket.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217776,
+   "lat": 38.9516684,
+   "lon": -92.324053,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1201",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "cuisine": "turkish",
+    "name": "Dada Döner"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217782,
+   "lat": 38.9528601,
+   "lon": -92.3258834,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1016",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Artist Alley",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Fretboard Coffee",
+    "website": "https://www.fretboardcoffee.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685217783,
+   "lat": 38.9526354,
+   "lon": -92.3254752,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1025",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Walnut Street",
+    "name": "Sager Reeves Gallery",
+    "tourism": "gallery",
+    "website": "https://www.sagerreevesgallery.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12685290932,
+   "lat": 38.9513773,
+   "lon": -92.3312568,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "514",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "pub",
+    "name": "Billiards on Broadway",
+    "website": "https://www.billiardsonbroadway.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12696852250,
+   "lat": 38.9586532,
+   "lon": -92.3219186,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "711",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North College Street",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "contact:facebook": "https://www.facebook.com/people/Irenes-BBQ/100083259606210/",
+    "cuisine": "barbecue;mexican;tex-mex;caribbean",
+    "name": "Irene's",
+    "opening_hours": "Tu 16:00-21:00; We-Fr 11:00-21:00, Sa 10:00-21:00",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-508-0561",
+    "website": "https://www.irenesbbq.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12696852252,
+   "lat": 38.9578149,
+   "lon": -92.3223611,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "602",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Fay Street",
+    "amenity": "restaurant",
+    "cuisine": "middle_eastern",
+    "name": "Beet Box",
+    "website": "https://www.eatabeetbox.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12697030118,
+   "lat": 38.9573259,
+   "lon": -92.3271331,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Launer Auditorium",
+    "operator": "Columbia College"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12697078748,
+   "lat": 38.9514722,
+   "lon": -92.3193769,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Windsor Auditorium",
+    "operator": "Stephens College"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12697118764,
+   "lat": 38.9520363,
+   "lon": -92.3214837,
+   "tags": {
+    "name": "Historic Costume Gallery",
+    "operator": "Stephens College",
+    "tourism": "gallery"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700395394,
+   "lat": 38.9460915,
+   "lon": -92.3306546,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Ketcham Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700395395,
+   "lat": 38.9441677,
+   "lon": -92.326674,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Bookmark Cafe"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700395396,
+   "lat": 38.944665,
+   "lon": -92.3253688,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Jesse Wrench Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700395397,
+   "lat": 38.9452641,
+   "lon": -92.3253958,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Stotler Lounge",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700395398,
+   "lat": 38.9426708,
+   "lon": -92.3265002,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Leadership Auditorium"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700395400,
+   "lat": 38.9471206,
+   "lon": -92.329225,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Keller Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460501,
+   "lat": 38.9459563,
+   "lon": -92.3272586,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Walter Johnson Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460502,
+   "lat": 38.9452262,
+   "lon": -92.3243442,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Parker Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460503,
+   "lat": 38.9464494,
+   "lon": -92.3312553,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Naka Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460504,
+   "lat": 38.9447071,
+   "lon": -92.3283388,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Tate Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460505,
+   "lat": 38.9458524,
+   "lon": -92.3243933,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Waters Auditorium"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460506,
+   "lat": 38.942439,
+   "lon": -92.3247327,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Conservation Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460513,
+   "lat": 38.9431361,
+   "lon": -92.3297298,
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Bush Auditorium",
+    "operator": "University of Missouri"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460520,
+   "lat": 38.9389417,
+   "lon": -92.3319019,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460523,
+   "lat": 38.9458965,
+   "lon": -92.3296361,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Potential Energy Cafe"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460524,
+   "lat": 38.945291,
+   "lon": -92.3249063,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460525,
+   "lat": 38.945326,
+   "lon": -92.3249975,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Wheatstone Bistro"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460527,
+   "lat": 38.9428147,
+   "lon": -92.3273123,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "name": "Mort's"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12700460530,
+   "lat": 38.9415066,
+   "lon": -92.3201977,
+   "tags": {
+    "amenity": "ice_cream",
+    "name": "Buck's Ice Cream"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12726268111,
+   "lat": 38.943989,
+   "lon": -92.3653674,
+   "tags": {
+    "amenity": "theatre",
+    "name:signed": "no",
+    "theatre:type": "amphi"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12762866337,
+   "lat": 38.9552629,
+   "lon": -92.3733418,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2101",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "I",
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "Tiger Tea",
+    "website": "https://tigerteamo.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12762866338,
+   "lat": 38.9550863,
+   "lon": -92.3733811,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2101",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "G&D Pizzaria"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12762866340,
+   "lat": 38.9547593,
+   "lon": -92.3733549,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2101",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "House of Chow",
+    "phone": "+15734458800",
+    "website": "https://www.houseofchow-como.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12762866341,
+   "lat": 38.9545931,
+   "lon": -92.3733597,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2101",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "S",
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "Love Sushi",
+    "phone": "+15734766368",
+    "website": "https://lovesushimo.com/columbia/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12762866351,
+   "lat": 38.9557919,
+   "lon": -92.3720312,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2101",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Broadway",
+    "addr:unit": "104",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Just Love Coffee- Crossroads",
+    "phone": "+15734460552"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12814604156,
+   "lat": 38.9600082,
+   "lon": -92.3749855,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "217",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "North Stadium",
+    "amenity": "restaurant",
+    "cuisine": "cajun",
+    "name": "Jazz A Louisiana Kitchen",
+    "phone": "+15734435299",
+    "website": "https://www.jazzkitchen.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12814604157,
+   "lat": 38.9598093,
+   "lon": -92.3750578,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "215",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "North Stadium Boulevard",
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Taste Place",
+    "phone": "+15734990001",
+    "website": "https://tasteplacechinesecuisine.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 12814632495,
+   "lat": 38.9632361,
+   "lon": -92.3740916,
+   "tags": {
+    "leisure": "amusement_arcade",
+    "name": "Level Up Entertainment",
+    "phone": "+15736150443",
+    "website": "https://levelupthefun.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13031986855,
+   "lat": 38.9504333,
+   "lon": -92.4007047,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "515",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "South Scott Boulevard",
+    "addr:unit": "Ste 101",
+    "amenity": "cafe",
+    "contact:facebook": "https://www.facebook.com/toastygoatcoffee/",
+    "cuisine": "coffee_shop;tea;breakfast",
+    "drive_through": "no",
+    "email": "info@toastygoatcoffee.com",
+    "internet_access": "yes",
+    "name": "Toasty Goat Coffee Co.",
+    "opening_hours": "Mo-Sa 07:00-17:00",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-607-9015",
+    "smoking": "no",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://toastygoatcoffee.com/",
+    "website:menu": "https://toastygoatcoffee.com/menu/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13032548258,
+   "lat": 38.8989986,
+   "lon": -92.3415541,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "4603",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "John Garry Drive",
+    "addr:unit": "Ste. #1",
+    "amenity": "cafe",
+    "brand": "The Grind Coffee House",
+    "cuisine": "coffee_shop;sandwich;breakfast;tea",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "The Grind - South",
+    "opening_hours": "Mo-Fr 05:30-23:00; Sa-Su 06:30-23:00",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-447-3333",
+    "website": "https://thegrindcoffeehouse-odctmrsg.toast.site/the-grind-south",
+    "website:menu": "https://thegrindcoffeehouse-odctmrsg.toast.site/order/the-grind-south"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13032584870,
+   "lat": 38.8990809,
+   "lon": -92.341553,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "4603",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "John Garry Drive",
+    "addr:unit": "Ste. 3",
+    "amenity": "restaurant",
+    "contact:facebook": "https://m.facebook.com/61565407842747/",
+    "cuisine": "korean;barbecue;sushi",
+    "name": "I'm Korean BBQ & Sushi",
+    "opening_hours": "Mo-Sa 11:30-14:30, 16:00-21:00",
+    "phone": "+1-573-447-6058",
+    "reservation": "yes",
+    "website": "https://www.iamkoreanbbq.com/",
+    "website:menu": "https://www.iamkoreanbbq.com/qr-menu"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13034408835,
+   "lat": 38.9789696,
+   "lon": -92.3710514,
+   "tags": {
+    "amenity": "arts_centre",
+    "name": "Access Arts"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13050332630,
+   "lat": 38.9342674,
+   "lon": -92.2931543,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1400",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Cinnamon Hill Lane",
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "name": "Delia's on Stadium",
+    "phone": "+15734426066",
+    "website": "https://www.deliascolumbia.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13050564920,
+   "lat": 38.9204199,
+   "lon": -92.3079083,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2513",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Old 63 South",
+    "addr:unit": "103",
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "name": "El Poblano Grill & Cantina",
+    "phone": "+15734424984",
+    "website": "https://www.elpoblanogrillcantina.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13333722901,
+   "lat": 38.9011508,
+   "lon": -92.286677,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "4380",
+    "addr:postcode": "65201",
+    "addr:street": "Nocona Pkwy",
+    "amenity": "restaurant",
+    "name": "Park Restaurant & Bar",
+    "phone": "+15735541955",
+    "takeaway": "yes",
+    "website": "https://www.dineatpark.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13539133768,
+   "lat": 38.9625977,
+   "lon": -92.3704737,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2001",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Worley Street",
+    "addr:unit": "130",
+    "amenity": "restaurant",
+    "cuisine": "greek",
+    "name": "G & D Steak House"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13885891164,
+   "lat": 38.9089614,
+   "lon": -92.3372463,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "124",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "East Nifong Boulevard",
+    "amenity": "restaurant",
+    "cuisine": "bagel",
+    "name": "B&B Bagel Company",
+    "opening_hours": "Mo-Sa 06:00-15:00",
+    "phone": "+1-573-442-5857",
+    "website": "https://www.bbbagelco.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 13889993604,
+   "lat": 38.9743663,
+   "lon": -92.2976194,
+   "tags": {
+    "addr:housenumber": "2207",
+    "addr:postcode": "65202",
+    "addr:street": "Nelwood Drive",
+    "leisure": "dance",
+    "name": "Dance Expressions Studio",
+    "website": "https://www.danceexpressionsstudio.com/"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14205240441,
+   "lat": 38.9110299,
+   "lon": -92.3254899,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1101",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Grindstone Parkway",
+    "amenity": "restaurant",
+    "cuisine": "ramen",
+    "name": "Ocha Noodles and Ramen",
+    "opening_hours": "Mo-Sa 10:30-20:30; Su 12:00-20:00",
+    "phone": "+1-573-234-4026",
+    "website": "https://ochanoodles.com"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14212605669,
+   "lat": 38.9117501,
+   "lon": -92.3202423,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "name": "Taco Taco"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14240431625,
+   "lat": 38.9110974,
+   "lon": -92.325489,
+   "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "Bubblecup Tea Zone"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14240477133,
+   "lat": 38.9111228,
+   "lon": -92.3309512,
+   "tags": {
+    "leisure": "trampoline_park",
+    "name": "Tiger Bounce"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14271405413,
+   "lat": 38.8992014,
+   "lon": -92.3335936,
+   "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Carter's Coffee Bar"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14271425200,
+   "lat": 38.8968862,
+   "lon": -92.3378432,
+   "tags": {
+    "amenity": "arts_centre",
+    "name": "Columbia Performing Arts Centre"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14271430834,
+   "lat": 38.8955528,
+   "lon": -92.338796,
+   "tags": {
+    "name": "Orchids & Arts",
+    "tourism": "gallery"
+   },
+   "type": "node"
+  },
+  {
+   "id": 14356504224,
+   "lat": 38.9478253,
+   "lon": -92.2998148,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2540",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "2540 Broadway Bluffs Dr,",
+    "addr:unit": "111",
+    "amenity": "restaurant",
+    "cuisine": "breakfast",
+    "name": "JoJo’s Biscuit Company",
+    "opening_hours": "Su-Sa 07:30-14:30"
+   },
+   "type": "node"
+  },
+  {
+   "center": {
+    "lat": 38.952252,
+    "lon": -92.3041805
+   },
+   "id": 109185087,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2300",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Walnut Street",
+    "amenity": "events_venue",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Riechmann Pavilion",
+    "operator": "City of Columbia",
+    "year_of_construction": "2006"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9289365,
+    "lon": -92.2963732
+   },
+   "id": 137621484,
+   "tags": {
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "Hollywood Theater",
+    "wikidata": "Q42891234"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9644258,
+    "lon": -92.2864716
+   },
+   "id": 152941270,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3405",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Clark Lane",
+    "amenity": "restaurant",
+    "brand": "Bandanas' Bar-B-Q",
+    "brand:wikidata": "Q130360483",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "name": "Bandana's Bar-B-Q",
+    "phone": "+1-573-256-2229",
+    "website": "https://www.bandanasbbq.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9523576,
+    "lon": -92.3273272
+   },
+   "id": 154795246,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "36",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "bar",
+    "building": "commercial",
+    "name": "9th Street Public House"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9643552,
+    "lon": -92.2878828
+   },
+   "id": 234174658,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3307",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Clark Lane",
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "demolished:building": "yes",
+    "name": "Pizza Hut",
+    "phone": "+1 573-886-6675",
+    "website": "https://locations.pizzahut.com/mo/columbia/3307-clark-ln"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9650892,
+    "lon": -92.3457727
+   },
+   "id": 234787704,
+   "tags": {
+    "addr:housenumber": "603",
+    "addr:postcode": "65203",
+    "addr:street": "Orange Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2026-06-16",
+    "check_date:opening_hours": "2026-06-16",
+    "contact:facebook": "pages/Mugs-Up-Drive-In/111598732214213",
+    "cuisine": "burger",
+    "name": "Mugs Up Drive-In",
+    "opening_hours": "Mo-Sa 11:00-20:00",
+    "website": "https://www.facebook.com/pages/Mugs-Up-Drive-In/111598732214213"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9347722,
+    "lon": -92.3570322
+   },
+   "id": 367307533,
+   "tags": {
+    "addr:housenumber": "1209",
+    "addr:street": "Forum Katy Parkway",
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "Goodrich Forum 8",
+    "wikidata": "Q42891222"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9631172,
+    "lon": -92.2884028
+   },
+   "id": 380486532,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Cracker Barrel",
+    "brand:wikidata": "Q4492609",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Cracker Barrel",
+    "official_name": "Cracker Barrel Old Country Store"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9644454,
+    "lon": -92.310501
+   },
+   "id": 466003060,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1802",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Paris Road",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "name": "Big Daddy's BBQ and Soul Food"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9676268,
+    "lon": -92.3072526
+   },
+   "id": 466003065,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2015",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Paris Road",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "vietnamese",
+    "name": "Pho Quan Viet Cuisine",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9665627,
+    "lon": -92.3083771
+   },
+   "id": 476397499,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1416",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Hathman Place",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "mexican",
+    "name": "Abelardo's Mexican Restaurant"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9048126,
+    "lon": -92.3360514
+   },
+   "id": 488366412,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "greek;italian;pizza",
+    "name": "Angelo's"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9532084,
+    "lon": -92.3247247
+   },
+   "id": 489113764,
+   "tags": {
+    "amenity": "arts_centre",
+    "building": "yes",
+    "name": "Orr Street Gallery"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9527494,
+    "lon": -92.3257337
+   },
+   "id": 489113766,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1019",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Walnut Street",
+    "building": "yes",
+    "name": "Artlandish Gallery",
+    "tourism": "gallery",
+    "website": "https://www.facebook.com/ARTlandish-Gallery-99515315928/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9732556,
+    "lon": -92.2893989
+   },
+   "id": 518942594,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.949603,
+    "lon": -92.328325
+   },
+   "id": 518949052,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "807",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Locust Street",
+    "amenity": "cafe",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/p/Cafe-Poland-100037248802901/",
+    "cuisine": "polish;coffee_shop",
+    "name": "Cafe Poland",
+    "opening_hours": "Th 11:00-15:00, Fr-Sa 11:00-20:00; Su 11:00-19:00",
+    "outdoor_seating": "yes",
+    "phone": "+1-702-427-0048",
+    "website": "https://www.cafepoland.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9499334,
+    "lon": -92.3300401
+   },
+   "id": 518949064,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "119",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 7th Street",
+    "amenity": "nightclub",
+    "building": "yes",
+    "name": "My House"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.948875,
+    "lon": -92.3284518
+   },
+   "id": 518949073,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "220",
+    "addr:state": "MO",
+    "addr:street": "South 8th Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/lasmargaritasdowntowncomo/",
+    "cuisine": "mexican",
+    "name": "Las Margaritas Downtown",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-442-4300",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9492,
+    "lon": -92.3278773
+   },
+   "id": 518949078,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "203",
+    "addr:state": "MO",
+    "addr:street": "South 9th Street",
+    "amenity": "theatre",
+    "building": "theatre",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "heritage",
+    "name": "Missouri Theatre",
+    "operator": "University of Missouri",
+    "ref:nrhp": "79001349",
+    "start_date": "1928",
+    "wikidata": "Q6879744",
+    "wikipedia": "en:Missouri Theatre (Columbia, Missouri)"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9501734,
+    "lon": -92.3272776
+   },
+   "id": 519176274,
+   "tags": {
+    "amenity": "bar",
+    "building": "yes",
+    "building:levels": "1",
+    "leisure": "sports_centre",
+    "name": "Booches",
+    "sport": "billiards"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9501474,
+    "lon": -92.3322618
+   },
+   "id": 519176643,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Flat Branch Pub",
+    "opening_hours": "Mo-Su 11:00-24:00",
+    "wheelchair": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9506235,
+    "lon": -92.3271266
+   },
+   "id": 519775736,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "909",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Cherry Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/pizzatree/",
+    "cuisine": "pizza",
+    "email": "pizzatreecomo@gmail.com",
+    "name": "Pizza Tree",
+    "opening_hours": "Tu-Sa 11:00-21:00; Fr-Sa 12:00-21:00",
+    "phone": "+1-573-874-9925",
+    "website": "https://www.pizzatreepizza.com/",
+    "website:menu": "https://order.toasttab.com/online/pizza-tree-pizza"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9506349,
+    "lon": -92.3268207
+   },
+   "id": 519775740,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "29",
+    "addr:state": "MO",
+    "addr:street": "South 10th Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Harpo's Bar & Grill",
+    "website": "https://www.harposcomo.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9508934,
+    "lon": -92.3262463
+   },
+   "id": 519775744,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "16",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "South 10th Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "japanese",
+    "name": "Sake Japanese Bar and Bistro",
+    "website": "https://www.sakejapanesebistro.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9540869,
+    "lon": -92.3259633
+   },
+   "id": 519776522,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "220",
+    "addr:state": "MO",
+    "addr:street": "North 10th Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Cafe Berlin"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9474145,
+    "lon": -92.2988354
+   },
+   "id": 521046719,
+   "tags": {
+    "addr:state": "MO",
+    "amenity": "restaurant",
+    "brand": "Applebee's Neighborhood Grill & Bar",
+    "brand:wikidata": "Q621532",
+    "building": "commercial",
+    "cuisine": "american",
+    "name": "Applebee's",
+    "official_name": "Applebee's Neighborhood Grill & Bar",
+    "phone": "+1 573-442-3640",
+    "website": "https://restaurants.applebees.com/en-us/mo/columbia/2601-east-broadway-82089",
+    "website:menu": "https://www.applebees.com/en/menu?StoreNumber=82089&action=viewmenu"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9499858,
+    "lon": -92.2943748
+   },
+   "id": 521046721,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Chili's",
+    "brand:wikidata": "Q1072948",
+    "building": "yes",
+    "cuisine": "tex-mex",
+    "name": "Chili's",
+    "official_name": "Chili's Grill & Bar"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9504509,
+    "lon": -92.2942882
+   },
+   "id": 521046722,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "IHOP",
+    "brand:wikidata": "Q1185675",
+    "building": "yes",
+    "cuisine": "breakfast;pancake",
+    "name": "IHOP",
+    "opening_hours": "closed"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9492678,
+    "lon": -92.2945392
+   },
+   "id": 521046725,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "LongHorn Steakhouse",
+    "brand:wikidata": "Q3259007",
+    "building": "yes",
+    "cuisine": "steak_house",
+    "name": "LongHorn Steakhouse"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9486996,
+    "lon": -92.2995278
+   },
+   "id": 521046735,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Houlihan's",
+    "brand:wikidata": "Q5913100",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Houlihan's",
+    "opening_hours": "closed"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.948499,
+    "lon": -92.3002148
+   },
+   "id": 521046738,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Kobe Japanese Steakhouse"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.950739,
+    "lon": -92.3312759
+   },
+   "id": 521684634,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Cherry Street Cellar"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9512783,
+    "lon": -92.3312528
+   },
+   "id": 521684638,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Billiards on Broadway"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9513338,
+    "lon": -92.3310011
+   },
+   "id": 521684642,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "522",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "mexican",
+    "name": "El Oso Mexican Grill"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9512642,
+    "lon": -92.3326322
+   },
+   "id": 521684647,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "402",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Shiloh Bar & Grill",
+    "website": "https://www.shilohcomo.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9508266,
+    "lon": -92.33269
+   },
+   "id": 521684648,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:state": "MO",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Broadway Diner"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9518457,
+    "lon": -92.3311629
+   },
+   "id": 521954113,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "515",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "amenity": "bar",
+    "building": "yes",
+    "min_age": "21",
+    "name": "Tropical Liqueurs",
+    "website": "http://www.2trops.com/columbia-downtown/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9520452,
+    "lon": -92.3310308
+   },
+   "id": 521954114,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "7",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 6th Street",
+    "amenity": "pub",
+    "building": "yes",
+    "name": "McNally's",
+    "website": "https://www.mcnallys.biz/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9524986,
+    "lon": -92.3320698
+   },
+   "id": 521954133,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Tony's Pizza Palace"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9521799,
+    "lon": -92.327852
+   },
+   "id": 521954144,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "17",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "theatre",
+    "building": "yes",
+    "height": "10.5 m",
+    "name": "The Blue Note",
+    "website": "https://thebluenote.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9524506,
+    "lon": -92.3277865
+   },
+   "id": 521954147,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "33",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "air_conditioning": "yes",
+    "amenity": "nightclub",
+    "building": "commercial",
+    "building:levels": "2",
+    "check_date": "2026-03-10",
+    "height": "7 m",
+    "name": "Reign Bar"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9521971,
+    "lon": -92.3273307
+   },
+   "id": 521955799,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "22",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 9th Street",
+    "amenity": "restaurant",
+    "building": "commercial",
+    "cuisine": "seafood",
+    "name": "Krustaceans Seafood"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9523363,
+    "lon": -92.3260907
+   },
+   "id": 521955808,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "22",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 10th Street",
+    "amenity": "events_venue",
+    "building": "commercial",
+    "name": "The Atrium on Tenth",
+    "website": "https://theatriumontenth.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9615493,
+    "lon": -92.3704728
+   },
+   "id": 522324324,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Texas Roadhouse",
+    "brand:wikidata": "Q7707945",
+    "building": "yes",
+    "cuisine": "steak_house",
+    "name": "Texas Roadhouse"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.96073,
+    "lon": -92.3693672
+   },
+   "id": 522324344,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "2000",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "West Worley Street",
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pizza Hut",
+    "phone": "+1 573-886-6681",
+    "website": "https://locations.pizzahut.com/mo/columbia/2000-w-worley-st"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.966329,
+    "lon": -92.3718492
+   },
+   "id": 523129009,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1100",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Knipp Street",
+    "amenity": "restaurant",
+    "brand": "Denny's",
+    "brand:wikidata": "Q1189695",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Denny's",
+    "source": "esri/USA_NAD_Addresses"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9662885,
+    "lon": -92.3731869
+   },
+   "id": 523129014,
+   "tags": {
+    "amenity": "events_venue",
+    "building": "yes",
+    "name": "Columbia Exposition Center"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9075359,
+    "lon": -92.2965472
+   },
+   "id": 523138816,
+   "tags": {
+    "amenity": "theatre",
+    "building": "barn",
+    "name": "Maplewood Barn Theatre"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9073346,
+    "lon": -92.2939511
+   },
+   "id": 523138836,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3801",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Ponderosa Street",
+    "building": "yes",
+    "museum": "history",
+    "name": "Walters-Boone County Historic Museum",
+    "operator": "Boone County Historical Society",
+    "operator:type": "government",
+    "tourism": "museum"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9527418,
+    "lon": -92.3260174
+   },
+   "id": 523320607,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1005",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Walnut Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "2",
+    "height": "7",
+    "name": "Ernie's Cafe & Steak House",
+    "website": "https://www.erniescomo.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9536949,
+    "lon": -92.3266433
+   },
+   "id": 523333322,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "201",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "North 10th Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "mexican",
+    "name": "Delia's Mexican Grill",
+    "opening_hours": "Tu-Su 11:00-21:00",
+    "website": "https://www.deliascolumbia.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9468384,
+    "lon": -92.3273022
+   },
+   "id": 524799906,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Heidelberg",
+    "opening_hours": "Mo off; Tu-Su 11:30-24:00"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9326219,
+    "lon": -92.3104033
+   },
+   "id": 524815089,
+   "tags": {
+    "amenity": "pub",
+    "building": "yes",
+    "name": "McGinty's Pub"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9102589,
+    "lon": -92.3312228
+   },
+   "id": 543809904,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "contact:website": "https://www.starbucks.com/store-locator/store/1008798/nifong-and-buttonwood-rock-bri-605-e-nifong-blvd-columbia-mo-652013788-us",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9100545,
+    "lon": -92.3289673
+   },
+   "id": 543812413,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2026-10-01",
+    "cuisine": "mexican",
+    "name": "El Maguey"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9101463,
+    "lon": -92.3301475
+   },
+   "id": 543812414,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "715",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Nifong Boulevard",
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pizza Hut",
+    "phone": "+1 573-886-6679",
+    "website": "https://locations.pizzahut.com/mo/columbia/715-e-nifong-blvd"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9126785,
+    "lon": -92.3217657
+   },
+   "id": 543815101,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "First Watch",
+    "brand:wikidata": "Q5454064",
+    "building": "yes",
+    "cuisine": "american;breakfast",
+    "name": "First Watch",
+    "official_name": "First Watch The Daytime Cafe"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.908597,
+    "lon": -92.3311197
+   },
+   "id": 546912116,
+   "tags": {
+    "amenity": "ice_cream",
+    "brand": "Andy's Frozen Custard",
+    "brand:wikidata": "Q4760327",
+    "building": "yes",
+    "name": "Andy's Frozen Custard",
+    "short_name": "Andy's"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9082834,
+    "lon": -92.329799
+   },
+   "id": 546912119,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "HuHot",
+    "brand:website": "https://www.huhot.com/",
+    "brand:wikidata": "Q5924606",
+    "building": "yes",
+    "cuisine": "mongolian_grill",
+    "name": "HuHot",
+    "official_name": "HuHot Mongolian Grill",
+    "short_name": "HuHot",
+    "website": "https://www.huhot.com/location/columbia-mo/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9077712,
+    "lon": -92.3302678
+   },
+   "id": 546912122,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "name": "Como Smoke and Fire - South"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9090045,
+    "lon": -92.335959
+   },
+   "id": 547076425,
+   "tags": {
+    "amenity": "bar",
+    "building": "yes",
+    "name": "Tropical Liquor"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9098534,
+    "lon": -92.3368583
+   },
+   "id": 547076461,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "204",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "East Nifong Boulevard",
+    "amenity": "cafe",
+    "brand": "Scooter's Coffee",
+    "brand:wikidata": "Q117280308",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "Scooter's Coffee",
+    "not:brand:wikidata": "Q5659832",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9093785,
+    "lon": -92.3377044
+   },
+   "id": 547076483,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "200",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "East Nifong Boulevard",
+    "amenity": "cafe",
+    "brand": "7 Brew",
+    "brand:wikidata": "Q131838275",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "drink:coffee": "yes",
+    "drive_through": "only",
+    "name": "7 Brew",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9072614,
+    "lon": -92.3377139
+   },
+   "id": 547076504,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Southside Pizza & Pub"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9060645,
+    "lon": -92.3372324
+   },
+   "id": 547081805,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3911",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Peachtree Drive",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "branch": "South",
+    "brand": "Shakespeare's Pizza",
+    "brand:wikidata": "Q7462773",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Shakespeare's Pizza South",
+    "outdoor_seating": "yes",
+    "phone": "+1-573-447-7435",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://shakespeares.com/location/south/",
+    "wikipedia": "en:Shakespeare's Pizza"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.964478,
+    "lon": -92.2850415
+   },
+   "id": 548039330,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Golden Corral",
+    "brand:wikidata": "Q4039560",
+    "building": "yes",
+    "cuisine": "american;buffet",
+    "name": "Golden Corral"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9627861,
+    "lon": -92.2929994
+   },
+   "id": 548040557,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Bob Evans",
+    "brand:wikidata": "Q4932386",
+    "building": "commercial",
+    "cuisine": "american",
+    "name": "Bob Evans"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9635414,
+    "lon": -92.2862626
+   },
+   "id": 548041978,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3420",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Clark Lane",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "1",
+    "cuisine": "chinese;buffet",
+    "name": "China Garden",
+    "opening_hours": "Mo 11:00-21:30; Tu 11:00-21:30; We 11:00-21:30; Th 11:00-21:30; Fr 11:00-22:30; Sa 11:00-22:30; Su 11:00-21:30",
+    "phone": "+1-573-814-0007",
+    "website": "https://www.chinagardenmo.com/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9621206,
+    "lon": -92.2850041
+   },
+   "id": 548041981,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Hooters",
+    "brand:wikidata": "Q1025921",
+    "building": "retail",
+    "building:levels": "1",
+    "cuisine": "burger",
+    "name": "Hooters",
+    "opening_hours": "Mo-Th 11:00-24:00, Fr,Sa 11:00-01:00, Su 11:00-23:00",
+    "wheelchair": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9489918,
+    "lon": -92.3105193
+   },
+   "id": 548043551,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Scooter's Coffee",
+    "brand:wikidata": "Q117280308",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "Scooter's Coffee",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9573385,
+    "lon": -92.3221473
+   },
+   "id": 548251620,
+   "tags": {
+    "building": "yes",
+    "craft": "brewery",
+    "name": "Logboat Brewing Co"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9589277,
+    "lon": -92.322525
+   },
+   "id": 548252613,
+   "tags": {
+    "building": "yes",
+    "craft": "distillery",
+    "name": "Six Mile Ordinary"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9601539,
+    "lon": -92.290651
+   },
+   "id": 550986440,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "TGI Fridays",
+    "brand:wikidata": "Q1524184",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "TGI Fridays",
+    "website": "https://locations.tgifridays.com/mo/columbia/3030-i-70-dr-se.html"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.970928,
+    "lon": -92.333259
+   },
+   "id": 551771089,
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "JJ's Cafe"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9706376,
+    "lon": -92.3261552
+   },
+   "id": 551771143,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Waffle House",
+    "brand:wikidata": "Q1701206",
+    "building": "yes",
+    "check_date": "2024-09-24",
+    "check_date:opening_hours": "2024-09-24",
+    "cuisine": "american",
+    "name": "Waffle House",
+    "opening_hours": "24/7",
+    "phone": "+1 573-441-1100",
+    "website": "https://locations.wafflehouse.com/columbia-mo-1531/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9656579,
+    "lon": -92.3513164
+   },
+   "id": 555334616,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "chinese",
+    "name": "Teppanyaki Grill"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.965312,
+    "lon": -92.3522148
+   },
+   "id": 555334624,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "mexican",
+    "name": "Agave Mexican Restaurant"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9644698,
+    "lon": -92.3541169
+   },
+   "id": 555334633,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Cheddar's",
+    "brand:wikidata": "Q5089187",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Cheddar's",
+    "official_name": "Cheddar's Scratch Kitchen",
+    "opening_hours": "Su-Th 11:00-22:00; Fr,Sa 11:00-23:00"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9637997,
+    "lon": -92.3579192
+   },
+   "id": 555334652,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Olive Garden",
+    "brand:wikidata": "Q3045312",
+    "building": "yes",
+    "check_date": "2026-05-31",
+    "cuisine": "italian",
+    "name": "Olive Garden"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.967312,
+    "lon": -92.3328358
+   },
+   "id": 556379712,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "building": "yes",
+    "leisure": "bowling_alley",
+    "name": "AMF Town & Country Lanes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9653299,
+    "lon": -92.3370137
+   },
+   "id": 556383345,
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "Love Coffee"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9638377,
+    "lon": -92.3255377
+   },
+   "id": 556539155,
+   "tags": {
+    "amenity": "bar",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9638537,
+    "lon": -92.3261299
+   },
+   "id": 556539158,
+   "tags": {
+    "amenity": "bar",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9648289,
+    "lon": -92.3378338
+   },
+   "id": 557161994,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "mexican",
+    "name": "Carlito's Cabo"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9807304,
+    "lon": -92.2929042
+   },
+   "id": 802778127,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9919229,
+    "lon": -92.3221631
+   },
+   "id": 802786359,
+   "tags": {
+    "building": "yes",
+    "leisure": "trampoline_park"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9483966,
+    "lon": -92.2979861
+   },
+   "id": 885528430,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9485279,
+    "lon": -92.2972442
+   },
+   "id": 885528431,
+   "tags": {
+    "amenity": "ice_cream",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9550049,
+    "lon": -92.3719677
+   },
+   "id": 907759436,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "15",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "North Stadium Boulevard",
+    "amenity": "ice_cream",
+    "brand": "Andy's Frozen Custard",
+    "brand:wikidata": "Q4760327",
+    "building": "yes",
+    "name": "Andy's Frozen Custard",
+    "short_name": "Andy's"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9697503,
+    "lon": -92.4166185
+   },
+   "id": 1085733974,
+   "tags": {
+    "leisure": "miniature_golf",
+    "operator": "Midway Golf and Games"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9168239,
+    "lon": -92.3331205
+   },
+   "id": 1133579052,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "511",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "East Green Meadows Road",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "tex-mex",
+    "name": "Tacos 4 Life",
+    "opening_hours": "Mo-Sa 11:00-21:00"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9628744,
+    "lon": -92.2505234
+   },
+   "id": 1165458179,
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9700209,
+    "lon": -92.3260571
+   },
+   "id": 1257302505,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "900",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "Vandiver Drive",
+    "amenity": "cafe",
+    "branch": "Rangeline and Vandiver",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "phone": "+1 573-890-1410",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.com/store-locator/store/1030334/rangeline-and-vandiver-900-vandiver-dr-columbia-mo-652021501-us"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 39.0042387,
+    "lon": -92.2973439
+   },
+   "id": 1284988427,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:postcode": "65202",
+    "addr:state": "MO",
+    "addr:street": "North Oakland Gravel Road",
+    "amenity": "events_venue",
+    "building": "yes",
+    "name": "Arena and Events Center",
+    "operator": "Boone County Fairgrounds"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9579743,
+    "lon": -92.3721565
+   },
+   "id": 1292534907,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Scooter's Coffee",
+    "brand:wikidata": "Q117280308",
+    "building": "yes",
+    "check_date": "2026-10-16",
+    "check_date:opening_hours": "2026-10-16",
+    "cuisine": "coffee_shop",
+    "name": "Scooter's Coffee",
+    "opening_hours": "Mo-Su 05:30-21:00",
+    "takeaway": "yes"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9580586,
+    "lon": -92.3266368
+   },
+   "id": 1329143678,
+   "tags": {
+    "amenity": "theatre",
+    "lit": "no",
+    "name": "Whitcraft-Schiffman Memorial Amphitheater",
+    "operator": "Columbia College",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9620068,
+    "lon": -92.253429
+   },
+   "id": 1330056575,
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee_shop;breakfast"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9524843,
+    "lon": -92.3102978
+   },
+   "id": 1369186575,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Stephens Lake Park Amphitheater",
+    "operator": "City of Columbia",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9404939,
+    "lon": -92.3227164
+   },
+   "id": 1369704400,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Virginia Avenue Amphitheater",
+    "operator": "University of Missouri",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9530647,
+    "lon": -92.3285891
+   },
+   "id": 1369757680,
+   "tags": {
+    "amenity": "theatre",
+    "name": "Speaker's Circle",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.947315,
+    "lon": -92.3281434
+   },
+   "id": 1370105367,
+   "tags": {
+    "amenity": "theatre",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9547984,
+    "lon": -92.3251551
+   },
+   "id": 1370899269,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1013",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Park Avenue",
+    "amenity": "theatre",
+    "name": "Rose Park",
+    "operator": "Rose Music Hall",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9584888,
+    "lon": -92.3656448
+   },
+   "id": 1389959121,
+   "tags": {
+    "amenity": "theatre",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9203983,
+    "lon": -92.3364742
+   },
+   "id": 1415256253,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Waffle House",
+    "brand:wikidata": "Q1701206",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Waffle House",
+    "opening_hours": "24/7"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9103805,
+    "lon": -92.3548349
+   },
+   "id": 1481652768,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1005",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Club Village Drive",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "burger;american;seafood",
+    "name": "D. Rowe's Restaurant & Bar"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9561284,
+    "lon": -92.3777498
+   },
+   "id": 1489002563,
+   "tags": {
+    "amenity": "theatre",
+    "theatre:type": "amphi"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9663692,
+    "lon": -92.3468511
+   },
+   "id": 1501192410,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Just Jeff's"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9118906,
+    "lon": -92.3967289
+   },
+   "id": 1523094159,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "4005",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "Frontgate Drive",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "american",
+    "name": "Addison’s",
+    "phone": "+1-573-607-2129",
+    "website": "https://addisonsgrill.com/addisons-south/"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9347663,
+    "lon": -92.26679
+   },
+   "id": 1547616276,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "4747",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "Elk Park Drive",
+    "amenity": "events_venue",
+    "building": "yes",
+    "name": "Elk Park Event Center"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.9132913,
+    "lon": -92.4005425
+   },
+   "id": 1548995222,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "3901",
+    "addr:postcode": "65203",
+    "addr:state": "MO",
+    "addr:street": "S Brushwood Lake Rd",
+    "air_conditioning": "yes",
+    "amenity": "bar",
+    "check_date": "2025-08-02",
+    "contact:facebook": "trailstopbrewery",
+    "ele": "580 ft",
+    "email": "info@trailstopbrewery.com",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Trail Stop Guest",
+    "microbrewery": "yes",
+    "name": "Trail Stop Brewery",
+    "opening_hours": "Tu-Su 11:00-21:00",
+    "outdoor_seating": "yes",
+    "payment:cash": "no",
+    "phone": "+1 5734273602",
+    "website": "https://trailstopbrewery.com"
+   },
+   "type": "way"
+  }
+ ]
+}

@@ -1992,7 +1992,7 @@ def _ig_accounts():
 
 def ig_fetch(handle, token, limit=25):
     """Recent public posts of a Business/Creator account, newest first. Raises with Meta's message (no token)."""
-    fields = f"business_discovery.username({handle}){{username,media.limit({limit}){{caption,timestamp,permalink}}}}"
+    fields = f"business_discovery.username({handle}){{username,media.limit({limit}){{caption,timestamp,permalink,media_type,media_url,thumbnail_url}}}}"
     r = S.get(f"https://graph.facebook.com/v27.0/{IG_USER_ID}", params={"fields": fields},
               headers={"Authorization": "OAuth " + token}, timeout=30)
     try:
@@ -2521,6 +2521,79 @@ def event_start(e):
     return dt.datetime.fromisoformat(e["start"])
 
 
+_PR_AMT = r"\$\s?(\d{1,4}(?:\.\d{1,2})?)"
+_PR_RANGE = re.compile(r"(?:\$\s?)?(\d{1,4}(?:\.\d{1,2})?)\s*(?:-|–|—|to)\s*\$\s?(\d{1,4}(?:\.\d{1,2})?)")
+_PR_SINGLE = re.compile(_PR_AMT)
+# An amount followed by these is a drink or food special, a discount or a prize, not the way in.
+_PR_NOT_ENTRY = re.compile(r"^\W{0,3}(?:\w+\s){0,2}?(drinks?|wells?|beers?|shots?|pitchers?|domestics?|draft|drafts|cocktails?|"
+                           r"margs?|margaritas?|mimosas?|tacos?|wings?|slices?|burgers?|apps|appetizers|food|off|"
+                           r"specials?|bottles?|cans?|prize|cash|pot|gift card|bucket|buckets|bombs?|teas?|seltzers?|wine)\b", re.I)
+_PR_ENTRY_CTX = re.compile(r"(?i)\b(cover|admission|tickets?|entry|at the door|doors?|advance|adv|presale|general admission|"
+                           r"ga|cost|price|entrance|fee|suggested donation|to enter|per person|pp|dos)\b")
+_PR_FREE_TEXT = re.compile(r"(?i)\b(no cover|free (admission|entry|event|show|concert|to attend|and open|for all|for everyone)|"
+                           r"admission is free|free to the public|no charge|no cost)\b")
+
+
+def price_range(price, text=""):
+    """(lo, hi) in dollars from the price field, or from clear admission wording in the title/description
+    ("$10 cover", "tickets $15-20", "no cover"). (0, 0) = free, (0, 20) = "students free, adults $20".
+    None = we don't know. Drink and food specials ("$2 wells") never count as the price to get in."""
+    def amounts(s, need_ctx):
+        found = []
+        taken = []
+        for m in _PR_RANGE.finditer(s):
+            a, b = float(m.group(1)), float(m.group(2))
+            if _PR_NOT_ENTRY.match(s[m.end():m.end() + 30]):
+                continue
+            if need_ctx and not _PR_ENTRY_CTX.search(s[max(0, m.start() - 35):m.end() + 25]):
+                continue
+            found += [a, b]
+            taken.append((m.start(), m.end()))
+        for m in _PR_SINGLE.finditer(s):
+            if any(a <= m.start() < b for a, b in taken):
+                continue
+            if _PR_NOT_ENTRY.match(s[m.end():m.end() + 30]):
+                continue
+            if need_ctx and not _PR_ENTRY_CTX.search(s[max(0, m.start() - 35):m.end() + 25]):
+                continue
+            found.append(float(m.group(1)))
+        return [x for x in found if 0 <= x <= 500]
+    p = (price or "").strip()
+    if p:
+        nums = amounts(p, need_ctx=False)
+        if not nums and re.fullmatch(r"\d{1,3}(?:\.\d{2})?", p):
+            nums = [float(p)]
+        free = bool(re.search(r"(?i)\bfree\b|no cover|no charge|no cost|at no cost", p)) or (nums and max(nums) == 0)
+        nums = [x for x in nums if x > 0]
+        if nums:
+            return (0.0 if free else min(nums), max(nums))
+        if free:
+            return (0.0, 0.0)
+    t = text or ""
+    nums = [x for x in amounts(t, need_ctx=True) if x > 0]
+    if nums:
+        return (0.0 if _PR_FREE_TEXT.search(t) and re.search(r"(?i)\b(students?|kids?|children|members?|under \d+)\b[^.]{0,30}\bfree\b|\bfree\b[^.]{0,20}\b(students?|kids?|children|members?)\b", t) else min(nums), max(nums))
+    for m in _PR_FREE_TEXT.finditer(t):
+        # "free for all Mizzou students", "children 17 and under receive FREE admission with an adult ticket":
+        # free only for some people, so the price is unknown, not free.
+        around = t[max(0, m.start() - 45):m.end() + 40]
+        if re.search(r"(?i)\b(students?|children|kids?|members?|under \d+|\d+ and under|with (the )?purchase|with (a|an|your) (paid|adult)|mu id|ticket holders?)\b", around):
+            continue
+        return (0.0, 0.0)
+    return None
+
+
+def add_prices(events):
+    """priceMin / priceMax on every event whose price we can read (see price_range)."""
+    for e in events:
+        r = price_range(e.get("price"), f"{e.get('title') or ''}\n{e.get('description') or ''}")
+        e.pop("priceMin", None); e.pop("priceMax", None)
+        if r:
+            lo, hi = r
+            e["priceMin"] = int(lo) if lo == int(lo) else round(lo, 2)
+            e["priceMax"] = int(hi) if hi == int(hi) else round(hi, 2)
+
+
 def enrich(events):
     """Adds `tags` (smart-search concepts; "x~" = only the description mentions it), the `religious`
     category, and `score` (0-100: picture, clear title, known venue, downtown/campus, details, how
@@ -2732,6 +2805,7 @@ def main():
         if isinstance(e.get("description"), str) and re.search(r"<[A-Za-z/]|&[#a-zA-Z0-9]+;", e["description"]):
             e["description"] = strip_html(e["description"], 600)
     enrich(merged)
+    add_prices(merged)
     merged.sort(key=lambda e: e["start"])
     with_geo = sum(1 for e in merged if e["lat"] is not None)
     feed = {
