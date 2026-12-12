@@ -76,7 +76,6 @@
    "description": "Alpaca Holiday Store open Fridays and Saturdays until Christmas. 5901 S River Hills Rd, Columbia. 9 am - 4 pm. Come and see the animals and shop fo…",
    "end": "2026-12-12T16:00:00-06:00",
    "id": "d23b365a36d9ec2c",
-   "imageUrl": "https://comoevent.com/img/gen/ab82e8874776a4.webp",
    "source": "macaronikid",
    "start": "2026-12-11T09:00:00-06:00",
    "title": "Alpaca Holiday Store",
@@ -1273,7 +1272,6 @@
    "description": "Winter Wonderland at the Scouting Adventure Center, December 12, 2026 All Scouts, Friends of Scouts, and Adults are invited. Open to Anyone! Hol…",
    "end": "2026-12-12T16:00:00-06:00",
    "id": "7e35a9e857daf5d8",
-   "imageUrl": "https://comoevent.com/img/gen/0f34e63f63d461.webp",
    "source": "macaronikid",
    "start": "2026-12-12T09:00:00-06:00",
    "title": "Winter Wonderland at the Scouting Adventure Center",
@@ -1943,10 +1941,10 @@
   {
    "_slug": "second-chance-holiday-makers-market-072238",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
     "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
-    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
     "https://allevents.in/columbia/holiday-maker-market/200030990706633",
+    "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
+    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
     "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html"
    ],
    "categories": [
@@ -2078,7 +2076,6 @@
    "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
    "end": "2026-12-12T15:30:00-06:00",
    "id": "bc306bd2add27024",
-   "imageUrl": "https://comoevent.com/img/gen/d93054b781bd4f.webp",
    "source": "shanthimandir",
    "start": "2026-12-12T14:00:00-06:00",
    "title": "Bhagwad Gita Class",
@@ -2154,10 +2151,10 @@
   {
    "_slug": "she-loves-me-3411b6",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://calendar.stephens.edu/event/she-loves-me",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585"
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -2183,7 +2180,6 @@
    "description": "Rock Bridge High School student performance. Open to the public.",
    "end": "2026-12-12T16:00:00-06:00",
    "id": "25998f3940ddf7a1",
-   "imageUrl": "https://comoevent.com/img/gen/971e7a35e13cc3.webp",
    "source": "cps",
    "start": "2026-12-12T14:00:00-06:00",
    "title": "The Importance of Being Earnest (Rock Bridge High School)",
@@ -2443,14 +2439,14 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
     "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams",
     "https://tockify.com/the.district.cid/detail/1533/1797123600000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams",
-    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
     "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
    ],
    "categories": [
@@ -2681,8 +2677,8 @@
   {
    "_slug": "last-podcast-on-the-left-side-stories-36435d",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#last-podcast-on-the-left-side-stories",
-    "https://tockify.com/the.district.cid/detail/1539/1797123600000"
+    "https://tockify.com/the.district.cid/detail/1539/1797123600000",
+    "https://baselocal.com/mo/columbia/events/#last-podcast-on-the-left-side-stories"
    ],
    "categories": [
     "music"
@@ -2704,7 +2700,7 @@
     "nightlife"
    ],
    "category": "nightlife",
-   "description": "This Saturday 🙂‍↕️ Social room is the place 2 be Doors at 8, kitchen open late Xoxo💋 (from @socialroomcomo on Instagram)",
+   "description": "Tonighttt 😛 Social room is the place 2 be Doors at 8, kitchen open late Xoxo💋 (from @socialroomcomo on Instagram)",
    "end": "2026-12-13T01:30:00-06:00",
    "id": "9e2a5d2c0e691045",
    "imageUrl": "https://comoevent.com/img/gen/929c314e9191c6.webp",
@@ -2716,9 +2712,9 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band",
     "https://tockify.com/the.district.cid/detail/1538/1797123600000",
-    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/",
-    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band"
+    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/"
    ],
    "categories": [
     "music"
@@ -2752,9 +2748,9 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-99cfbc",
    "alsoOn": [
+    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
-    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy",
-    "https://thearcadedistrict.org/"
+    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy"
    ],
    "categories": [
     "arts"
@@ -2991,7 +2987,7 @@
    ],
    "category": "food",
    "id": "999bbd3984b2fc30",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTQ4YjA5MDdhMWI0NDRkNDI0NmMxODlhNzFmMzE0MTUxMzg4MWMyZGZiZmVjMThiYjRhMzU5Mzk5NWJiZGJiLXJpbWctdzEyMDAtaDE1NTMtZGM0OGI4NzgtZ21pcj92PTE3OTcwNTY3MTY.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTQ4YjA5MDdhMWI0NDRkNDI0NmMxODlhNzFmMzE0MTUxMzg4MWMyZGZiZmVjMThiYjRhMzU5Mzk5NWJiZGJiLXJpbWctdzc0Mi1oOTYwLWRjNDhiODc4LWdtaXI_dj0xNzk2NDA3MTEy.avif",
    "source": "allevents",
    "start": "2026-12-13T11:00:00-06:00",
    "title": "Dismal Niche Brunch w/ Santa Fundraiser at Irenes!"
@@ -3078,8 +3074,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-0b7773",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3097,9 +3093,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -3134,8 +3130,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
-    "https://allevents.in/columbia/the-apartment/200031191650303"
+    "https://allevents.in/columbia/the-apartment/200031191650303",
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
    ],
    "categories": [
     "arts"
@@ -3164,23 +3160,10 @@
    "venue": "Flat Branch Pub & Brewing"
   },
   {
-   "_slug": "santa-pictures-at-lizzi-rocco-s-benefiting-second-chance-57b8c5",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "57b8c5132367db9d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8yZmY4YzAyZTk3MmFkMzQ2MGY2OTJjN2M4MTQ1MmYwZTFiYmRlYmI1MGIxMWE5ZWNkOWI5NmE5NDk2Mzg4YWY2LXJpbWctdzc0Mi1oOTYwLWRjZDhmODk4LWdtaXI_dj0xNzk2ODE2NzI3.avif",
-   "source": "allevents",
-   "start": "2026-12-13T13:30:00-06:00",
-   "title": "Santa Pictures at Lizzi & Rocco's Benefiting Second Chance",
-   "venue": "Lizzi & Rocco's Natural Pet Market"
-  },
-  {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
@@ -3197,12 +3180,12 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
-    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026"
    ],
    "categories": [
     "music",
@@ -3533,8 +3516,8 @@
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000"
    ],
    "categories": [
     "music",
@@ -3553,8 +3536,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
    ],
    "categories": [
     "family"
