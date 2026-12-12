@@ -268,8 +268,20 @@
     var day = showDay && !sameDay(e._start, now) ? (dayHeader(e._start) === "Tomorrow" ? "Tomorrow" : fmtDay.format(e._start)) + " · " : "";
     var h = '<span class="pill">' + esc(day + timeText(e)) + "</span>";
     if (isLive(e, now)) h += '<span class="pill live"><i></i>LIVE</span>';
-    if (e.price && extra) h += '<span class="pill soft">' + esc(e.price) + "</span>";
+    var pb = priceBadge(e);
+    if (pb && extra) h += '<span class="pill soft">' + esc(pb) + "</span>";
     return h;
+  }
+  /** Same as Event.priceBadge (Swift): "Free", "$10", "$10–$15", "Free–$20", else the listing's short price text. */
+  function dollars(v) { return v === Math.round(v) ? "$" + v : "$" + v.toFixed(2); }
+  function priceRange(lo, hi) {
+    if (hi <= 0) return "Free";
+    var a = lo <= 0 ? "Free" : dollars(lo);
+    return Math.abs(hi - lo) < 0.01 ? dollars(hi) : a + "–" + dollars(hi);
+  }
+  function priceBadge(e) {
+    if (e.priceMin != null && e.priceMax != null) return priceRange(e.priceMin, e.priceMax);
+    return e.price && e.price.length <= 16 ? e.price : null;
   }
   function attPill(e) {
     var c = window.Cloud ? Cloud.count(e.id) : { going: 0, here: 0 };
@@ -334,6 +346,7 @@
   }
   function chipRow(container, legend) {
     container.innerHTML = "";
+    if (legend && window.CoMoV2) container.appendChild(CoMoV2.placesChip());
     var ff = el("button", "chip glass freefood" + (state.freeFood ? " on" : ""), '<span class="dot">' + ic("food") + "</span>Free food");
     ff.type = "button"; ff.style.setProperty("--c", "var(--food)"); ff.title = "Events that mention free food";
     ff.onclick = function () { state.freeFood = !state.freeFood; if (state.freeFood) track("click/free-food"); renderControls(); recompute(); };
@@ -354,7 +367,7 @@
     segButtons($("audiences"), AUDIENCES, state.audience, function (a) { state.audience = a; renderControls(); recompute(); }, true);
     segButtons($("audiences2"), AUDIENCES, state.audience, function (a) { state.audience = a; renderControls(); recompute(); }, true);
     segButtons($("windows"), WINDOWS, state.window, function (w) { state.window = w; renderControls(); recompute(); });
-    chipRow($("categories")); chipRow($("categories2"));
+    chipRow($("categories"), true); chipRow($("categories2"));
   }
 
   // ---------- map ----------
@@ -499,7 +512,8 @@
     $("count-n").textContent = n + (n === 1 ? " event" : " events");
     $("count-upd").textContent = (state.generatedAt ? " · Updated " + relative(state.generatedAt) : "") + (window.Cloud && Cloud.users && Cloud.users.total ? " · " + Cloud.users.total.toLocaleString() + " using" : "");
     $("all-n").textContent = "All " + n;
-    $("nextup-label").textContent = state.window === "now" ? "Happening now" : "Next up";
+    $("nextup-label").textContent = state.override ? "Results" : state.window === "now" ? "Happening now" : "Next up";
+    $("count").style.display = state.override ? "none" : "";
     var now = new Date();
     var next = state.visible.slice().sort(function (a, b) {
       var la = isLive(a, now), lb = isLive(b, now);
@@ -650,6 +664,7 @@
     var favs = favoriteEvents().length;
     box.appendChild(el("div", "glass card pcard savedrow", ic("heart") + "<span>" + favs + " saved event" + (favs === 1 ? "" : "s") + " coming up</span>" + ic("phoneDev")));
 
+    if (window.CoMoV2) box.appendChild(CoMoV2.festiveCard());
     var help = el("div", "glass card pcard", "<h3>Help &amp; contact</h3>" +
       '<a class="plink" href="mailto:admin@comoevent.com?subject=CoMo%20Events%20feedback&body=What%20I%20liked%3A%0A%0AWhat%20was%20confusing%20or%20broken%3A%0A%0AEvents%20or%20places%20missing%3A%0A">' + ic("mail") + "Send feedback</a>" +
       '<a class="plink" href="https://apps.apple.com/app/id6824363992?action=write-review" target="_blank" rel="noopener">' + ic("star") + "Rate CoMo Events on the App Store</a>" +
@@ -903,6 +918,7 @@
     go.href = "https://maps.apple.com/?daddr=" + h.lat + "," + h.lng + "&q=" + encodeURIComponent(h.place || h.title);
     go.target = "_blank"; go.rel = "noopener"; go.onclick = function () { track("click/directions"); };
     head.appendChild(go); rows.appendChild(head);
+    if (window.CoMoV2) CoMoV2.sheet(h, rows, head);
     var now = new Date(), last = null;
     h.events.forEach(function (e) {
       var d = startOfDay(e._start).getTime();
@@ -942,9 +958,11 @@
     var facts = el("div", "glass card facts");
     facts.innerHTML = "<div>" + ic("clock") + "<span>" + esc(whenText(e)) + "</span></div>" +
       ((e.venue || e.address) ? "<div>" + ic("pin") + "<span>" + esc([e.venue, e.address].filter(Boolean).join(" · ")) + "</span></div>" : "") +
-      (e.price ? "<div>" + ic("tag") + "<span>" + esc(e.price) + "</span></div>" : "") +
+      ((e.priceMin != null && e.priceMax != null) ? "<div>" + ic("tag") + "<span><b>" + esc(priceRange(e.priceMin, e.priceMax)) + "</b>" + (e.price && e.price !== priceRange(e.priceMin, e.priceMax) ? " · " + esc(e.price) : "") + "</span></div>"
+        : e.price ? "<div>" + ic("tag") + "<span>" + esc(e.price) + "</span></div>" : "") +
       (e.phone ? "<div>" + ic("phone") + '<a href="tel:' + esc(e.phone.replace(/[^\d+]/g, "")) + '">' + esc(e.phone) + "</a></div>" : "");
     body.appendChild(facts);
+    if (window.CoMoV2) CoMoV2.detail(e, body, facts);
 
     var att = el("div", "glass card att"); body.appendChild(att); renderAttendance(att, e);
     var going = window.Cloud ? Cloud.friendsGoing(e.id) : [];
@@ -1106,7 +1124,8 @@
 
   // ---------- recompute everything that depends on the filters ----------
   function recompute() {
-    state.visible = query();
+    var nowR = new Date();
+    state.visible = state.override ? state.override.events.filter(function (e) { return effectiveEnd(e) >= nowR; }) : query();
     renderMapOverlays(); renderMarkers();
     if (state.tab === "upcoming") renderUpcoming();
     if (state.tab === "saved") renderSaved();
@@ -1129,7 +1148,10 @@
     esc: esc, el: el, ic: ic, whenText: whenText, timeText: timeText, kind: kind, kinds: kinds, CATS: CATS, isLive: isLive,
     effectiveEnd: effectiveEnd, startOfDay: startOfDay, inWindow: inWindow, siteRoot: siteRoot, track: track,
     directionsURL: directionsURL, bigCard: bigCard, miniCard: miniCard, recompute: recompute, fmtTime: fmtTime, fmtDay: fmtDay,
-    isFreeFood: isFreeFood, isDog: isDog, store: store, renderControls: renderControls };
+    isFreeFood: isFreeFood, isDog: isDog, store: store, renderControls: renderControls,
+    getMap: function () { return map; }, openSheet: openSheet, closeSheet: closeSheet, row: row, dayHeader: dayHeader, renderMarkers: renderMarkers,
+    priceRange: priceRange, priceBadge: priceBadge, WINDOWS: WINDOWS, AUDIENCES: AUDIENCES, rankWithinDays: rankWithinDays, applyTheme: applyTheme,
+    currentTheme: currentTheme, playSound: playSound, heartBtn: heartBtn, matches: matches };
 
   // ---------- load ----------
   if (window.SmartSearch) {

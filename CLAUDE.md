@@ -223,3 +223,11 @@ Read README.md first. Short version:
   - Festive looks: `Support/Festival.swift` (dates: Thanksgiving rule, Eid via islamicUmmAlQura, Diwali table to update yearly;
     overlaps go to the festival whose own day is closest). Profile picker key `festive.mode` (auto/off/<festival>), Debug env
     `FESTIVAL=halloween` to preview.
+- Web 2.0 parity (Dec 2026): `docs/v2.js` + `docs/v2.css` (loaded after extras.js) port the 2.0 iPhone features to the website through hooks
+  in app.js (`CoMoV2.detail/sheet/placesChip/festiveCard`, `state.override` = voice/festive results shown instead of the filters,
+  `priceBadge`/`priceRange` = Event.priceBadge). Voice uses the browser's SpeechRecognition (none in Firefox: typed only) and the same
+  parser as VoiceCommand.swift (`CoMoVoiceParse` in the console; the Swift test cases were run against it). Place search: areas, places2.json,
+  feed venues, and OpenStreetMap Nominatim only on Enter (its policy bans search-as-you-type). "All places" layer = DOM markers from
+  places2.json (popular ones always, all from zoom 14, names from 16.6). Festive dates mirror Festival.swift (Eid via Intl
+  `islamic-umalqura`; Diwali table). Preview a look with `?festival=halloween`; `?ask=<words>` runs a request; `?place=<name>` opens a place.
+  The Places tab (extras.js) now lists places2.json by rank. Change v2.js and the Swift files together.

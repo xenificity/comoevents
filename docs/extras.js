@@ -50,12 +50,23 @@
 
   // ---------------------------------------------------------------- Places
   var places = null, placesP = null, placeCat = "", placeTags = new Set(), placeQ = "";
-  var PLACE_ICON = { fun: "game", outdoors: "tree", culture: "museum", coffee: "cup", nightlife: "glass", shopping: "bag" };
-  var PLACE_COLOR = { fun: "var(--party)", outdoors: "var(--family)", culture: "var(--arts)", coffee: "var(--religious)", nightlife: "var(--nightlife)", shopping: "var(--sports)" };
+  var PLACE_ICON = { nightlife: "glass", food: "food", fun: "game", outdoors: "tree", culture: "museum", coffee: "cup", shopping: "bag" };
+  var PLACE_COLOR = { fun: "var(--party)", outdoors: "var(--family)", culture: "var(--arts)", coffee: "var(--religious)", nightlife: "var(--nightlife)", food: "var(--food)", shopping: "var(--sports)" };
   var PLACE_TAGS = [["free", "Free"], ["kids", "Kids"], ["indoor", "Indoors"], ["outdoor", "Outdoors"], ["dogs", "Dogs OK"], ["21+", "21+"]];
+  /** Ranked places (places2.json: Visit Columbia + OpenStreetMap, liveliest first), labels from places.json. */
   function loadPlaces() {
-    if (!placesP) placesP = fetch("places.json?t=" + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); })
-      .then(function (d) { places = d; return d; }).catch(function () { placesP = null; return null; });
+    var t = Math.floor(Date.now() / 3600000);
+    if (!placesP) placesP = Promise.all([
+      fetch("places.json?t=" + t).then(function (r) { return r.json(); }),
+      fetch("places2.json?t=" + t).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    ]).then(function (d) {
+      var base = d[0], ranked = d[1], cats = {};
+      cats.nightlife = { label: "Bars & clubs" }; cats.food = { label: "Restaurants" };
+      Object.keys(base.categories).forEach(function (k) { if (!cats[k]) cats[k] = base.categories[k]; });
+      var list = ranked && ranked.places && ranked.places.length ? ranked.places.slice().sort(function (a, b) { return (b.score || 0) - (a.score || 0); }) : base.places;
+      places = { categories: cats, places: list, ranked: !!(ranked && ranked.places) };
+      return places;
+    }).catch(function () { placesP = null; return null; });
     return placesP;
   }
   function km(a, b) {
@@ -104,8 +115,10 @@
     rows.forEach(function (p) {
       var evs = eventsAt(p);
       var card = el("article", "glass card place");
-      card.innerHTML = '<div class="place-head"><span class="pdot ' + esc(p.category) + '">' + ic(PLACE_ICON[p.category] || "pin") + "</span><div><h3>" + esc(p.name) +
-        "</h3><small>" + esc((places.categories[p.category] || {}).label || "") + ((p.tags || []).length ? " · " + esc(p.tags.map(function (t) { var T = PLACE_TAGS.find(function (x) { return x[0] === t; }); return T ? T[1] : t; }).join(" · ")) : "") + "</small></div></div>" +
+      var V = window.CoMoV2, inf = V ? V.info(p.name) : null, usual = inf ? V.usualText(inf.price) : null;
+      card.innerHTML = '<div class="place-head"><span class="pdot ' + esc(p.category) + '" style="background:' + (PLACE_COLOR[p.category] || "var(--gold)") + '">' + ic(PLACE_ICON[p.category] || "pin") + "</span><div><h3>" + esc(p.name) +
+        (p.rank && p.rank <= 60 ? ' <span class="v2-rank">🔥 #' + p.rank + "</span>" : "") +
+        "</h3><small>" + esc(p.kind || (places.categories[p.category] || {}).label || "") + (usual ? " · " + esc(usual) : "") + ((p.tags || []).length ? " · " + esc(p.tags.map(function (t) { var T = PLACE_TAGS.find(function (x) { return x[0] === t; }); return T ? T[1] : t; }).join(" · ")) : "") + "</small></div></div>" +
         (p.blurb ? "<p>" + esc(p.blurb) + "</p>" : "") + '<div class="addr">' + ic("pin") + esc(p.address || "") + "</div>";
       var btns = el("div", "place-btns");
       var d = el("a", "glass capsule label", ic("car") + "<span>Directions</span>"); d.href = "https://maps.apple.com/?daddr=" + p.lat + "," + p.lng + "&q=" + encodeURIComponent(p.name); d.target = "_blank"; d.rel = "noopener";
@@ -114,6 +127,12 @@
       if (p.website) { var w = el("a", "glass capsule label", ic("arrow") + "<span>Website</span>"); w.href = p.website; w.target = "_blank"; w.rel = "noopener"; btns.appendChild(w); }
       if (p.phone) { var ph = el("a", "glass capsule label", ic("phone") + "<span>Call</span>"); ph.href = "tel:" + String(p.phone).replace(/[^\d+]/g, ""); btns.appendChild(ph); }
       card.appendChild(btns);
+      var photos = inf && V ? V.allPhotos(inf).slice(0, 8) : [];
+      if (photos.length) {
+        var ps = el("div", "v2-pstrip");
+        photos.forEach(function (ph) { var im = el("img"); im.loading = "lazy"; im.alt = ""; im.referrerPolicy = "no-referrer"; im.src = ph.u; im.onerror = function () { im.remove(); }; im.onclick = function () { V.openPlace({ name: p.name, lat: p.lat, lng: p.lng, address: p.address, place: p }, true); C.showTab("map"); }; ps.appendChild(im); });
+        card.appendChild(ps);
+      }
       if (evs.length) {
         var box = el("div", "place-events", "<b>" + ic("sparkles") + evs.length + (evs.length === 1 ? " event coming up" : " events coming up") + "</b>");
         var strip = el("div", "strip"), now = new Date();
@@ -123,6 +142,7 @@
       frag.appendChild(card);
     });
     list.appendChild(frag);
+    if (places.ranked) list.appendChild(el("p", "v2-hint", "Ranked by how lively each place seems: events we've seen there, events coming up, its Instagram, the kind of place, and how close it is to downtown and campus. No crowd data is used. Place data © OpenStreetMap contributors and Visit Columbia."));
   }
 
   // ---------------------------------------------------------------- problem reports

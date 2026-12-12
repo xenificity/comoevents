@@ -118,8 +118,11 @@ def price_summary(prices, today):
     free = len(rows) - len(paid)
     out = {"n": len(rows), "free": free}
     if paid:
-        out["lo"] = round(statistics.median(p[0] for p in paid), 2)
-        out["hi"] = round(statistics.median(p[1] for p in paid), 2)
+        # Whole dollars: a median of $2 and $13.40 tickets reads better as "$8" than "$7.70".
+        lo = statistics.median(p[0] for p in paid)
+        hi = statistics.median(p[1] for p in paid)
+        out["lo"] = 0 if lo <= 0 else max(1, int(lo + 0.5))
+        out["hi"] = max(out["lo"], int(hi + 0.5))
         out["min"] = min(p[0] for p in paid)
         out["max"] = max(p[1] for p in paid)
     return out
