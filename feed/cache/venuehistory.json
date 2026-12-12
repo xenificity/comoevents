@@ -2947,6 +2947,11 @@
 0,
 "2027-01-19"
 ],
+"an introduction to 3d printing|2027-01-11": [
+0,
+0,
+"2027-01-11"
+],
 "android basics|2027-01-27": [
 0,
 0,
@@ -2956,11 +2961,6 @@
 0,
 0,
 "2027-01-20"
-],
-"baby story & play time|2027-01-11": [
-0,
-0,
-"2027-01-11"
 ],
 "baby story & play time|2027-01-18": [
 0,
@@ -4098,6 +4098,13 @@
 "s": "Eventbrite",
 "t": "American Heart Association Columbia MO BLS Healthcare Provider CPR Class",
 "u": "https://cdn.evbuc.com/images/1195735195/15044877065/1/original.png"
+},
+{
+"d": "2026-12-16",
+"l": "https://www.eventbrite.com/e/columbia-mo-adult-child-infant-cpr-aed-first-aid-class-tickets-2003379712650",
+"s": "Eventbrite",
+"t": "Columbia MO Adult, Child & Infant CPR & AED & First Aid Class",
+"u": "https://cdn.evbuc.com/images/1176630075/15044877065/1/original.20260204-011111"
 },
 {
 "d": "2026-12-08",
@@ -5849,6 +5856,11 @@
 5.0,
 "2027-02-03"
 ],
+"gundam organized play|2026-12-14": [
+5,
+5,
+"2026-12-14"
+],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -5968,11 +5980,6 @@
 5,
 5,
 "2027-02-07"
-],
-"mtg: casual commander|2026-12-14": [
-5,
-5,
-"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -7910,6 +7917,13 @@
 "macklanburg playhouse": {
 "name": "Macklanburg Playhouse",
 "photos": [
+{
+"d": "2026-12-12",
+"l": "https://www.eventbrite.com/e/she-loves-me-tickets-1989606395287",
+"s": "Eventbrite",
+"t": "She Loves Me",
+"u": "https://cdn.evbuc.com/images/1184889698/2094914785233/1/original.20260518-212517"
+},
 {
 "d": "2026-12-11",
 "l": "https://calendar.stephens.edu/event/she-loves-me",
