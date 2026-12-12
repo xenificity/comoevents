@@ -894,6 +894,11 @@
   "lng": -92.3282769,
   "name": null
  },
+ "22 s 9th st, columbia, mo 65201": {
+  "lat": 38.9508208,
+  "lng": -92.3272554,
+  "name": null
+ },
  "220 n 10th st, columbia, mo 65201": {
   "lat": 38.9541028,
   "lng": -92.3259628,
@@ -908,6 +913,11 @@
  "2201 w nifong blvd, columbia mo 65203, us": {
   "lat": 38.910227,
   "lng": -92.372484,
+  "name": null
+ },
+ "2201 w nifong blvd, columbia, mo 65203": {
+  "lat": 38.9101451,
+  "lng": -92.371582,
   "name": null
  },
  "2210 n country club dr, columbia, mo": null,
