@@ -2957,11 +2957,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-11": [
-0,
-0,
-"2027-01-11"
-],
 "baby story & play time|2027-01-18": [
 0,
 0,
@@ -2982,10 +2977,10 @@
 0,
 "2027-02-08"
 ],
-"brighter beginnings|2027-01-11": [
+"chess: play & learn|2027-02-09": [
 0,
 0,
-"2027-01-11"
+"2027-02-09"
 ],
 "coding with fiero|2027-02-05": [
 0,
@@ -3011,11 +3006,6 @@
 0,
 0,
 "2027-01-18"
-],
-"device advice and tech help drop-in|2027-01-12": [
-0,
-0,
-"2027-01-12"
 ],
 "device advice and tech help drop-in|2027-01-15": [
 0,
@@ -3046,6 +3036,11 @@
 0,
 0,
 "2027-02-02"
+],
+"device advice and tech help drop-in|2027-02-09": [
+0,
+0,
+"2027-02-09"
 ],
 "discovery time|2027-01-26": [
 0,
@@ -3101,11 +3096,6 @@
 0,
 0,
 "2027-01-21"
-],
-"family and relationships research network|2027-01-12": [
-0,
-0,
-"2027-01-12"
 ],
 "first thursday book discussion|2027-02-04": [
 0,
@@ -3192,6 +3182,11 @@
 0,
 "2027-01-14"
 ],
+"kidsight vision screening|2027-02-09": [
+0,
+0,
+"2027-02-09"
+],
 "learn to be a library catalog power user|2027-02-02": [
 0,
 0,
@@ -3216,6 +3211,11 @@
 0,
 0,
 "2027-01-30"
+],
+"online security basics|2027-02-09": [
+0,
+0,
+"2027-02-09"
 ],
 "parents as teachers|2027-02-01": [
 0,
@@ -3242,6 +3242,11 @@
 0,
 "2027-02-02"
 ],
+"preschool story time|2027-02-09": [
+0,
+0,
+"2027-02-09"
+],
 "quilting fun: sew prepared|2027-01-18": [
 0,
 0,
@@ -3251,11 +3256,6 @@
 0,
 0,
 "2027-01-19"
-],
-"reading to rover|2027-01-11": [
-0,
-0,
-"2027-01-11"
 ],
 "reading to rover|2027-02-08": [
 0,
@@ -6879,6 +6879,11 @@
 0.0,
 0.0,
 "2026-12-11"
+],
+"5th annual cookies with santa|2026-12-11": [
+0,
+0,
+"2026-12-11"
 ]
 }
 },
@@ -8812,6 +8817,11 @@
 59,
 "2027-02-07"
 ],
+"romeo & juliet: a valentine’s concert|2027-02-07": [
+49,
+59,
+"2027-02-07"
+],
 "spider-man: brand new day|2026-11-13": [
 10.0,
 14.0,
@@ -9847,6 +9857,11 @@
 0.0,
 0.0,
 "2027-01-26"
+],
+"bookmobile stop at hallsville|2027-02-09": [
+0,
+0,
+"2027-02-09"
 ]
 }
 },
