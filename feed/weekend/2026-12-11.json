@@ -1383,7 +1383,6 @@
    "description": "A licensed navigator from Missouri Connections for Health will help you review eligibility, compare options and enroll in a 2027 Health Insurance Marketplace (HealthCare.gov) plan or Medicaid (MO HealthNet). Adults. Appointments are required. Call Kevin Wehner at 573-326-9104 and leave a voicemail. ",
    "end": "2026-12-12T14:00:00-06:00",
    "id": "42c65204ad384e20",
-   "imageUrl": "https://comoevent.com/img/gen/e4b5903d11a0b8.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-12T10:00:00-06:00",
@@ -1449,7 +1448,6 @@
    "description": "BACK by POPULAR DEMAND! — and bigger, merrier, and more festive than ever! Big Brothers Big Sisters of Central Missouri presents Sing-Along Brunch: Holiday Edition, hosted by Harpo’s! Get ready to sleigh your favorite holiday hits as we sing, sip, shop, and celebrate—all for a great cause! Tickets a",
    "end": "2026-12-12T14:00:00-06:00",
    "id": "58e9e70246754cd4",
-   "imageUrl": "https://comoevent.com/img/gen/2e549dd0566b85.webp",
    "source": "visitcolumbia",
    "start": "2026-12-12T10:00:00-06:00",
    "title": "Sing-Along Holiday Brunch at Harpo’s",
@@ -1472,8 +1470,7 @@
   {
    "_slug": "visit-with-santa-67045d",
    "alsoOn": [
-    "https://allevents.in/columbia/visit-with-santa/200030981346237",
-    "https://columbiamo.macaronikid.com/events/6af1a966c81f61942375c4a1"
+    "https://allevents.in/columbia/visit-with-santa/200030981346237"
    ],
    "categories": [
     "family"
@@ -1505,6 +1502,23 @@
    "source": "district",
    "start": "2026-12-12T10:30:00-06:00",
    "title": "Deep Stretch Yoga w/Luna"
+  },
+  {
+   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
+   "alsoOn": [
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Take time to explore yoga poses, alignment, mental habits, and emotional responses in a class that welcomes all levels of experience. Variations are offered and encouraged. After class, you are welcome to linger, have a snack, browse the shop, or socialize before the afternoon programming begins.",
+   "end": "2026-12-12T13:30:00-06:00",
+   "id": "bfbf086962801b91",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
+   "source": "baselocal",
+   "start": "2026-12-12T10:30:00-06:00",
+   "title": "Deep Stretch Yoga with Luna"
   },
   {
    "_slug": "norm-stewart-classic-2026-4cd8b1",
@@ -1617,21 +1631,33 @@
   {
    "_slug": "how-the-grinch-stole-christmas-adff6a",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
     "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959"
    ],
    "categories": [
-    "family"
+    "community"
    ],
-   "category": "family",
+   "category": "community",
    "description": "Watch the Christmas classic about the Grinch, a grouchy green creature who sets out to steal Christmas from the people of Whoville. Starring Jim Carrey, Jeffrey Tambor, and Molly Shannon, with narration by Anthony Hopkins, the story explores inclusion, community, and the power of kindness. The scre…",
-   "end": "2026-12-12T13:00:00-06:00",
    "id": "adff6a68cbd8c7d5",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hYzNkYmJkMTcxYmFlMTA4NjJlNWY0ZjA5MTliMWFjMjI1OThjNGU3MTk5YWVkYzY3N2I1NjUyZGFjMTBkODA4LXJpbWctdzEyMDAtaDY3NS1kYzQ4NDg1OC1nbWlyP3Y9MTc5NTE4MjU5OA.avif",
    "source": "baselocal",
    "start": "2026-12-12T11:00:00-06:00",
    "title": "How the Grinch Stole Christmas",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "kids-club-saturdays-31033d",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "A Saturday club for children in kindergarten through eighth grade, with opportunities to learn new games from counselors or play familiar favorites with friends. Magic: The Gathering, Dungeons and Dragons, and Warhammer are taught on a rotating schedule, and no prior experience is needed. Lunch is…",
+   "end": "2026-12-12T14:00:00-06:00",
+   "id": "31033d0fb200231b",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Kids Club Saturdays",
+   "venue": "Hexagon Alley"
   },
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-2ff113",
@@ -1668,8 +1694,8 @@
   {
    "_slug": "pet-photos-with-santa-lizzi-roccos-41a98f",
    "alsoOn": [
-    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247",
-    "https://baselocal.com/mo/columbia/events/#santa-photos"
+    "https://baselocal.com/mo/columbia/events/#santa-photos",
+    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247"
    ],
    "categories": [
     "family"
@@ -1713,7 +1739,6 @@
    "description": "Meet an Iraqi food truck based in Columbia and explore the dishes on its menu. The pop-up may be canceled if temperatures fall below 35 degrees.",
    "end": "2026-12-12T14:00:00-06:00",
    "id": "e6b64d7db0704487",
-   "imageUrl": "https://comoevent.com/img/gen/7318b104ec352d.webp",
    "source": "baselocal",
    "start": "2026-12-12T11:00:00-06:00",
    "title": "Pop Up with Babylon Taste",
@@ -1772,8 +1797,8 @@
   {
    "_slug": "tryps-theater-live-at-eleven-62b742",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tryps-theater-live-at-eleven",
-    "https://allevents.in/columbia/tryps-theater-live-at-eleven/200030937181809"
+    "https://allevents.in/columbia/tryps-theater-live-at-eleven/200030937181809",
+    "https://baselocal.com/mo/columbia/events/#tryps-theater-live-at-eleven"
    ],
    "categories": [
     "arts",
@@ -1815,7 +1840,6 @@
    "description": "✨ A little holiday magic is brewing at Wynnsome! 💜 The Sugar Plum Fairy invites you to sip something sweet and festive with our friends at Wynnsome! Meet the Sugar Plum — a delicious cinnamon plum tea tonic featuring pomegranate, orange, and maple syrup. While you're there, keep an eye out for our s",
    "end": "2026-12-12T14:00:00-06:00",
    "id": "744797550a077972",
-   "imageUrl": "https://comoevent.com/img/gen/fc43a7b2957122.webp",
    "source": "instagram",
    "start": "2026-12-12T12:00:00-06:00",
    "timeTBD": true,
@@ -1922,11 +1946,11 @@
   {
    "_slug": "second-chance-holiday-makers-market-072238",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
     "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
     "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
     "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html",
-    "https://allevents.in/columbia/holiday-maker-market/200030990706633"
+    "https://allevents.in/columbia/holiday-maker-market/200030990706633",
+    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
    ],
    "categories": [
     "food",
@@ -2137,10 +2161,10 @@
   {
    "_slug": "she-loves-me-3411b6",
    "alsoOn": [
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
-    "https://calendar.stephens.edu/event/she-loves-me"
+    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/"
    ],
    "categories": [
     "arts"
@@ -2377,6 +2401,21 @@
    "venue": "Mexico United Methodist Church"
   },
   {
+   "_slug": "miz-game-day-3ce2c0",
+   "categories": [
+    "nightlife"
+   ],
+   "category": "nightlife",
+   "description": "🐯💛 MIZ GAME DAY at THIRSTY TURTLE! 🖤 It’s GAME DAY, Tiger fans!! Mizzou takes on Nebraska TONIGHT at 6 PM! 🏀 Grab your friends, throw on your black & gold, and come watch the Tigers with us! We’ve got the drinks cold, the energy high, and the perfect spot to cheer on MIZ! 🍻 📍 Thirsty Turtle ⏰ Tip-of",
+   "end": "2026-12-12T20:00:00-06:00",
+   "id": "3ce2c0f14148f2ca",
+   "imageUrl": "https://comoevent.com/img/gen/e8507326afdb6d.webp",
+   "source": "instagram",
+   "start": "2026-12-12T18:00:00-06:00",
+   "title": "Miz Game Day",
+   "venue": "Thirsty Turtle"
+  },
+  {
    "_slug": "sierra-club-mmg-holiday-party-and-potluck-473b51",
    "categories": [
     "party"
@@ -2394,16 +2433,15 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
-    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
     "https://tockify.com/the.district.cid/detail/1533/1797123600000",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams",
     "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
    ],
    "categories": [
     "music",
@@ -2456,8 +2494,8 @@
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
    "alsoOn": [
-    "https://allevents.in/columbia/mu-golden-dynamics-fall-2026-concert/200030976148039",
-    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert"
+    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert",
+    "https://allevents.in/columbia/mu-golden-dynamics-fall-2026-concert/200030976148039"
    ],
    "categories": [
     "music",
@@ -2668,8 +2706,8 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/",
     "https://tockify.com/the.district.cid/detail/1538/1797123600000",
+    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/",
     "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band"
    ],
    "categories": [
@@ -2704,8 +2742,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-99cfbc",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
+    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy"
    ],
    "categories": [
@@ -2724,13 +2762,16 @@
   },
   {
    "_slug": "dec-2026-vgc-go-league-challenge-tournaments-6aab34",
+   "alsoOn": [
+    "https://allevents.in/columbia/dec-2026-vgc-and-go-league-challenge-tournaments/200031183557924"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "The Columbia Pokémon League hosts a VGC and GO League Challenge tournament double header, featuring a best-of-three Swiss VGC tournament in Regulation M-B format and a double-elimination GO tournament in Great League format. Participants must provide their own device for GO and a Nintendo Switch sy…",
    "id": "6aab340bc74aebb5",
-   "imageUrl": "https://comoevent.com/img/gen/b89fa4e72562da.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kODg1MWQ5Zjk5OTU4ZDk4YzhjNDEwOWU4N2I3ZGQ2OWQxOWVmMDY5ZWJmYmRjNjA5ZTU4MzY5NzQ0OWUwYjc0LXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk2MTI5MzYz.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-13T00:00:00-06:00",
@@ -2743,7 +2784,7 @@
    ],
    "category": "community",
    "id": "31d561c34e8f0b38",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9lNWJiMGQ3MzllZjAxMmQyMTg4MWNkYTNlMTA0ZTRmNDgzZDg5OGJhNzA0ODY3ZTU3NzdhZjMwNWZhYjk1MmIzLXJpbWctdzEwODAtaDEzNTAtZGNkOGY4OTgtZ21pcj92PTE3OTY0MjQ1ODE.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9lNWJiMGQ3MzllZjAxMmQyMTg4MWNkYTNlMTA0ZTRmNDgzZDg5OGJhNzA0ODY3ZTU3NzdhZjMwNWZhYjk1MmIzLXJpbWctdzEwODAtaDEzNTAtZGNkOGY4OTgtZ21pcj92PTE3OTcwNTY3MDQ.avif",
    "source": "allevents",
    "start": "2026-12-13T09:00:00-06:00",
    "title": "Cat Yoga at Bertha's Beans Cat Cafe"
@@ -2943,7 +2984,7 @@
    ],
    "category": "food",
    "id": "999bbd3984b2fc30",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTQ4YjA5MDdhMWI0NDRkNDI0NmMxODlhNzFmMzE0MTUxMzg4MWMyZGZiZmVjMThiYjRhMzU5Mzk5NWJiZGJiLXJpbWctdzc0Mi1oOTYwLWRjNDhiODc4LWdtaXI_dj0xNzk2NDA3MTEy.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy83NTQ4YjA5MDdhMWI0NDRkNDI0NmMxODlhNzFmMzE0MTUxMzg4MWMyZGZiZmVjMThiYjRhMzU5Mzk5NWJiZGJiLXJpbWctdzEyMDAtaDE1NTMtZGM0OGI4NzgtZ21pcj92PTE3OTcwNTY3MTY.avif",
    "source": "allevents",
    "start": "2026-12-13T11:00:00-06:00",
    "title": "Dismal Niche Brunch w/ Santa Fundraiser at Irenes!"
@@ -3030,8 +3071,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-0b7773",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -3049,8 +3090,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
    ],
    "categories": [
@@ -3086,8 +3127,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
-    "https://allevents.in/columbia/the-apartment/200031191650303"
+    "https://allevents.in/columbia/the-apartment/200031191650303",
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
    ],
    "categories": [
     "arts"
@@ -3116,6 +3157,19 @@
    "venue": "Flat Branch Pub & Brewing"
   },
   {
+   "_slug": "santa-pictures-at-lizzi-rocco-s-benefiting-second-chance-57b8c5",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "57b8c5132367db9d",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8yZmY4YzAyZTk3MmFkMzQ2MGY2OTJjN2M4MTQ1MmYwZTFiYmRlYmI1MGIxMWE5ZWNkOWI5NmE5NDk2Mzg4YWY2LXJpbWctdzc0Mi1oOTYwLWRjZDhmODk4LWdtaXI_dj0xNzk2ODE2NzI3.avif",
+   "source": "allevents",
+   "start": "2026-12-13T13:30:00-06:00",
+   "title": "Santa Pictures at Lizzi & Rocco's Benefiting Second Chance",
+   "venue": "Lizzi & Rocco's Natural Pet Market"
+  },
+  {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
@@ -3136,12 +3190,12 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
    ],
    "categories": [
     "music",
@@ -3229,8 +3283,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
    ],
    "categories": [
     "family"
@@ -3471,9 +3525,9 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
+    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
     "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
-    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000"
    ],
    "categories": [
     "music",
