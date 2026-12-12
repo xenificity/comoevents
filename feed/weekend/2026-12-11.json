@@ -619,23 +619,6 @@
    "venue": "Third Space Como"
   },
   {
-   "_slug": "friday-night-commander-e708b8",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
-   ],
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "description": "A casual Magic: The Gathering night welcomes players of all skill levels, from newcomers to seasoned players, with pods suited to different experience levels. The marquee night features weekly door prizes, Pick 2 Draft pick-ups, and rotating Commander variants throughout the month.",
-   "end": "2026-12-11T21:00:00-06:00",
-   "id": "e708b8fcc47850af",
-   "source": "baselocal",
-   "start": "2026-12-11T18:00:00-06:00",
-   "title": "Friday Night Commander",
-   "venue": "Hexagon Alley"
-  },
-  {
    "_slug": "friday-night-commander-at-hexagon-alley-8fd13b",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander",
@@ -650,6 +633,23 @@
    "id": "8fd13b79ea159704",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6960043844ec806eefaff16c/scaled_1152.jpg",
    "source": "district",
+   "start": "2026-12-11T18:00:00-06:00",
+   "title": "Friday Night Commander at Hexagon Alley",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "friday-night-commander-at-hexagon-alley-e708b8",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#magic-friday-night-commander"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "A casual Magic: The Gathering night welcomes players of all skill levels, from newcomers to seasoned players, with pods suited to different experience levels. The marquee night features weekly door prizes, Pick 2 Draft pick-ups, and rotating Commander variants throughout the month.",
+   "end": "2026-12-11T21:00:00-06:00",
+   "id": "e708b8fcc47850af",
+   "source": "baselocal",
    "start": "2026-12-11T18:00:00-06:00",
    "title": "Friday Night Commander at Hexagon Alley",
    "venue": "Hexagon Alley"
@@ -1234,8 +1234,8 @@
   {
    "_slug": "saturday-market-winter-4f77f9",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-4/"
    ],
    "categories": [
     "food"
@@ -1511,8 +1511,8 @@
   {
    "_slug": "deep-stretch-yoga-w-luna-0d14b2",
    "alsoOn": [
-    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210",
-    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna"
+    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna",
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210"
    ],
    "categories": [
     "community"
@@ -1546,8 +1546,8 @@
   {
    "_slug": "trivia-brunch-winter-wonderland-edition-w-nclusion-plus-6015f8",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/winter-wonderland-drag-trivia-brunch/",
-    "https://baselocal.com/mo/columbia/events/#trivia-and-brunch-winter-wonderland-edition-with-nclusion-plus-hexagon-alley-columbia"
+    "https://baselocal.com/mo/columbia/events/#trivia-and-brunch-winter-wonderland-edition-with-nclusion-plus-hexagon-alley-columbia",
+    "https://www.visitcolumbiamo.com/event/winter-wonderland-drag-trivia-brunch/"
    ],
    "categories": [
     "nightlife",
@@ -1626,8 +1626,8 @@
    "alsoOn": [
     "https://allevents.in/columbia/how-the-grinch-stole-christmas/200031088204959",
     "https://baselocal.com/mo/columbia/events/#how-the-grinch-stole-christmas",
-    "https://tockify.com/the.district.cid/detail/1536/1797094800000",
-    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1"
+    "https://columbiamo.macaronikid.com/events/6afe02c45d0d2e48e7adf5e1",
+    "https://tockify.com/the.district.cid/detail/1536/1797094800000"
    ],
    "categories": [
     "arts",
@@ -1646,7 +1646,7 @@
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-2ff113",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays"
+    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays-at-hexagon-alley"
    ],
    "categories": [
     "family"
@@ -1664,8 +1664,8 @@
   {
    "_slug": "pet-photos-with-santa-lizzi-roccos-41a98f",
    "alsoOn": [
-    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247",
-    "https://baselocal.com/mo/columbia/events/#santa-photos"
+    "https://baselocal.com/mo/columbia/events/#santa-photos",
+    "https://allevents.in/columbia/santa-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158722247"
    ],
    "categories": [
     "family"
@@ -1770,8 +1770,8 @@
   {
    "_slug": "tryps-theater-live-at-eleven-62b742",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tryps-theater-live-at-eleven",
-    "https://allevents.in/columbia/tryps-theater-live-at-eleven/200030937181809"
+    "https://allevents.in/columbia/tryps-theater-live-at-eleven/200030937181809",
+    "https://baselocal.com/mo/columbia/events/#tryps-theater-live-at-eleven"
    ],
    "categories": [
     "arts",
@@ -1921,9 +1921,9 @@
    "_slug": "second-chance-holiday-makers-market-072238",
    "alsoOn": [
     "https://allevents.in/columbia/holiday-maker-market/200030990706633",
-    "https://baselocal.com/mo/columbia/events/#holiday-maker-market",
+    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67",
     "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
-    "https://columbiamo.macaronikid.com/events/6af38c1cce3066e77e0c8b67"
+    "https://baselocal.com/mo/columbia/events/#holiday-maker-market"
    ],
    "categories": [
     "food",
@@ -2063,8 +2063,8 @@
   {
    "_slug": "columbia-milk-and-cookies-2026-7894e2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-milk-and-cookies-2026",
-    "https://columbiamo.macaronikid.com/events/6b0190c695b58bde67d1cf98"
+    "https://columbiamo.macaronikid.com/events/6b0190c695b58bde67d1cf98",
+    "https://baselocal.com/mo/columbia/events/#columbia-milk-and-cookies-2026"
    ],
    "categories": [
     "family"
@@ -2110,8 +2110,7 @@
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zYmZhNDUzYTZmYzY5MjU4NDBmYTY3MWU3YzRiOWM3Y2U5OThkYTM5NjQyZDFiNDAzNjE3YzU2MDM3MmE1OTAxLXJpbWctdzEyMDAtaDY3NS1kYzA4NzhhOC1nbWlyP3Y9MTc4OTQyNzI5OA.avif",
    "source": "baselocal",
    "start": "2026-12-12T14:00:00-06:00",
-   "title": "Holiday Treats Workshop",
-   "venue": "CoMo Cooks Shared Commercial Kitchen"
+   "title": "Holiday Treats Workshop"
   },
   {
    "_slug": "meditative-sound-bath-e49df6",
@@ -2149,8 +2148,8 @@
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
     "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
-    "https://calendar.stephens.edu/event/she-loves-me"
+    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -2404,14 +2403,14 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-537583",
    "alsoOn": [
-    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams",
     "https://tockify.com/the.district.cid/detail/1533/1797123600000",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
+    "https://www.themosy.org/calendar/clarasnutcrackerdreams",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339",
+    "https://tockify.com/the.district.cid/detail/1337/1797105600000",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
-    "https://tockify.com/the.district.cid/detail/1337/1797105600000"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-12th-concert/200030512942339"
    ],
    "categories": [
     "music",
@@ -2464,8 +2463,8 @@
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
    "alsoOn": [
-    "https://allevents.in/columbia/mu-golden-dynamics-fall-2026-concert/200030976148039",
-    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert"
+    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert",
+    "https://allevents.in/columbia/mu-golden-dynamics-fall-2026-concert/200030976148039"
    ],
    "categories": [
     "music",
@@ -2688,9 +2687,9 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1538/1797123600000",
     "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/",
-    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band",
-    "https://tockify.com/the.district.cid/detail/1538/1797123600000"
+    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band"
    ],
    "categories": [
     "music"
@@ -3066,8 +3065,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-0b7773",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3104,7 +3103,7 @@
    "venue": "Mizzou Arena"
   },
   {
-   "_slug": "pop-up-0ef8d0",
+   "_slug": "pop-up-with-one-happy-alpha-gal-bakery-097d35",
    "categories": [
     "religious",
     "community"
@@ -3112,18 +3111,18 @@
    "category": "community",
    "description": "One Happy Alpha Gal Bakery is popping up at the Forum location, offering alpha gal safe treats and a chance to chat with Chrissy, the baker behind the bakery.",
    "end": "2026-12-13T16:00:00-06:00",
-   "id": "0ef8d0f15f822536",
-   "imageUrl": "https://comoevent.com/img/gen/1d08a546b2898a.webp",
+   "id": "097d3534c94773d3",
+   "imageUrl": "https://comoevent.com/img/gen/705a1416af6236.webp",
    "source": "baselocal",
    "start": "2026-12-13T13:00:00-06:00",
-   "title": "Pop-Up",
+   "title": "Pop Up with One Happy Alpha Gal Bakery",
    "venue": "Clovers Natural Market on Chapel Hill"
   },
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-apartment/200031191650303",
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
+    "https://allevents.in/columbia/the-apartment/200031191650303"
    ],
    "categories": [
     "arts"
@@ -3167,8 +3166,8 @@
   {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
@@ -3276,8 +3275,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
    ],
    "categories": [
     "family"
@@ -3354,9 +3353,6 @@
   },
   {
    "_slug": "collage-without-a-cause-f16842",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
-   ],
    "categories": [
     "community"
    ],
@@ -3367,8 +3363,7 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-13T15:00:00-06:00",
-   "title": "Collage Without a Cause",
-   "venue": "Ladybird Trading Co."
+   "title": "Collage Without a Cause"
   },
   {
    "_slug": "in-search-of-true-friendship-free-event-ee137b",
@@ -3401,9 +3396,6 @@
   },
   {
    "_slug": "the-worts-brew-club-meetup-at-itap-a2a40f",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-worts-brew-club-meetup-at-itap"
-   ],
    "categories": [
     "food"
    ],
@@ -3421,8 +3413,8 @@
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
     "arts",
@@ -3518,13 +3510,11 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
-    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000"
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
+    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
-    "music",
-    "nightlife"
+    "music"
    ],
    "category": "music",
    "description": "\"We Always Swing\" Jazz Series Left Field Fundraiser Matt Wilson Tree-O The band's artifice may be a bit hokey, but its musicianship isn't. There's a deep grounding in jazz for this — for taking threadbare or overplayed melodies and transforming them into creative art of the highest order — as well a",
@@ -3644,27 +3634,20 @@
   },
   {
    "_slug": "annual-christmas-concert-dfef9c",
-   "alsoOn": [
-    "https://allevents.in/columbia/annual-christmas-concert/200031124584507"
-   ],
    "categories": [
     "music"
    ],
    "category": "music",
-   "description": "Enjoy a Christmas concert featuring the Liberty Belles, Judy Todd, Ambassadors of Grace, Jeremy Polston, and The Formans. Admission is free.",
    "id": "dfef9c7404f528ca",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yMzM1ZDBhM2U4YjFmOTUzYTFiYmNmYzFhMzQ5YTU4MGJiNjQ5YzViNDQyNzQzYTJhNTZjYTkzMDJjZTBjMGQ3LXJpbWctdzk2MC1oNjQwLWRjZjhlOGQ4LWdtaXI_dj0xNzk1NTkyMDQ3.avif",
-   "price": "Free",
-   "source": "baselocal",
+   "source": "allevents",
    "start": "2026-12-13T19:00:00-06:00",
-   "title": "Annual Christmas Concert",
-   "venue": "Liberty Baptist Church"
+   "title": "Annual Christmas Concert"
   },
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
-    "https://baselocal.com/mo/columbia/events/#drew-lynch"
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
    ],
    "categories": [
     "arts"
