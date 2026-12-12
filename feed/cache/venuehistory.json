@@ -3020,11 +3020,6 @@
 0,
 "2027-01-18"
 ],
-"device advice and tech help drop-in|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "device advice and tech help drop-in|2027-01-15": [
 0,
 0,
@@ -3115,11 +3110,6 @@
 0,
 "2027-01-21"
 ],
-"family and relationships research network|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "first thursday book discussion|2027-02-04": [
 0,
 0,
@@ -3179,6 +3169,11 @@
 0.0,
 0.0,
 "2027-01-13"
+],
+"introduction to generative ai|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3244,6 +3239,11 @@
 0,
 0,
 "2027-01-20"
+],
+"preschool story time|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "preschool story time|2027-01-19": [
 0,
@@ -3914,6 +3914,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Pre-Session Info Session",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy83ZGYyMDZhODgyMTBmZmJjMWYxMDA5OTkzZjQzODA0NmI5YTA3YTgwNDUyZDQ2ZTU5ZjljMjMwZTFiYWJmYzc1LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NTkyMzE4Nw.avif"
+},
+{
+"d": "2026-12-15",
+"l": "https://allevents.in/columbia/flock-townhall-community-input-listening-session/200031278809022",
+"s": "AllEvents (Facebook & more)",
+"t": "Flock Townhall - Community Input Listening Session",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy81ZWJjOGJlYzQxNjlmOTZkMzJmOTAyMTNhNjI0ZWYzOWU1YzRhYjk1M2ZjYzY3YzQzMTYzYjRhMWExMjgxMWZlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA4MTgwMg.avif"
 }
 ],
 "prices": {}
@@ -5778,6 +5785,13 @@
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b172134c16125e625b5a4aa/scaled_1152.jpg"
 },
 {
+"d": "2026-12-12",
+"l": "https://baselocal.com/mo/columbia/events/#trivia-and-brunch-winter-wonderland-edition-with-nclusion-plus-hexagon-alley-columbia",
+"s": "Base Local",
+"t": "Trivia & Brunch: Winter Wonderland Edition with Nclusion Plus @Hexagon Alley (Columbia)",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/884480266_1489296813073002_5332088116325631513_n.jpg"
+},
+{
 "d": "2026-12-04",
 "l": "https://tockify.com/the.district.cid/detail/1441/1796428800000",
 "s": "The District",
@@ -5868,11 +5882,6 @@
 5.0,
 5.0,
 "2027-02-03"
-],
-"gundam organized play|2026-12-14": [
-5,
-5,
-"2026-12-14"
 ],
 "gundam organized play|2026-12-21": [
 5.0,
@@ -5993,6 +6002,11 @@
 5,
 5,
 "2027-02-07"
+],
+"mtg: casual commander|2026-12-14": [
+5,
+5,
+"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -13945,7 +13959,15 @@
 },
 "toasty goat coffee co": {
 "name": "Toasty Goat Coffee Co.",
-"photos": [],
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/columbia-bitcoin-coffee-meetup/200031278600314",
+"s": "AllEvents (Facebook & more)",
+"t": "Columbia Bitcoin Coffee Meetup",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iODhhZDMzYmRjNzgyMzYwOTVhNGMzMGUxMGYwNWNkZTE0ZjIzNTRhNTgwMTg3ZDAxNjZhZTYyYjZmZjkxMmRhLXJpbWctdzk2MC1oNTQwLWRjMTgxODE4LWdtaXI_dj0xNzk3MDc2OTk0.avif"
+}
+],
 "prices": {}
 },
 "tokyo club": {
