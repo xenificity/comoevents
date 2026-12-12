@@ -2688,6 +2688,19 @@
 ]
 }
 },
+"columbia independent school": {
+"name": "Columbia Independent School",
+"photos": [
+{
+"d": "2026-12-24",
+"l": "https://allevents.in/columbia/christmas-eve-at-garden-city/200031164693533",
+"s": "AllEvents (Facebook & more)",
+"t": "Christmas Eve at Garden City",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83MmRmM2Q4Y2I2ZDM4N2QzNjY2MzE4Y2FjMWRiMWNjN2VkZWMxNzZiYWIwODU2OWE1ODhmMDhhODYwOWE3ZTliLXJpbWctdzk2MC1oNTQwLWRjZjhlOGQ4LWdtaXI_dj0xNzk1OTIzMjEz.avif"
+}
+],
+"prices": {}
+},
 "columbia mall": {
 "name": "Columbia Mall",
 "photos": [
@@ -2934,11 +2947,6 @@
 0,
 "2027-01-19"
 ],
-"an introduction to 3d printing|2027-01-11": [
-0,
-0,
-"2027-01-11"
-],
 "android basics|2027-01-27": [
 0,
 0,
@@ -2948,6 +2956,11 @@
 0,
 0,
 "2027-01-20"
+],
+"baby story & play time|2027-01-11": [
+0,
+0,
+"2027-01-11"
 ],
 "baby story & play time|2027-01-18": [
 0,
@@ -4854,6 +4867,11 @@
 }
 ],
 "prices": {
+"candlelight holiday|2026-12-11": [
+0,
+0,
+"2026-12-11"
+],
 "odyssey chamber music series’ candlelight holiday|2026-12-11": [
 0.0,
 0.0,
@@ -5831,11 +5849,6 @@
 5.0,
 "2027-02-03"
 ],
-"gundam organized play|2026-12-14": [
-5,
-5,
-"2026-12-14"
-],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -5955,6 +5968,11 @@
 5,
 5,
 "2027-02-07"
+],
+"mtg: casual commander|2026-12-14": [
+5,
+5,
+"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -10823,6 +10841,19 @@
 "s": "Mizzou Calendar",
 "t": "Nostalgia Night",
 "u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2502544_NostalgiaNight_EngageBanner_2c766eff-3810-42a3-ab41-04c43d681b15_10612341.png"
+}
+],
+"prices": {}
+},
+"redi innovation hub": {
+"name": "REDI Innovation Hub",
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/ai-business-breakfast-dec-16th/200031246733448",
+"s": "AllEvents (Facebook & more)",
+"t": "AI Business Breakfast - Dec. 16th",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84ZjU0YmNiNzA4NmJlMGExNmQwZDU0OTE3ZTdmYzNjNDBlMmI1Y2QwZjZkNGY2MmJiOGIwOGZkMTRhZTYyMzg4LXJpbWctdzk2MC1oNjQwLWRjZjhmOGU4LWdtaXI_dj0xNzk2NzUzMjY3.avif"
 }
 ],
 "prices": {}
