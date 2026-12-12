@@ -3020,11 +3020,6 @@
 0,
 "2027-01-18"
 ],
-"device advice and tech help drop-in|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "device advice and tech help drop-in|2027-01-15": [
 0,
 0,
@@ -3115,11 +3110,6 @@
 0,
 "2027-01-21"
 ],
-"family and relationships research network|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "first thursday book discussion|2027-02-04": [
 0,
 0,
@@ -3179,6 +3169,11 @@
 0.0,
 0.0,
 "2027-01-13"
+],
+"introduction to generative ai|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3244,6 +3239,11 @@
 0,
 0,
 "2027-01-20"
+],
+"preschool story time|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "preschool story time|2027-01-19": [
 0,
@@ -5869,6 +5869,11 @@
 5.0,
 "2027-02-03"
 ],
+"gundam organized play|2026-12-14": [
+5,
+5,
+"2026-12-14"
+],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -5988,11 +5993,6 @@
 5,
 5,
 "2027-02-07"
-],
-"mtg: casual commander|2026-12-14": [
-5,
-5,
-"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -15128,6 +15128,13 @@
 "wilsons fitness forum": {
 "name": "Wilson's Fitness (Forum)",
 "photos": [
+{
+"d": "2026-12-20",
+"l": "https://allevents.in/columbia/world-meditation-day/200031278604206",
+"s": "AllEvents (Facebook & more)",
+"t": "World Meditation Day",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif"
+},
 {
 "d": "2026-12-16",
 "l": "https://allevents.in/columbia/holiday-sound-bath-kriya-breathwork/200031248024043",
