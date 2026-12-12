@@ -23,11 +23,11 @@
 .v2-greet .ic{font-size:15px;opacity:.85}
 
 /* All places layer */
-.v2-place{display:flex;align-items:center;gap:4px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.v2-place{display:flex;align-items:center;gap:4px;cursor:pointer;visibility:hidden;pointer-events:none}
 .v2-place .d{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-size:11px;border:1.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .v2-place .n{font-size:11px;font-weight:800;color:var(--c);text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;display:none;filter:brightness(.8)}
-.v2-place.pop{opacity:.95;pointer-events:auto}
-.v2-z14 .v2-place{opacity:.95;pointer-events:auto}
+.v2-place.pop{visibility:visible;pointer-events:auto}
+.v2-z14 .v2-place{visibility:visible;pointer-events:auto}
 .v2-z16 .v2-place .n{display:block}
 [data-theme=dark] .v2-place .n{text-shadow:0 0 3px #000,0 0 3px #000;filter:brightness(1.4)}
 .chip.v2-allplaces .dot{background:#8e8e93}
@@ -135,3 +135,35 @@ html.festive body::before{background:radial-gradient(520px 520px at 0% 0%,var(--
 .v2-pstrip{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:10px -16px 0;padding:0 16px}
 .v2-pstrip img{height:92px;width:92px;object-fit:cover;border-radius:12px;flex:none;cursor:pointer}
 .place-head h3 .v2-rank{font-size:12px;margin-left:4px}
+
+/* Phones: smaller type, filter rows stretched edge to edge (only the search row leaves room for the dark-mode button). */
+@media (max-width:699px){
+  .map-top{padding:8px 8px 0;gap:6px;align-items:stretch}
+  .map-top>.count,.map-top>.v2-banner,.map-top>.v2-note,.map-top>.v2-greet,.map-top>.gameday-slot{align-self:center}
+  .map-theme{top:8px;right:8px;width:40px;height:40px}
+  .v2-top{max-width:none;padding-right:46px;gap:6px}
+  .v2-search{height:40px;font-size:14px;padding:0 14px}
+  .v2-mic{width:40px;height:40px;font-size:19px}
+  .map-top .seg{width:100%;justify-content:space-between;padding:3px}
+  .map-top .seg button{flex:1 0 auto;justify-content:center;padding:6px 8px;font-size:12px;gap:4px}
+  .map-top .seg button .ic{font-size:12.5px}
+  .count{font-size:11.5px;padding:5px 11px;white-space:nowrap;max-width:100%;overflow:hidden}
+  .count span{overflow:hidden;text-overflow:ellipsis}
+  .v2-greet{font-size:12.5px;padding:6px 12px;gap:6px}
+  .v2-greet>span{font-size:14px}
+  .v2-banner{font-size:12px}
+  .v2-note{font-size:12px;padding:6px 12px}
+  .map-top .legend{margin:0 -8px;padding:2px 8px 6px;max-width:none}
+  .map-top .legend .chip{font-size:11.5px;padding:3px 9px 3px 3px;gap:4px}
+  .map-top .legend .chip .dot{width:19px;height:19px;font-size:11px}
+  .mini{width:240px;height:82px;padding:8px;border-radius:20px}
+  .mini .thumb{width:56px;height:56px;border-radius:12px}
+  .mini h4{font-size:13px}
+  .mini .pill{font-size:11px;padding:2px 7px}
+  .map-bottom .row .label{font-size:12.5px}
+  .v2-place .d{width:16px;height:16px;font-size:9px;border-width:1px}
+  .v2-place .n{font-size:10px}
+  .v2-flyer .em{font-size:26px}
+}
+@media (max-width:699px){.v2-z14:not(.v2-z15) .v2-place:not(.pop){visibility:hidden;pointer-events:none}}
+@media (max-width:420px){#audiences button .ic{display:none}#audiences button{padding:6px 7px}}

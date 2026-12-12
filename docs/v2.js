@@ -292,7 +292,7 @@
   function zoomPlaces() {
     var map = C.getMap(); if (!map) return;
     var z = map.getZoom(), box = map.getContainer();
-    box.classList.toggle("v2-z14", z >= 14); box.classList.toggle("v2-z16", z >= 16.6);
+    box.classList.toggle("v2-z14", z >= 14); box.classList.toggle("v2-z15", z >= 15); box.classList.toggle("v2-z16", z >= 16.6);
   }
 
   // ================================================================ map top: search pill, mic, banner, note
