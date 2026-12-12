@@ -2093,6 +2093,19 @@
 ]
 }
 },
+"christian chapel academy": {
+"name": "Christian Chapel Academy",
+"photos": [
+{
+"d": "2026-12-17",
+"l": "https://allevents.in/columbia/christmas-concert-kindergarten-1st-and-2nd-grade/200031277723800",
+"s": "AllEvents (Facebook & more)",
+"t": "🎄 Christmas Concert | Kindergarten, 1st & 2nd Grade 🎄",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zNTU2MjUxZWU5NDg4NzJhNzEzZTJjZTk3ZWM2NjJkYWI1MWQ1ZWQ5NzEyNDA4MDZkMTgyODliODhmNjVjNWYyLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZThkOC1nbWlyP3Y9MTc5NzA1NjcwMA.avif"
+}
+],
+"prices": {}
+},
 "christian fellowship church": {
 "name": "Christian Fellowship Church",
 "photos": [
@@ -3007,11 +3020,6 @@
 0,
 "2027-01-18"
 ],
-"device advice and tech help drop-in|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "device advice and tech help drop-in|2027-01-15": [
 0,
 0,
@@ -3102,11 +3110,6 @@
 0,
 "2027-01-21"
 ],
-"family and relationships research network|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "first thursday book discussion|2027-02-04": [
 0,
 0,
@@ -3166,6 +3169,11 @@
 0.0,
 0.0,
 "2027-01-13"
+],
+"introduction to generative ai|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3231,6 +3239,11 @@
 0,
 0,
 "2027-01-20"
+],
+"preschool story time|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "preschool story time|2027-01-19": [
 0,
@@ -5856,6 +5869,11 @@
 5.0,
 "2027-02-03"
 ],
+"gundam organized play|2026-12-14": [
+5,
+5,
+"2026-12-14"
+],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -5975,11 +5993,6 @@
 5,
 5,
 "2027-02-07"
-],
-"mtg: casual commander|2026-12-14": [
-5,
-5,
-"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
