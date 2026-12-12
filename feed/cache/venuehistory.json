@@ -1866,6 +1866,11 @@
 0.0,
 0.0,
 "2026-12-11"
+],
+"annual handbell christmas concert|2026-12-11": [
+0,
+0,
+"2026-12-11"
 ]
 }
 },
@@ -2929,6 +2934,11 @@
 0,
 "2027-01-19"
 ],
+"an introduction to 3d printing|2027-01-11": [
+0,
+0,
+"2027-01-11"
+],
 "android basics|2027-01-27": [
 0,
 0,
@@ -2938,11 +2948,6 @@
 0,
 0,
 "2027-01-20"
-],
-"baby story & play time|2027-01-11": [
-0,
-0,
-"2027-01-11"
 ],
 "baby story & play time|2027-01-18": [
 0,
@@ -3398,6 +3403,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Holiday Fruit Entremets",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iZTU2MDVkZGNiNzExM2Q5NmI1MDVmNWEzMmJiNjRiOWY2ODA4Yjk2ZmJhYjI1YWEzMzE2Y2I1ZDZlMmZkODY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGM4ZDgtZ21pcj92PTE3OTQ5NDQ0MTc.avif"
+}
+],
+"prices": {}
+},
+"como cooks shared commercial kitchen": {
+"name": "CoMo Cooks Shared Commercial Kitchen",
+"photos": [
+{
+"d": "2026-12-12",
+"l": "https://baselocal.com/mo/columbia/events/#holiday-treats-workshop",
+"s": "Base Local",
+"t": "Holiday Treats Workshop",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zYmZhNDUzYTZmYzY5MjU4NDBmYTY3MWU3YzRiOWM3Y2U5OThkYTM5NjQyZDFiNDAzNjE3YzU2MDM3MmE1OTAxLXJpbWctdzEyMDAtaDY3NS1kYzA4NzhhOC1nbWlyP3Y9MTc4OTQyNzI5OA.avif"
 }
 ],
 "prices": {}
@@ -4246,6 +4264,11 @@
 0.0,
 0.0,
 "2027-02-02"
+],
+"\"the as yet unnamed comedy show\" at eastside tavern|2027-02-09": [
+0,
+0,
+"2027-02-09"
 ],
 "as yet unnamed comedy show (free open mic)|2026-11-17": [
 0.0,
@@ -5808,6 +5831,11 @@
 5.0,
 "2027-02-03"
 ],
+"gundam organized play|2026-12-14": [
+5,
+5,
+"2026-12-14"
+],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -5927,11 +5955,6 @@
 5,
 5,
 "2027-02-07"
-],
-"mtg: casual commander|2026-12-14": [
-5.0,
-5.0,
-"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -7532,8 +7555,22 @@
 },
 "liberty baptist church": {
 "name": "Liberty Baptist Church",
-"photos": [],
-"prices": {}
+"photos": [
+{
+"d": "2026-12-13",
+"l": "https://baselocal.com/mo/columbia/events/#annual-christmas-concert",
+"s": "Base Local",
+"t": "Annual Christmas Concert",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yMzM1ZDBhM2U4YjFmOTUzYTFiYmNmYzFhMzQ5YTU4MGJiNjQ5YzViNDQyNzQzYTJhNTZjYTkzMDJjZTBjMGQ3LXJpbWctdzk2MC1oNjQwLWRjZjhlOGQ4LWdtaXI_dj0xNzk1NTkyMDQ3.avif"
+}
+],
+"prices": {
+"annual christmas concert|2026-12-13": [
+0,
+0,
+"2026-12-13"
+]
+}
 },
 "lions club park": {
 "name": "Lions Club Park",
