@@ -2947,11 +2947,6 @@
 0,
 "2027-01-19"
 ],
-"an introduction to 3d printing|2027-01-11": [
-0,
-0,
-"2027-01-11"
-],
 "android basics|2027-01-27": [
 0,
 0,
@@ -2961,6 +2956,11 @@
 0,
 0,
 "2027-01-20"
+],
+"baby story & play time|2027-01-11": [
+0,
+0,
+"2027-01-11"
 ],
 "baby story & play time|2027-01-18": [
 0,
@@ -5856,11 +5856,6 @@
 5.0,
 "2027-02-03"
 ],
-"gundam organized play|2026-12-14": [
-5,
-5,
-"2026-12-14"
-],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -5980,6 +5975,11 @@
 5,
 5,
 "2027-02-07"
+],
+"mtg: casual commander|2026-12-14": [
+5,
+5,
+"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -7092,6 +7092,13 @@
 "s": "Eventbrite",
 "t": "Santa's On His Way! FREE Pictures at The Kitchen",
 "u": "https://cdn.evbuc.com/images/1198086385/2276365863483/1/original.20261116-165050"
+},
+{
+"d": "2026-12-12",
+"l": "https://allevents.in/columbia/ice-skating-clinic/100002006082051418",
+"s": "AllEvents (Facebook & more)",
+"t": "Ice Skating Clinic",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif"
 },
 {
 "d": "2026-11-28",
