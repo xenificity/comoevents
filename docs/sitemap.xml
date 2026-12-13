@@ -21,8 +21,8 @@
   <url><loc>https://comoevent.com/venues/ragtag-cinema/</loc></url>
   <url><loc>https://comoevent.com/venues/eastside-tavern/</loc></url>
   <url><loc>https://comoevent.com/venues/shanthi-mandir/</loc></url>
-  <url><loc>https://comoevent.com/venues/the-arcade-district/</loc></url>
   <url><loc>https://comoevent.com/venues/partner-for-better/</loc></url>
+  <url><loc>https://comoevent.com/venues/the-arcade-district/</loc></url>
   <url><loc>https://comoevent.com/venues/memorial-student-union/</loc></url>
   <url><loc>https://comoevent.com/venues/jabberwocky-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/cafe-berlin/</loc></url>
@@ -62,13 +62,13 @@
   <url><loc>https://comoevent.com/venues/rose-music-hall-inside/</loc></url>
   <url><loc>https://comoevent.com/venues/security-bank-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-games/</loc></url>
+  <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
   <url><loc>https://comoevent.com/venues/bond-life-sciences-center/</loc></url>
   <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/fleet-feet-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/schnucks-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
-  <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
   <url><loc>https://comoevent.com/venues/1600-w-broadway/</loc></url>
   <url><loc>https://comoevent.com/venues/agriculture-science-building/</loc></url>
   <url><loc>https://comoevent.com/venues/artlandish-gallery/</loc></url>
@@ -92,6 +92,7 @@
   <url><loc>https://comoevent.com/venues/wishflour-bakery/</loc></url>
   <url><loc>https://comoevent.com/venues/anheuser-busch-natural-resources-building/</loc></url>
   <url><loc>https://comoevent.com/venues/arc-activity-recreation-center/</loc></url>
+  <url><loc>https://comoevent.com/venues/birdie-s-deli/</loc></url>
   <url><loc>https://comoevent.com/venues/boone-county-history-culture-center/</loc></url>
   <url><loc>https://comoevent.com/venues/broadway-brewery/</loc></url>
   <url><loc>https://comoevent.com/venues/bur-oak-brewery-8250-e-trade-center-dr-columbia-mo-65201/</loc></url>
@@ -231,7 +232,7 @@
   <url><loc>https://comoevent.com/e/brandon-stuart-the-folly-of-man-band-921d5a/</loc></url>
   <url><loc>https://comoevent.com/e/last-podcast-on-the-left-side-stories-36435d/</loc></url>
   <url><loc>https://comoevent.com/e/the-funky-butt-brass-band-c47e90/</loc></url>
-  <url><loc>https://comoevent.com/e/live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-99cfbc/</loc></url>
+  <url><loc>https://comoevent.com/e/live-hardcore-comedy-c3ca6c/</loc></url>
   <url><loc>https://comoevent.com/e/dec-2026-vgc-go-league-challenge-tournaments-6aab34/</loc></url>
   <url><loc>https://comoevent.com/e/holiday-treats-workshop-1ffebd/</loc></url>
   <url><loc>https://comoevent.com/e/visual-studies-faculty-showcase-6e2389/</loc></url>
@@ -394,7 +395,7 @@
   <url><loc>https://comoevent.com/e/winter-warriors-2026-2027-columbia-mo-90c836/</loc></url>
   <url><loc>https://comoevent.com/e/american-heart-association-columbia-mo-bls-healthcare-provid-ba86c7/</loc></url>
   <url><loc>https://comoevent.com/e/beginner-mahjong-open-play-mahjong-37d22b/</loc></url>
-  <url><loc>https://comoevent.com/e/columbia-mo-adult-child-infant-cpr-aed-first-aid-class-8d0be0/</loc></url>
+  <url><loc>https://comoevent.com/e/columbia-mo-adult-child-infant-cpr-and-aed-class-8d0be0/</loc></url>
   <url><loc>https://comoevent.com/e/craft-night-every-wednesday-ef1cbc/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-b-7e9362/</loc></url>
   <url><loc>https://comoevent.com/e/mu-poets-weekly-club-meeting-7e2792/</loc></url>
@@ -544,7 +545,7 @@
   <url><loc>https://comoevent.com/e/saturday-night-comedy-at-the-tokyo-club-f103ba/</loc></url>
   <url><loc>https://comoevent.com/e/karaoke-at-eastside-tavern-d68885/</loc></url>
   <url><loc>https://comoevent.com/e/relatively-balanced-01c116/</loc></url>
-  <url><loc>https://comoevent.com/e/hardcore-comedy-at-the-tokyo-club-dec79c/</loc></url>
+  <url><loc>https://comoevent.com/e/live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c/</loc></url>
   <url><loc>https://comoevent.com/e/christmas-party-with-santa-a4d66c/</loc></url>
   <url><loc>https://comoevent.com/e/yoga-at-partner-for-better-ddfdc7/</loc></url>
   <url><loc>https://comoevent.com/e/christmas-at-connect-church-76e380/</loc></url>
@@ -799,6 +800,7 @@
   <url><loc>https://comoevent.com/e/new-years-eve-drag-show-at-hexagon-alley-5dbde8/</loc></url>
   <url><loc>https://comoevent.com/e/next-stop-comedy-at-bur-oak-brewing-columbia-mo-c23277/</loc></url>
   <url><loc>https://comoevent.com/e/black-white-new-years-eve-celebration-834eac/</loc></url>
+  <url><loc>https://comoevent.com/e/dead-new-years-ball-live-birdies-577e53/</loc></url>
   <url><loc>https://comoevent.com/e/the-hooten-hallers-nye-121bec/</loc></url>
   <url><loc>https://comoevent.com/e/the-hooten-hallers-nye-with-medicine-rope-long-gone-gabe-11e06f/</loc></url>
   <url><loc>https://comoevent.com/e/werwulf-b77495/</loc></url>

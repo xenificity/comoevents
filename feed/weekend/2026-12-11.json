@@ -2825,6 +2825,20 @@
    "venue": "The Tokyo Club"
   },
   {
+   "_slug": "live-hardcore-comedy-c3ca6c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Columbia’s own Lady Moe Joe brings spontaneous, sharp crowdwork to The Tokyo Club. The performance features unfiltered jokes and playful roasting, with audience members in the front potentially becoming part of the material.",
+   "end": "2026-12-12T22:30:00-06:00",
+   "id": "c3ca6c397abf5a3d",
+   "source": "baselocal",
+   "start": "2026-12-12T21:00:00-06:00",
+   "title": "Live Hardcore Comedy",
+   "venue": "The Tokyo Club"
+  },
+  {
    "_slug": "dec-2026-vgc-go-league-challenge-tournaments-6aab34",
    "alsoOn": [
     "https://allevents.in/columbia/dec-2026-vgc-and-go-league-challenge-tournaments/200031183557924"
@@ -3103,8 +3117,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
    ],
    "categories": [
     "family"
@@ -3184,9 +3198,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -3196,7 +3209,7 @@
    "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against in-state foe Saint Louis on Residence Hall Association Day and Alumni Day! Enjoy a scarf giveaway for Mizzou students courtesy of the Mizzou Residence Hall Association, help us welcome back our Mizzou Women's Basketball a",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "8a164cd6c832d412",
-   "imageUrl": "https://comoevent.com/img/gen/p-355c208cd36f30.webp",
+   "imageUrl": "https://comoevent.com/img/gen/8cafa6e7cc9b32.webp",
    "source": "engage",
    "start": "2026-12-13T13:00:00-06:00",
    "title": "Mizzou Women's Basketball vs Saint Louis",
@@ -3284,13 +3297,13 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
     "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706"
    ],
    "categories": [
     "music",
@@ -3523,9 +3536,9 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
     "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug"
    ],
    "categories": [
     "arts",
@@ -3621,9 +3634,9 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
+    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
     "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
-    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000"
    ],
    "categories": [
     "music",
@@ -3642,8 +3655,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
    ],
    "categories": [
     "family"
@@ -3780,8 +3793,8 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#drew-lynch",
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
+    "https://baselocal.com/mo/columbia/events/#drew-lynch"
    ],
    "categories": [
     "arts"
