@@ -2579,19 +2579,15 @@
   },
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert"
-   ],
    "categories": [
     "music",
     "family"
    ],
    "category": "music",
-   "description": "MU Golden Dynamics Fall 2026 Concert",
-   "end": "2026-12-12T21:00:00-06:00",
+   "description": "The University of Missouri’s student-led show choir ensemble presents a five-song set featuring popular music, along with performances by MUGD members and guest performers. This family-friendly concert celebrates the ensemble’s creative approach to the American show choir tradition.",
+   "end": "2026-12-12T22:00:00-06:00",
    "id": "c5fcd66b00c97e2c",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/6727cb09deffc04f0d73ad6c/1793753476612-P8RC4A0ANT1Y1X4DG9KT/MUGD.png",
-   "source": "cec",
+   "source": "baselocal",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "MU Golden Dynamics Fall 2026 Concert",
    "venue": "Columbia Entertainment Company"
@@ -3289,12 +3285,12 @@
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1533/1797210000000",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
    ],
    "categories": [
     "music",
@@ -3348,8 +3344,8 @@
   {
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
-    "https://calendar.stephens.edu/event/she-loves-me",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/"
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
+    "https://calendar.stephens.edu/event/she-loves-me"
    ],
    "categories": [
     "arts"
@@ -3383,8 +3379,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
    ],
    "categories": [
     "family"
@@ -3528,8 +3524,8 @@
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
     "arts",
@@ -3625,9 +3621,9 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
     "https://tockify.com/the.district.cid/detail/1542/1797199200000",
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
+    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
     "music",
@@ -3646,8 +3642,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
    ],
    "categories": [
     "family"
