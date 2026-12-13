@@ -1274,8 +1274,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-4f77f9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food"
@@ -2251,6 +2251,20 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "crafternoon-saturdays-87df06",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Spend an afternoon crafting at Ladybird’s weekly open hangout. Bring a project you’re working on, browse the free craft supplies, or choose from paid projects available that week. Collage Without a Cause is set up each week with magazines, scissors, glue, and supplies for creating whatever you like.",
+   "end": "2026-12-12T18:00:00-06:00",
+   "id": "87df063ab73f00bf",
+   "source": "baselocal",
+   "start": "2026-12-12T15:00:00-06:00",
+   "title": "Crafternoon Saturdays",
+   "venue": "Ladybird Trading Co."
+  },
+  {
    "_slug": "crafternoon-saturdays-c39934",
    "categories": [
     "arts"
@@ -2361,7 +2375,6 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-12T19:31:00-06:00",
    "id": "4f12bf308b7ad33c",
-   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
    "source": "ragtag",
    "start": "2026-12-12T17:40:00-06:00",
    "title": "Elsinore",
@@ -2408,7 +2421,6 @@
    "description": "It's the last Saturday before finals and fall graduation—don't miss out on the fun! Come out and watch the men’s basketball team take on Nebraska at 6:00PM! (from @fieldhousecomo on Instagram)",
    "end": "2026-12-12T20:00:00-06:00",
    "id": "8f3a4ecdfa68df5e",
-   "imageUrl": "https://comoevent.com/img/gen/0f9bb196baac4f.webp",
    "source": "instagram",
    "start": "2026-12-12T18:00:00-06:00",
    "title": "It's the last Saturday before finals and fall graduation don't miss",
@@ -2450,7 +2462,6 @@
    "description": "🐯💛 MIZ GAME DAY at THIRSTY TURTLE! 🖤 It’s GAME DAY, Tiger fans!! Mizzou takes on Nebraska TONIGHT at 6 PM! 🏀 Grab your friends, throw on your black & gold, and come watch the Tigers with us! We’ve got the drinks cold, the energy high, and the perfect spot to cheer on MIZ! 🍻 📍 Thirsty Turtle ⏰ Tip-of",
    "end": "2026-12-12T20:00:00-06:00",
    "id": "3ce2c0f14148f2ca",
-   "imageUrl": "https://comoevent.com/img/gen/e8507326afdb6d.webp",
    "source": "instagram",
    "start": "2026-12-12T18:00:00-06:00",
    "title": "Miz Game Day",
@@ -2475,11 +2486,11 @@
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-12-12-2026",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
     "https://tockify.com/the.district.cid/detail/1533/1797123600000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
    ],
    "categories": [
     "music",
@@ -2644,10 +2655,9 @@
   {
    "_slug": "she-loves-me-3411b6",
    "alsoOn": [
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html",
     "https://calendar.stephens.edu/event/she-loves-me",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/"
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-2/",
+    "https://www.voxmagazine.com/calendar/she-loves-me/event_d413578b-d1ab-4df4-9d2a-540dc74d955e.html"
    ],
    "categories": [
     "arts"
@@ -2696,8 +2706,8 @@
   {
    "_slug": "last-podcast-on-the-left-side-stories-36435d",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1539/1797123600000",
-    "https://baselocal.com/mo/columbia/events/#last-podcast-on-the-left-side-stories"
+    "https://baselocal.com/mo/columbia/events/#last-podcast-on-the-left-side-stories",
+    "https://tockify.com/the.district.cid/detail/1539/1797123600000"
    ],
    "categories": [
     "music"
@@ -2731,8 +2741,8 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1538/1797123600000",
     "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band",
+    "https://tockify.com/the.district.cid/detail/1538/1797123600000",
     "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/"
    ],
    "categories": [
@@ -2799,7 +2809,8 @@
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-13T00:00:00-06:00",
-   "title": "Dec 2026 VGC & GO League Challenge Tournaments"
+   "title": "Dec 2026 VGC & GO League Challenge Tournaments",
+   "venue": "Magelings Games"
   },
   {
    "_slug": "holiday-shopping-at-ladybird-f3d70e",
@@ -3156,9 +3167,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -3193,8 +3204,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-apartment/200031191650303",
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
+    "https://allevents.in/columbia/the-apartment/200031191650303"
    ],
    "categories": [
     "arts"
@@ -3238,8 +3249,8 @@
   {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
@@ -3256,12 +3267,12 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
     "https://tockify.com/the.district.cid/detail/1533/1797210000000"
    ],
    "categories": [
@@ -3350,8 +3361,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
    ],
    "categories": [
     "family"
@@ -3495,8 +3506,8 @@
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
     "arts",
