@@ -2579,19 +2579,15 @@
   },
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert"
-   ],
    "categories": [
     "music",
     "family"
    ],
    "category": "music",
-   "description": "MU Golden Dynamics Fall 2026 Concert",
-   "end": "2026-12-12T21:00:00-06:00",
+   "description": "The University of Missouri’s student-led show choir ensemble presents a five-song set featuring popular music, along with performances by MUGD members and guest performers. This family-friendly concert celebrates the ensemble’s creative approach to the American show choir tradition.",
+   "end": "2026-12-12T22:00:00-06:00",
    "id": "c5fcd66b00c97e2c",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/6727cb09deffc04f0d73ad6c/1793753476612-P8RC4A0ANT1Y1X4DG9KT/MUGD.png",
-   "source": "cec",
+   "source": "baselocal",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "MU Golden Dynamics Fall 2026 Concert",
    "venue": "Columbia Entertainment Company"
@@ -2843,8 +2839,7 @@
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-13T00:00:00-06:00",
-   "title": "Dec 2026 VGC & GO League Challenge Tournaments",
-   "venue": "Magelings Games"
+   "title": "Dec 2026 VGC & GO League Challenge Tournaments"
   },
   {
    "_slug": "holiday-treats-workshop-1ffebd",
@@ -3107,8 +3102,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
    ],
    "categories": [
     "family"
@@ -3169,8 +3164,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-0b7773",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -3188,9 +3183,9 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022",
     "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454022"
    ],
    "categories": [
     "sports",
@@ -3225,8 +3220,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-apartment/200031191650303",
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
+    "https://allevents.in/columbia/the-apartment/200031191650303"
    ],
    "categories": [
     "arts"
@@ -3289,10 +3284,10 @@
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
     "https://tockify.com/the.district.cid/detail/1533/1797210000000",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706"
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
    ],
    "categories": [
     "music",
@@ -3381,8 +3376,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
    ],
    "categories": [
     "family"
@@ -3525,9 +3520,9 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
     "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug"
    ],
    "categories": [
     "arts",
@@ -3623,8 +3618,8 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
     "https://tockify.com/the.district.cid/detail/1542/1797199200000",
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
@@ -3782,8 +3777,8 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
-    "https://baselocal.com/mo/columbia/events/#drew-lynch"
+    "https://baselocal.com/mo/columbia/events/#drew-lynch",
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
    ],
    "categories": [
     "arts"
