@@ -1422,7 +1422,6 @@
    "description": "Columbia Mall hosts a free pop culture showcase presented by Quad Con. Explore five decades of fandom in one place with vintage video games, comic books, toys, trading cards, artwork, and other collectibles. The event takes place during standard mall hours. Additional details will be shared on the…",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "5313d6c79e93506b",
-   "imageUrl": "https://comoevent.com/img/gen/4eba71f3626d09.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-12T10:00:00-06:00",
@@ -2937,7 +2936,6 @@
    "description": "The Columbia Reptile Expo is held at Knights of Columbus Hall in Columbia, Missouri. The listed cost ranges from $0 to $20.",
    "end": "2026-12-13T15:30:00-06:00",
    "id": "28cbbe202d3736d7",
-   "imageUrl": "https://comoevent.com/img/gen/24ce47d197f64c.webp",
    "source": "baselocal",
    "start": "2026-12-13T09:00:00-06:00",
    "title": "Columbia Reptile Expo",
@@ -3059,12 +3057,8 @@
   },
   {
    "_slug": "show-me-reptile-show-31e87a",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afb879c389bb3a290abf5c6"
-   ],
    "categories": [
-    "campus",
-    "family"
+    "campus"
    ],
    "category": "campus",
    "description": "America’s Reptile Expo. Incredible animals. Knowledgeable breeders. A community that shares your passion. Come curious, leave inspired—and find everything you need to keep with confidence.",
@@ -3073,8 +3067,7 @@
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/11/Show-Me-Reptiles-Show.png",
    "source": "visitcolumbia",
    "start": "2026-12-13T10:00:00-06:00",
-   "title": "Show Me Reptile Show",
-   "venue": "Knights of Columbus Hall"
+   "title": "Show Me Reptile Show"
   },
   {
    "_slug": "yoga-at-partner-for-better-e052b5",
@@ -3139,8 +3132,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
    ],
    "categories": [
     "family"
@@ -3231,6 +3224,20 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "lorcana-weekly-play-5a0a27",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy weekly Lorcana play at Hexagon Alley in a Standard-format session. Entry is $5.",
+   "end": "2026-12-13T16:00:00-06:00",
+   "id": "5a0a276bd4fd7a6e",
+   "source": "baselocal",
+   "start": "2026-12-13T13:00:00-06:00",
+   "title": "Lorcana Weekly Play",
+   "venue": "Hexagon Alley"
+  },
+  {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
@@ -3259,7 +3266,6 @@
    "description": "One Happy Alpha Gal Bakery is popping up at the Forum location, offering alpha gal safe treats and a chance to chat with Chrissy, the baker behind the bakery.",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "0ef8d0f15f822536",
-   "imageUrl": "https://comoevent.com/img/gen/1d08a546b2898a.webp",
    "source": "baselocal",
    "start": "2026-12-13T13:00:00-06:00",
    "title": "Pop-Up",
@@ -3291,10 +3297,23 @@
    "venue": "Flat Branch Pub & Brewing"
   },
   {
+   "_slug": "santa-pictures-at-lizzi-rocco-s-benefiting-second-chance-57b8c5",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "57b8c5132367db9d",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8yZmY4YzAyZTk3MmFkMzQ2MGY2OTJjN2M4MTQ1MmYwZTFiYmRlYmI1MGIxMWE5ZWNkOWI5NmE5NDk2Mzg4YWY2LXJpbWctdzc0Mi1oOTYwLWRjZDhmODk4LWdtaXI_dj0xNzk2ODE2NzI3.avif",
+   "source": "allevents",
+   "start": "2026-12-13T13:30:00-06:00",
+   "title": "Santa Pictures at Lizzi & Rocco's Benefiting Second Chance",
+   "venue": "Lizzi & Rocco's Natural Pet Market"
+  },
+  {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
    ],
    "categories": [
     "arts"
@@ -3307,6 +3326,29 @@
    "source": "allevents",
    "start": "2026-12-13T14:00:00-06:00",
    "title": "Afternoon Tea at the Gallery"
+  },
+  {
+   "_slug": "clara-s-nutcracker-dreams-a-missouri-christmas-presented-by-08e845",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
+   ],
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "category": "music",
+   "description": "A Missouri holiday tradition, reimagined with a full live orchestra. MOSY brings the warmth and wonder of the season to the Missouri Theatre with Clara’s Nutcracker Dreams: A Missouri Christmas, a holiday concert experience featuring classical and popular holiday music, Nutcracker-inspired storytell",
+   "end": "2026-12-13T17:00:00-06:00",
+   "id": "08e845ec5227b447",
+   "imageUrl": "https://comoevent.com/img/gen/550e8c2cc26a7a.webp",
+   "price": "$15-$59",
+   "source": "comotickets",
+   "start": "2026-12-13T14:00:00-06:00",
+   "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+   "title": "Clara's Nutcracker Dreams: A Missouri Christmas Presented by Shelter Insurance (Sunday Concert)",
+   "venue": "Missouri Theatre"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
@@ -3350,30 +3392,6 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "mosy-claras-nutcracker-dreams-a-missouri-christmas-presented-08e845",
-   "alsoOn": [
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026"
-   ],
-   "categories": [
-    "music",
-    "arts"
-   ],
-   "category": "music",
-   "description": "A Missouri holiday tradition, reimagined with full live orchestra. MOSY brings the warmth and wonder of the season to the Missouri Theatre with Clara’s Nutcracker Dreams: A Missouri Christmas, Presented by Shelter Insurance, a holiday concert experience featuring classical and popular holiday music,",
-   "end": "2026-12-13T16:00:00-06:00",
-   "id": "08e845ec5227b447",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b172485c16125e625d91103/scaled_1152.jpg",
-   "price": "$15-$59",
-   "source": "district",
-   "start": "2026-12-13T14:00:00-06:00",
-   "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-   "title": "MOSY Clara’s Nutcracker Dreams: A Missouri Christmas Presented by Shelter Insurance",
-   "venue": "Missouri Theatre"
-  },
-  {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
    "alsoOn": [
     "https://allevents.in/columbia/pat-kay-at-coopers-upstairs/200031245249632"
@@ -3394,9 +3412,9 @@
   {
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
     "https://calendar.stephens.edu/event/she-loves-me",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/"
+    "https://allevents.in/columbia/she-loves-me/100001989606160585"
    ],
    "categories": [
     "arts"
@@ -3569,8 +3587,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug"
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
     "music"
@@ -3670,8 +3688,8 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
     "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
@@ -3766,6 +3784,19 @@
    "source": "allevents",
    "start": "2026-12-13T18:00:00-06:00",
    "title": "Little Bethlehem- Interactive Nativity"
+  },
+  {
+   "_slug": "memorial-baptist-adult-choir-and-orchestra-presents-agnus-de-91338e",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "id": "91338e7df71dc676",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lNTgwMzFkODMwMjkwMzg0MzZmYjZlZjdmNDc0MWNiODY5YWZkNjk2ZmVjZmUwYWJhODYzYmE1OTJlYThlYzFlLXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NDAxMjQ0Nw.avif",
+   "source": "allevents",
+   "start": "2026-12-13T18:00:00-06:00",
+   "title": "Memorial Baptist Adult Choir and Orchestra Presents \"Agnus Dei\"",
+   "venue": "Memorial Baptist Church"
   },
   {
    "_slug": "elsinore-c0ad9b",
