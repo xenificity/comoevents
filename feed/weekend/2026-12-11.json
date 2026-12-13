@@ -2557,8 +2557,8 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
    ],
    "categories": [
     "music",
@@ -2768,19 +2768,14 @@
   },
   {
    "_slug": "last-podcast-on-the-left-side-stories-36435d",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#last-podcast-on-the-left-side-stories"
-   ],
    "categories": [
-    "music"
+    "community"
    ],
-   "category": "music",
-   "description": "with Ed Larson and Henry Zebrowski",
+   "category": "community",
+   "description": "Last Podcast On The Left: Side Stories is an event at The Blue Note in Columbia, Missouri.",
    "id": "36435dc0c077172d",
-   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/08/SideStories-TBN-Web.jpg",
-   "source": "bluenote",
+   "source": "baselocal",
    "start": "2026-12-12T20:00:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/last-podcast-on-the-left-side-columbia-missouri-12-12-2026/event/0600650B80E13F94",
    "title": "Last Podcast On The Left: Side Stories",
    "venue": "The Blue Note"
   },
@@ -2801,21 +2796,16 @@
   },
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band"
-   ],
    "categories": [
     "music"
    ],
    "category": "music",
    "description": "The Funky Butt Brass Band brings a holiday-themed brass performance to Rose Music Hall.",
    "id": "c47e900786092022",
-   "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/FunkyButt-RMH-Web.jpg",
-   "source": "bluenote",
+   "source": "baselocal",
    "start": "2026-12-12T20:00:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/funky-butt-brass-band-columbia-missouri-12-12-2026/event/060065419D37C146",
    "title": "The Funky Butt Brass Band",
-   "venue": "Rose Music Hall (Inside)"
+   "venue": "Rose Music Hall"
   },
   {
    "_slug": "club-kid-5cd765",
@@ -3146,8 +3136,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
    ],
    "categories": [
     "family"
@@ -3174,6 +3164,21 @@
    "source": "allevents",
    "start": "2026-12-13T12:00:00-06:00",
    "title": "Jingle Bells Event"
+  },
+  {
+   "_slug": "were-open-12-4pm-b1d0c9",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "We’re open 12-4pm today (Sunday). #booksbooksbooks #tbrpile #bookstack (from @yellowdogbookshop on Instagram)",
+   "end": "2026-12-13T14:00:00-06:00",
+   "id": "b1d0c99c8fd60ac6",
+   "imageUrl": "https://comoevent.com/img/gen/3315d3594230db.webp",
+   "source": "instagram",
+   "start": "2026-12-13T12:00:00-06:00",
+   "title": "We’re open 12-4pm",
+   "venue": "Yellow Dog Bookshop"
   },
   {
    "_slug": "zydecos-cajun-kitchen-f9d67c",
@@ -3227,8 +3232,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
    ],
    "categories": [
     "sports",
@@ -3308,8 +3313,8 @@
   {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
    ],
    "categories": [
     "arts"
@@ -3326,12 +3331,12 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://tockify.com/the.district.cid/detail/1533/1797210000000",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
    ],
    "categories": [
     "music",
@@ -3421,8 +3426,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
    ],
    "categories": [
     "family"
@@ -3532,6 +3537,19 @@
    "venue": "Natural Nail Care Salon"
   },
   {
+   "_slug": "sweets-songs-fundraiser-b0be09",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "b0be09e11846d2f4",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9mMzFiOTQ0YTFkNjcxZGRlMWYxODBiZmFlZDUyNTQ1ZTAwNzlhNTIxOGFiM2ZjOGRiODNiM2E3MjI3ZGJlOGQwLXJpbWctdzEyMDAtaDY3NS1kYzM4MTg1OC1nbWlyP3Y9MTc5NDY3NzE1NA.avif",
+   "source": "allevents",
+   "start": "2026-12-13T15:00:00-06:00",
+   "title": "Sweets & Songs Fundraiser",
+   "venue": "Unity Center of Columbia"
+  },
+  {
    "_slug": "the-worts-brew-club-meetup-at-itap-a2a40f",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#the-worts-brew-club-meetup-at-itap"
@@ -3552,9 +3570,9 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
     "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
     "arts",
@@ -3656,9 +3674,9 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000"
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
    ],
    "categories": [
     "music",
@@ -3677,8 +3695,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
    ],
    "categories": [
     "family"
@@ -3824,7 +3842,7 @@
    "category": "arts",
    "description": "CoMo Comedy Club Presents:",
    "id": "54c0f979bee7857f",
-   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/08/SideStories-TBN-Web.jpg",
+   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/01/DrewLynch-TBN-Web.jpg",
    "source": "bluenote",
    "start": "2026-12-13T19:00:00-06:00",
    "ticketUrl": "https://www.ticketmaster.com/drew-lynch-columbia-missouri-12-13-2026/event/0600642C91575615",

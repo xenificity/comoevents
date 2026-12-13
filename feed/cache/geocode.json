@@ -403,6 +403,11 @@
  "111f townsend hall, columbia 65211, united states": null,
  "114a ellis library university of missouri columbia missouri united states, columbia, mo": null,
  "115 s. fifth st., columbia, mo 65201": null,
+ "11505 smith hatchery rd, columbia, mo": {
+  "lat": 38.8164035,
+  "lng": -92.3836928,
+  "name": "The Beach"
+ },
  "11505 smith hatchery road, columbia, mo 65203": {
   "lat": 38.8164035,
   "lng": -92.3836928,
