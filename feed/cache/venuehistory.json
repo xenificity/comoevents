@@ -3078,11 +3078,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-13": [
-0,
-0,
-"2027-01-13"
-],
 "diy digital archiving lab|2027-01-14": [
 0,
 0,
@@ -3148,11 +3143,6 @@
 0,
 "2027-02-03"
 ],
-"friends of the columbia public library lobby book sale|2027-01-13": [
-0,
-0,
-"2027-01-13"
-],
 "friends of the columbia public library lobby book sale|2027-01-16": [
 0,
 0,
@@ -3187,6 +3177,11 @@
 0,
 0,
 "2027-02-10"
+],
+"health insurance marketplace & medicaid|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3227,6 +3222,11 @@
 0,
 0,
 "2027-02-10"
+],
+"lunch & learn: missouri's budget and funding our schools|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
 "mario party for adults of all abilities|2027-01-27": [
 0,
@@ -4514,6 +4514,11 @@
 },
 "elyer room s110 memorial union": {
 "name": "Elyer Room S110 Memorial Union",
+"photos": [],
+"prices": {}
+},
+"endwell taverna": {
+"name": "Endwell Taverna",
 "photos": [],
 "prices": {}
 },
@@ -10345,6 +10350,19 @@
 "2026-11-13"
 ]
 }
+},
+"our lady of lourdes catholic church": {
+"name": "Our Lady of Lourdes Catholic Church",
+"photos": [
+{
+"d": "2027-01-03",
+"l": "https://allevents.in/columbia/11th-annual-farewell-to-christmas-concert/200031287332827",
+"s": "AllEvents (Facebook & more)",
+"t": "11th Annual \"Farewell To Christmas\" Concert",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82ZjI4NTlmZjZlMmJlYjgzODZhMzkyZTFmZDQ0MTBmNzY5NmMwZWE1OTE1MjAwMWQ5MTdkOWU2ZmU2Yzc1NGRhLXJpbWctdzEyMDAtaDE1NTItZGMwODQ4NDgtZ21pcj92PTE3OTcxODYxNDc.avif"
+}
+],
+"prices": {}
 },
 "panera bread": {
 "name": "Panera Bread",

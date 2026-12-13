@@ -2557,8 +2557,8 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
    ],
    "categories": [
     "music",
@@ -3203,8 +3203,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-0b7773",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -3222,8 +3222,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -3258,8 +3258,7 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-apartment/200031191650303",
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
+    "https://allevents.in/columbia/the-apartment/200031191650303"
    ],
    "categories": [
     "arts"
@@ -3288,23 +3287,10 @@
    "venue": "Flat Branch Pub & Brewing"
   },
   {
-   "_slug": "santa-pictures-at-lizzi-rocco-s-benefiting-second-chance-57b8c5",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "57b8c5132367db9d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8yZmY4YzAyZTk3MmFkMzQ2MGY2OTJjN2M4MTQ1MmYwZTFiYmRlYmI1MGIxMWE5ZWNkOWI5NmE5NDk2Mzg4YWY2LXJpbWctdzc0Mi1oOTYwLWRjZDhmODk4LWdtaXI_dj0xNzk2ODE2NzI3.avif",
-   "source": "allevents",
-   "start": "2026-12-13T13:30:00-06:00",
-   "title": "Santa Pictures at Lizzi & Rocco's Benefiting Second Chance",
-   "venue": "Lizzi & Rocco's Natural Pet Market"
-  },
-  {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
@@ -3321,12 +3307,12 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
-    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
    ],
    "categories": [
     "music",
@@ -3380,9 +3366,9 @@
   {
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://calendar.stephens.edu/event/she-loves-me",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/"
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585"
    ],
    "categories": [
     "arts"
@@ -3416,8 +3402,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
    ],
    "categories": [
     "family"
@@ -3561,8 +3547,8 @@
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
-    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug"
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
     "arts",
@@ -3664,8 +3650,8 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
     "https://tockify.com/the.district.cid/detail/1542/1797199200000"
    ],
    "categories": [
@@ -3685,8 +3671,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
    ],
    "categories": [
     "family"
@@ -3823,8 +3809,8 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#drew-lynch",
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
+    "https://baselocal.com/mo/columbia/events/#drew-lynch"
    ],
    "categories": [
     "arts"
