@@ -1273,23 +1273,17 @@
   },
   {
    "_slug": "columbia-farmers-market-winter-season-4f77f9",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
-   ],
    "categories": [
     "food"
    ],
    "category": "food",
-   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
+   "description": "Explore locally produced foods and handmade goods at the winter-season market, including fresh produce, meat, eggs, cheese, honey, and artisan items. Farmers and artisans sell their own offerings, supporting the region. SNAP payments and matching benefits are accepted, and each market features live…",
    "end": "2026-12-12T12:00:00-06:00",
    "id": "4f77f9be3e0b4657",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
-   "price": "Free",
-   "source": "visitcolumbia",
+   "source": "baselocal",
    "start": "2026-12-12T09:00:00-06:00",
-   "title": "Columbia Farmers Market – Winter Season",
-   "venue": "Winter Season"
+   "title": "Columbia Farmers Market - Winter Season",
+   "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
    "_slug": "lavender-holiday-shopping-visit-us-488dcc",
@@ -1465,18 +1459,15 @@
   },
   {
    "_slug": "kidsight-vision-screening-170037",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kidsight-vision-screening"
-   ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Bring your child for a free KidSight vision screening. It only takes a few seconds, and you'll receive the result instantly. Ages 6 months and older.",
+   "description": "Children ages 6 months and older can receive a free KidSight vision screening. The screening takes only a few seconds, and results are provided instantly.",
    "end": "2026-12-12T11:30:00-06:00",
    "id": "17003725da284c87",
    "price": "Free",
-   "source": "dbrl",
+   "source": "baselocal",
    "start": "2026-12-12T10:00:00-06:00",
    "title": "KidSight Vision Screening",
    "venue": "Columbia Public Library"
@@ -1509,6 +1500,21 @@
    "start": "2026-12-12T10:00:00-06:00",
    "title": "Sing-Along Holiday Brunch at Harpo’s",
    "venue": "Harpo’s"
+  },
+  {
+   "_slug": "tryps-theater-live-at-eleven-5694a5",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "Children ages 3–8 can play games, sing, dance, and act out books in this workshop presented by TRYPS Children’s Theater, Columbia’s professional theater group for young audiences.",
+   "end": "2026-12-12T10:30:00-06:00",
+   "id": "5694a56da889824f",
+   "source": "baselocal",
+   "start": "2026-12-12T10:00:00-06:00",
+   "title": "TRYPS Theater: Live at Eleven",
+   "venue": "Columbia Public Library"
   },
   {
    "_slug": "trivia-brunch-winter-holiday-edition-with-nclusion-plus-hexa-61dd91",
@@ -1588,9 +1594,6 @@
   },
   {
    "_slug": "trivia-brunch-winter-wonderland-edition-with-nclusion-plus-h-6015f8",
-   "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/winter-wonderland-drag-trivia-brunch/"
-   ],
    "categories": [
     "nightlife",
     "family",
@@ -1600,7 +1603,6 @@
    "description": "Enjoy a family-friendly brunch featuring winter-themed trivia and drag performances hosted by Faye King, Miss Gay City of Columbia USofA 2025, with special guests Alexxa Pro, Mid-MO Pride Youth Royalty 2025, and Amazing Grace, Miss Gay St. Louis USofA 2025. Food and drinks are available for purchas…",
    "end": "2026-12-12T13:00:00-06:00",
    "id": "6015f8583d45bf08",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/884480266_1489296813073002_5332088116325631513_n.jpg",
    "source": "baselocal",
    "start": "2026-12-12T10:30:00-06:00",
    "title": "Trivia & Brunch: Winter Wonderland Edition with Nclusion Plus @Hexagon Alley (Columbia)",
@@ -1793,6 +1795,38 @@
    "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
+   "_slug": "santa-photos-033c8d",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Celebrate a holiday tradition with festive photos of your furry family members alongside Santa. A $20 photo donation supports Unchained Melodies Dog Rescue and its work rescuing, rehabilitating, and finding loving homes for dogs in need in the community.",
+   "end": "2026-12-12T14:00:00-06:00",
+   "id": "033c8ddef643baf5",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Santa Photos",
+   "venue": "Lizzi & Rocco's Natural Pet Market"
+  },
+  {
+   "_slug": "santa-at-the-kitchen-79af04",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#santas-on-his-way-free-pictures-at-the-kitchen"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Bring the family for free photos with Santa and a little extra holiday fun at The Kitchen. Check in at the host stand to receive a number, then enjoy a meal, ice skating, or games while you wait. Upcoming numbers are displayed on screens around The Kitchen, so you can see when your turn is approach…",
+   "end": "2026-12-12T16:00:00-06:00",
+   "id": "79af048789090eb4",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Santa at The Kitchen 🎅🎄",
+   "venue": "The Kitchen Grill & Games"
+  },
+  {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-f18ba3",
    "categories": [
     "community"
@@ -1917,10 +1951,6 @@
   },
   {
    "_slug": "holiday-maker-market-5e46e0",
-   "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/holiday-maker-market-presented-by-second-chance/",
-    "https://www.voxmagazine.com/calendar/holiday-maker-market-presented-by-second-chance/event_faab752c-c0db-46f9-91fa-874f5b7a247c.html"
-   ],
    "categories": [
     "family",
     "food"
@@ -1929,8 +1959,6 @@
    "description": "Browse handmade gifts and treats from local vendors while supporting Columbia Second Chance and its animal rescue work. The market will feature adoptable dogs, Santa photos for furry family members, and a holiday bake sale with homemade goodies. Proceeds will benefit Columbia Second Chance.",
    "end": "2026-12-12T16:00:00-06:00",
    "id": "5e46e0dbdde3f4ca",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/11/Holiday-Maker-Market-presented-by-Second-Chance.jpeg",
-   "price": "Free",
    "source": "baselocal",
    "start": "2026-12-12T12:00:00-06:00",
    "title": "Holiday Maker Market",
@@ -2241,18 +2269,14 @@
   },
   {
    "_slug": "drop-in-genealogy-help-fb5358",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#drop-in-genealogy-help"
-   ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Drop in for help with researching your family history. Adults.",
+   "description": "Adults can drop in for help researching their family history.",
    "end": "2026-12-12T16:30:00-06:00",
    "id": "fb5358e8a5e9543e",
-   "price": "Free",
-   "source": "dbrl",
+   "source": "baselocal",
    "start": "2026-12-12T14:30:00-06:00",
    "title": "Drop-in Genealogy Help",
    "venue": "Columbia Public Library"
@@ -2506,10 +2530,8 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
     "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
    ],
    "categories": [
     "music",
@@ -2521,7 +2543,6 @@
    "end": "2026-12-13T14:00:00-06:00",
    "id": "53758345ec37ce38",
    "imageUrl": "https://images.squarespace-cdn.com/content/v1/651b2f0288813d7ab79e7fb5/1796403985429-GVHCT4X2BIP9HJ01BI3D/CBallet+x+MOSY+Collab+Posts.png",
-   "price": "$15-$59",
    "source": "mosy",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "Clara’s Nutcracker Dreams: A Missouri Christmas, Presented by: Shelter Insurance",
@@ -2758,15 +2779,13 @@
   {
    "_slug": "the-funky-butt-brass-band-c47e90",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band",
-    "https://www.visitcolumbiamo.com/event/the-funky-butt-brass-band-rose-music-hall/"
+    "https://baselocal.com/mo/columbia/events/#the-funky-butt-brass-band"
    ],
    "categories": [
     "music"
    ],
    "category": "music",
-   "description": "Live music at Rose Music Hall",
-   "end": "2026-12-12T23:00:00-06:00",
+   "description": "The Funky Butt Brass Band brings a holiday-themed brass performance to Rose Music Hall.",
    "id": "c47e900786092022",
    "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/FunkyButt-RMH-Web.jpg",
    "source": "bluenote",
@@ -2793,8 +2812,7 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-99cfbc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy",
-    "https://thearcadedistrict.org/"
+    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy"
    ],
    "categories": [
     "arts"
@@ -3089,8 +3107,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
    ],
    "categories": [
     "family"
@@ -3207,8 +3225,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
-    "https://allevents.in/columbia/the-apartment/200031191650303"
+    "https://allevents.in/columbia/the-apartment/200031191650303",
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
    ],
    "categories": [
     "arts"
@@ -3270,11 +3288,9 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
     "https://tockify.com/the.district.cid/detail/1533/1797210000000",
     "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706"
    ],
@@ -3330,8 +3346,8 @@
   {
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
-    "https://calendar.stephens.edu/event/she-loves-me"
+    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/"
    ],
    "categories": [
     "arts"
@@ -3509,8 +3525,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
     "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
     "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
@@ -3607,9 +3623,9 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
     "https://tockify.com/the.district.cid/detail/1542/1797199200000",
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
+    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
     "music",
@@ -3628,8 +3644,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
    ],
    "categories": [
     "family"
@@ -3847,7 +3863,7 @@
   }
  ],
  "friday": "2026-12-11",
- "modified": "2026-12-12",
+ "modified": "2026-12-13",
  "picks": [
   "9f2bef8ec79c884c",
   "1df8e9313ed44dcd",
