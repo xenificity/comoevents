@@ -789,6 +789,19 @@
 ],
 "prices": {}
 },
+"back 2 basics cooking": {
+"name": "Back 2 Basics Cooking",
+"photos": [
+{
+"d": "2027-01-22",
+"l": "https://allevents.in/columbia/sushi-party/200031204473212",
+"s": "AllEvents (Facebook & more)",
+"t": "Sushi Party",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xMmY3MGViY2MyOWRlZDVkZTk1YjdmODMyNGNjZTJjYjBjMDlmNjEwN2IxYzM3MzBiODU3NzhmNGQ0YzhiNWJmLXJpbWctdzk0MC1oNzg4LWRjMzhiODQ4LWdtaXI_dj0xNzk2MzU3MTcy.avif"
+}
+],
+"prices": {}
+},
 "barnes & noble columbia mo": {
 "name": "Barnes & Noble (Columbia, MO)",
 "photos": [
@@ -3020,11 +3033,6 @@
 0,
 "2027-01-18"
 ],
-"device advice and tech help drop-in|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "device advice and tech help drop-in|2027-01-15": [
 0,
 0,
@@ -3115,11 +3123,6 @@
 0,
 "2027-01-21"
 ],
-"family and relationships research network|2027-01-12": [
-0,
-0,
-"2027-01-12"
-],
 "first thursday book discussion|2027-02-04": [
 0,
 0,
@@ -3179,6 +3182,11 @@
 0.0,
 0.0,
 "2027-01-13"
+],
+"introduction to generative ai|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3244,6 +3252,11 @@
 0,
 0,
 "2027-01-20"
+],
+"preschool story time|2027-01-12": [
+0,
+0,
+"2027-01-12"
 ],
 "preschool story time|2027-01-19": [
 0,
@@ -5883,11 +5896,6 @@
 5.0,
 "2027-02-03"
 ],
-"gundam organized play|2026-12-14": [
-5,
-5,
-"2026-12-14"
-],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -6007,6 +6015,11 @@
 5,
 5,
 "2027-02-07"
+],
+"mtg: casual commander|2026-12-14": [
+5,
+5,
+"2026-12-14"
 ],
 "mtg: casual commander|2026-12-21": [
 5.0,
@@ -6877,6 +6890,19 @@
 ]
 }
 },
+"jesse hall columbia mo united states": {
+"name": "Jesse Hall, Columbia, MO, United States",
+"photos": [
+{
+"d": "2026-12-15",
+"l": "https://allevents.in/columbia/secrets-of-jesses-dome/200031018157845",
+"s": "AllEvents (Facebook & more)",
+"t": "Secrets of Jesse’s Dome",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82OGE4YmFlMDM1NDUxZmNmM2UwZGRjMGJmMzExMmUzODRmZjIzZmExNDc1ZTk3NWQ0ZWY1Mjk5YjM5NTJkMGViLXJpbWctdzEyMDAtaDE2MDAtZGMzODQ4MTgtZ21pcj92PTE3OTQzMTU3NjU.avif"
+}
+],
+"prices": {}
+},
 "jesse hall university of missouri columbia mo 65211 united states": {
 "name": "Jesse Hall University of Missouri COLUMBIA MO 65211 United States",
 "photos": [
@@ -7310,6 +7336,19 @@
 "s": "Mizzou Calendar",
 "t": "Zero Waste Showcase and Clothing Swap",
 "u": "https://engage.missouri.edu/upload/missouri/2025/image_upload_2489335_IMG_0572jpg_10614550.jpeg"
+}
+],
+"prices": {}
+},
+"la siesta": {
+"name": "La Siesta",
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/queers-dining-out-la-siesta/200031149389644",
+"s": "AllEvents (Facebook & more)",
+"t": "Queers Dining Out @ La Siesta",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy83NDY4Njk1OWMxMjc0YzIzNWY2MGJlM2IwYzIyODdkY2ZhNzMxYTM0NDAwZmFlMjFhYzlhYzMxYmM2YjQ5MzYwLXJpbWctdzEwNDAtaDU4NS1kYzM4MzgzOC1nbWlyP3Y9MTc5NTc3MjAyNA.avif"
 }
 ],
 "prices": {}
@@ -8010,6 +8049,13 @@
 "name": "Magelings Games",
 "photos": [
 {
+"d": "2026-12-13",
+"l": "https://baselocal.com/mo/columbia/events/#dec-2026-vgc-and-go-league-challenge-tournaments",
+"s": "Base Local",
+"t": "Dec 2026 VGC & GO League Challenge Tournaments",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kODg1MWQ5Zjk5OTU4ZDk4YzhjNDEwOWU4N2I3ZGQ2OWQxOWVmMDY5ZWJmYmRjNjA5ZTU4MzY5NzQ0OWUwYjc0LXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk2MTI5MzYz.avif"
+},
+{
 "d": "2026-11-28",
 "l": "https://allevents.in/columbia/commander-for-a-cause-2/200031098478424",
 "s": "AllEvents (Facebook & more)",
@@ -8018,6 +8064,11 @@
 }
 ],
 "prices": {
+"dec 2026 vgc & go league challenge tournaments|2026-12-13": [
+0,
+0,
+"2026-12-13"
+],
 "gym leader challenge tournament nov '26|2026-11-29": [
 0.0,
 0.0,
@@ -8094,6 +8145,19 @@
 "s": "Visit Columbia",
 "t": "Mid Missouri Mahjong Classic – Meet & Greet",
 "u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/09/Mid-Missouri-Mahjong-Classic.jpg"
+}
+],
+"prices": {}
+},
+"memorial baptist church": {
+"name": "Memorial Baptist Church",
+"photos": [
+{
+"d": "2026-12-13",
+"l": "https://allevents.in/columbia/memorial-baptist-adult-choir-and-orchestra-presents-agnus-dei/200030990705227",
+"s": "AllEvents (Facebook & more)",
+"t": "Memorial Baptist Adult Choir and Orchestra Presents \"Agnus Dei\"",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lNTgwMzFkODMwMjkwMzg0MzZmYjZlZjdmNDc0MWNiODY5YWZkNjk2ZmVjZmUwYWJhODYzYmE1OTJlYThlYzFlLXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NDAxMjQ0Nw.avif"
 }
 ],
 "prices": {}
@@ -10636,6 +10700,11 @@
 ]
 }
 },
+"rabbit hole stitchery": {
+"name": "The Rabbit Hole Stitchery",
+"photos": [],
+"prices": {}
+},
 "ragtag cinema": {
 "name": "Ragtag Cinema",
 "photos": [
@@ -11688,6 +11757,19 @@
 "photos": [],
 "prices": {}
 },
+"rusk rehabilitation hospital business loop 70 west columbia mo usa": {
+"name": "Rusk Rehabilitation Hospital, Business Loop 70 West, Columbia, MO, USA",
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/amputee-support-group/200031088205703",
+"s": "AllEvents (Facebook & more)",
+"t": "Amputee Support Group",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy83OWM5NzVmOWVmNzg3ODZhOGY2ODY1ZmZjNjYzNzBjODA0YTg1NjU1ZWQxNDc4NTgwZDk3Yzc2ODQwNjBiM2M1LXJpbWctdzcyMC1oMzc4LWRjNTgzOGI4LWdtaXI_dj0xNzk1MTgyNjAz.avif"
+}
+],
+"prices": {}
+},
 "russell boulevard elementary school": {
 "name": "Russell Boulevard Elementary School",
 "photos": [
@@ -11735,6 +11817,11 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9kNzM3MjNlYzU3MGQ3YzcyYjA4ZGE5MTdjYWE0NDJiYjM3MzcwMGMxMzM5NjVhMzJhNTI1ZDFkMjU1NDMyM2NiLXJpbWctdzEyMDAtaDgwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5MzE0NDU5Mw.avif"
 }
 ],
+"prices": {}
+},
+"salvation army columbia social services": {
+"name": "The Salvation Army Columbia Social Services",
+"photos": [],
 "prices": {}
 },
 "salvation army harbor house": {
@@ -11969,6 +12056,13 @@
 "serendipity polish pottery & gallery": {
 "name": "Serendipity Polish Pottery & Gallery",
 "photos": [
+{
+"d": "2026-12-14",
+"l": "https://allevents.in/columbia/mini-competitive-league-experience/200031141884924",
+"s": "AllEvents (Facebook & more)",
+"t": "Mini Competitive League Experience",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84ZTUwMWQxYTRhMDQ3ZWYyMWY4OGExNDIyZTVmNmJmN2NiMmU3MjgyNWU4NDc0MzgyMDZmYjhkNDkxNTM4MjU0LXJpbWctdzc3NS1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk1NjkzNjQz.avif"
+},
 {
 "d": "2026-12-06",
 "l": "https://tockify.com/the.district.cid/detail/1319/1796587200000",
@@ -14804,6 +14898,11 @@
 5.0,
 5.0,
 "2027-02-03"
+],
+"tabletop miniatures game night|2027-02-10": [
+5,
+5,
+"2027-02-10"
 ],
 "traveller rpg open play|2026-11-20": [
 15.0,

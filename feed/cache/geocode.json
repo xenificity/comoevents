@@ -684,6 +684,11 @@
   "lng": -92.296934,
   "name": null
  },
+ "1801 n stadium blvd, columbia, mo": {
+  "lat": 38.9735708,
+  "lng": -92.3717027,
+  "name": "Columbia Independent School"
+ },
  "1820 market st., st. louis, mo 63103, united states": null,
  "1839 taphouse, columbia, mo": null,
  "19 s 4th street, columbia, mo": {
@@ -1235,6 +1240,11 @@
   "name": null
  },
  "3499 e broadway st, columbia, mo": null,
+ "3501 lansing ave, columbia, mo, 65203": {
+  "lat": 38.955061,
+  "lng": -92.28379,
+  "name": null
+ },
  "36 n. 9th st. columbia, mo 65201": {
   "lat": 38.9523574,
   "lng": -92.3273274,
