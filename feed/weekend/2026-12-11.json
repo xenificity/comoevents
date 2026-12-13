@@ -3126,8 +3126,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
    ],
    "categories": [
     "family"
@@ -3164,7 +3164,6 @@
    "description": "We’re open 12-4pm today (Sunday). #booksbooksbooks #tbrpile #bookstack (from @yellowdogbookshop on Instagram)",
    "end": "2026-12-13T14:00:00-06:00",
    "id": "b1d0c99c8fd60ac6",
-   "imageUrl": "https://comoevent.com/img/gen/3315d3594230db.webp",
    "source": "instagram",
    "start": "2026-12-13T12:00:00-06:00",
    "title": "We’re open 12-4pm",
@@ -3203,8 +3202,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-0b7773",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -3222,8 +3221,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
    ],
    "categories": [
     "sports",
@@ -3346,6 +3345,30 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "mosy-claras-nutcracker-dreams-a-missouri-christmas-presented-08e845",
+   "alsoOn": [
+    "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2"
+   ],
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "category": "music",
+   "description": "A Missouri holiday tradition, reimagined with full live orchestra. MOSY brings the warmth and wonder of the season to the Missouri Theatre with Clara’s Nutcracker Dreams: A Missouri Christmas, Presented by Shelter Insurance, a holiday concert experience featuring classical and popular holiday music,",
+   "end": "2026-12-13T16:00:00-06:00",
+   "id": "08e845ec5227b447",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b172485c16125e625d91103/scaled_1152.jpg",
+   "price": "$15-$59",
+   "source": "district",
+   "start": "2026-12-13T14:00:00-06:00",
+   "ticketUrl": "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
+   "title": "MOSY Clara’s Nutcracker Dreams: A Missouri Christmas Presented by Shelter Insurance",
+   "venue": "Missouri Theatre"
+  },
+  {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
    "alsoOn": [
     "https://allevents.in/columbia/pat-kay-at-coopers-upstairs/200031245249632"
@@ -3367,8 +3390,8 @@
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
     "https://calendar.stephens.edu/event/she-loves-me",
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585"
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/"
    ],
    "categories": [
     "arts"
@@ -3547,8 +3570,8 @@
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
-    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug"
    ],
    "categories": [
     "arts",
@@ -3650,8 +3673,8 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
     "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
+    "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
     "https://tockify.com/the.district.cid/detail/1542/1797199200000"
    ],
    "categories": [
@@ -3671,8 +3694,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
    ],
    "categories": [
     "family"
@@ -3736,31 +3759,6 @@
    "venue": "The Blue Note"
   },
   {
-   "_slug": "little-bethlehem-interactive-nativity-1ca47c",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "1ca47c44764a1465",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy83Mzc5ZDMyOWVhZjMwMmFiN2VlMjBiNjc2MTE4OWQxMWExYTVhN2U2ODA0YjA1ZmYzNTZkNmFkZDYxYzMyOWQ3LXJpbWctdzg1MS1oMzE1LWRjMDgzODg4LWdtaXI_dj0xNzk0OTQ0NDI1.avif",
-   "source": "allevents",
-   "start": "2026-12-13T18:00:00-06:00",
-   "title": "Little Bethlehem- Interactive Nativity"
-  },
-  {
-   "_slug": "memorial-baptist-adult-choir-and-orchestra-presents-agnus-de-91338e",
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "id": "91338e7df71dc676",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9lNTgwMzFkODMwMjkwMzg0MzZmYjZlZjdmNDc0MWNiODY5YWZkNjk2ZmVjZmUwYWJhODYzYmE1OTJlYThlYzFlLXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NDAxMjQ0Nw.avif",
-   "source": "allevents",
-   "start": "2026-12-13T18:00:00-06:00",
-   "title": "Memorial Baptist Adult Choir and Orchestra Presents \"Agnus Dei\"",
-   "venue": "Memorial Baptist Church"
-  },
-  {
    "_slug": "elsinore-c0ad9b",
    "categories": [
     "arts"
@@ -3809,8 +3807,8 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
-    "https://baselocal.com/mo/columbia/events/#drew-lynch"
+    "https://baselocal.com/mo/columbia/events/#drew-lynch",
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
    ],
    "categories": [
     "arts"

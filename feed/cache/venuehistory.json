@@ -3078,6 +3078,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-13": [
+0,
+0,
+"2027-01-13"
+],
 "diy digital archiving lab|2027-01-14": [
 0,
 0,
@@ -3143,6 +3148,11 @@
 0,
 "2027-02-03"
 ],
+"friends of the columbia public library lobby book sale|2027-01-13": [
+0,
+0,
+"2027-01-13"
+],
 "friends of the columbia public library lobby book sale|2027-01-16": [
 0,
 0,
@@ -3177,11 +3187,6 @@
 0,
 0,
 "2027-02-10"
-],
-"health insurance marketplace & medicaid|2027-01-13": [
-0,
-0,
-"2027-01-13"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3222,11 +3227,6 @@
 0,
 0,
 "2027-02-10"
-],
-"lunch & learn: missouri's budget and funding our schools|2027-01-13": [
-0,
-0,
-"2027-01-13"
 ],
 "mario party for adults of all abilities|2027-01-27": [
 0,
@@ -8647,6 +8647,13 @@
 "u": "https://calendar.missouri.edu/live/image/gid/47/width/80/height/80/crop/1/src_region/0,0,1640,924/865_FB_Event.jpg"
 },
 {
+"d": "2026-12-13",
+"l": "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+"s": "The District",
+"t": "MOSY Clara’s Nutcracker Dreams: A Missouri Christmas Presented by Shelter Insurance",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b172485c16125e625d91103/scaled_1152.jpg"
+},
+{
 "d": "2026-12-12",
 "l": "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
 "s": "Vox Magazine Calendar",
@@ -8778,13 +8785,6 @@
 "s": "Mizzou Calendar",
 "t": "University Symphony Orchestra Concert",
 "u": "https://calendar.missouri.edu/live/image/gid/27/width/80/height/80/crop/1/src_region/0,0,1920,1080/1151_10.25.26_orchestra.png"
-},
-{
-"d": "2026-10-24",
-"l": "https://calendar.missouri.edu/missouri-theatre/event/18401-the-missouri-symphony-piano-student-showcase",
-"s": "Mizzou Calendar",
-"t": "The Missouri Symphony | Piano Student Showcase",
-"u": "https://calendar.missouri.edu/live/image/gid/47/width/80/height/80/crop/1/src_region/0,0,1080,1080/784_MOSY_Piano_Showcase_Image_3.png"
 }
 ],
 "prices": {
@@ -8897,6 +8897,11 @@
 0.0,
 6.0,
 "2026-11-01"
+],
+"mosy clara’s nutcracker dreams: a missouri christmas present|2026-12-13": [
+15,
+59,
+"2026-12-13"
 ],
 "nurse blake: but did you die? comedy tour|2026-11-08": [
 29.5,
