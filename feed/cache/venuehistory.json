@@ -3078,11 +3078,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-13": [
-0,
-0,
-"2027-01-13"
-],
 "diy digital archiving lab|2027-01-14": [
 0,
 0,
@@ -3148,11 +3143,6 @@
 0,
 "2027-02-03"
 ],
-"friends of the columbia public library lobby book sale|2027-01-13": [
-0,
-0,
-"2027-01-13"
-],
 "friends of the columbia public library lobby book sale|2027-01-16": [
 0,
 0,
@@ -3187,6 +3177,11 @@
 0,
 0,
 "2027-02-10"
+],
+"health insurance marketplace & medicaid|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3227,6 +3222,11 @@
 0,
 0,
 "2027-02-10"
+],
+"lunch & learn: missouri's budget and funding our schools|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
 "mario party for adults of all abilities|2027-01-27": [
 0,
@@ -4783,6 +4783,11 @@
 0.0,
 "2027-02-04"
 ],
+"convocation #3: dr pete zambito: teens and music in the movi|2027-02-11": [
+0,
+0,
+"2027-02-11"
+],
 "convocation #9: convocation recital #1|2026-10-22": [
 0.0,
 0.0,
@@ -5901,6 +5906,11 @@
 5.0,
 "2027-02-03"
 ],
+"gundam organized play|2026-12-14": [
+5,
+5,
+"2026-12-14"
+],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -6021,11 +6031,6 @@
 5,
 "2027-02-07"
 ],
-"mtg: casual commander|2026-12-14": [
-5,
-5,
-"2026-12-14"
-],
 "mtg: casual commander|2026-12-21": [
 5.0,
 5.0,
@@ -6106,10 +6111,10 @@
 5.0,
 "2027-02-05"
 ],
-"one piece open weekly play at hexagon alley|2026-12-14": [
-5.0,
-5.0,
-"2026-12-14"
+"nerd year's eve 2026|2026-12-31": [
+6,
+10,
+"2026-12-31"
 ],
 "one piece open weekly play at hexagon alley|2026-12-21": [
 5.0,
@@ -6722,6 +6727,13 @@
 "jesse auditorium": {
 "name": "Jesse Auditorium",
 "photos": [
+{
+"d": "2026-12-13",
+"l": "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
+"s": "Mizzou Arts · University Concert Series",
+"t": "Who Brought the Humbug?",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/07/Who-Brought-the-Humbug-live-at-Jesse-Auditorium.jpg"
+},
 {
 "d": "2026-11-19",
 "l": "https://calendar.missouri.edu/concert-series/event/17535-fall-choral-union-concert",
