@@ -3078,11 +3078,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-13": [
-0,
-0,
-"2027-01-13"
-],
 "diy digital archiving lab|2027-01-14": [
 0,
 0,
@@ -3148,11 +3143,6 @@
 0,
 "2027-02-03"
 ],
-"friends of the columbia public library lobby book sale|2027-01-13": [
-0,
-0,
-"2027-01-13"
-],
 "friends of the columbia public library lobby book sale|2027-01-16": [
 0,
 0,
@@ -3187,6 +3177,11 @@
 0,
 0,
 "2027-02-10"
+],
+"health insurance marketplace & medicaid|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3227,6 +3222,11 @@
 0,
 0,
 "2027-02-10"
+],
+"lunch & learn: missouri's budget and funding our schools|2027-01-13": [
+0,
+0,
+"2027-01-13"
 ],
 "mario party for adults of all abilities|2027-01-27": [
 0,
@@ -5906,6 +5906,11 @@
 5.0,
 "2027-02-03"
 ],
+"gundam organized play|2026-12-14": [
+5,
+5,
+"2026-12-14"
+],
 "gundam organized play|2026-12-21": [
 5.0,
 5.0,
@@ -6110,11 +6115,6 @@
 6,
 10,
 "2026-12-31"
-],
-"one piece open weekly play at hexagon alley|2026-12-14": [
-5,
-5,
-"2026-12-14"
 ],
 "one piece open weekly play at hexagon alley|2026-12-21": [
 5.0,
@@ -7166,6 +7166,13 @@
 "kitchen grill and games": {
 "name": "The Kitchen Grill and Games",
 "photos": [
+{
+"d": "2026-12-13",
+"l": "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
+"s": "AllEvents (Facebook & more)",
+"t": "Santa's On His Way! FREE Pictures at The Kitchen",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy80M2NlZjczZGUzYzJlZTg4MmM0MzJiODUzZTkwZWY4ODk0ZGE0MmNmNGQwYWJhZTY2OGNmZjlkNDA4ODNhOWRlLXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyLmpwZz92PTE3OTQ4NjI4ODA.avif"
+},
 {
 "d": "2026-12-12",
 "l": "https://www.eventbrite.com/e/santas-on-his-way-free-pictures-at-the-kitchen-tickets-2004902591622",
@@ -10067,7 +10074,7 @@
 }
 },
 "north courts mizzourec": {
-"name": "North Courts- MizzouRec",
+"name": "North Courts - MizzouRec",
 "photos": [],
 "prices": {}
 },
