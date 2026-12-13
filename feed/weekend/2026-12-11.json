@@ -1286,6 +1286,20 @@
    "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
+   "_slug": "lavender-holiday-shopping-visit-us-06c8fa",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Browse locally grown and handcrafted lavender gifts, including aromatherapy, bath and body products, culinary creations, teas, sachets, and more. It is a chance to find holiday gifts and pick up something for yourself, too.",
+   "end": "2026-12-12T12:00:00-06:00",
+   "id": "06c8fa169c961a38",
+   "source": "baselocal",
+   "start": "2026-12-12T09:00:00-06:00",
+   "title": "Lavender holiday shopping! Visit us",
+   "venue": "Columbia Farmers Market"
+  },
+  {
    "_slug": "lavender-holiday-shopping-visit-us-488dcc",
    "categories": [
     "community"
@@ -1571,6 +1585,19 @@
    "description": "Take time to explore yoga poses, alignment, mental habits, and emotional responses in a class that welcomes all levels of experience. Variations are offered and encouraged. After class, you are welcome to linger, have a snack, browse the shop, or socialize before the afternoon programming begins.",
    "end": "2026-12-12T13:30:00-06:00",
    "id": "bfbf086962801b91",
+   "source": "baselocal",
+   "start": "2026-12-12T10:30:00-06:00",
+   "title": "Deep Stretch Yoga with Luna"
+  },
+  {
+   "_slug": "deep-stretch-yoga-with-luna-e705b4",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Take time to explore yoga poses, alignment, mental habits, and emotional responses in a class that welcomes all levels of experience. Variations are offered and encouraged. After class, you are welcome to linger, have a snack, browse the shop, or socialize before the afternoon programming begins.",
+   "end": "2026-12-12T13:30:00-06:00",
+   "id": "e705b42f4892cf9c",
    "source": "baselocal",
    "start": "2026-12-12T10:30:00-06:00",
    "title": "Deep Stretch Yoga with Luna"
@@ -2579,19 +2606,15 @@
   },
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert"
-   ],
    "categories": [
     "music",
     "family"
    ],
    "category": "music",
-   "description": "MU Golden Dynamics Fall 2026 Concert",
-   "end": "2026-12-12T21:00:00-06:00",
+   "description": "The University of Missouri’s student-led show choir ensemble presents a five-song set featuring popular music, along with performances by MUGD members and guest performers. This family-friendly concert celebrates the ensemble’s creative approach to the American show choir tradition.",
+   "end": "2026-12-12T22:00:00-06:00",
    "id": "c5fcd66b00c97e2c",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/6727cb09deffc04f0d73ad6c/1793753476612-P8RC4A0ANT1Y1X4DG9KT/MUGD.png",
-   "source": "cec",
+   "source": "baselocal",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "MU Golden Dynamics Fall 2026 Concert",
    "venue": "Columbia Entertainment Company"
@@ -2859,6 +2882,21 @@
    "start": "2026-12-13T00:00:00-06:00",
    "title": "Dec 2026 VGC & GO League Challenge Tournaments",
    "venue": "Magelings Games"
+  },
+  {
+   "_slug": "gather-for-good-columbia-dinner-benefit-for-faith-through-fi-0f118e",
+   "categories": [
+    "food",
+    "religious"
+   ],
+   "category": "food",
+   "id": "0f118e13d08ba7a4",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mNmJkZDkzMmQ1MWJhNWFmMmMyZDRkNjVjMzE3NmY1ZWNhYjRmNTNmZGM2MjkwMGZmOWI4YTFkYmZjZDcxY2Y4LXJpbWctdzEwODAtaDEzNTAtZGNkOGU4ZDgtZ21pci5qcGc_dj0xNzg4ODMyODY3.avif",
+   "source": "allevents",
+   "start": "2026-12-13T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Gather for Good: Columbia | Dinner Benefit for Faith Through Fire",
+   "venue": "Restaurant of the Month"
   },
   {
    "_slug": "holiday-treats-workshop-1ffebd",
@@ -3202,8 +3240,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -3238,8 +3276,8 @@
   {
    "_slug": "the-apartment-6e490b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1543/1797188400000",
-    "https://allevents.in/columbia/the-apartment/200031191650303"
+    "https://allevents.in/columbia/the-apartment/200031191650303",
+    "https://tockify.com/the.district.cid/detail/1543/1797188400000"
    ],
    "categories": [
     "arts"
@@ -3283,8 +3321,8 @@
   {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery",
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
@@ -3302,12 +3340,11 @@
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1533/1797210000000",
-    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
     "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000"
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2"
    ],
    "categories": [
     "music",
@@ -3362,7 +3399,8 @@
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
-    "https://calendar.stephens.edu/event/she-loves-me"
+    "https://calendar.stephens.edu/event/she-loves-me",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585"
    ],
    "categories": [
     "arts"
@@ -3396,8 +3434,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
    ],
    "categories": [
     "family"
@@ -3507,19 +3545,6 @@
    "venue": "Natural Nail Care Salon"
   },
   {
-   "_slug": "sweets-songs-fundraiser-b0be09",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "b0be09e11846d2f4",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9mMzFiOTQ0YTFkNjcxZGRlMWYxODBiZmFlZDUyNTQ1ZTAwNzlhNTIxOGFiM2ZjOGRiODNiM2E3MjI3ZGJlOGQwLXJpbWctdzEyMDAtaDY3NS1kYzM4MTg1OC1nbWlyP3Y9MTc5NDY3NzE1NA.avif",
-   "source": "allevents",
-   "start": "2026-12-13T15:00:00-06:00",
-   "title": "Sweets & Songs Fundraiser",
-   "venue": "Unity Center of Columbia"
-  },
-  {
    "_slug": "the-worts-brew-club-meetup-at-itap-a2a40f",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#the-worts-brew-club-meetup-at-itap"
@@ -3540,8 +3565,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
     "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
+    "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
     "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/"
    ],
    "categories": [
@@ -3562,6 +3587,9 @@
   },
   {
    "_slug": "chiefs-game-day-at-the-kitchen-21daf9",
+   "alsoOn": [
+    "https://allevents.in/columbia/chiefs-game-day-at-the-kitchen/100001999805314529"
+   ],
    "categories": [
     "community"
    ],
@@ -3593,6 +3621,9 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
+   "alsoOn": [
+    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+   ],
    "categories": [
     "community"
    ],
@@ -3638,8 +3669,8 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
     "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500"
    ],
    "categories": [
@@ -3659,8 +3690,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
    ],
    "categories": [
     "family"
@@ -3797,8 +3828,8 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#drew-lynch",
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
+    "https://baselocal.com/mo/columbia/events/#drew-lynch"
    ],
    "categories": [
     "arts"
