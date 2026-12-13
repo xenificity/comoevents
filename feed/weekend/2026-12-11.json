@@ -2557,8 +2557,8 @@
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas",
+    "https://columbiamo.macaronikid.com/events/6a83512dc591e9da7eb4ce6c_20261212"
    ],
    "categories": [
     "music",
@@ -2606,15 +2606,19 @@
   },
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#mu-golden-dynamics-fall-2026-concert"
+   ],
    "categories": [
     "music",
     "family"
    ],
    "category": "music",
-   "description": "The University of Missouri’s student-led show choir ensemble presents a five-song set featuring popular music, along with performances by MUGD members and guest performers. This family-friendly concert celebrates the ensemble’s creative approach to the American show choir tradition.",
-   "end": "2026-12-12T22:00:00-06:00",
+   "description": "MU Golden Dynamics Fall 2026 Concert",
+   "end": "2026-12-12T21:00:00-06:00",
    "id": "c5fcd66b00c97e2c",
-   "source": "baselocal",
+   "imageUrl": "https://images.squarespace-cdn.com/content/v1/6727cb09deffc04f0d73ad6c/1793753476612-P8RC4A0ANT1Y1X4DG9KT/MUGD.png",
+   "source": "cec",
    "start": "2026-12-12T19:00:00-06:00",
    "title": "MU Golden Dynamics Fall 2026 Concert",
    "venue": "Columbia Entertainment Company"
@@ -3136,8 +3140,8 @@
   {
    "_slug": "santa-s-on-his-way-free-pictures-at-the-kitchen-2064bc",
    "alsoOn": [
-    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506",
-    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235"
+    "https://columbiamo.macaronikid.com/events/6afc15177408c8b4a2e14235",
+    "https://allevents.in/columbia/santas-on-his-way-free-pictures-at-the-kitchen/100002004902218506"
    ],
    "categories": [
     "family"
@@ -3232,8 +3236,8 @@
   {
    "_slug": "mizzou-women-s-basketball-vs-saint-louis-8a164c",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-saint-louis/",
+    "https://calendar.missouri.edu/athletics/event/20563-womens-basketball-missouri-vs-saint-louis"
    ],
    "categories": [
     "sports",
@@ -3313,30 +3317,30 @@
   {
    "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "Inspired by its British roots, our afternoon tea service brings this timeless tradition to life inside the beautiful Serendipity Gallery.",
+   "description": "Inspired by British tradition, this afternoon tea experience takes place inside the Serendipity Gallery. Enjoy fine teas blended by Steep & Bloom, served with fresh scones, jam, cream, savory bites, classic finger sandwiches, and sweet treats. Each element is thoughtfully prepared for a special occ…",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "0959c4fca03db791",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9iYjY2NGQ1MTc2ZWNhYjIwNGE2YTFhMzUwZTRmMjhhMzVmMTEyNmQ5ZDZlYTUzNmQ4MjNlMTllZWMyMWQ0MmY1LXJpbWctdzEwODAtaDEzNTAtZGNjOGM4YzgtZ21pcj92PTE3OTUwNDIxMzI.avif",
-   "source": "allevents",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Afternoon-Tea-at-The-Gallery.jpg",
+   "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
    "title": "Afternoon Tea at the Gallery"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-the-missouri-s-bf058b",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
-    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2",
-    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html",
+    "https://allevents.in/columbia/claras-nutcracker-dreams-a-missouri-christmas-december-13th-concert/200030911007706",
     "/events/claras-nutcracker-dreams-a-missouri-christmas-presented-by-shelter-insurance-sunday-performance-12-13-2026",
-    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
+    "https://tockify.com/the.district.cid/detail/1533/1797210000000",
+    "https://tockify.com/the.district.cid/detail/1338/1797192000000",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas-2"
    ],
    "categories": [
     "music",
@@ -3390,8 +3394,8 @@
   {
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
-    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
+    "https://allevents.in/columbia/she-loves-me/100001989606160585",
     "https://calendar.stephens.edu/event/she-loves-me"
    ],
    "categories": [
@@ -3426,8 +3430,8 @@
   {
    "_slug": "tunes-at-two-ebd0bd",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton",
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745"
+    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
    ],
    "categories": [
     "family"
@@ -3570,8 +3574,8 @@
   {
    "_slug": "who-brought-the-humbug-52a6b2",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
     "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug",
+    "https://www.visitcolumbiamo.com/event/who-brought-the-humbug-university-concert-series-2/",
     "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/"
    ],
    "categories": [
@@ -3674,9 +3678,9 @@
   {
    "_slug": "matt-wilson-s-tree-o-8760a7",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1542/1797199200000",
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o",
     "https://allevents.in/columbia/matt-wilsons-tree-o-a-special-jazz-series-dismal-niche-holiday-treat/200031081154500",
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
+    "https://tockify.com/the.district.cid/detail/1542/1797199200000"
    ],
    "categories": [
     "music",
@@ -3729,18 +3733,17 @@
   },
   {
    "_slug": "a-musical-christmas-at-midway-locust-grove-d90488",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1a889332b9a2ddddf892c7"
-   ],
    "categories": [
     "music",
+    "religious",
     "family"
    ],
    "category": "music",
    "description": "Holiday cheer & fun for the whole family! Open to the public! We will have performances from our Midway Kids group and the choir. Sing-a-longs for…",
+   "end": "2026-12-13T18:00:00-06:00",
    "id": "d9048884ed7e827b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8yNDhkYWY4MTZiM2QyNjlhNjY5ODZiZWQ5Y2NmMWQ0NmNhYjU2MjczODU2NjliOTk4ZGNhMGE1NTZiY2JiNDVmLXJpbWctdzEyMDAtaDYwMC1kYzA4MzgyOC1nbWlyP3Y9MTc5NTI4MjMyMg.avif",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/6d6ac5cdbeed7c.webp",
+   "source": "macaronikid",
    "start": "2026-12-13T18:00:00-06:00",
    "title": "A Musical Christmas at Midway Locust Grove"
   },
