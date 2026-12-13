@@ -3033,6 +3033,11 @@
 0,
 "2027-01-18"
 ],
+"device advice and tech help drop-in|2027-01-12": [
+0,
+0,
+"2027-01-12"
+],
 "device advice and tech help drop-in|2027-01-15": [
 0,
 0,
@@ -3123,6 +3128,11 @@
 0,
 "2027-01-21"
 ],
+"family and relationships research network|2027-01-12": [
+0,
+0,
+"2027-01-12"
+],
 "first thursday book discussion|2027-02-04": [
 0,
 0,
@@ -3182,11 +3192,6 @@
 0.0,
 0.0,
 "2027-01-13"
-],
-"introduction to generative ai|2027-01-12": [
-0,
-0,
-"2027-01-12"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3252,11 +3257,6 @@
 0,
 0,
 "2027-01-20"
-],
-"preschool story time|2027-01-12": [
-0,
-0,
-"2027-01-12"
 ],
 "preschool story time|2027-01-19": [
 0,
@@ -8639,6 +8639,13 @@
 "u": "https://calendar.missouri.edu/live/image/gid/47/width/80/height/80/crop/1/src_region/0,0,1400,1400/858_12.12.26_Nutcracker.jpg"
 },
 {
+"d": "2026-12-12",
+"l": "https://www.themosy.org/calendar/clarasnutcrackerdreams",
+"s": "The Missouri Symphony",
+"t": "Clara’s Nutcracker Dreams: A Missouri Christmas, Presented by: Shelter Insurance",
+"u": "https://images.squarespace-cdn.com/content/v1/651b2f0288813d7ab79e7fb5/1796403985429-GVHCT4X2BIP9HJ01BI3D/CBallet+x+MOSY+Collab+Posts.png"
+},
+{
 "d": "2026-12-08",
 "l": "https://calendar.missouri.edu/music/event/18611-us-air-force-band-of-mid-america-spirit-of-the-season",
 "s": "Mizzou Calendar",
@@ -8763,13 +8770,6 @@
 "s": "Mizzou Calendar",
 "t": "The Missouri Symphony | Piano Student Showcase",
 "u": "https://calendar.missouri.edu/live/image/gid/47/width/80/height/80/crop/1/src_region/0,0,1080,1080/784_MOSY_Piano_Showcase_Image_3.png"
-},
-{
-"d": "2026-10-24",
-"l": "https://www.themosy.org/calendar/piano-showcase-template-3zphr-espaz",
-"s": "The Missouri Symphony",
-"t": "Piano Student Showcase",
-"u": "https://images.squarespace-cdn.com/content/v1/651b2f0288813d7ab79e7fb5/1778005518905-Q5QRRYGACFD2XPD86OWP/Piano+Student+Showcase.png"
 }
 ],
 "prices": {
@@ -8797,6 +8797,11 @@
 49.0,
 59.0,
 "2026-12-13"
+],
+"clara’s nutcracker dreams: a missouri christmas, presented b|2026-12-12": [
+15,
+59,
+"2026-12-12"
 ],
 "clara’s nutcracker dreams: a missouri christmas|2026-12-12": [
 15.0,
