@@ -251,9 +251,6 @@
   },
   {
    "_slug": "let-s-build-an-ornament-3035a0",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
-   ],
    "categories": [
     "family"
    ],
@@ -261,11 +258,10 @@
    "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/5dd0e2e7a18f2b.webp",
+   "source": "macaronikid",
    "start": "2026-12-18T17:00:00-06:00",
-   "title": "Let's Build an Ornament",
-   "venue": "Bricks & Minifigs Columbia"
+   "title": "Let's Build an Ornament"
   },
   {
    "_slug": "zumba-remi-060ad5",
@@ -526,9 +522,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
     "arts",
@@ -685,19 +681,6 @@
    "start": "2026-12-19T00:00:00-06:00",
    "timeTBD": true,
    "title": "Crafternoon"
-  },
-  {
-   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "bfbf086962801b91",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
-   "source": "allevents",
-   "start": "2026-12-19T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Deep Stretch Yoga with Luna"
   },
   {
    "_slug": "holiday-shopping-at-ladybird-f3d70e",
@@ -1065,9 +1048,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1161,7 +1144,7 @@
    ],
    "category": "community",
    "id": "71d288ccc55261c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NWJkMWViZTA0ZWQ5NGJhMDhlNWFlM2U5MWVjYTQ0YThmYTU1M2RmOThmNTU2NzAyNDM3NGViZmVlOGIyM2NjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIwMg.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
    "source": "allevents",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Visit Santa & Reindeer"
@@ -1209,9 +1192,6 @@
   },
   {
    "_slug": "tea-vinyl-e607cf",
-   "alsoOn": [
-    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
-   ],
    "categories": [
     "music"
    ],
@@ -1353,6 +1333,18 @@
    "start": "2026-12-19T23:00:00-06:00",
    "title": "Christmas Party with Santa!",
    "venue": "Bricks & Minifigs Columbia"
+  },
+  {
+   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "bfbf086962801b91",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
+   "source": "allevents",
+   "start": "2026-12-19T23:00:00-06:00",
+   "title": "Deep Stretch Yoga with Luna"
   },
   {
    "_slug": "yoga-at-partner-for-better-ddfdc7",
@@ -1517,8 +1509,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -1731,9 +1723,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
