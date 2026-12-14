@@ -684,6 +684,19 @@
 ],
 "prices": {}
 },
+"artlandish": {
+"name": "Artlandish",
+"photos": [
+{
+"d": "2026-12-17",
+"l": "https://baselocal.com/mo/columbia/events/#transparencies-the-glass-art-of-carol-mira-stoddart",
+"s": "Base Local",
+"t": "Transparencies: The Glass Art of Carol Mira Stoddart",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81OWFhNDJkYWUwMTNkMDg0OTM2MGI2MDk0M2ZiNDA5ZTJmOWZjNzQyMWMzZGNkNTkyZmM4ODEzNDY0NzJkYTljLXJpbWctdzEyMDAtaDc3Ni1kYzI4MjgzOC1nbWlyP3Y9MTc5NjA1OTE2Mg.avif"
+}
+],
+"prices": {}
+},
 "artlandish gallery": {
 "name": "Artlandish Gallery",
 "photos": [
@@ -1241,6 +1254,11 @@
 }
 ],
 "prices": {
+"blind boone piano concert: a missouri noël by landlocked ope|2026-12-17": [
+0,
+0,
+"2026-12-17"
+],
 "free family event - gather & give thanks|2026-11-14": [
 0.0,
 0.0,
@@ -1519,6 +1537,19 @@
 ]
 }
 },
+"broadway hotel": {
+"name": "The Broadway Hotel",
+"photos": [
+{
+"d": "2026-12-13",
+"l": "https://tockify.com/the.district.cid/detail/1542/1797199200000",
+"s": "The District",
+"t": "Matt Wilson's \"Tree-O\" - A Special Jazz Series Dismal Niche Holiday Treat",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b17372ac16125e6259ee672/scaled_1152.jpg"
+}
+],
+"prices": {}
+},
 "broadway hotel a doubletree by hilton": {
 "name": "The Broadway Hotel - A Doubletree By Hilton",
 "photos": [],
@@ -1602,6 +1633,11 @@
 0.0,
 0.0,
 "2026-12-10"
+],
+"dj trivia thursdays @ burnt barrel brewery & distillery (lak|2026-12-17": [
+0,
+0,
+"2026-12-17"
 ]
 }
 },
@@ -1712,6 +1748,11 @@
 0.0,
 0.0,
 "2026-12-09"
+],
+"geeks who drink trivia at cafe b|2026-12-16": [
+0,
+0,
+"2026-12-16"
 ],
 "geeks who drink trivia at café berlin|2026-11-18": [
 0.0,
@@ -2723,6 +2764,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Christmas Eve at Garden City",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83MmRmM2Q4Y2I2ZDM4N2QzNjY2MzE4Y2FjMWRiMWNjN2VkZWMxNzZiYWIwODU2OWE1ODhmMDhhODYwOWE3ZTliLXJpbWctdzk2MC1oNTQwLWRjZjhlOGQ4LWdtaXI_dj0xNzk1OTIzMjEz.avif"
+},
+{
+"d": "2026-12-14",
+"l": "https://baselocal.com/mo/columbia/events/#boys-middle-school-basketball-game",
+"s": "Base Local",
+"t": "Boys Middle School Basketball Game",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvOTA5Nzc2NDBmNDU1ZWIwZDQyNzczNDU2MjI4OTE2ZjA0MWYzZmZiOTg5ODFjNTQ5NzVhYmYzMjM3NTcxNGJlNC1yaW1nLXcxMjAwLWg2MjctZGNmOGY4ZjgtZ21pcj92PTE3OTQ5NDQ0MjI.avif"
 }
 ],
 "prices": {}
@@ -3078,6 +3126,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-13": [
+0,
+0,
+"2027-01-13"
+],
 "diy digital archiving lab|2027-01-14": [
 0,
 0,
@@ -3143,6 +3196,11 @@
 0,
 "2027-02-03"
 ],
+"friends of the columbia public library lobby book sale|2027-01-13": [
+0,
+0,
+"2027-01-13"
+],
 "friends of the columbia public library lobby book sale|2027-01-16": [
 0,
 0,
@@ -3177,11 +3235,6 @@
 0,
 0,
 "2027-02-10"
-],
-"health insurance marketplace & medicaid|2027-01-13": [
-0,
-0,
-"2027-01-13"
 ],
 "is your child on track?|2027-01-16": [
 0,
@@ -3222,11 +3275,6 @@
 0,
 0,
 "2027-02-10"
-],
-"lunch & learn: missouri's budget and funding our schools|2027-01-13": [
-0,
-0,
-"2027-01-13"
 ],
 "mario party for adults of all abilities|2027-01-27": [
 0,
@@ -5717,6 +5765,11 @@
 40.0,
 "2026-11-28"
 ],
+"intuitive tarot readings w/ aubrey turner|2026-12-17": [
+40,
+40,
+"2026-12-17"
+],
 "intuitive tarot readings|2026-11-28": [
 40.0,
 40.0,
@@ -5905,11 +5958,6 @@
 5.0,
 5.0,
 "2027-02-03"
-],
-"gundam organized play|2026-12-14": [
-5,
-5,
-"2026-12-14"
 ],
 "gundam organized play|2026-12-21": [
 5.0,
@@ -6200,6 +6248,11 @@
 5.0,
 5.0,
 "2027-02-04"
+],
+"riftbound nexus night: organized play|2027-02-11": [
+5,
+5,
+"2027-02-11"
 ],
 "star wars unlimited: weekly play: premiere format|2026-12-19": [
 5.0,
@@ -6795,6 +6848,13 @@
 "jesse hall": {
 "name": "Jesse Hall",
 "photos": [
+{
+"d": "2026-12-15",
+"l": "https://baselocal.com/mo/columbia/events/#secrets-of-jesses-dome",
+"s": "Base Local",
+"t": "Secrets of Jesse’s Dome",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82OGE4YmFlMDM1NDUxZmNmM2UwZGRjMGJmMzExMmUzODRmZjIzZmExNDc1ZTk3NWQ0ZWY1Mjk5YjM5NTJkMGViLXJpbWctdzEyMDAtaDE2MDAtZGMzODQ4MTgtZ21pcj92PTE3OTQzMTU3NjU.avif"
+},
 {
 "d": "2026-12-04",
 "l": "https://calendar.missouri.edu/kinder/event/18621-the-watchdog-effect-how-the-news-shapes-state-and",
@@ -7430,6 +7490,13 @@
 "name": "Ladybird Trading Co.",
 "photos": [
 {
+"d": "2026-12-16",
+"l": "https://baselocal.com/mo/columbia/events/#not-your-mamas-paint-and-sip",
+"s": "Base Local",
+"t": "(Not Your Mama's) Paint and Sip",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82ZDAzNzNhNjEwNzA5NDc0Mzc2YWQ0YzBmMWQ5YWVlMDhkM2Q3NGEyMGE1ZjM5OTU5ODAyYTIyNGE2MTQ4YmMyLXJpbWctdzEyMDAtaDY3Ni1kY2E4YzgzOC1nbWlyP3Y9MTc5NTU5Nzk0NQ.avif"
+},
+{
 "d": "2026-12-11",
 "l": "https://baselocal.com/mo/columbia/events/#boombox-bingo",
 "s": "Base Local",
@@ -7480,10 +7547,20 @@
 }
 ],
 "prices": {
+"(not your mama's) paint and sip|2026-12-16": [
+0,
+0,
+"2026-12-16"
+],
 "boombox bingo|2026-12-11": [
 0.0,
 0.0,
 "2026-12-11"
+],
+"collage without a cause|2026-12-13": [
+8,
+8,
+"2026-12-13"
 ],
 "open crafting @ ladybird trading co!|2026-11-25": [
 0.0,
@@ -7600,6 +7677,13 @@
 "lees asian market c": {
 "name": "Lee's Asian Market C",
 "photos": [
+{
+"d": "2026-12-21",
+"l": "https://allevents.in/columbia/bountiful-baskets-contribute-by-tuesday-10pm-for-a-saturday-9-15-am-pickup/200031059298341",
+"s": "AllEvents (Facebook & more)",
+"t": "Bountiful Baskets Contribute by Tuesday, 10PM for a Saturday @ 9:15 am pickup",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zMDYyMjQyYjM0YzRmZjI2YjJiNGJmODUxODI3Njk2ZGMyNDdlNGIzZjg3ZTc5Y2IwMTA4ZmI2OGQ0ZDg3NGY1LXJpbWctdzk2MC1oNjg1LWRjZjhlOGQ4LWdtaXI_dj0xNzk0ODYyMTIw.avif"
+},
 {
 "d": "2026-12-07",
 "l": "https://tockify.com/the.district.cid/detail/1511/1796652000000",
@@ -11816,7 +11900,15 @@
 },
 "rusk rehabilitation hospital": {
 "name": "Rusk Rehabilitation Hospital",
-"photos": [],
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://baselocal.com/mo/columbia/events/#amputee-support-group",
+"s": "Base Local",
+"t": "Amputee Support Group",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy83OWM5NzVmOWVmNzg3ODZhOGY2ODY1ZmZjNjYzNzBjODA0YTg1NjU1ZWQxNDc4NTgwZDk3Yzc2ODQwNjBiM2M1LXJpbWctdzcyMC1oMzc4LWRjNTgzOGI4LWdtaXI_dj0xNzk1MTgyNjAz.avif"
+}
+],
 "prices": {}
 },
 "rusk rehabilitation hospital business loop 70 west columbia mo usa": {
@@ -12119,11 +12211,25 @@
 "name": "Serendipity Polish Pottery & Gallery",
 "photos": [
 {
+"d": "2027-01-29",
+"l": "https://allevents.in/columbia/speed-mahjong-with-mahj-mates/200031263030941",
+"s": "AllEvents (Facebook & more)",
+"t": "Speed Mahjong with Mahj Mates",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iMTZhMjM2YjQ4ZGY2ZWJiNGQ1Yzc3OTAwNDc2Yjg5NThmZGYxMzNkMmZjNjE1Y2U1YWI4MThhN2Q3MDlhMmJiLXJpbWctdzExMjItaDE0MDItZGNmOGY4ZjgtZ21pcj92PTE3OTY5MDQ1MjE.avif"
+},
+{
 "d": "2026-12-14",
 "l": "https://allevents.in/columbia/mini-competitive-league-experience/200031141884924",
 "s": "AllEvents (Facebook & more)",
 "t": "Mini Competitive League Experience",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84ZTUwMWQxYTRhMDQ3ZWYyMWY4OGExNDIyZTVmNmJmN2NiMmU3MjgyNWU4NDc0MzgyMDZmYjhkNDkxNTM4MjU0LXJpbWctdzc3NS1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk1NjkzNjQz.avif"
+},
+{
+"d": "2026-12-13",
+"l": "https://baselocal.com/mo/columbia/events/#afternoon-tea",
+"s": "Base Local",
+"t": "Afternoon Tea",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Afternoon-Tea-at-The-Gallery.jpg"
 },
 {
 "d": "2026-12-06",
@@ -12417,7 +12523,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9hNGI0YTZlZjdmYmE4ZmYzMGM1OTM1ZGVlYTVmOTBlYjkxNDc4MWRjZWYxZWI4ZDI1NWUwMGZjOTg4ZjA4NmUwLXJpbWctdzEyMDAtaDE1MjEtZGNmOGY4ZjgtZ21pci5qcGc_dj0xNzkyMTYzNzY4.avif"
 }
 ],
-"prices": {}
+"prices": {
+"paint the town|2026-12-15": [
+35,
+35,
+"2026-12-15"
+]
+}
 },
 "shanthi mandir": {
 "name": "Shanthi Mandir",
@@ -13695,6 +13807,13 @@
 "name": "Talking Horse Productions",
 "photos": [
 {
+"d": "2026-12-17",
+"l": "https://tockify.com/the.district.cid/detail/1518/1797555600000",
+"s": "The District",
+"t": "The Lion in Winter",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg"
+},
+{
 "d": "2026-12-10",
 "l": "https://events.ticketleap.com/events/talkinghorse/the-lion-in-winter",
 "s": "Talking Horse Productions",
@@ -14819,6 +14938,11 @@
 5.0,
 5.0,
 "2027-02-04"
+],
+"card game social|2027-02-11": [
+5,
+5,
+"2027-02-11"
 ],
 "mtg commander night|2026-11-17": [
 5.0,

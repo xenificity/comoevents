@@ -2555,9 +2555,6 @@
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#claras-nutcracker-dreams-a-missouri-christmas"
-   ],
    "categories": [
     "music",
     "family"
@@ -2854,16 +2851,12 @@
   },
   {
    "_slug": "dec-2026-vgc-go-league-challenge-tournaments-6aab34",
-   "alsoOn": [
-    "https://allevents.in/columbia/dec-2026-vgc-and-go-league-challenge-tournaments/200031183557924"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "The Columbia Pokémon League hosts a VGC and GO League Challenge tournament double header, featuring a best-of-three Swiss VGC tournament in Regulation M-B format and a double-elimination GO tournament in Great League format. Participants must provide their own device for GO and a Nintendo Switch sy…",
    "id": "6aab340bc74aebb5",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kODg1MWQ5Zjk5OTU4ZDk4YzhjNDEwOWU4N2I3ZGQ2OWQxOWVmMDY5ZWJmYmRjNjA5ZTU4MzY5NzQ0OWUwYjc0LXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk2MTI5MzYz.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-13T00:00:00-06:00",
@@ -3279,6 +3272,19 @@
    "title": "The Apartment"
   },
   {
+   "_slug": "the-apartment-ragtag-ece4f8",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Office clerk C.C. Baxter hopes to advance his career by letting company executives use his apartment for affairs. His plans take a painful turn when he discovers that his boss is involved with Miss Kubelik, the woman he has admired from afar. After the boss ends the relationship, Miss Kubelik attem…",
+   "end": "2026-12-13T13:00:00-06:00",
+   "id": "ece4f87ef1432a62",
+   "source": "baselocal",
+   "start": "2026-12-13T13:00:00-06:00",
+   "title": "The Apartment @Ragtag"
+  },
+  {
    "_slug": "the-worts-holiday-pub-crawl-ef4a67",
    "categories": [
     "nightlife"
@@ -3305,22 +3311,22 @@
    "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
-   "_slug": "afternoon-tea-at-the-gallery-0959c4",
+   "_slug": "afternoon-tea-0959c4",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/",
-    "https://baselocal.com/mo/columbia/events/#afternoon-tea-at-the-gallery"
+    "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "Inspired by its British roots, our afternoon tea service brings this timeless tradition to life inside the beautiful Serendipity Gallery.",
+   "description": "Inspired by British tradition, this afternoon tea experience takes place inside the Serendipity Gallery. Enjoy fine teas blended by Steep & Bloom, served with fresh scones, jam, cream, savory bites, classic finger sandwiches, and sweet treats. Each element is thoughtfully prepared for a special occ…",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "0959c4fca03db791",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9iYjY2NGQ1MTc2ZWNhYjIwNGE2YTFhMzUwZTRmMjhhMzVmMTEyNmQ5ZDZlYTUzNmQ4MjNlMTllZWMyMWQ0MmY1LXJpbWctdzEwODAtaDEzNTAtZGNjOGM4YzgtZ21pcj92PTE3OTUwNDIxMzI.avif",
-   "source": "allevents",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Afternoon-Tea-at-The-Gallery.jpg",
+   "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
-   "title": "Afternoon Tea at the Gallery"
+   "title": "Afternoon Tea",
+   "venue": "Serendipity Polish Pottery & Gallery"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-08e845",
@@ -3385,9 +3391,6 @@
   },
   {
    "_slug": "pat-kay-upstairs-at-coopers-e8705c",
-   "alsoOn": [
-    "https://allevents.in/columbia/pat-kay-at-coopers-upstairs/200031245249632"
-   ],
    "categories": [
     "music"
    ],
@@ -3404,8 +3407,7 @@
   {
    "_slug": "she-loves-me-abf0b0",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/",
-    "https://allevents.in/columbia/she-loves-me/100001989606160585"
+    "https://www.visitcolumbiamo.com/event/she-loves-me-conservatory-for-the-performing-arts-at-stephens-3/"
    ],
    "categories": [
     "arts"
@@ -3437,10 +3439,9 @@
    "title": "The Lion in Winter"
   },
   {
-   "_slug": "tunes-at-two-ebd0bd",
+   "_slug": "tunes-at-two-1b800d",
    "alsoOn": [
-    "https://allevents.in/columbia/tunes-at-two-banastre-tarleton/200031149389745",
-    "https://baselocal.com/mo/columbia/events/#tunes-at-two-banastre-tarleton"
+    "https://baselocal.com/mo/columbia/events/#tunes-at-two-pack-matthews"
    ],
    "categories": [
     "family"
@@ -3448,8 +3449,7 @@
    "category": "family",
    "description": "Local musicians provide a musical backdrop at the Columbia Public Library on the second Sunday of every month. This month we enjoy pianist Banastre Tarleton who plays Americana music. Adults, teens, school-age children.",
    "end": "2026-12-13T15:00:00-06:00",
-   "id": "ebd0bd4662ffdd7c",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zYTMxNzNiMjU1Mjk5ODU5Nzg1YTM3OTZiY2E2M2UzODFiNTZhYzlhNWRmM2U4MzYyNWNlMjE5OGQ4ZjQzZWY3LXJpbWctdzEyMDAtaDYyOC1kYzA4MDgwOC1nbWlyP3Y9MTc5NTc3MjAyNA.avif",
+   "id": "1b800d77194c8649",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-13T14:00:00-06:00",
@@ -3457,18 +3457,17 @@
    "venue": "Columbia Public Library"
   },
   {
-   "_slug": "tunes-at-two-pack-matthews-1b800d",
+   "_slug": "tunes-at-two-banastre-tarleton-ebd0bd",
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Local musicians provide a musical backdrop at the Columbia Public Library. This month features pianist Banastre Tarleton performing Americana music. The program is for adults, teens, and school-age children.",
+   "description": "Enjoy a musical performance by pianist Banastre Tarleton, who plays Americana music. Local musicians provide a musical backdrop at the Columbia Public Library as part of a monthly program for adults, teens, and school-age children.",
    "end": "2026-12-13T15:00:00-06:00",
-   "id": "1b800d77194c8649",
-   "price": "Free",
+   "id": "ebd0bd4662ffdd7c",
    "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
-   "title": "Tunes at Two: Pack Matthews",
+   "title": "Tunes at Two: Banastre Tarleton",
    "venue": "Columbia Public Library"
   },
   {
@@ -3503,7 +3502,6 @@
    "category": "community",
    "end": "2026-12-13T17:30:00-06:00",
    "id": "1fb1c7320d93edb0",
-   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
    "source": "divebar",
    "start": "2026-12-13T14:30:00-06:00",
    "title": "Sunday Bingo",
@@ -3511,18 +3509,14 @@
   },
   {
    "_slug": "collage-without-a-cause-f16842",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
+   "description": "Enjoy a relaxed collage-making session by cutting up magazines, gluing materials together, and seeing what takes shape. Supplies are included, and you are welcome to bring magazines, photos, paper, stickers, or other materials you would like to use. The cost is $8.",
    "end": "2026-12-13T18:00:00-06:00",
    "id": "f16842dfee5b5dfa",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-13T15:00:00-06:00",
    "title": "Collage Without a Cause",
    "venue": "Ladybird Trading Co."
@@ -3591,10 +3585,25 @@
    "venue": "Jesse Auditorium"
   },
   {
-   "_slug": "chiefs-game-day-at-the-kitchen-21daf9",
+   "_slug": "who-brought-the-humbug-university-concert-series-0220e2",
    "alsoOn": [
-    "https://allevents.in/columbia/chiefs-game-day-at-the-kitchen/100001999805314529"
+    "https://baselocal.com/mo/columbia/events/#who-brought-the-humbug"
    ],
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "The show takes place at an ugly sweater party filled with joyful singers, incredible tap dancers , and high-energy musicians. The interactive fun kicks off with a sleigh ride of swingin’ holiday mash-ups. Things get wild when Santa raps to Rudolph over horn-band funk, Frosty tap dances to a groove, ",
+   "end": "2026-12-13T17:00:00-06:00",
+   "id": "0220e279883c30c3",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/07/Who-Brought-the-Humbug-live-at-Jesse-Auditorium.jpg",
+   "source": "visitcolumbia",
+   "start": "2026-12-13T15:00:00-06:00",
+   "title": "Who Brought the Humbug? – University Concert Series",
+   "venue": "University Concert Series"
+  },
+  {
+   "_slug": "chiefs-game-day-at-the-kitchen-21daf9",
    "categories": [
     "community"
    ],
@@ -3625,16 +3634,33 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "super-smash-bros-tournament-e47027",
+   "_slug": "matt-wilson-s-tree-o-a-special-jazz-series-dismal-niche-holi-956ad5",
    "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+    "https://www.wealwaysswing.org/season/2026-2027/event.php?id=219",
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
    ],
+   "categories": [
+    "music",
+    "nightlife"
+   ],
+   "category": "music",
+   "description": "Join the Jazz Series & Dismal Niche for a special holiday Left Field fundraiser featuring Matt Wilson's \"Tree-O\" in the Elevation Ballroom at The Broadway Hotel! Doors open at 4pm, concert starts at 5pm. Complimentary hors d'oeuvre and cash bar. Don't miss the BIG holiday fun!",
+   "end": "2026-12-13T19:00:00-06:00",
+   "id": "956ad5069142adee",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b17372ac16125e6259ee672/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-13T16:00:00-06:00",
+   "title": "Matt Wilson's \"Tree-O\" - A Special Jazz Series Dismal Niche Holiday Treat",
+   "venue": "The Broadway Hotel"
+  },
+  {
+   "_slug": "super-smash-bros-tournament-e47027",
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "FREE Smash Bros Ultimate Tournament hosted at The Kitchen Grill & Games. Prizes to the top 4 winners. Sundays at 4:00pm",
-   "end": "2026-12-13T18:00:00-06:00",
+   "end": "2026-12-20T00:00:00-06:00",
    "id": "e47027247d911c2e",
    "imageUrl": "https://cdn.evbuc.com/images/1006203893/2276365863483/1/original.20250410-200503",
    "source": "eventbrite",
@@ -3695,8 +3721,9 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726",
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
+    "https://baselocal.com/mo/columbia/events/#kitten-yoga-at-skylark-bookshop",
+    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
    ],
    "categories": [
     "family"
@@ -3729,18 +3756,16 @@
   },
   {
    "_slug": "a-musical-christmas-at-midway-locust-grove-d90488",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b1a889332b9a2ddddf892c7"
-   ],
    "categories": [
     "music",
+    "religious",
     "family"
    ],
    "category": "music",
    "description": "Holiday cheer & fun for the whole family! Open to the public! We will have performances from our Midway Kids group and the choir. Sing-a-longs for…",
+   "end": "2026-12-13T18:00:00-06:00",
    "id": "d9048884ed7e827b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8yNDhkYWY4MTZiM2QyNjlhNjY5ODZiZWQ5Y2NmMWQ0NmNhYjU2MjczODU2NjliOTk4ZGNhMGE1NTZiY2JiNDVmLXJpbWctdzEyMDAtaDYwMC1kYzA4MzgyOC1nbWlyP3Y9MTc5NTI4MjMyMg.avif",
-   "source": "allevents",
+   "source": "macaronikid",
    "start": "2026-12-13T18:00:00-06:00",
    "title": "A Musical Christmas at Midway Locust Grove"
   },
@@ -3801,16 +3826,13 @@
   },
   {
    "_slug": "annual-christmas-concert-dfef9c",
-   "alsoOn": [
-    "https://allevents.in/columbia/annual-christmas-concert/200031124584507"
-   ],
    "categories": [
     "music"
    ],
    "category": "music",
    "description": "Enjoy a Christmas concert featuring the Liberty Belles, Judy Todd, Ambassadors of Grace, Jeremy Polston, and The Formans. Admission is free.",
    "id": "dfef9c7404f528ca",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8yMzM1ZDBhM2U4YjFmOTUzYTFiYmNmYzFhMzQ5YTU4MGJiNjQ5YzViNDQyNzQzYTJhNTZjYTkzMDJjZTBjMGQ3LXJpbWctdzk2MC1oNjQwLWRjZjhlOGQ4LWdtaXI_dj0xNzk1NTkyMDQ3.avif",
+   "imageUrl": "https://comoevent.com/img/gen/d167d658a04162.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-13T19:00:00-06:00",

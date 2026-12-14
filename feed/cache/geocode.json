@@ -490,6 +490,7 @@
   "lng": -92.3372463,
   "name": "B&B Bagel Company"
  },
+ "124 e nifong ste g, columbia, mo": null,
  "12847 w hwy bb, rocheport, mo 65279": null,
  "12847 w hwy bb, rocheport, mo 65279 rocheport, mo 65279": null,
  "13 south 9th st, columbia, mo": {
@@ -964,6 +965,11 @@
   "name": "Columbia Mall"
  },
  "2300 bernadette drive, columbia, mo 65203 columbia, mo 65203": null,
+ "2410 parker st, columbia, mo": {
+  "lat": 38.9756496,
+  "lng": -92.3120025,
+  "name": null
+ },
  "25 conley rd., columbia, mo": {
   "lat": 38.9498399,
   "lng": -92.2964249,
@@ -1389,6 +1395,11 @@
   "lng": -92.3386135,
   "name": null
  },
+ "3911 peachtree dr, columbia, mo": {
+  "lat": 38.9061,
+  "lng": -92.3371092,
+  "name": "Shakespeare's Pizza South"
+ },
  "3m flat branch-hinkson creek wetlands, columbia, mo": {
   "lat": 38.9271845,
   "lng": -92.3609224,
@@ -1506,8 +1517,18 @@
   "lng": -92.3415535,
   "name": "Formula Salon"
  },
+ "4607 john garry dr, columbia, mo": {
+  "lat": 38.8998144,
+  "lng": -92.3407895,
+  "name": null
+ },
  "4747 e elk park dr, columbia, mo": null,
  "4747 e elk park dr, columbia, mo 65201": null,
+ "4840 rangeline st, columbia, mo": {
+  "lat": 38.9678916,
+  "lng": -92.3281738,
+  "name": null
+ },
  "4840 rangeline st., columbia": {
   "lat": 38.9678916,
   "lng": -92.3281738,
@@ -2029,6 +2050,11 @@
  "anheuserbusch auditorium, columbia, mo": null,
  "art & antiques and blacksmith shop, columbia, mo": null,
  "art off the trail, columbia, mo": null,
+ "artlandish, columbia, mo": {
+  "lat": 38.9527516,
+  "lng": -92.3257335,
+  "name": "Artlandish Gallery"
+ },
  "arts amp science building room 113  university of missouri columbia missouri united states, columbia, mo": null,
  "arts and science, columbia, mo": {
   "lat": 38.9435496,
@@ -2655,6 +2681,7 @@
   "lng": -92.3277705,
   "name": "The Mud Room"
  },
+ "the rabbit hole stitchery, columbia, mo": null,
  "the reflector 201 townsend hall university of missouri columbia missouri united states, columbia, mo": null,
  "the reflector townsend hall, columbia, mo": null,
  "the reflector, columbia, mo": null,
