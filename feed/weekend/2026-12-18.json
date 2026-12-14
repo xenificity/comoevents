@@ -1,0 +1,1816 @@
+{
+ "events": [
+  {
+   "_slug": "boombox-bingo-e32871",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "e328716bd975af2c",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84N2RlYTk5MjkyMzE1NGRiN2FkNmM5ZGM3YWQ5ZTIxZDEzNGU2OTQ2NDExNzU4N2ExYzM4NzI0NzZkZWNiNmY2LXJpbWctdzEyMDAtaDY3Ni1kY2Y4NDhhOC1nbWlyP3Y9MTc5NTYwNzc1OA.avif",
+   "source": "allevents",
+   "start": "2026-12-18T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Boombox Bingo"
+  },
+  {
+   "_slug": "commencement-weekend-fall-2026-2df90d",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "id": "2df90d13f07cce93",
+   "imageUrl": "https://comoevent.com/img/gen/f8861cb22449d3.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T00:00:00-06:00",
+   "title": "Commencement Weekend, Fall 2026"
+  },
+  {
+   "_slug": "fall-2026-semester-ends-f46b29",
+   "alsoOn": [
+    "https://calendar.missouri.edu/live/events/15835-second-8-week-session-ends-fall-2026"
+   ],
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "id": "f46b29ff97f04dd2",
+   "imageUrl": "https://comoevent.com/img/gen/d9c43dbe7bd7a3.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T00:00:00-06:00",
+   "title": "Fall 2026 semester ends"
+  },
+  {
+   "_slug": "final-examinations-end-fall-2026-411a52",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "id": "411a520b044c50d5",
+   "imageUrl": "https://comoevent.com/img/gen/e885af3bc39467.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T00:00:00-06:00",
+   "title": "Final Examinations end, Fall 2026"
+  },
+  {
+   "_slug": "creative-morning-presents-a-vintage-christmas-craft-morning-a1929b",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "https://creativemornings.com/cities/cou",
+   "end": "2026-12-18T10:00:00-06:00",
+   "id": "a1929bde9ea49b0c",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b171d70c16125e6258ce570/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T08:00:00-06:00",
+   "title": "Creative Morning Presents: A vintage Christmas craft morning for December’s theme: Gönül"
+  },
+  {
+   "_slug": "passport-walk-in-hours-93ef76",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "end": "2026-12-18T11:30:00-06:00",
+   "id": "93ef76c4a180f665",
+   "imageUrl": "https://comoevent.com/img/gen/ebfa65538b6d93.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T08:30:00-06:00",
+   "title": "Passport Walk-in Hours",
+   "venue": "Memorial Student Union"
+  },
+  {
+   "_slug": "naval-rotc-fall-commissioning-ceremony-bdd8d7",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "end": "2026-12-18T11:00:00-06:00",
+   "id": "bdd8d7a47f515e34",
+   "imageUrl": "https://comoevent.com/img/gen/d16e42a1dc3462.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T09:00:00-06:00",
+   "title": "Naval ROTC Fall Commissioning Ceremony",
+   "venue": "Memorial Student Union"
+  },
+  {
+   "_slug": "international-student-workshop-optional-practical-training-2be1a5",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "end": "2026-12-18T10:30:00-06:00",
+   "id": "2be1a5a3a3ea2a91",
+   "imageUrl": "https://comoevent.com/img/gen/3bf6eaaa3c1907.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T09:30:00-06:00",
+   "title": "International Student Workshop: Optional Practical Training",
+   "venue": "Memorial Student Union"
+  },
+  {
+   "_slug": "lakshmi-abhishekam-10d7f4",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-18T10:30:00-06:00",
+   "id": "10d7f4b2b75bf950",
+   "imageUrl": "https://comoevent.com/img/gen/73166460077eb9.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-18T09:30:00-06:00",
+   "title": "Lakshmi Abhishekam",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "passport-application-walk-in-hours-6b46de",
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "end": "2026-12-18T12:30:00-06:00",
+   "id": "6b46de1ab1bbe1ab",
+   "imageUrl": "https://comoevent.com/img/gen/ab25da755780fc.webp",
+   "source": "mizzou",
+   "start": "2026-12-18T09:30:00-06:00",
+   "title": "Passport Application Walk-in Hours",
+   "venue": "Memorial Student Union"
+  },
+  {
+   "_slug": "cookie-decorating-for-adults-of-all-abilities-f91a4b",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#cookie-decorating-for-adults-of-all-abilities"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Join us for a cookie creation celebration! We’ll provide the icing, toppings and cookies. All you need to bring is your appetite for fun! This program is designed for adults with disabilities. Adults and a caregiver.",
+   "end": "2026-12-18T10:45:00-06:00",
+   "id": "f91a4b6f52c234fa",
+   "imageUrl": "https://comoevent.com/img/gen/b05d1532e4d7ff.webp",
+   "price": "Free",
+   "source": "dbrl",
+   "start": "2026-12-18T10:00:00-06:00",
+   "title": "Cookie Decorating for Adults of All Abilities",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "30-min-tarot-readings-w-onyx-c97ec7",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Onyx offers 30-minute, three-card tarot readings for reflection on a topic. Ask a question, choose a topic, or request a general reading. Guidance is available across a range of areas, excluding health questions. The cost is $30, with cash and Cash App accepted. Walk-in appointments may be availabl…",
+   "end": "2026-12-18T18:00:00-06:00",
+   "id": "c97ec705852d8275",
+   "imageUrl": "https://comoevent.com/img/gen/492af8aa3a96e6.webp",
+   "source": "baselocal",
+   "start": "2026-12-18T12:00:00-06:00",
+   "title": "30-min Tarot Readings w/ Onyx",
+   "venue": "Heart, Body, & Soul"
+  },
+  {
+   "_slug": "bookmobile-stop-at-battle-crossing-e680d8",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "On board, you'll find books, music, DVDs and other services for all ages. You can browse several thousand titles or pick up items you've requested online or over the phone.",
+   "end": "2026-12-18T18:00:00-06:00",
+   "id": "e680d89045c31b68",
+   "imageUrl": "https://comoevent.com/img/gen/189e452e3ee87c.webp",
+   "price": "Free",
+   "source": "dbrl",
+   "start": "2026-12-18T13:30:00-06:00",
+   "title": "Bookmobile Stop at Battle Crossing",
+   "venue": "Schnucks parking lot"
+  },
+  {
+   "_slug": "a-christmas-carol-2026-0f5732",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "A holiday tradition for the whole family, now in its twelfth year! The Lyceum is pleased to bring to life the familiar story of a seemingly heartless miser given one last chance at redemption by four visiting ghosts. On Christmas Eve, Ebenezer Scrooge undergoes an incredible transformation as he is ",
+   "end": "2026-12-18T16:30:00-06:00",
+   "id": "0f573256c34970d8",
+   "imageUrl": "/servlet/servlet.ImageServer?id=015PX00000BsCHC&oid=00D1N000002AnTT&lastMod=1796235733",
+   "source": "lyceum",
+   "start": "2026-12-18T14:00:00-06:00",
+   "ticketUrl": "https://lyceumtheatre.my.salesforce-sites.com/ticket//#/instances/a0FPX000005zjq92AA",
+   "title": "A Christmas Carol 2026",
+   "venue": "Arrow Rock Lyceum Theatre"
+  },
+  {
+   "_slug": "device-advice-and-tech-help-drop-in-547493",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Visit our computer lab to enhance your technology skills. Library trainers can help you with the basic functions of your Windows, Chrome, Android or Apple laptop or device. You can also use self-paced tutorials to work on keyboarding skills. Staff are unable to troubleshoot or repair malfunctioning ",
+   "end": "2026-12-18T15:30:00-06:00",
+   "id": "547493d4fffecf95",
+   "imageUrl": "https://comoevent.com/img/gen/5293fdbcd054d6.webp",
+   "price": "Free",
+   "source": "dbrl",
+   "start": "2026-12-18T14:00:00-06:00",
+   "title": "Device Advice and Tech Help Drop-in",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "wine-cheese-please-f6dd70",
+   "categories": [
+    "food",
+    "religious"
+   ],
+   "category": "food",
+   "id": "f6dd70822e4b8690",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iODg2ZmMwYThlYjJmMGQ3N2Y2YmI1MjFjOGU3OGUzMTIxNzE0Mzk1YWZkNTBjOTQ4ZDljOGEwNTQzNzMwYjQ0LXJpbWctdzEyMDAtaDYzMC1kYzU4Nzg2OC1nbWlyP3Y9MTc5NTE4MjU5OA.avif",
+   "source": "allevents",
+   "start": "2026-12-18T15:00:00-06:00",
+   "title": "Wine & Cheese, please!",
+   "venue": "Clovers Natural Market (2100 Chapel Plaza Ct, Columbia, MO)"
+  },
+  {
+   "_slug": "anthony-wilkerson-40c7fc",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "end": "2026-12-18T20:00:00-06:00",
+   "id": "40c7fc942005b374",
+   "imageUrl": "https://comoevent.com/img/gen/8d2aa3cf53bd2a.webp",
+   "source": "divebar",
+   "start": "2026-12-18T17:00:00-06:00",
+   "title": "Anthony Wilkerson",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "let-s-build-an-ornament-3035a0",
+   "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "end": "2026-12-18T18:30:00-06:00",
+   "id": "3035a0c3c1cdedc7",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
+   "start": "2026-12-18T17:00:00-06:00",
+   "title": "Let's Build an Ornament",
+   "venue": "Bricks & Minifigs Columbia"
+  },
+  {
+   "_slug": "zumba-remi-060ad5",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "end": "2026-12-18T19:00:00-06:00",
+   "id": "060ad5ba68362576",
+   "imageUrl": "https://comoevent.com/img/gen/609f0c5a5500a4.webp",
+   "source": "jabberwocky",
+   "start": "2026-12-18T17:00:00-06:00",
+   "title": "Zumba/Remi",
+   "venue": "Jabberwocky Studios"
+  },
+  {
+   "_slug": "centralmogives-day-hitt-records-311a76",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "311a76c16eedddad",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xYzk5MGIzMzU3ZDkxZWIyNGY2N2UzODJiMTQwZDllM2I0YTY5OTAzNTVjNjcwNjI2YTZjZTE1YTg1MWNlYjIzLXJpbWctdzEyMDAtaDcyMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NTYwNzc0NQ.avif",
+   "source": "allevents",
+   "start": "2026-12-18T17:30:00-06:00",
+   "title": "CentralMoGives Day @ Hitt Records",
+   "venue": "Hitt Records"
+  },
+  {
+   "_slug": "craft-club-at-ladybird-cafe-6957ca",
+   "categories": [
+    "party",
+    "music",
+    "arts"
+   ],
+   "category": "party",
+   "description": "Fridays at Ladybird Cafe! Ease into the weekend. 6–7:30 PM — Craft Night Watch our page for upcoming projects! 8–11 PM — Friday Nights at Ladybird We’ll have a DJ and craft supplies out all night. Dance, make something, have a drink, shop, hang out, or do a little bit of everything. Every Friday has",
+   "end": "2026-12-18T23:00:00-06:00",
+   "id": "6957ca75c1065308",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab54fa647d5d2eab1d88620/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Craft Club at Ladybird Cafe",
+   "venue": "Ladybird Cafe"
+  },
+  {
+   "_slug": "craft-night-every-friday-f03488",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Come make stuff with us! Craft Night happens every Wednesday and Friday at Ladybird. We’ll have a project set up each night — wearable art, collage, seasonal crafts, decor, upcycling, and whatever else we decide sounds fun. Projects will change from week to week, so check the event posts for what we",
+   "end": "2026-12-18T19:30:00-06:00",
+   "id": "f0348818b780f777",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb485349b9323bd2207fdb/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Craft Night every Friday"
+  },
+  {
+   "_slug": "dave-max-at-the-tasting-room-bc5a46",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Join us at our extended Tasting Room After Dark every Friday from 6-9pm September through May.",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "bc5a467d69c66968",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/TRAD1218.png",
+   "source": "visitcolumbia",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Dave & Max at The Tasting Room",
+   "venue": "The Tasting Room"
+  },
+  {
+   "_slug": "friday-night-commander-at-hexagon-alley-c4ead2",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "You're invited to our MARQUEE NIGHT. DOOR PRIZES EVERY WEEK! This is the big one—more players, more prizes, more energy. Whether you're just getting into Magic or a seasoned spell-slinger, we'll point you toward a pod that fits. Looking to shake things up? We run PICK 2 DRAFT pick-ups and feature ro",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "c4ead2f20e4bb63a",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6960043844ec806eefaff16c/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Friday Night Commander at Hexagon Alley",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "mtg-friday-night-draft-174797",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Join us for MTG Friday Night Magic (FNM)! FNM is usually a draft event, but players are also welcome to play Commander. Connect with other players on our discord.\\NEntry fee is based on price of booster being drafted.\\NLearn to play or find rules/regulations at: MTG Booster Draft",
+   "end": "2026-12-18T22:00:00-06:00",
+   "id": "17479779f7383417",
+   "imageUrl": "https://comoevent.com/img/gen/fdda7af0f80b0b.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "MTG Friday Night Draft",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "mtg-commander-5572f9",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Entry: $5 Players play in 3-6 person pods throughout the night. Everyone gets a promo for playing while supplies last and raffles are held for gift cards and foil promo packs.",
+   "end": "2026-12-18T23:30:00-06:00",
+   "id": "5572f997b130d72e",
+   "imageUrl": "https://comoevent.com/img/gen/b1c03da486ed7a.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "MTG: Commander",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "open-mic-night-at-fretboard-coffee-b19c18",
+   "categories": [
+    "music",
+    "arts",
+    "community"
+   ],
+   "category": "music",
+   "description": "Monthly open mic on the third Friday: any instrument, music or spoken word. Sign-ups start at 5:30 at the bar.",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "b19c1899e6b0cdcb",
+   "imageUrl": "https://comoevent.com/img/gen/d30fc84da88f37.webp",
+   "price": "Free",
+   "source": "weekly",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Open Mic Night at Fretboard Coffee",
+   "venue": "Fretboard Coffee"
+  },
+  {
+   "_slug": "rib-dinner-night-38d1d5",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Rib dinner night — sold out.",
+   "id": "38d1d5a62320ad57",
+   "imageUrl": "https://comoevent.com/img/gen/19344103829ccd.webp",
+   "source": "pierpont",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Rib Dinner Night",
+   "venue": "Pierpont General Store"
+  },
+  {
+   "_slug": "spencer-camp-live-at-cafe-berlin-happy-hour-795006",
+   "categories": [
+    "nightlife"
+   ],
+   "category": "nightlife",
+   "id": "7950067ce4ca87d2",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9mM2ZiZDAyZTI5YTE4MjgwMTNmNWQzM2E2ZDc2MDQ4ZDkwZWZlOGUzZjc1OWYwYmU2NDg0YjU2NTRlNjUxZTEwLXJpbWctdzEwODYtaDE0NDgtZGMwODA4MDgtZ21pcj92PTE3OTUxODI2MDE.avif",
+   "source": "allevents",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Spencer Camp Live At Cafe Berlin Happy Hour.",
+   "venue": "Cafe Berlin (Columbia, MO)"
+  },
+  {
+   "_slug": "traveller-rpg-open-play-dfb51f",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Welcome to Valhalla’s Gate’s new Season of Roleplaying Open Play!New to the VG roleplaying lineup is a Friday Traveller campaign. Your Referee will be Jess.Campaign: Into the Borderlands - Adventures in the Trojan ReachPlayers will need: The Traveller RPG, a character, and a journal to track your ad",
+   "end": "2026-12-18T22:00:00-06:00",
+   "id": "dfb51f8309582a6f",
+   "imageUrl": "https://comoevent.com/img/gen/7665bf11fe1a91.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Traveller RPG Open Play",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "lakshmi-sahasranama-and-kumkuma-archana-51c3be",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-18T19:30:00-06:00",
+   "id": "51c3be0e067d83b3",
+   "imageUrl": "https://comoevent.com/img/gen/b3496d30abf892.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-18T18:30:00-06:00",
+   "title": "Lakshmi Sahasranama and Kumkuma Archana",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "19th-annual-lighted-tractor-holiday-parade-57aafb",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Friday, December 18th at 7:00 PM Parade begins at MFA Travels North on Jefferson Street Turns West on Switzler Street Turns South on Allen Street Turns East on Sneed Street Turns North on Jefferson Street Ends at MFA",
+   "end": "2026-12-18T20:00:00-06:00",
+   "id": "57aafbc9a11f683e",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Centralia-lighted-tractor-holiday-parade.jpg",
+   "source": "visitcolumbia",
+   "start": "2026-12-18T19:00:00-06:00",
+   "title": "19th Annual Lighted Tractor Holiday Parade"
+  },
+  {
+   "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
+   "alsoOn": [
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Each month, a table of 10 or less connect over dinner. You sign up, and we book the restaurant! Support local businesses.",
+   "end": "2026-12-18T22:00:00-06:00",
+   "id": "8e32e9b743b9cce9",
+   "imageUrl": "https://comoevent.com/img/gen/p-ca51278620b38f.webp",
+   "source": "eventbrite",
+   "start": "2026-12-18T19:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/columbia-social-club-monthly-foodies-new-friends-tickets-1994069947893",
+   "title": "Columbia Social Club Monthly | Foodies + New Friends",
+   "venue": "Restaurant of the Month"
+  },
+  {
+   "_slug": "mmtd-contra-dance-at-the-first-christian-church-of-columbia-bac03c",
+   "categories": [
+    "arts",
+    "religious"
+   ],
+   "category": "arts",
+   "id": "bac03ce6a46abc96",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NjYzNzQ3MQ.avif",
+   "source": "allevents",
+   "start": "2026-12-18T19:00:00-06:00",
+   "title": "MMTD Contra Dance at the First Christian Church of Columbia",
+   "venue": "First Christian Church-Disciples of Christ, Columbia, Missouri"
+  },
+  {
+   "_slug": "movie-night-5c01ce",
+   "alsoOn": [
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "5c01ce31a258f863",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xN2NlNzA4ZjAwZjNhOTFlZDk1ZDZiMzFmM2RjZmNmOGVmYTc2MTg2ZDNiY2NhMGU5ZjczNGU1NzBiOTZmNTYwLXJpbWctdzExMDItaDE0MjctZGNmOGY4ZjgtZ21pcj92PTE3OTY0NDE5MDc.avif",
+   "source": "allevents",
+   "start": "2026-12-18T19:00:00-06:00",
+   "title": "MOVIE NIGHT"
+  },
+  {
+   "_slug": "merry-ol-missouri-c6171b",
+   "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+   ],
+   "categories": [
+    "arts",
+    "family",
+    "sports"
+   ],
+   "category": "arts",
+   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "c6171bf26ef75877",
+   "imageUrl": "https://comoevent.com/img/gen/801ad66c18af2c.webp",
+   "price": "$65 - $10 (Kids 5 & Under are FREE)",
+   "source": "mizzou",
+   "start": "2026-12-18T19:00:00-06:00",
+   "ticketUrl": "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+   "title": "Merry Ol’ Missouri",
+   "venue": "Missouri Theatre"
+  },
+  {
+   "_slug": "paint-your-date-b63c97",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "b63c9767d1bb4c1f",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iZWRiNzYzYTU5MTM0ODlmODNlMzg2ODcxOWNhYWMzNTRkZDAyNjdjNmFmMWVmMThiYWIxY2VlZGFjMzhkNmU3LXJpbWctdzk2MC1oNTQwLWRjNzg5ODk4LWdtaXI_dj0xNzk1NjkzNjM0.avif",
+   "source": "allevents",
+   "start": "2026-12-18T19:00:00-06:00",
+   "title": "Paint Your Date",
+   "venue": "Third Space Como"
+  },
+  {
+   "_slug": "the-lion-in-winter-01d55b",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "01d55bb39f0a9f1b",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T19:00:00-06:00",
+   "title": "The Lion in Winter"
+  },
+  {
+   "_slug": "a-christmas-carol-2026-db5a3f",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "A holiday tradition for the whole family, now in its twelfth year! The Lyceum is pleased to bring to life the familiar story of a seemingly heartless miser given one last chance at redemption by four visiting ghosts. On Christmas Eve, Ebenezer Scrooge undergoes an incredible transformation as he is ",
+   "end": "2026-12-18T22:00:00-06:00",
+   "id": "db5a3f504fd37fbc",
+   "imageUrl": "/servlet/servlet.ImageServer?id=015PX00000BsCHC&oid=00D1N000002AnTT&lastMod=1796235733",
+   "source": "lyceum",
+   "start": "2026-12-18T19:30:00-06:00",
+   "ticketUrl": "https://lyceumtheatre.my.salesforce-sites.com/ticket//#/instances/a0FPX000005zjyD2AQ",
+   "title": "A Christmas Carol 2026",
+   "venue": "Arrow Rock Lyceum Theatre"
+  },
+  {
+   "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
+   "alsoOn": [
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://thearcadedistrict.org/"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "STL’s Larry Greene — first to win both Helium & Funny Bone in the same year, World Series of Comedy finalist. Sharp, national-level laughs.",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "97f439e2f556f4ba",
+   "imageUrl": "https://comoevent.com/img/gen/p-2b6b374cc754db.webp",
+   "source": "eventbrite",
+   "start": "2026-12-18T19:30:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-tickets-2005091737362",
+   "title": "Live Stand-Up COMEDY at The Tokyo Club - Larry Greene Returns!!!",
+   "venue": "The Tokyo Club"
+  },
+  {
+   "_slug": "preston-ary-band-f435a6",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "with Lesley Lyons Band and The Stardust Cowboys",
+   "id": "f435a60ef1494412",
+   "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/008c13ff-c45e-4f3c-add4-7c93ce265499_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "source": "bluenote",
+   "start": "2026-12-18T19:30:00-06:00",
+   "ticketUrl": "https://www.ticketmaster.com/preston-ary-band-columbia-missouri-12-18-2026/event/0600654CD898E198",
+   "title": "Preston Ary Band",
+   "venue": "Rose Music Hall (Inside)"
+  },
+  {
+   "_slug": "jeff-noah-collective-5a74e7",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "end": "2026-12-18T23:00:00-06:00",
+   "id": "5a74e7574f60f8c3",
+   "imageUrl": "https://comoevent.com/img/gen/f19dc7e9a76b16.webp",
+   "source": "divebar",
+   "start": "2026-12-18T20:00:00-06:00",
+   "title": "Jeff & Noah Collective",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "karaoke-at-eastside-tavern-b9b9f2",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join",
+   "end": "2026-12-20T22:00:00-06:00",
+   "id": "b9b9f29465416c4e",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/689b5462e04ad459f997236b/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T20:00:00-06:00",
+   "title": "Karaoke at Eastside Tavern",
+   "venue": "Eastside Tavern"
+  },
+  {
+   "_slug": "rex-a-dinosaur-s-story-9d7b61",
+   "alsoOn": [
+    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T21:46:00-06:00",
+   "id": "9d7b616d66416af1",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzk2MC1oNTQwLWRjYzg2ODc4LWdtaXI_dj0xNzk2NzY3NzY2.avif",
+   "source": "ragtag",
+   "start": "2026-12-18T20:00:00-06:00",
+   "title": "Rex: A Dinosaur's Story",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "crafternoon-9aff57",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "9aff578248593e04",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
+   "source": "allevents",
+   "start": "2026-12-19T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Crafternoon"
+  },
+  {
+   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "bfbf086962801b91",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
+   "source": "allevents",
+   "start": "2026-12-19T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Deep Stretch Yoga with Luna"
+  },
+  {
+   "_slug": "holiday-shopping-at-ladybird-f3d70e",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "f3d70e19df1fb828",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lMGIwNjU3MzI4MjM4Y2MxYWVkYjQ0Zjc3MmM0YzUzYWEyMTM0YWM0MTYyZDk1ZWQxNWUzNWVmNmNlMTY4YjYxLXJpbWctdzEyMDAtaDE2MDAtZGMwODA4MDgtZ21pcj92PTE3OTU2MDc3NTA.avif",
+   "source": "allevents",
+   "start": "2026-12-19T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Holiday Shopping at Ladybird!"
+  },
+  {
+   "_slug": "lavender-holiday-shopping-visit-us-saturday-at-the-columbia-488dcc",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "id": "488dcc908c30c373",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
+   "source": "allevents",
+   "start": "2026-12-19T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "💜 Lavender holiday shopping! Visit us Saturday at the Columbia Farmers Market 💜",
+   "venue": "Columbia Farmers Market"
+  },
+  {
+   "_slug": "saturday-market-winter-28dde5",
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
+   "end": "2026-12-19T12:00:00-06:00",
+   "id": "28dde5dba5e0f098",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "source": "farmersmarket",
+   "start": "2026-12-19T09:00:00-06:00",
+   "title": "Saturday Market (Winter)",
+   "venue": "Columbia Farmers Market"
+  },
+  {
+   "_slug": "gentle-yoga-with-rebecca-peters-wellness-47d4fd",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Join us for a gentle yoga practice, welcoming to all! We practice yoga poses and breathing practices l.facebook.com/l.php?u=https%3A%2F%2Frebeccapeters.as.me%2Fgentlehatha%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExdmszMXFuZXl5Y1pVSjBnMHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7fhWuwkYBDP6w-iXZmsiV0qUR9SHX",
+   "end": "2026-12-19T11:00:00-06:00",
+   "id": "47d4fdc519e789ba",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/69651bee3324f3379c8eece1/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Gentle Yoga with Rebecca Peters Wellness",
+   "venue": "Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "is-your-child-on-track-b1eeeb",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "The Boone County Early Childhood Coalition offers a quick, free screening to assess your child's well-being and social-emotional health. For Boone County families with ages 2 mos. to 5 yrs.",
+   "end": "2026-12-19T12:00:00-06:00",
+   "id": "b1eeeb099283479b",
+   "imageUrl": "https://comoevent.com/img/gen/5b71bcc2ba92e1.webp",
+   "price": "Free",
+   "source": "dbrl",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Is Your Child on Track?",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "milk-cookies-with-santa-at-joe-machens-toyota-ee9c90",
+   "alsoOn": [
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Join us Friday & Saturday this December for Cookies with Santa Joe Machens Toyota . It will be a ton of free family fun and a great chance to meet…",
+   "end": "2026-12-19T15:00:00-06:00",
+   "id": "ee9c9090161573d9",
+   "imageUrl": "https://comoevent.com/img/gen/69532de7898c05.webp",
+   "source": "macaronikid",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Milk & Cookies with Santa at Joe Machens Toyota"
+  },
+  {
+   "_slug": "deep-stretch-yoga-w-luna-98c4ed",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "This class relishes in the poses, taking time to explore both our alignment and our mental habits + emotional reactions. The physical effects of this practice are deep, but it is the changes we make in our psyche that are profound. All levels of yoga experience are welcome. Variations are offered an",
+   "end": "2026-12-19T13:30:00-06:00",
+   "id": "98c4eddd66608619",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a41b6b7eb123f99c0f77/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T10:30:00-06:00",
+   "title": "Deep Stretch Yoga w/Luna"
+  },
+  {
+   "_slug": "trulaske-fall-2026-commencement-56fdbb",
+   "categories": [
+    "campus",
+    "family"
+   ],
+   "category": "campus",
+   "description": "Friends, family and supporters are invited to celebrate with the graduates.",
+   "id": "56fdbb596dfcc763",
+   "imageUrl": "https://comoevent.com/img/gen/f29788852f018a.webp",
+   "source": "mizzou",
+   "start": "2026-12-19T10:30:00-06:00",
+   "title": "Trulaske - Fall 2026 Commencement",
+   "venue": "Hearnes Center"
+  },
+  {
+   "_slug": "bottomless-mimosas-at-gunter-hans-36a6d1",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "end": "2026-12-19T13:00:00-06:00",
+   "id": "36a6d14e3fc0531a",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6894cffde04ad459f9937f56/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Bottomless Mimosas at Günter Hans",
+   "venue": "Günter Hans"
+  },
+  {
+   "_slug": "k-k-co-community-giving-day-holiday-shopping-giving-back-in-a9bc64",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "a9bc6494c7335221",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zNDk2M2IyZDJiMmYwYjkxODMzYmQ5OWM4MDM4MDkxZDk0MTU2M2U2MzAzMTJhZGMzM2JkYjFhZWZiOTAyMGY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTUxODI1OTc.avif",
+   "source": "allevents",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "K&K Co. Community Giving Day: Holiday Shopping & Giving Back in Columbia, MO"
+  },
+  {
+   "_slug": "kids-club-saturdays-at-hexagon-alley-231507",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Our Saturday Kids Club is every Saturday from 11 am - 2 pm, at $45/day. Kids have the opportunity to learn new games from our counselors or play their favorites with their friends! We will be teaching Magic: The Gathering, Dungeons and Dragons, and Warhammer on a rotating schedule. No experience is ",
+   "end": "2026-12-19T14:00:00-06:00",
+   "id": "231507451cd43965",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6960060444ec806eefaff4b1/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Kids Club Saturdays at Hexagon Alley",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
+   "alsoOn": [
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "The Abominable Snowman is coming to Lizzi & Rocco’s! Join us for one last round of holiday photos before Christmas! Bring your family for a photo with the Yeti and help us support our friends at Unchained Melodies Dog Rescue.",
+   "end": "2026-12-19T14:00:00-06:00",
+   "id": "b686555486ab5156",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Pet-Photos-with-The-Abominable-Snowman.jpg",
+   "source": "visitcolumbia",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Pet Photos with The Abominable Snowman – Lizzi & Rocco’s",
+   "venue": "Lizzi & Rocco’s"
+  },
+  {
+   "_slug": "the-abominable-snowman-photos-at-lizzi-rocco-s-benefiting-un-3dfd71",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "The Abominable Snowman is coming to Lizzi & Rocco’s! Join us for one last round of holiday photos before Christmas! Bring your family for a photo…",
+   "end": "2026-12-19T14:00:00-06:00",
+   "id": "3dfd715958441d7d",
+   "imageUrl": "https://comoevent.com/img/gen/933b5e11846833.webp",
+   "source": "macaronikid",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "The Abominable Snowman Photos at Lizzi & Rocco's Benefiting Unchained Melodies Dog Rescue"
+  },
+  {
+   "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
+   "alsoOn": [
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Join Powerhouse for it’s Winter Wonderland, a festive community celebration Saturday, December 19, 2026 11:00 AM to 4:00 PM 601 Business Loop 70W (East Side Entrance) Columbia, MO This family-friendly event will feature local vendors, nonprofit & community resource agencies, children’s activities, S",
+   "end": "2026-12-19T16:00:00-06:00",
+   "id": "8d58220e4141b858",
+   "imageUrl": "https://comoevent.com/img/gen/c92438625cb2c9.webp",
+   "price": "Free",
+   "source": "visitcolumbia",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Winter Wonderland presented by Powerhouse Community Development",
+   "venue": "T C Nails"
+  },
+  {
+   "_slug": "blood-on-the-clocktower-3e73db",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Join us for our monthly Blood on the Clocktower event. What you'll need is an inquisitive mind and a penchant for solving mysteries as you take on the roll of a randomly chosen villager or demon. Midnight strikes the clocktower and a murder is discovered! Can you solve it with your teammates before ",
+   "end": "2026-12-19T16:00:00-06:00",
+   "id": "3e73dba1f1053cd1",
+   "imageUrl": "https://comoevent.com/img/gen/5ade3578bec290.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Blood on the Clocktower",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-e9866c",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
+   "end": "2026-12-19T15:00:00-06:00",
+   "id": "e9866cbb229ca0b1",
+   "imageUrl": "https://comoevent.com/img/gen/b8bee4f91807ca.webp",
+   "price": "Free",
+   "source": "dbrl",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Friends of the Columbia Public Library Lobby Book Sale",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "live-nativity-ddd94d",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "ddd94d61f456cd3e",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy82NmY0MWYyYjBmZGM2NmVlNDViNjNkNGY5NGQzNGQwYjJlYTg4ZjE2NTdjNWExZmQxOWViYWU0MjA1ZGVkYmY3LXJpbWctdzEwMjQtaDE1MzYtZGMwODE4MzgtZ21pcj92PTE3OTQ0NzU3MjE.avif",
+   "source": "allevents",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Live Nativity"
+  },
+  {
+   "_slug": "riftbound-summoners-skirmish-048f01",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "end": "2026-12-19T16:00:00-06:00",
+   "id": "048f01bfca2199ca",
+   "imageUrl": "https://comoevent.com/img/gen/11e6d4b6f17246.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Riftbound Summoners Skirmish",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "teen-tween-fashion-lab-3d25d4",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "id": "3d25d425cf31bc3d",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xNzc4NjYwM2Y4ODA2MjRjZDI4NWFiYzAxZDIyY2NjNmY3MDA2YTQ4ZGNmNmFmMDc4OWU0MGFhYWFmYTRkNDdjLXJpbWctdzEyMDAtaDY3Ni1kY2U4OThjOC1nbWlyP3Y9MTc5NzA1NjcwMA.avif",
+   "source": "allevents",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Teen + Tween Fashion Lab"
+  },
+  {
+   "_slug": "star-wars-unlimited-weekly-play-premiere-format-2f3937",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Best of 3, $5 entry!",
+   "end": "2026-12-19T15:30:00-06:00",
+   "id": "2f3937152729a9e1",
+   "imageUrl": "https://comoevent.com/img/gen/f2f58bf34929a3.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-19T12:30:00-06:00",
+   "title": "Star Wars Unlimited: Weekly Play: Premiere Format",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "skirmish-saturday-for-tabletop-minis-9d0bab",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Come play 40K Kill Team or other small skirmish games. This group gathers every other Saturday.",
+   "end": "2026-12-19T18:00:00-06:00",
+   "id": "9d0bab25e543b302",
+   "imageUrl": "https://comoevent.com/img/gen/865d1b7ce04e6a.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-19T13:00:00-06:00",
+   "title": "Skirmish Saturday for Tabletop Minis",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "daggerheart-rpg-open-play-68c54e",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Welcome to Valhalla’s Gate’s new Season of Roleplaying Open Play!\\NThis season the Saturday group will be playing Daggerheart RPG. Your Dungeon Master (DM) will be Izzy. Our DM philosophy is that if everyone at the table is having fun, then you are doing it right. Players will need: The Daggerheart ",
+   "end": "2026-12-19T16:30:00-06:00",
+   "id": "68c54e4938420721",
+   "imageUrl": "https://comoevent.com/img/gen/64326b5b54c51d.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-19T13:30:00-06:00",
+   "title": "Daggerheart RPG Open Play",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "a-christmas-carol-2026-fffa04",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "A holiday tradition for the whole family, now in its twelfth year! The Lyceum is pleased to bring to life the familiar story of a seemingly heartless miser given one last chance at redemption by four visiting ghosts. On Christmas Eve, Ebenezer Scrooge undergoes an incredible transformation as he is ",
+   "end": "2026-12-19T16:30:00-06:00",
+   "id": "fffa0411368dd2ab",
+   "imageUrl": "/servlet/servlet.ImageServer?id=015PX00000BsCHC&oid=00D1N000002AnTT&lastMod=1796235733",
+   "source": "lyceum",
+   "start": "2026-12-19T14:00:00-06:00",
+   "ticketUrl": "https://lyceumtheatre.my.salesforce-sites.com/ticket//#/instances/a0FPX000005zjrl2AA",
+   "title": "A Christmas Carol 2026",
+   "venue": "Arrow Rock Lyceum Theatre"
+  },
+  {
+   "_slug": "bhagwad-gita-class-c618fe",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-19T15:30:00-06:00",
+   "id": "c618fe0dd4a94c25",
+   "imageUrl": "https://comoevent.com/img/gen/d93054b781bd4f.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-19T14:00:00-06:00",
+   "title": "Bhagwad Gita Class",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "merry-ol-missouri-cca174",
+   "alsoOn": [
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
+   ],
+   "categories": [
+    "arts",
+    "family",
+    "sports"
+   ],
+   "category": "arts",
+   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
+   "end": "2026-12-19T16:00:00-06:00",
+   "id": "cca1749f4406ff48",
+   "imageUrl": "https://comoevent.com/img/gen/801ad66c18af2c.webp",
+   "price": "$65 - $10 (Kids 5 & Under are FREE)",
+   "source": "mizzou",
+   "start": "2026-12-19T14:00:00-06:00",
+   "ticketUrl": "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+   "title": "Merry Ol’ Missouri",
+   "venue": "Missouri Theatre"
+  },
+  {
+   "_slug": "vision-boards-welcoming-in-2027-b2f327",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "b2f32739c1cb798c",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kOTNlNDY2NzNjYTQ2ZmZjOTdiOWU3ZDZiMzQxNDU0NTY3Y2Y5MGM1N2FiOTM2ZWIwOTllZjY5MzMwZmJiZmUzLXJpbWctdzEyMDAtaDY3NS1kY2U4ZDhkOC1nbWlyP3Y9MTc5NzE4NjE5Ng.avif",
+   "source": "allevents",
+   "start": "2026-12-19T14:00:00-06:00",
+   "title": "Vision Boards - Welcoming in 2027"
+  },
+  {
+   "_slug": "back-water-upstairs-at-coopers-797256",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "@ Back Water will be serving up a lively mix of folk fusion and riverbillie jams you won’t want to miss. https://www.facebook.com/profile.php?id=100088906775144",
+   "end": "2026-12-19T18:00:00-06:00",
+   "id": "79725627031a0de3",
+   "imageUrl": "https://cooperslandingmo.com/wp-content/uploads/2024/10/Back-Water.jpg",
+   "source": "cooperslanding",
+   "start": "2026-12-19T15:00:00-06:00",
+   "title": "Back Water Upstairs at Cooper’s!",
+   "venue": "Cooper's Landing"
+  },
+  {
+   "_slug": "crafternoon-saturdays-1ce29e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Come spend the afternoon making stuff at Ladybird! Crafternoon is our weekly open crafting hangout. Bring whatever you’re working on, grab something from our cabinet of free craft supplies, or choose from the paid projects we’ll have available that week. We’ll set up Collage Without a Cause every we",
+   "end": "2026-12-19T18:00:00-06:00",
+   "id": "1ce29e5571aa5183",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb5d2649b9323bd2fa4b22/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T15:00:00-06:00",
+   "title": "Crafternoon Saturdays"
+  },
+  {
+   "_slug": "i-m-dreaming-of-a-cowboy-christmas-fundraiser-hosted-by-ceda-d47a9a",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "d47a9a59642f0b63",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8wNjdhZDdkMTRiZTRmNzE5NTgwZjQ1MTU4Mzg3Mjk2MWZlNmFhMjU5ZTlmZDY2MjE1MzBiNDRmOGVjNjEyNTNiLXJpbWctdzk2MC1oNTQwLWRjZjhlOGM4LWdtaXI_dj0xNzk2NzQxMDc0.avif",
+   "source": "allevents",
+   "start": "2026-12-19T15:00:00-06:00",
+   "title": "I'm Dreaming of a Cowboy Christmas Fundraiser hosted by Cedar Creek Therapeutic Riding Center!"
+  },
+  {
+   "_slug": "free-horse-drawn-carriage-rides-f5dffb",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "The horse-drawn carriages are back! Everyone LOVED Bill and Buster sooo much we’ve added another carriage! Welcome Dan & Buster and Bill & Mark! Rides will start at 3pm in the North Village Arts District in the Artist Alley. Come early to grab your FREE tickets before they run out! Rides are free an",
+   "end": "2026-12-19T18:45:00-06:00",
+   "id": "f5dffb3a04f70297",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5c07b47d5d2eab142f143/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T16:00:00-06:00",
+   "title": "FREE Horse Drawn Carriage Rides",
+   "venue": "The District"
+  },
+  {
+   "_slug": "visit-santa-reindeer-71d288",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "71d288ccc55261c3",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
+   "source": "allevents",
+   "start": "2026-12-19T16:00:00-06:00",
+   "title": "Visit Santa & Reindeer"
+  },
+  {
+   "_slug": "mandala-journal-workshop-c18cfc",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "c18cfcd3c0852381",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy84MWExNDc3MmQyYzI5NzllYjNkOGJiODQwMmIxNTU3MjkwYzlhMzY5MDIwZjVmNTc5MGNiZWE2NWYxOGRlZWU3LXJpbWctdzEyMDAtaDE1NTMtZGNmOGU4ZDgtZ21pcj92PTE3OTcxODYxNzg.avif",
+   "source": "allevents",
+   "start": "2026-12-19T16:30:00-06:00",
+   "title": "Mandala Journal Workshop",
+   "venue": "Serendipity Polish Pottery & Gallery, 1020 E. Walnut St., Ste. 100, Columbia, MO"
+  },
+  {
+   "_slug": "the-return-of-the-unfashionables-and-mvnch-xp-5bdd7b",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "5bdd7b6752f42721",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNzM3NTg1ODc5MzMyNDA0MDIxMWIyYWM4OTI2MjhjODU2NDk3Nzg1ZDNhNDhhOTk1NDIwNjM5YThlOGM2MGZiMS1yaW1nLXcxMDI0LWgxMDI0LWRjMDgwODA4LWdtaXI_dj0xNzk1NjUwMzI1.avif",
+   "source": "allevents",
+   "start": "2026-12-19T18:00:00-06:00",
+   "title": "The return of The Unfashionables and MVNCH XP",
+   "venue": "Eastside Tavern"
+  },
+  {
+   "_slug": "mumc-concert-series-christmas-concert-7b3329",
+   "categories": [
+    "music",
+    "religious"
+   ],
+   "category": "music",
+   "id": "7b33295c2c9c51c4",
+   "imageUrl": "https://comoevent.com/img/gen/53a0321606c931.webp",
+   "price": "Adults $20, students and children free",
+   "source": "moumc",
+   "start": "2026-12-19T19:00:00-06:00",
+   "title": "MUMC Concert Series: Christmas Concert",
+   "venue": "Missouri United Methodist Church"
+  },
+  {
+   "_slug": "tea-vinyl-e607cf",
+   "alsoOn": [
+    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
+   ],
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Come get cozy with us at Tea & Vinyl, Ladybird's listening lounge. Each gathering will feature a different guest curator who will choose an album for us to listen to in its entirety. After that, we'll open up the turntable to everyone. Bring a record you'd love to share or just come discover some ne",
+   "end": "2026-12-19T21:00:00-06:00",
+   "id": "e607cfc53ce815b8",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T19:00:00-06:00",
+   "title": "Tea & Vinyl"
+  },
+  {
+   "_slug": "the-lion-in-winter-355511",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "end": "2026-12-19T21:00:00-06:00",
+   "id": "35551116fd96a7ca",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T19:00:00-06:00",
+   "title": "The Lion in Winter"
+  },
+  {
+   "_slug": "the-princess-bride-4127aa",
+   "alsoOn": [
+    "https://allevents.in/columbia/the-princess-bride/200031249632701"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-19T20:39:00-06:00",
+   "id": "4127aa850cecece0",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xYmNhMTBiNWNjNzdkNDQxNzJhOWI4ZTg4YmE3Y2QxYzJkYmNiMGJmMDgyY2QzZThkMDAxMDExN2Q2ODY2ODNiLXJpbWctdzEyMDAtaDY3NS1kYzQ4NzhhOC1nbWlyP3Y9MTc5Njc4NDA2MA.avif",
+   "source": "ragtag",
+   "start": "2026-12-19T19:00:00-06:00",
+   "title": "The Princess Bride",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "a-christmas-carol-2026-0d8fcc",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "A holiday tradition for the whole family, now in its twelfth year! The Lyceum is pleased to bring to life the familiar story of a seemingly heartless miser given one last chance at redemption by four visiting ghosts. On Christmas Eve, Ebenezer Scrooge undergoes an incredible transformation as he is ",
+   "end": "2026-12-19T22:00:00-06:00",
+   "id": "0d8fcc0d32b1e22c",
+   "imageUrl": "/servlet/servlet.ImageServer?id=015PX00000BsCHC&oid=00D1N000002AnTT&lastMod=1796235733",
+   "source": "lyceum",
+   "start": "2026-12-19T19:30:00-06:00",
+   "ticketUrl": "https://lyceumtheatre.my.salesforce-sites.com/ticket//#/instances/a0FPX000005zk1R2AQ",
+   "title": "A Christmas Carol 2026",
+   "venue": "Arrow Rock Lyceum Theatre"
+  },
+  {
+   "_slug": "saturday-night-comedy-at-the-tokyo-club-f103ba",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 5 PM Show is at 7:30 PM ⭐ Headliner: Larry Greene ⭐ Feature: Matt Bresnan & Geoff Christy 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fay St",
+   "end": "2026-12-19T21:00:00-06:00",
+   "id": "f103bab7f9e70419",
+   "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
+   "source": "arcadedistrict",
+   "start": "2026-12-19T19:30:00-06:00",
+   "title": "Saturday Night Comedy at The Tokyo Club",
+   "venue": "The Arcade District"
+  },
+  {
+   "_slug": "karaoke-at-eastside-tavern-d68885",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join",
+   "end": "2026-12-21T22:00:00-06:00",
+   "id": "d68885d96c69e9c3",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/689b5462e04ad459f997236b/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T20:00:00-06:00",
+   "title": "Karaoke at Eastside Tavern",
+   "venue": "Eastside Tavern"
+  },
+  {
+   "_slug": "relatively-balanced-01c116",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "end": "2026-12-19T23:00:00-06:00",
+   "id": "01c116bd9a20e40f",
+   "imageUrl": "https://comoevent.com/img/gen/278cca1476ca07.webp",
+   "source": "divebar",
+   "start": "2026-12-19T20:00:00-06:00",
+   "title": "Relatively Balanced",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
+   "alsoOn": [
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Crowdwork at it's Finest! SIT. UP. FRONT. We dare you...don't miss Columbia's own LADY MOE JOE Featuring Zeb Balentine!!!",
+   "end": "2026-12-19T22:30:00-06:00",
+   "id": "dec79c6c64530d80",
+   "imageUrl": "https://comoevent.com/img/gen/p-792360c97c927c.webp",
+   "source": "eventbrite",
+   "start": "2026-12-19T21:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe-tickets-2005093276967",
+   "title": "LIVE HARDCORE COMEDY at The Tokyo Club!!! Columbia's Own LADY MOE JOE!",
+   "venue": "The Tokyo Club"
+  },
+  {
+   "_slug": "christmas-party-with-santa-a4d66c",
+   "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+   ],
+   "categories": [
+    "party"
+   ],
+   "category": "party",
+   "description": "Join us for a Christmas party with LEGO fun and Santa! More information to follow!",
+   "id": "a4d66c3c33009bca",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iZjE5ZjIyNDRjYjhjMzA0NDdlNmQ4ZTQ3ZDRhNmZiNDFkOTM4YzVjOTU1YTdkYjU5Y2RkMmU1ZWM5NzM5M2E4LXJpbWctdzEyMDAtaDYzMC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5NDg2MjEyNA.avif",
+   "source": "allevents",
+   "start": "2026-12-19T23:00:00-06:00",
+   "title": "Christmas Party with Santa!",
+   "venue": "Bricks & Minifigs Columbia"
+  },
+  {
+   "_slug": "yoga-at-partner-for-better-ddfdc7",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Sign Up Here",
+   "end": "2026-12-20T10:00:00-06:00",
+   "id": "ddfdc7973fc64e47",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6a1eeec09301fa25d864cb9a/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T09:00:00-06:00",
+   "title": "Yoga at Partner For Better",
+   "venue": "Partner For Better"
+  },
+  {
+   "_slug": "christmas-at-connect-church-76e380",
+   "alsoOn": [
+    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
+   ],
+   "categories": [
+    "family",
+    "religious"
+   ],
+   "category": "family",
+   "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
+   "end": "2026-12-20T11:15:00-06:00",
+   "id": "76e380b38829ef0b",
+   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
+   "source": "macaronikid",
+   "start": "2026-12-20T10:00:00-06:00",
+   "title": "Christmas at Connect Church",
+   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
+  },
+  {
+   "_slug": "fwccomo-christmas-play-ab41e4",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "ab41e425863c156f",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kNjlmMDkwZTY2MTk2NTIyYTUzNzdhZDVlZTUwOGIyZDQzMWJiY2RlMDc2YTU2N2Q4NmY4ZWU3MWUxZDIwM2UxLXJpbWctdzEyMDAtaDY3NS1kY2U4ZjhmOC1nbWlyP3Y9MTc5NTU3NDE5Mw.avif",
+   "source": "allevents",
+   "start": "2026-12-20T10:00:00-06:00",
+   "title": "FWCCOMO Christmas Play"
+  },
+  {
+   "_slug": "yoga-at-partner-for-better-fc27d8",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Sign Up Here",
+   "end": "2026-12-20T11:30:00-06:00",
+   "id": "fc27d8e4ea1d3336",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6a1eeec09301fa25d864cb9a/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T10:30:00-06:00",
+   "title": "Yoga at Partner For Better",
+   "venue": "Partner For Better"
+  },
+  {
+   "_slug": "world-meditation-day-431230",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "431230b3d4d82bce",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "World Meditation Day",
+   "venue": "Wilson's Fitness (Forum)"
+  },
+  {
+   "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "bc633bcc1f508f12",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yMjdmY2RkZmM5YTAxZWY2ZTZkOTBjZWUzNjZlYmE5YmZhYzAzNGI5MDExZGQ2M2RjMjY4ODE3ZWQyZDQ1M2U5LXJpbWctdzc2OC1oNzY4LWRjMDgwODA4LWdtaXI_dj0xNzg4NTkwMTIy.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:30:00-06:00",
+   "title": "Candlelight: Christmas Carols on Strings | Columbia",
+   "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia"
+  },
+  {
+   "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
+   "alsoOn": [
+    "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "It starts with coffee or brunch, then join other group outings! You sign up, and we book the reservation! Support local businesses.",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "a35db57adc37f92b",
+   "imageUrl": "https://cdn.evbuc.com/images/1178081088/2972884566231/1/original.20260221-023503",
+   "source": "eventbrite",
+   "start": "2026-12-20T13:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/columbia-coffee-club-foodies-new-friends-tickets-1992938692277",
+   "title": "Columbia Coffee Club | Foodies + New Friends",
+   "venue": "Cafe of the Month"
+  },
+  {
+   "_slug": "family-day-at-the-museum-92eadc",
+   "alsoOn": [
+    "https://calendar.missouri.edu/live/events/15901-family-day-at-the-museum"
+   ],
+   "categories": [
+    "arts",
+    "family",
+    "campus"
+   ],
+   "category": "arts",
+   "description": "Special activities for kids and docent-led tours. Stop in anytime 1 to 3 p.m.; free, no registration required.",
+   "end": "2026-12-20T15:00:00-06:00",
+   "id": "92eadc894654c8b9",
+   "imageUrl": "https://comoevent.com/img/gen/152702a736827f.webp",
+   "price": "Free",
+   "source": "mizzou",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Family Day at the Museum",
+   "venue": "Museum of Art and Archaeology"
+  },
+  {
+   "_slug": "flesh-and-blood-armory-night-06d956",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Flesh and Blood revolves around playing as a powerful Hero, equipped with unique weapons, armours, with a wide arsenal of skills and abilities at your disposal. Players compete in various 1v1 or multiplayer formats, where only the most hardened of heroes will emerge victorious! This is a beginner fr",
+   "end": "2026-12-20T15:00:00-06:00",
+   "id": "06d9561fa081cdf9",
+   "imageUrl": "https://comoevent.com/img/gen/4518aece36a390.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Flesh And Blood: Armory Night",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "hexagon-alley-lorcana-weekly-play-650858",
+   "alsoOn": [
+    "https://hexagonalley.com/events/"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "6508584c33204737",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Hexagon Alley Lorcana Weekly Play",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
+   "alsoOn": [
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+   ],
+   "categories": [
+    "sports",
+    "campus"
+   ],
+   "category": "sports",
+   "description": "Join us at Hearnes Center as the Mizzou Wrestling team takes on Little Rock for Holidays in Hearnes! Mizzou Wrestling Legend Ben Askren will be making his return to Hearnes. The first 500 fans will receive a replica Ben Askren wig, as well as a Ben Askren trading card! Admission is free for all Mizz",
+   "end": "2026-12-20T15:00:00-06:00",
+   "id": "ee55b259dbc14a6b",
+   "imageUrl": "https://comoevent.com/img/gen/3426ab3c3a856e.webp",
+   "source": "engage",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Mizzou Wrestling vs. Little Rock - BEN ASKREN WIG GIVEAWAY",
+   "venue": "Hearnes Center"
+  },
+  {
+   "_slug": "rex-a-dinosaur-s-story-8609d1",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-20T14:46:00-06:00",
+   "id": "8609d19543723490",
+   "imageUrl": "https://comoevent.com/img/gen/8c790fd115fbc0.webp",
+   "source": "ragtag",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Rex: A Dinosaur's Story",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "a-christmas-carol-2026-fceebb",
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "A holiday tradition for the whole family, now in its twelfth year! The Lyceum is pleased to bring to life the familiar story of a seemingly heartless miser given one last chance at redemption by four visiting ghosts. On Christmas Eve, Ebenezer Scrooge undergoes an incredible transformation as he is ",
+   "end": "2026-12-20T16:30:00-06:00",
+   "id": "fceebb9557998587",
+   "imageUrl": "/servlet/servlet.ImageServer?id=015PX00000BsCHC&oid=00D1N000002AnTT&lastMod=1796235733",
+   "source": "lyceum",
+   "start": "2026-12-20T14:00:00-06:00",
+   "ticketUrl": "https://lyceumtheatre.my.salesforce-sites.com/ticket//#/instances/a0FPX000005zjtN2AQ",
+   "title": "A Christmas Carol 2026",
+   "venue": "Arrow Rock Lyceum Theatre"
+  },
+  {
+   "_slug": "a-loin-in-winter-b11402",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "b11402d9df44d27b",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T14:00:00-06:00",
+   "title": "A Loin in Winter"
+  },
+  {
+   "_slug": "coopers-upstairs-sarah-and-mark-641c9c",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "@ Sarah & Mark are a multi‑instrumental Americana band that mixes bluegrass, blues, and country/rock, often passing instruments back and forth for creative, catchy arrangements. Their sets are tailored to the event’s vibe, with options for background music or high‑energy performances. They also incl",
+   "end": "2026-12-20T17:00:00-06:00",
+   "id": "641c9cff32f1480d",
+   "imageUrl": "https://cooperslandingmo.com/wp-content/uploads/2021/09/Sarah-and-Mark.jpg",
+   "source": "cooperslanding",
+   "start": "2026-12-20T14:00:00-06:00",
+   "title": "Cooper’s Upstairs: Sarah and Mark",
+   "venue": "Cooper's Landing"
+  },
+  {
+   "_slug": "taylorville-c661c5",
+   "alsoOn": [
+    "https://allevents.in/columbia/taylorville/210003002346298"
+   ],
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "id": "c661c51194325e15",
+   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/KayBrothersChristmas-TBN-Web.jpg",
+   "source": "bluenote",
+   "start": "2026-12-20T14:00:00-06:00",
+   "ticketUrl": "https://www.ticketmaster.com/taylorville-columbia-missouri-12-20-2026/event/0600651311AB197B",
+   "title": "Taylorville",
+   "venue": "The Blue Note"
+  },
+  {
+   "_slug": "the-writers-room-643f00",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "643f00400ae5e8b9",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81Yjc5NmUwN2M5YjdiY2I0MjIyODkwZjQxNTY2MmJjMzJiODkyMjFiMWE2M2ZhZDRjNjQ1NmVjYTAwMmI5ZjhlLXJpbWctdzEyMDAtaDY3Ni1kYzI4NDg0OC1nbWlyP3Y9MTc5NzE4NjE3MA.avif",
+   "source": "allevents",
+   "start": "2026-12-20T14:00:00-06:00",
+   "title": "The Writers' Room"
+  },
+  {
+   "_slug": "sunday-bingo-d69e76",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "end": "2026-12-20T17:30:00-06:00",
+   "id": "d69e765500cb1503",
+   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
+   "source": "divebar",
+   "start": "2026-12-20T14:30:00-06:00",
+   "title": "Sunday Bingo",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "collage-without-a-cause-6a9435",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
+   "end": "2026-12-20T18:00:00-06:00",
+   "id": "6a9435af3141db53",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T15:00:00-06:00",
+   "title": "Collage Without a Cause"
+  },
+  {
+   "_slug": "creating-communities-of-hope-free-event-3ee320",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Get a ticket to let us know you are coming!",
+   "end": "2026-12-20T17:00:00-06:00",
+   "id": "3ee3202f3bdc9dcd",
+   "imageUrl": "https://cdn.evbuc.com/images/1180204734/2591872914461/1/original.20260319-040154",
+   "source": "eventbrite",
+   "start": "2026-12-20T15:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/creating-communities-of-hope-free-event-tickets-2004789951713",
+   "title": "Creating Communities of Hope (Free Event)",
+   "venue": "Natural Nail Care Salon"
+  },
+  {
+   "_slug": "ripple-kids-the-well-youth-christmas-parties-b2cfef",
+   "categories": [
+    "party",
+    "family"
+   ],
+   "category": "party",
+   "id": "b2cfef45a93d62e7",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84NGE5MmY3MDE2ZjExNDNkZTU1NGRhNmRhY2U4ZWUwNDVhMTIwM2I3NWNmM2U5ZjI1ZmNmY2U4ZmVjYTY4MjAxLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Njg2NDkwNQ.avif",
+   "source": "allevents",
+   "start": "2026-12-20T15:00:00-06:00",
+   "title": "Ripple Kids & The Well Youth Christmas Parties"
+  },
+  {
+   "_slug": "holiday-sound-bath-2ca348",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "2ca34894ab731a65",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mOGJiYjIwNDdmOGE1ZmY3YjdiM2IzOTkzMTExYWZmNTg5NDRlZWY3Mjg0ZWMwMTMzMThkMmY0OWFkN2NiNjIyLXJpbWctdzk2MC1oNTQwLWRjODgxODE4LWdtaXI_dj0xNzk2MDU5MTYy.avif",
+   "source": "allevents",
+   "start": "2026-12-20T16:00:00-06:00",
+   "title": "Holiday Sound Bath",
+   "venue": "Helmi's Gardens"
+  },
+  {
+   "_slug": "visit-santa-reindeer-0f645a",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Santa and his reindeer are making a special stop at Hy-Vee on West Broadway! Bring the whole family to our Reindeer Walk! Meet Santa, see the Show…",
+   "end": "2026-12-20T18:00:00-06:00",
+   "id": "0f645aa5684d686f",
+   "imageUrl": "https://comoevent.com/img/gen/faced316826147.webp",
+   "source": "macaronikid",
+   "start": "2026-12-20T16:00:00-06:00",
+   "title": "Visit Santa & Reindeer",
+   "venue": "Tesla Supercharger"
+  },
+  {
+   "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
+   "alsoOn": [
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+   ],
+   "categories": [
+    "sports",
+    "campus"
+   ],
+   "category": "sports",
+   "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against Austin Peay for the annual Holiday Hoops game! Enjoy holiday activities, pictures with Santa, and a free cookie cutter giveaway for the first 400 fans! Tipoff is scheduled for 5:00 PM. Admission is free for all Mizzou stu",
+   "end": "2026-12-20T19:00:00-06:00",
+   "id": "28cfa529785ec5f7",
+   "imageUrl": "https://comoevent.com/img/gen/p-355c208cd36f30.webp",
+   "source": "engage",
+   "start": "2026-12-20T17:00:00-06:00",
+   "title": "Mizzou Women's Basketball Holiday Hoops",
+   "venue": "Mizzou Arena"
+  },
+  {
+   "_slug": "mtg-pauper-weekly-play-e96afc",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Pauper is a 60 card mtg format where you can play any card in mtg, is long as it has been printed at common. Show up with your favorite deck brew and bring some friends. The event starts at 5:30 and entry is $5. The event itself consists of three rounds of Swiss with prize support for the top finish",
+   "end": "2026-12-20T21:30:00-06:00",
+   "id": "e96afcde157aa6a6",
+   "imageUrl": "https://comoevent.com/img/gen/13d159536c2f0e.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-20T17:30:00-06:00",
+   "title": "Mtg Pauper Weekly Play",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "holiday-fruit-entremets-da7b05",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "da7b0570db861801",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iZTU2MDVkZGNiNzExM2Q5NmI1MDVmNWEzMmJiNjRiOWY2ODA4Yjk2ZmJhYjI1YWEzMzE2Y2I1ZDZlMmZkODY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGM4ZDgtZ21pcj92PTE3OTQ5NDQ0MTc.avif",
+   "source": "allevents",
+   "start": "2026-12-20T18:00:00-06:00",
+   "title": "Holiday Fruit Entremets",
+   "venue": "CoMo Cooks"
+  },
+  {
+   "_slug": "weaving-the-light-a-winter-solstice-ritual-w-tricia-dietrich-a84313",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "a843139d8ba344da",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9iODJkODgzNzRmNTRiNGFhMDk1ZjVkNTdiNzJlNjlhMGYyNGFmZDIzNThlNjhiMmNkM2NhM2YyOTZhMTg3NWQ3LXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk0NDU0OTU3.avif",
+   "source": "allevents",
+   "start": "2026-12-20T18:00:00-06:00",
+   "title": "Weaving the Light: A Winter Solstice Ritual w/ Tricia Dietrich"
+  },
+  {
+   "_slug": "candlelight-christmas-carols-on-strings-5a3166",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "5a316680de47573d",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8xYWQ1Y2I1NGFmNTdiNzdlODgyZDQ2ZDY1MGIxM2I3MDZhNjFlNThkNGRmMmQzMjAwMzExYTk0NmE4ZWM1OWZmLXJpbWctdzc2OC1oNzY4LWRjZjhjODA4LWdtaXI_dj0xNzk2MTI5MzY1.avif",
+   "source": "allevents",
+   "start": "2026-12-20T18:30:00-06:00",
+   "title": "Candlelight: Christmas Carols on Strings",
+   "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia, 65201, Columbia, US"
+  },
+  {
+   "_slug": "sloppy-sunday-at-the-social-room-398943",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "category": "nightlife",
+   "description": "Weekly Sunday party at the downtown lounge and nightclub. Free pizza while it lasts (come early), $2 wells, pickle shots, tequila shots and social bombs, and local DJs. Doors at 8 PM, open until 1:30 AM. Kitchen closed on Sundays.",
+   "end": "2026-12-21T01:30:00-06:00",
+   "id": "39894360582fd43b",
+   "imageUrl": "https://comoevent.com/img/gen/3fcf6ff1dab284.webp",
+   "price": "Free entry, $2 drink specials",
+   "source": "weekly",
+   "start": "2026-12-20T20:00:00-06:00",
+   "title": "Sloppy Sunday at The Social Room",
+   "venue": "The Social Room"
+  }
+ ],
+ "friday": "2026-12-18",
+ "modified": "2026-12-14",
+ "picks": [
+  "6957ca75c1065308",
+  "b19c1899e6b0cdcb",
+  "bc5a467d69c66968",
+  "7950067ce4ca87d2",
+  "8e32e9b743b9cce9",
+  "5c01ce31a258f863",
+  "f435a60ef1494412",
+  "97f439e2f556f4ba",
+  "a4d66c3c33009bca",
+  "c661c51194325e15"
+ ],
+ "published": "2026-12-14"
+}
