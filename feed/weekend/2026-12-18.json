@@ -592,8 +592,8 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
    ],
    "categories": [
     "food"
@@ -622,7 +622,7 @@
    "description": "Enjoy an evening of contra dancing with live music from Old Jeff City and the Shortleaf Band, with Heidi Stallman calling the dances. Beginners are welcome, and a lesson or refresher is offered before the dancing begins. Admission is $10, $5 for listeners and guests ages 18 to 25, and free for ages…",
    "end": "2026-12-18T22:00:00-06:00",
    "id": "bac03ce6a46abc96",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NzI1OTkzMQ.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NjYzNzQ3MQ.avif",
    "source": "baselocal",
    "start": "2026-12-18T19:00:00-06:00",
    "title": "MMTD Contra Dance",
@@ -632,8 +632,8 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
     "arts",
@@ -874,8 +874,8 @@
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -909,6 +909,19 @@
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Gentle Yoga with Rebecca Peters Wellness",
    "venue": "Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "holiday-mat-pilates-9b3ce0",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "9b3ce01321afb7b8",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zY2Y3ZWRjMTIzMjU1NWY2YzdiMmIyMmIzYjAwNTc0ZmIzMTY0NDAzZjVmMjU0ZmFjNWNiMmZkZDYzYzMxZWUyLXJpbWctdzEyMDAtaDEyMDAtZGNmOGY4ZjgtZ21pcj92PTE3OTcyNDExMzI.avif",
+   "source": "allevents",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Holiday Mat Pilates",
+   "venue": "Springbrook Park Apartments"
   },
   {
    "_slug": "is-your-child-on-track-b1eeeb",
@@ -1244,8 +1257,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
@@ -1355,7 +1368,7 @@
    ],
    "category": "community",
    "id": "71d288ccc55261c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NWJkMWViZTA0ZWQ5NGJhMDhlNWFlM2U5MWVjYTQ0YThmYTU1M2RmOThmNTU2NzAyNDM3NGViZmVlOGIyM2NjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIwMg.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
    "source": "allevents",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Visit Santa & Reindeer"
@@ -1758,6 +1771,18 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "gym-leader-challenge-tournament-dec-26-09961f",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "09961f762bceab57",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mY2JhNzkxZjQ5YTdkMzljNjgzYmMzMGYxM2YyNWMyOGNiNWE1ZGNjMmU2NTJhMjNlOTRjMjA3OWEzMjU3OThlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzI0MTEzMQ.avif",
+   "source": "allevents",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Gym Leader Challenge Tournament Dec '26"
+  },
+  {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
     "https://hexagonalley.com/events/"
@@ -1778,8 +1803,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",

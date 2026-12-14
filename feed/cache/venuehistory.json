@@ -902,6 +902,11 @@
 ],
 "prices": {}
 },
+"bethel ridge estates": {
+"name": "Bethel Ridge Estates",
+"photos": [],
+"prices": {}
+},
 "betz jewelers": {
 "name": "Betz Jewelers",
 "photos": [
@@ -3165,11 +3170,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3290,11 +3290,6 @@
 0,
 "2027-02-06"
 ],
-"kidsight vision screening|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3375,6 +3370,11 @@
 0,
 "2027-02-08"
 ],
+"sensory-friendly exploration stations|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3414,6 +3414,11 @@
 0,
 0,
 "2027-01-26"
+],
+"toddler story time|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -9809,6 +9814,11 @@
 "children’s workshop: snow flakes and snow stories|2027-01-09": [
 0.0,
 0.0,
+"2027-01-09"
+],
+"children’s workshop: snowflakes and snow stories|2027-01-09": [
+0,
+0,
 "2027-01-09"
 ],
 "fry bread kick-off event: native american heritage month|2026-11-05": [
