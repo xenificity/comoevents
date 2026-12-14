@@ -1216,6 +1216,21 @@
    "venue": "R Veterinary"
   },
   {
+   "_slug": "holiday-pet-photos-with-santa-66c776",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Celebrate the holidays with your pets during a cheerful morning featuring free holiday pet photos captured by Lindsey Webster Photography and a special visit from Santa. Pets of all camera-confidence levels are welcome to take part in the festive memories.",
+   "end": "2026-12-12T12:00:00-06:00",
+   "id": "66c7769f25e93e18",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-12T08:00:00-06:00",
+   "title": "Holiday Pet Photos with Santa",
+   "venue": "R Veterinary"
+  },
+  {
    "_slug": "quizbowl-tournament-192f6e",
    "categories": [
     "community"
@@ -1286,6 +1301,20 @@
    "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
+   "_slug": "columbia-farmers-market-winter-season-df8069",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Explore locally produced foods and handmade goods at the winter-season market, including fresh produce, meat, eggs, cheese, honey, and artisan items. Farmers and artisans sell their own offerings, supporting the region. SNAP payments and matching benefits are accepted, and each market features live…",
+   "end": "2026-12-12T12:00:00-06:00",
+   "id": "df8069af55eca793",
+   "source": "baselocal",
+   "start": "2026-12-12T09:00:00-06:00",
+   "title": "Columbia Farmers Market - Winter Season",
+   "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
+  },
+  {
    "_slug": "lavender-holiday-shopping-visit-us-06c8fa",
    "categories": [
     "community"
@@ -1337,6 +1366,20 @@
    "description": "Submission Challenge brings a submission-only Jiu-Jitsu tournament to Columbia, MO at The MAC Missouri Athletic Center. This open-invite event features gi and no-gi brackets in a double-elimination format designed to maximize mat time. Youth, teen, and adult competitors are welcome, with men’s and…",
    "end": "2026-12-12T16:00:00-06:00",
    "id": "0f82dc1eb9e9d06f",
+   "source": "baselocal",
+   "start": "2026-12-12T09:00:00-06:00",
+   "title": "Submission Challenge Columbia , MO",
+   "venue": "The MAC"
+  },
+  {
+   "_slug": "submission-challenge-columbia-mo-266635",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Submission Challenge brings a submission-only Jiu-Jitsu tournament to Columbia, MO at The MAC Missouri Athletic Center. This open-invite event features gi and no-gi brackets in a double-elimination format designed to maximize mat time. Youth, teen, and adult competitors are welcome, with men’s and…",
+   "end": "2026-12-12T16:00:00-06:00",
+   "id": "2666351f11bfa969",
    "source": "baselocal",
    "start": "2026-12-12T09:00:00-06:00",
    "title": "Submission Challenge Columbia , MO",
@@ -1429,6 +1472,35 @@
    "venue": "Columbia Mall"
   },
   {
+   "_slug": "columbia-comic-toy-pokemon-show-c509e7",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Columbia Mall hosts a free pop culture showcase presented by Quad Con. Explore five decades of fandom in one place with vintage video games, comic books, toys, trading cards, artwork, and other collectibles. The event takes place during standard mall hours. Additional details will be shared on the…",
+   "end": "2026-12-13T16:00:00-06:00",
+   "id": "c509e715b5a1a338",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-12T10:00:00-06:00",
+   "title": "Columbia Comic, Toy, & Pokemon Show",
+   "venue": "Columbia Mall"
+  },
+  {
+   "_slug": "gentle-yoga-with-rebecca-peters-wellness-064bbb",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy a gentle yoga practice welcoming to all, with yoga poses and breathing practices.",
+   "end": "2026-12-12T11:00:00-06:00",
+   "id": "064bbb4c377b1d53",
+   "source": "baselocal",
+   "start": "2026-12-12T10:00:00-06:00",
+   "title": "Gentle Yoga with Rebecca Peters Wellness",
+   "venue": "Rebecca Peters Wellness"
+  },
+  {
    "_slug": "gentle-yoga-with-rebecca-peters-wellness-12766b",
    "categories": [
     "community"
@@ -1486,6 +1558,21 @@
    "venue": "Columbia Public Library"
   },
   {
+   "_slug": "kidsight-vision-screening-29974a",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Children ages 6 months and older can receive a free KidSight vision screening. The screening takes only a few seconds, and results are provided instantly.",
+   "end": "2026-12-12T11:30:00-06:00",
+   "id": "29974a071ae88cff",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-12T10:00:00-06:00",
+   "title": "KidSight Vision Screening",
+   "venue": "Columbia Public Library"
+  },
+  {
    "_slug": "merry-made-acola-holiday-market-99115d",
    "categories": [
     "nightlife",
@@ -1495,6 +1582,21 @@
    "description": "Explore a cozy holiday market featuring handmade goods from local artists and live performances by local musicians. Acola Coffee will provide a coffee bar, and shoppers can find last-minute holiday gifts while supporting the community.",
    "end": "2026-12-12T14:00:00-06:00",
    "id": "99115d49764e2fec",
+   "source": "baselocal",
+   "start": "2026-12-12T10:00:00-06:00",
+   "title": "Merry & Made Acola Holiday Market",
+   "venue": "Acola Coffee Company"
+  },
+  {
+   "_slug": "merry-made-acola-holiday-market-c81ad7",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "category": "nightlife",
+   "description": "Explore a cozy holiday market featuring handmade goods from local artists and live performances by local musicians. Acola Coffee will provide a coffee bar, and shoppers can find last-minute holiday gifts while supporting the community.",
+   "end": "2026-12-12T14:00:00-06:00",
+   "id": "c81ad71a34f0e3d3",
    "source": "baselocal",
    "start": "2026-12-12T10:00:00-06:00",
    "title": "Merry & Made Acola Holiday Market",
@@ -1542,6 +1644,20 @@
    "start": "2026-12-12T10:00:00-06:00",
    "title": "Trivia & Brunch: Winter Holiday Edition with Nclusion Plus @Hexagon Alley (Columbia)",
    "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "visit-with-santa-542cba",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Bring the kids for a festive visit with Santa, take a holiday photo, and share some seasonal cheer. Make special holiday memories together.",
+   "end": "2026-12-12T13:00:00-06:00",
+   "id": "542cba3aca8860f5",
+   "source": "baselocal",
+   "start": "2026-12-12T10:00:00-06:00",
+   "title": "Visit with Santa",
+   "venue": "Hy-Vee"
   },
   {
    "_slug": "visit-with-santa-67045d",
@@ -1635,6 +1751,22 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "trivia-brunch-winter-wonderland-edition-with-nclusion-plus-h-c43b13",
+   "categories": [
+    "nightlife",
+    "family",
+    "food"
+   ],
+   "category": "nightlife",
+   "description": "Enjoy a family-friendly brunch featuring winter-themed trivia and drag performances hosted by Faye King, Miss Gay City of Columbia USofA 2025, with special guests Alexxa Pro, Mid-MO Pride Youth Royalty 2025, and Amazing Grace, Miss Gay St. Louis USofA 2025. Food and drinks are available for purchas…",
+   "end": "2026-12-12T13:00:00-06:00",
+   "id": "c43b133ceabd0b9e",
+   "source": "baselocal",
+   "start": "2026-12-12T10:30:00-06:00",
+   "title": "Trivia & Brunch: Winter Wonderland Edition with Nclusion Plus @Hexagon Alley (Columbia)",
+   "venue": "Hexagon Alley"
+  },
+  {
    "_slug": "bottomless-mimosas-7b8dc1",
    "categories": [
     "community"
@@ -1682,6 +1814,35 @@
    "title": "Cookies with Santa🎅🏼"
   },
   {
+   "_slug": "cookies-with-santa-32299b",
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "category": "music",
+   "description": "Enjoy free photos with Santa, cookies and milk, face painting, balloon art, and a coloring corner. Funnel cakes will also be available for purchase from Harrisburg H-Band, with proceeds supporting the band’s travel needs, equipment, and uniform upkeep.",
+   "end": "2026-12-12T15:00:00-06:00",
+   "id": "32299b7f58055d58",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Cookies with Santa🎅🏼"
+  },
+  {
+   "_slug": "cousins-maine-lobster-at-lowe-s-home-improvement-columbia-mo-279681",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Cousins Maine Lobster is bringing Maine lobster offerings to the Lowe’s in Columbia. Debit cards, credit cards, and Apple Pay are accepted. Customers can order directly at the truck, and mobile ordering may be available through the app for posted events, with availability sometimes limited.",
+   "end": "2026-12-12T19:00:00-06:00",
+   "id": "2796816cf4b32558",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Cousins Maine Lobster at Lowe's Home Improvement (COLUMBIA, MO)",
+   "venue": "Lowe's"
+  },
+  {
    "_slug": "cousins-maine-lobster-at-lowe-s-home-improvement-columbia-mo-b00c4a",
    "categories": [
     "community"
@@ -1703,6 +1864,19 @@
    "category": "community",
    "description": "Watch the Christmas classic about the Grinch, a grouchy green creature who sets out to steal Christmas from the people of Whoville. Starring Jim Carrey, Jeffrey Tambor, and Molly Shannon, with narration by Anthony Hopkins, the story explores inclusion, community, and the power of kindness. The scre…",
    "id": "adff6a68cbd8c7d5",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "How the Grinch Stole Christmas",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "how-the-grinch-stole-christmas-d098ad",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Watch the Christmas classic about the Grinch, a grouchy green creature who sets out to steal Christmas from the people of Whoville. Starring Jim Carrey, Jeffrey Tambor, and Molly Shannon, with narration by Anthony Hopkins, the story explores inclusion, community, and the power of kindness. The scre…",
+   "id": "d098ad26ffbd36ef",
    "source": "baselocal",
    "start": "2026-12-12T11:00:00-06:00",
    "title": "How the Grinch Stole Christmas",
@@ -1869,6 +2043,19 @@
    "venue": "The Kitchen Grill & Games"
   },
   {
+   "_slug": "sleigh-all-day-holiday-market-303362",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Enjoy holiday shopping alongside great food and delicious sweet treats.",
+   "end": "2026-12-12T16:00:00-06:00",
+   "id": "3033624e45e8924a",
+   "source": "baselocal",
+   "start": "2026-12-12T11:00:00-06:00",
+   "title": "Sleigh All Day Holiday Market"
+  },
+  {
    "_slug": "sleigh-all-day-holiday-market-5c56f7",
    "categories": [
     "food"
@@ -1991,6 +2178,20 @@
    "venue": "Pierpont General Store"
   },
   {
+   "_slug": "k-k-co-winter-holiday-party-holiday-shopping-hot-cocoa-givea-a3988a",
+   "categories": [
+    "party"
+   ],
+   "category": "party",
+   "description": "Celebrate the holiday season with a community gathering featuring holiday shopping, festive music, hot cocoa, treats, and light refreshments while supplies last. Browse handcrafted vegan and plant-based body care, candles, perfumes, and self-care gifts, including locally made options for holiday gi…",
+   "end": "2026-12-12T19:00:00-06:00",
+   "id": "a3988a79c66ba8ba",
+   "source": "baselocal",
+   "start": "2026-12-12T12:00:00-06:00",
+   "title": "K&K Co. Winter Holiday Party | Holiday Shopping, Hot Cocoa & Giveaways in Columbia, MO",
+   "venue": "Columbia Mall"
+  },
+  {
    "_slug": "k-k-co-winter-holiday-party-holiday-shopping-hot-cocoa-givea-f50207",
    "categories": [
     "party"
@@ -2003,6 +2204,21 @@
    "start": "2026-12-12T12:00:00-06:00",
    "title": "K&K Co. Winter Holiday Party | Holiday Shopping, Hot Cocoa & Giveaways in Columbia, MO",
    "venue": "Columbia Mall"
+  },
+  {
+   "_slug": "locust-st-holiday-market-50c0b3",
+   "categories": [
+    "music",
+    "food"
+   ],
+   "category": "music",
+   "description": "Browse local vendors and find special deals on vintage Coach bags, records, and more at the first Locust Street Holiday Market. Live music may also be part of the market.",
+   "end": "2026-12-12T19:00:00-06:00",
+   "id": "50c0b3e8e6cca68d",
+   "source": "baselocal",
+   "start": "2026-12-12T12:00:00-06:00",
+   "title": "Locust St. Holiday Market",
+   "venue": "King Theodore Records"
   },
   {
    "_slug": "locust-st-holiday-market-8f7640",
@@ -2188,6 +2404,19 @@
    "venue": "The Missouri Theater"
   },
   {
+   "_slug": "columbia-milk-and-cookies-2026-038b9c",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Celebrate the holiday season with a family-friendly afternoon featuring a photo opportunity with Santa, cookies and refreshments, holiday crafts, a balloon artist, and more. Admission is $1 per person, and children 2 and under attend for free. Space is limited. Easterseals Midwest may have photogra…",
+   "end": "2026-12-12T16:00:00-06:00",
+   "id": "038b9c3238ae80cf",
+   "source": "baselocal",
+   "start": "2026-12-12T14:00:00-06:00",
+   "title": "Columbia Milk and Cookies 2026"
+  },
+  {
    "_slug": "columbia-milk-and-cookies-2026-7894e2",
    "categories": [
     "family"
@@ -2236,6 +2465,20 @@
    "description": "Settle into a guided sound bath designed to encourage deep relaxation, support recovery, and create a quiet space for stillness. As you rest comfortably, soothing frequencies from crystal singing bowls and other instruments help quiet the mind, ease bodily tension, and foster balance and clarity. Y…",
    "end": "2026-12-12T15:00:00-06:00",
    "id": "e49df6ac71c22074",
+   "source": "baselocal",
+   "start": "2026-12-12T14:00:00-06:00",
+   "title": "Meditative Sound Bath",
+   "venue": "Samadhi Yoga & Wellness"
+  },
+  {
+   "_slug": "meditative-sound-bath-fd1c98",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Settle into a guided sound bath designed to encourage deep relaxation, support recovery, and create a quiet space for stillness. As you rest comfortably, soothing frequencies from crystal singing bowls and other instruments help quiet the mind, ease bodily tension, and foster balance and clarity. Y…",
+   "end": "2026-12-12T15:00:00-06:00",
+   "id": "fd1c980a7288b80d",
    "source": "baselocal",
    "start": "2026-12-12T14:00:00-06:00",
    "title": "Meditative Sound Bath",
@@ -2292,6 +2535,20 @@
    "start": "2026-12-12T14:00:00-06:00",
    "title": "The Saturday Afternoon cArtifact",
    "venue": "Museum of Anthropology"
+  },
+  {
+   "_slug": "drop-in-genealogy-help-53d782",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Adults can drop in for help researching their family history.",
+   "end": "2026-12-12T16:30:00-06:00",
+   "id": "53d782613754e4aa",
+   "source": "baselocal",
+   "start": "2026-12-12T14:30:00-06:00",
+   "title": "Drop-in Genealogy Help",
+   "venue": "Columbia Public Library"
   },
   {
    "_slug": "drop-in-genealogy-help-fb5358",
@@ -2554,19 +2811,17 @@
    "venue": "Orr Street Studios"
   },
   {
-   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-presented-by-s-537583",
+   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-537583",
    "categories": [
-    "music",
-    "family"
+    "music"
    ],
    "category": "music",
-   "description": "The Missouri Symphony’s 2026–2027 season invites audiences into a year of live music shaped by celebration, tradition, storytelling, and connection. From American masterworks and family-friendly favorites to holiday music, dramatic orchestral works, large-scale choral sound, and popular favorites, t",
-   "end": "2026-12-13T14:00:00-06:00",
+   "description": "Celebrate the season with a festive concert featuring the Missouri Symphony performing Tchaikovsky’s beloved music alongside classical and popular holiday selections. Nutcracker-inspired storytelling and a collaboration with Columbia Ballet bring a theatrical, distinctly local touch, with a holiday…",
+   "end": "2026-12-12T21:00:00-06:00",
    "id": "53758345ec37ce38",
-   "imageUrl": "https://images.squarespace-cdn.com/content/v1/651b2f0288813d7ab79e7fb5/1796403985429-GVHCT4X2BIP9HJ01BI3D/CBallet+x+MOSY+Collab+Posts.png",
-   "source": "mosy",
+   "source": "baselocal",
    "start": "2026-12-12T19:00:00-06:00",
-   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas, Presented by: Shelter Insurance",
+   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas",
    "venue": "Missouri Theatre"
   },
   {
@@ -2597,6 +2852,21 @@
    "start": "2026-12-12T19:00:00-06:00",
    "title": "Givethegiftof Dance",
    "venue": "Missouri Theatre"
+  },
+  {
+   "_slug": "mu-golden-dynamics-fall-2026-concert-33f7a2",
+   "categories": [
+    "music",
+    "family"
+   ],
+   "category": "music",
+   "description": "The University of Missouri’s student-led show choir ensemble presents a five-song set featuring popular music, along with performances by MUGD members and guest performers. This family-friendly concert celebrates the ensemble’s creative approach to the American show choir tradition.",
+   "end": "2026-12-12T22:00:00-06:00",
+   "id": "33f7a21795ca6335",
+   "source": "baselocal",
+   "start": "2026-12-12T19:00:00-06:00",
+   "title": "MU Golden Dynamics Fall 2026 Concert",
+   "venue": "Columbia Entertainment Company"
   },
   {
    "_slug": "mu-golden-dynamics-fall-2026-concert-c5fcd6",
@@ -2703,6 +2973,20 @@
    "venue": "The Tokyo Club"
   },
   {
+   "_slug": "live-stand-up-comedy-e2873c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "St. Louis comedian JB Buchanan brings sharp, clean observational comedy drawn from everyday life as a husband, father, and Midwesterner. His material explores parenting, work, and Midwestern politeness, delivered with a calm style and unexpected punchlines. After more than nine years performing in…",
+   "end": "2026-12-12T21:00:00-06:00",
+   "id": "e2873c4e79d1b017",
+   "source": "baselocal",
+   "start": "2026-12-12T19:30:00-06:00",
+   "title": "Live Stand-Up Comedy",
+   "venue": "The Tokyo Club"
+  },
+  {
    "_slug": "saturday-night-comedy-at-the-tokyo-club-48e919",
    "categories": [
     "arts"
@@ -2774,6 +3058,19 @@
    "venue": "The Blue Note"
   },
   {
+   "_slug": "last-podcast-on-the-left-side-stories-72e049",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Last Podcast On The Left: Side Stories is an event at The Blue Note in Columbia, Missouri.",
+   "id": "72e0497e1483ae3b",
+   "source": "baselocal",
+   "start": "2026-12-12T20:00:00-06:00",
+   "title": "Last Podcast On The Left: Side Stories",
+   "venue": "The Blue Note"
+  },
+  {
    "_slug": "saturday-night-at-the-social-room-9e2a5d",
    "categories": [
     "nightlife"
@@ -2796,6 +3093,19 @@
    "category": "music",
    "description": "The Funky Butt Brass Band brings a holiday-themed brass performance to Rose Music Hall.",
    "id": "c47e900786092022",
+   "source": "baselocal",
+   "start": "2026-12-12T20:00:00-06:00",
+   "title": "The Funky Butt Brass Band",
+   "venue": "Rose Music Hall"
+  },
+  {
+   "_slug": "the-funky-butt-brass-band-c790ae",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "The Funky Butt Brass Band brings a holiday-themed brass performance to Rose Music Hall.",
+   "id": "c790aecf25612247",
    "source": "baselocal",
    "start": "2026-12-12T20:00:00-06:00",
    "title": "The Funky Butt Brass Band",
@@ -3084,7 +3394,6 @@
    "description": "Looking for an awesome gift for the nerd, gamer, or collector in your life? Forget the usual socks and candles—treat them to something truly special! From vintage video games and comics to cool toys, trading cards, art, and one-of-a-kind collectibles, you’ll find it all. Explore over 70 vendors and ",
    "end": "2026-12-13T19:00:00-06:00",
    "id": "348fffa98cf38dc3",
-   "imageUrl": "https://comoevent.com/img/gen/72603dba2305d7.webp",
    "source": "visitcolumbia",
    "start": "2026-12-13T11:00:00-06:00",
    "title": "Columbia Comic Book & Toy Show – Day 2",
@@ -3311,7 +3620,7 @@
    "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
-   "_slug": "afternoon-tea-0959c4",
+   "_slug": "afternoon-tea-at-the-gallery-0959c4",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
@@ -3325,8 +3634,7 @@
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Afternoon-Tea-at-The-Gallery.jpg",
    "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
-   "title": "Afternoon Tea",
-   "venue": "Serendipity Polish Pottery & Gallery"
+   "title": "Afternoon Tea at the Gallery"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-08e845",
@@ -3634,26 +3942,6 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "matt-wilson-s-tree-o-a-special-jazz-series-dismal-niche-holi-956ad5",
-   "alsoOn": [
-    "https://www.wealwaysswing.org/season/2026-2027/event.php?id=219",
-    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
-   ],
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "category": "music",
-   "description": "Join the Jazz Series & Dismal Niche for a special holiday Left Field fundraiser featuring Matt Wilson's \"Tree-O\" in the Elevation Ballroom at The Broadway Hotel! Doors open at 4pm, concert starts at 5pm. Complimentary hors d'oeuvre and cash bar. Don't miss the BIG holiday fun!",
-   "end": "2026-12-13T19:00:00-06:00",
-   "id": "956ad5069142adee",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b17372ac16125e6259ee672/scaled_1152.jpg",
-   "source": "district",
-   "start": "2026-12-13T16:00:00-06:00",
-   "title": "Matt Wilson's \"Tree-O\" - A Special Jazz Series Dismal Niche Holiday Treat",
-   "venue": "The Broadway Hotel"
-  },
-  {
    "_slug": "super-smash-bros-tournament-e47027",
    "categories": [
     "community"
@@ -3719,11 +4007,27 @@
    "venue": "We Always Swing Jazz Series"
   },
   {
+   "_slug": "matt-wilson-s-tree-o-956ad5",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#matt-wilsons-tree-o"
+   ],
+   "categories": [
+    "music",
+    "nightlife"
+   ],
+   "category": "music",
+   "description": "\"We Always Swing\" Jazz Series Left Field Fundraiser Matt Wilson Tree-O The band's artifice may be a bit hokey, but its musicianship isn't. There's a deep grounding in jazz for this — for taking threadbare or overplayed melodies and transforming them into creative art of the highest order — as well a",
+   "end": "2026-12-13T19:00:00-06:00",
+   "id": "956ad5069142adee",
+   "source": "wealwaysswing",
+   "start": "2026-12-13T17:00:00-06:00",
+   "title": "Matt Wilson's Tree-O",
+   "venue": "We Always Swing Jazz Series"
+  },
+  {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
-    "https://baselocal.com/mo/columbia/events/#kitten-yoga-at-skylark-bookshop",
-    "https://columbiamo.macaronikid.com/events/6b1d0a48ef7348dcfa8d0726"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
    ],
    "categories": [
     "family"
@@ -3832,7 +4136,6 @@
    "category": "music",
    "description": "Enjoy a Christmas concert featuring the Liberty Belles, Judy Todd, Ambassadors of Grace, Jeremy Polston, and The Formans. Admission is free.",
    "id": "dfef9c7404f528ca",
-   "imageUrl": "https://comoevent.com/img/gen/d167d658a04162.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-13T19:00:00-06:00",
