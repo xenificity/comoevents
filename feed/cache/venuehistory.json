@@ -1322,6 +1322,19 @@
 ],
 "prices": {}
 },
+"breathe at jjs folly": {
+"name": "Breathe at JJ's Folly",
+"photos": [
+{
+"d": "2027-01-08",
+"l": "https://allevents.in/columbia/embodying-winters-wisdom/200031112498340",
+"s": "AllEvents (Facebook & more)",
+"t": "Embodying Winter's Wisdom",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9kM2MwY2E2ZDRmM2Q2ZTQzYTU4MGRkNmRkMmVkMzNiZTllMTk3NGEyMDE5ZTBkNDVmNDNkMjE4OTM4NzIzNTBiLXJpbWctdzk2MC1oNTAzLWRjZjhmOGU4LWdtaXI_dj0xNzk1NDg1NTgw.avif"
+}
+],
+"prices": {}
+},
 "bricks & minifigs columbia": {
 "name": "Bricks & Minifigs Columbia",
 "photos": [
@@ -3170,6 +3183,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3290,6 +3308,11 @@
 0,
 "2027-02-06"
 ],
+"kidsight vision screening|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3370,11 +3393,6 @@
 0,
 "2027-02-08"
 ],
-"sensory-friendly exploration stations|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3414,11 +3432,6 @@
 0,
 0,
 "2027-01-26"
-],
-"toddler story time|2027-01-14": [
-0,
-0,
-"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -7453,6 +7466,11 @@
 "2026-12-13"
 ]
 }
+},
+"komu 8 news": {
+"name": "KOMU 8 News",
+"photos": [],
+"prices": {}
 },
 "kuhlman court": {
 "name": "Kuhlman Court",
