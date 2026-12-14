@@ -515,6 +515,13 @@
 "name": "The Arcade District",
 "photos": [
 {
+"d": "2026-12-31",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Thursday, Dec 31st New Year's Eve DJ DANCE PARTY!!!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy81NmQxZTY3NjJhMWMzNWFlYjQ5MjljMjllNDkwMTA1Yzg3YWM2M2FmZTM4OTk3OWNlNmZlNmFiZmM3Yzg3OGM3LXJpbWctdzExMjUtaDE0MzQtZGMwODA4MDgtZ21pcj92PTE3OTQ3ODM1MDQ.avif"
+},
+{
 "d": "2026-12-26",
 "l": "https://thearcadedistrict.org/",
 "s": "The Arcade District",
@@ -3158,6 +3165,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3278,6 +3290,11 @@
 0,
 "2027-02-06"
 ],
+"kidsight vision screening|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3358,11 +3375,6 @@
 0,
 "2027-02-08"
 ],
-"sensory-friendly exploration stations|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3402,11 +3414,6 @@
 0,
 0,
 "2027-01-26"
-],
-"toddler story time|2027-01-14": [
-0,
-0,
-"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -8165,6 +8172,13 @@
 "u": "https://localist-images.azureedge.net/photos/54543403620405/huge/200c824ddece0949ca30b3b4cce9ff42ee3d56c6.jpg"
 },
 {
+"d": "2027-02-12",
+"l": "https://calendar.stephens.edu/event/the-addams-family-a-new-musical",
+"s": "Stephens College Performing Arts",
+"t": "The Addams Family A New Musical",
+"u": "https://localist-images.azureedge.net/photos/53488090880445/huge/d9c6dfb913d37f60800d954491732989cefd2232.jpg"
+},
+{
 "d": "2026-12-12",
 "l": "https://www.eventbrite.com/e/she-loves-me-tickets-1989606395287",
 "s": "Eventbrite",
@@ -8211,6 +8225,11 @@
 15.0,
 15.0,
 "2026-12-13"
+],
+"the addams family a new musical|2027-02-12": [
+15,
+15,
+"2027-02-12"
 ]
 }
 },
