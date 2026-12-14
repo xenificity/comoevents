@@ -526,8 +526,8 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
@@ -1158,7 +1158,7 @@
    ],
    "category": "community",
    "id": "71d288ccc55261c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NWJkMWViZTA0ZWQ5NGJhMDhlNWFlM2U5MWVjYTQ0YThmYTU1M2RmOThmNTU2NzAyNDM3NGViZmVlOGIyM2NjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIwMg.avif",
    "source": "allevents",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Visit Santa & Reindeer"
@@ -1368,9 +1368,6 @@
   },
   {
    "_slug": "christmas-at-connect-church-76e380",
-   "alsoOn": [
-    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
-   ],
    "categories": [
     "family",
     "religious"
@@ -1379,11 +1376,10 @@
    "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
    "end": "2026-12-20T11:15:00-06:00",
    "id": "76e380b38829ef0b",
-   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
+   "imageUrl": "https://comoevent.com/img/gen/05ae4bacf5f4de.webp",
    "source": "macaronikid",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Christmas at Connect Church",
-   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
+   "title": "Christmas at Connect Church"
   },
   {
    "_slug": "fwccomo-christmas-play-ab41e4",
@@ -1514,8 +1510,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -1690,6 +1686,25 @@
    "start": "2026-12-20T16:00:00-06:00",
    "title": "Holiday Sound Bath",
    "venue": "Helmi's Gardens"
+  },
+  {
+   "_slug": "super-smash-bros-tournament-e47027",
+   "alsoOn": [
+    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "FREE Smash Bros Ultimate Tournament hosted at The Kitchen Grill & Games. Prizes to the top 4 winners. Sundays at 4:00pm",
+   "end": "2026-12-20T18:00:00-06:00",
+   "id": "e47027247d911c2e",
+   "imageUrl": "https://cdn.evbuc.com/images/1006203893/2276365863483/1/original.20250410-200503",
+   "source": "eventbrite",
+   "start": "2026-12-20T16:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/super-smash-bros-tournament-tickets-1999028931346",
+   "title": "Super Smash Bros Tournament",
+   "venue": "The Kitchen Grill & Games"
   },
   {
    "_slug": "visit-santa-reindeer-0f645a",
