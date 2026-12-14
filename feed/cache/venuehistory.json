@@ -3138,6 +3138,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3258,6 +3263,11 @@
 0,
 "2027-02-06"
 ],
+"kidsight vision screening|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3338,11 +3348,6 @@
 0,
 "2027-02-08"
 ],
-"sensory-friendly exploration stations|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3382,11 +3387,6 @@
 0,
 0,
 "2027-01-26"
-],
-"toddler story time|2027-01-14": [
-0,
-0,
-"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -13333,6 +13333,19 @@
 "speckled frog toys & books": {
 "name": "Speckled Frog Toys & Books",
 "photos": [],
+"prices": {}
+},
+"springbrook park apartments": {
+"name": "Springbrook Park Apartments",
+"photos": [
+{
+"d": "2026-12-19",
+"l": "https://allevents.in/columbia/holiday-mat-pilates/200031290111452",
+"s": "AllEvents (Facebook & more)",
+"t": "Holiday Mat Pilates",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zY2Y3ZWRjMTIzMjU1NWY2YzdiMmIyMmIzYjAwNTc0ZmIzMTY0NDAzZjVmMjU0ZmFjNWNiMmZkZDYzYzMxZWUyLXJpbWctdzEyMDAtaDEyMDAtZGNmOGY4ZjgtZ21pcj92PTE3OTcyNDExMzI.avif"
+}
+],
 "prices": {}
 },
 "st charles mo": {
