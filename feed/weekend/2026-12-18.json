@@ -253,18 +253,17 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
     "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Enjoy an evening of building and choose from six ornaments to create.",
+   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
+   "source": "macaronikid",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -532,7 +531,7 @@
    "description": "Enjoy an evening of contra dancing with live music from Old Jeff City and the Shortleaf Band, with Heidi Stallman calling the dances. Beginners are welcome, and a lesson or refresher is offered before the dancing begins. Admission is $10, $5 for listeners and guests ages 18 to 25, and free for ages…",
    "end": "2026-12-18T22:00:00-06:00",
    "id": "bac03ce6a46abc96",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NjYzNzQ3MQ.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NzI1OTkzMQ.avif",
    "source": "baselocal",
    "start": "2026-12-18T19:00:00-06:00",
    "title": "MMTD Contra Dance",
@@ -541,8 +540,8 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
@@ -565,8 +564,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
-    "https://allevents.in/columbia/movie-night/200031214617227"
+    "https://allevents.in/columbia/movie-night/200031214617227",
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
    ],
    "categories": [
     "arts"
@@ -772,8 +771,8 @@
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -807,6 +806,19 @@
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Gentle Yoga with Rebecca Peters Wellness",
    "venue": "Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "holiday-mat-pilates-9b3ce0",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "9b3ce01321afb7b8",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zY2Y3ZWRjMTIzMjU1NWY2YzdiMmIyMmIzYjAwNTc0ZmIzMTY0NDAzZjVmMjU0ZmFjNWNiMmZkZDYzYzMxZWUyLXJpbWctdzEyMDAtaDEyMDAtZGNmOGY4ZjgtZ21pcj92PTE3OTcyNDExMzI.avif",
+   "source": "allevents",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Holiday Mat Pilates",
+   "venue": "Springbrook Park Apartments"
   },
   {
    "_slug": "is-your-child-on-track-b1eeeb",
@@ -1112,8 +1124,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
@@ -1488,19 +1500,6 @@
    "venue": "Partner For Better"
   },
   {
-   "_slug": "world-meditation-day-431230",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "431230b3d4d82bce",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
-   "source": "allevents",
-   "start": "2026-12-20T11:00:00-06:00",
-   "title": "World Meditation Day",
-   "venue": "Wilson's Fitness (Forum)"
-  },
-  {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
    "categories": [
     "community"
@@ -1585,6 +1584,18 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "gym-leader-challenge-tournament-dec-26-09961f",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "09961f762bceab57",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mY2JhNzkxZjQ5YTdkMzljNjgzYmMzMGYxM2YyNWMyOGNiNWE1ZGNjMmU2NTJhMjNlOTRjMjA3OWEzMjU3OThlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzI0MTEzMQ.avif",
+   "source": "allevents",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Gym Leader Challenge Tournament Dec '26"
+  },
+  {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
     "https://hexagonalley.com/events/"
@@ -1605,8 +1616,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -1784,9 +1795,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
