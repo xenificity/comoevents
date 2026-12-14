@@ -3620,7 +3620,7 @@
    "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
-   "_slug": "afternoon-tea-at-the-gallery-0959c4",
+   "_slug": "afternoon-tea-0959c4",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
@@ -3634,7 +3634,8 @@
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Afternoon-Tea-at-The-Gallery.jpg",
    "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
-   "title": "Afternoon Tea at the Gallery"
+   "title": "Afternoon Tea",
+   "venue": "Serendipity Polish Pottery & Gallery"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-08e845",
@@ -4027,7 +4028,8 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686",
+    "https://baselocal.com/mo/columbia/events/#kitten-yoga-at-skylark-bookshop"
    ],
    "categories": [
     "family"
@@ -4145,8 +4147,8 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#drew-lynch",
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636"
+    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
+    "https://baselocal.com/mo/columbia/events/#drew-lynch"
    ],
    "categories": [
     "arts"
