@@ -2811,20 +2811,6 @@
    "venue": "Orr Street Studios"
   },
   {
-   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-4d5bf9",
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "description": "Celebrate the season with a festive concert featuring the Missouri Symphony performing Tchaikovsky’s beloved music alongside classical and popular holiday selections. Nutcracker-inspired storytelling and a collaboration with Columbia Ballet bring a theatrical, distinctly local touch, with a holiday…",
-   "end": "2026-12-12T21:00:00-06:00",
-   "id": "4d5bf988132d8bd2",
-   "source": "baselocal",
-   "start": "2026-12-12T19:00:00-06:00",
-   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas",
-   "venue": "Missouri Theatre"
-  },
-  {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-537583",
    "categories": [
     "music"
@@ -3629,7 +3615,7 @@
    "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
-   "_slug": "afternoon-tea-at-the-gallery-0959c4",
+   "_slug": "afternoon-tea-0959c4",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/afternoon-tea-at-the-gallery/"
    ],
@@ -3643,7 +3629,8 @@
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Afternoon-Tea-at-The-Gallery.jpg",
    "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
-   "title": "Afternoon Tea at the Gallery"
+   "title": "Afternoon Tea",
+   "venue": "Serendipity Polish Pottery & Gallery"
   },
   {
    "_slug": "claras-nutcracker-dreams-a-missouri-christmas-08e845",
@@ -3659,6 +3646,26 @@
    "description": "The Missouri Symphony presents a holiday concert featuring classical and popular seasonal music, Nutcracker-inspired storytelling, and a collaboration with Columbia Ballet. Tchaikovsky’s music is performed with a full live orchestra, alongside a holiday market, lobby activities, photos with Santa,…",
    "end": "2026-12-13T16:00:00-06:00",
    "id": "08e845ec5227b447",
+   "price": "$15-$59",
+   "source": "baselocal",
+   "start": "2026-12-13T14:00:00-06:00",
+   "title": "Clara’s Nutcracker Dreams: A Missouri Christmas",
+   "venue": "The Missouri Theater"
+  },
+  {
+   "_slug": "claras-nutcracker-dreams-a-missouri-christmas-4d5bf9",
+   "alsoOn": [
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dream-a-missouri-christmas/event_f9da19eb-649c-4247-9add-43c14c789657.html",
+    "https://www.voxmagazine.com/calendar/clara-s-nutcracker-dreams-a-missouri-christmas/event_d7d73660-1de5-4180-8eda-8516ed4dceea.html"
+   ],
+   "categories": [
+    "music",
+    "arts"
+   ],
+   "category": "music",
+   "description": "The Missouri Symphony presents a holiday concert featuring classical and popular seasonal music, Nutcracker-inspired storytelling, and a collaboration with Columbia Ballet. Tchaikovsky’s music is performed with a full live orchestra, alongside a holiday market, lobby activities, photos with Santa,…",
+   "end": "2026-12-13T16:00:00-06:00",
+   "id": "4d5bf988132d8bd2",
    "price": "$15-$59",
    "source": "baselocal",
    "start": "2026-12-13T14:00:00-06:00",
@@ -4036,7 +4043,7 @@
   {
    "_slug": "kitten-yoga-at-skylark-bookshop-ffcbb9",
    "alsoOn": [
-    "https://allevents.in/columbia/kitten-yoga-at-skylark-bookshop/100002006121926686"
+    "https://baselocal.com/mo/columbia/events/#kitten-yoga-at-skylark-bookshop"
    ],
    "categories": [
     "family"
@@ -4154,7 +4161,6 @@
   {
    "_slug": "drew-lynch-54c0f9",
    "alsoOn": [
-    "https://allevents.in/columbia/drew-lynch-live/200030706621636",
     "https://baselocal.com/mo/columbia/events/#drew-lynch"
    ],
    "categories": [
