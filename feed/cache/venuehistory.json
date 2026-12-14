@@ -869,6 +869,19 @@
 ],
 "prices": {}
 },
+"berthas beans cat cafe": {
+"name": "Bertha's Beans Cat Café",
+"photos": [
+{
+"d": "2026-12-18",
+"l": "https://baselocal.com/mo/columbia/events/#movie-night-ft-the-santa-clause",
+"s": "Base Local",
+"t": "Movie Night ft. The Santa Clause",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xN2NlNzA4ZjAwZjNhOTFlZDk1ZDZiMzFmM2RjZmNmOGVmYTc2MTg2ZDNiY2NhMGU5ZjczNGU1NzBiOTZmNTYwLXJpbWctdzExMDItaDE0MjctZGNmOGY4ZjgtZ21pcj92PTE3OTY0NDE5MDc.avif"
+}
+],
+"prices": {}
+},
 "bethel church": {
 "name": "Bethel Church",
 "photos": [
@@ -2773,6 +2786,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83MmRmM2Q4Y2I2ZDM4N2QzNjY2MzE4Y2FjMWRiMWNjN2VkZWMxNzZiYWIwODU2OWE1ODhmMDhhODYwOWE3ZTliLXJpbWctdzk2MC1oNTQwLWRjZjhlOGQ4LWdtaXI_dj0xNzk1OTIzMjEz.avif"
 },
 {
+"d": "2026-12-20",
+"l": "https://allevents.in/columbia/kids-christmas-special/200031291786141",
+"s": "AllEvents (Facebook & more)",
+"t": "Kid's Christmas Special",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9kMzM3N2NkMzZkYTVjMWVhZWVkMWM5YmQyNDRhZmUwZjU1ZDMxZWYyYTg3NTIzNTIwODVmN2RjOTNlZTA2Mzc5LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzI2MzAyMQ.avif"
+},
+{
 "d": "2026-12-14",
 "l": "https://baselocal.com/mo/columbia/events/#boys-middle-school-basketball-game",
 "s": "Base Local",
@@ -3138,11 +3158,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3263,11 +3278,6 @@
 0,
 "2027-02-06"
 ],
-"kidsight vision screening|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3348,6 +3358,11 @@
 0,
 "2027-02-08"
 ],
+"sensory-friendly exploration stations|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3387,6 +3402,11 @@
 0,
 0,
 "2027-01-26"
+],
+"toddler story time|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -5001,6 +5021,13 @@
 "name": "First Christian Church-Disciples of Christ",
 "photos": [
 {
+"d": "2026-12-18",
+"l": "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
+"s": "Base Local",
+"t": "MMTD Contra Dance",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NzI1OTkzMQ.avif"
+},
+{
 "d": "2026-11-20",
 "l": "https://tockify.com/the.district.cid/detail/1447/1795222800000",
 "s": "The District",
@@ -5013,6 +5040,11 @@
 5.0,
 10.0,
 "2026-11-20"
+],
+"mmtd contra dance|2026-12-18": [
+5,
+10,
+"2026-12-18"
 ]
 }
 },
@@ -7564,6 +7596,11 @@
 0.0,
 "2026-12-11"
 ],
+"boombox bingo|2026-12-18": [
+0,
+0,
+"2026-12-18"
+],
 "collage without a cause|2026-12-13": [
 8,
 8,
@@ -8120,6 +8157,13 @@
 "macklanburg playhouse": {
 "name": "Macklanburg Playhouse",
 "photos": [
+{
+"d": "2027-02-12",
+"l": "https://calendar.stephens.edu/event/conservatory-preview-day",
+"s": "Stephens College Performing Arts",
+"t": "Conservatory Preview Day",
+"u": "https://localist-images.azureedge.net/photos/54543403620405/huge/200c824ddece0949ca30b3b4cce9ff42ee3d56c6.jpg"
+},
 {
 "d": "2026-12-12",
 "l": "https://www.eventbrite.com/e/she-loves-me-tickets-1989606395287",
