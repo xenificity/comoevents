@@ -174,6 +174,21 @@
    "venue": "Heart, Body, & Soul"
   },
   {
+   "_slug": "fatherland-679291",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T14:22:00-06:00",
+   "id": "6792918becbfe5fb",
+   "imageUrl": "https://comoevent.com/img/gen/8cfe378b04dc54.webp",
+   "source": "ragtag",
+   "start": "2026-12-18T13:00:00-06:00",
+   "title": "Fatherland",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "bookmobile-stop-at-battle-crossing-e680d8",
    "categories": [
     "family"
@@ -188,6 +203,21 @@
    "start": "2026-12-18T13:30:00-06:00",
    "title": "Bookmobile Stop at Battle Crossing",
    "venue": "Schnucks parking lot"
+  },
+  {
+   "_slug": "josephine-a89f6b",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T15:31:00-06:00",
+   "id": "a89f6b9af290ea09",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-18T13:30:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "a-christmas-carol-2026-0f5732",
@@ -237,6 +267,36 @@
    "venue": "Clovers Natural Market (2100 Chapel Plaza Ct, Columbia, MO)"
   },
   {
+   "_slug": "elsinore-75078b",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T17:01:00-06:00",
+   "id": "75078b9ab8198ca9",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-18T15:10:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "elsinore-1d7266",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T18:11:00-06:00",
+   "id": "1d72666fc5eca846",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-18T16:20:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "anthony-wilkerson-40c7fc",
    "categories": [
     "music"
@@ -253,17 +313,18 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -294,6 +355,21 @@
    "start": "2026-12-18T17:30:00-06:00",
    "title": "CentralMoGives Day @ Hitt Records",
    "venue": "Hitt Records"
+  },
+  {
+   "_slug": "fatherland-85c596",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T19:12:00-06:00",
+   "id": "85c596ab8a2c732a",
+   "imageUrl": "https://comoevent.com/img/gen/8cfe378b04dc54.webp",
+   "source": "ragtag",
+   "start": "2026-12-18T17:50:00-06:00",
+   "title": "Fatherland",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "boombox-bingo-e32871",
@@ -499,10 +575,25 @@
    "title": "19th Annual Lighted Tractor Holiday Parade"
   },
   {
+   "_slug": "club-kid-999c7c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-18T21:02:00-06:00",
+   "id": "999c7cf4b1f9b949",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-18T19:00:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
    ],
    "categories": [
     "food"
@@ -540,9 +631,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -564,8 +655,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night/200031214617227",
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
+    "https://allevents.in/columbia/movie-night/200031214617227"
    ],
    "categories": [
     "arts"
@@ -626,9 +717,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/"
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -750,6 +841,18 @@
    "title": "Pancake Breakfst"
   },
   {
+   "_slug": "holiday-mystery-coupon-draw-77e3c6",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "77e3c68ef479fb3e",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZjUyMTgzODBiNjY5NTM3NWU5ZWI5MDdjNDcwNjM4ZDkzNGM0ZDg3NWNhZDJjNThiNzhjM2JjZTY4YTZiMjM4MC1yaW1nLXc5NDAtaDc4OC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5NzI3Nzk5Nw.avif",
+   "source": "allevents",
+   "start": "2026-12-19T09:00:00-06:00",
+   "title": "Holiday Mystery Coupon Draw"
+  },
+  {
    "_slug": "holiday-shopping-488dcc",
    "alsoOn": [
     "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
@@ -806,19 +909,6 @@
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Gentle Yoga with Rebecca Peters Wellness",
    "venue": "Rebecca Peters Wellness"
-  },
-  {
-   "_slug": "holiday-mat-pilates-9b3ce0",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "9b3ce01321afb7b8",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zY2Y3ZWRjMTIzMjU1NWY2YzdiMmIyMmIzYjAwNTc0ZmIzMTY0NDAzZjVmMjU0ZmFjNWNiMmZkZDYzYzMxZWUyLXJpbWctdzEyMDAtaDEyMDAtZGNmOGY4ZjgtZ21pcj92PTE3OTcyNDExMzI.avif",
-   "source": "allevents",
-   "start": "2026-12-19T10:00:00-06:00",
-   "title": "Holiday Mat Pilates",
-   "venue": "Springbrook Park Apartments"
   },
   {
    "_slug": "is-your-child-on-track-b1eeeb",
@@ -1059,6 +1149,21 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "elsinore-7f2ab2",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-19T14:51:00-06:00",
+   "id": "7f2ab27265ec803f",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-19T13:00:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "skirmish-saturday-for-tabletop-minis-9d0bab",
    "categories": [
     "community"
@@ -1087,6 +1192,21 @@
    "start": "2026-12-19T13:30:00-06:00",
    "title": "Daggerheart RPG Open Play",
    "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "josephine-08094d",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-19T15:46:00-06:00",
+   "id": "08094d8bc47d4dfa",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-19T13:45:00-06:00",
+   "title": "Josephine",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "a-christmas-carol-2026-fffa04",
@@ -1124,9 +1244,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
     "arts",
@@ -1199,6 +1319,21 @@
    "title": "I'm Dreaming of a Cowboy Christmas Fundraiser hosted by Cedar Creek Therapeutic Riding Center!"
   },
   {
+   "_slug": "fatherland-b47277",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-19T17:02:00-06:00",
+   "id": "b472776ca46b8c3b",
+   "imageUrl": "https://comoevent.com/img/gen/8cfe378b04dc54.webp",
+   "source": "ragtag",
+   "start": "2026-12-19T15:40:00-06:00",
+   "title": "Fatherland",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "free-horse-drawn-carriage-rides-f5dffb",
    "categories": [
     "sports"
@@ -1224,6 +1359,21 @@
    "source": "allevents",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Visit Santa & Reindeer"
+  },
+  {
+   "_slug": "club-kid-3d782d",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-19T18:32:00-06:00",
+   "id": "3d782de09eb80ea7",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-19T16:30:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "mandala-journal-workshop-c18cfc",
@@ -1348,6 +1498,21 @@
    "venue": "The Arcade District"
   },
   {
+   "_slug": "fatherland-542f9c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-19T21:07:00-06:00",
+   "id": "542f9c770562a7cd",
+   "imageUrl": "https://comoevent.com/img/gen/8cfe378b04dc54.webp",
+   "source": "ragtag",
+   "start": "2026-12-19T19:45:00-06:00",
+   "title": "Fatherland",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "karaoke-at-eastside-tavern-d68885",
    "categories": [
     "music"
@@ -1379,8 +1544,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
    ],
    "categories": [
     "arts"
@@ -1455,9 +1620,6 @@
   },
   {
    "_slug": "christmas-at-connect-church-76e380",
-   "alsoOn": [
-    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
-   ],
    "categories": [
     "family",
     "religious"
@@ -1466,11 +1628,10 @@
    "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
    "end": "2026-12-20T11:15:00-06:00",
    "id": "76e380b38829ef0b",
-   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
+   "imageUrl": "https://comoevent.com/img/gen/05ae4bacf5f4de.webp",
    "source": "macaronikid",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Christmas at Connect Church",
-   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
+   "title": "Christmas at Connect Church"
   },
   {
    "_slug": "fwccomo-christmas-play-ab41e4",
@@ -1498,6 +1659,19 @@
    "start": "2026-12-20T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
+  },
+  {
+   "_slug": "world-meditation-day-431230",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "431230b3d4d82bce",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "World Meditation Day",
+   "venue": "Wilson's Fitness (Forum)"
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
@@ -1584,18 +1758,6 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "gym-leader-challenge-tournament-dec-26-09961f",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "09961f762bceab57",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mY2JhNzkxZjQ5YTdkMzljNjgzYmMzMGYxM2YyNWMyOGNiNWE1ZGNjMmU2NTJhMjNlOTRjMjA3OWEzMjU3OThlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzI0MTEzMQ.avif",
-   "source": "allevents",
-   "start": "2026-12-20T13:00:00-06:00",
-   "title": "Gym Leader Challenge Tournament Dec '26"
-  },
-  {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
     "https://hexagonalley.com/events/"
@@ -1646,6 +1808,21 @@
    "source": "ragtag",
    "start": "2026-12-20T13:00:00-06:00",
    "title": "Rex: A Dinosaur's Story",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "josephine-b2526e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-20T15:46:00-06:00",
+   "id": "b2526e4a5875fbdd",
+   "imageUrl": "https://comoevent.com/img/gen/44d5933c91fbb7.webp",
+   "source": "ragtag",
+   "start": "2026-12-20T13:45:00-06:00",
+   "title": "Josephine",
    "venue": "Ragtag Cinema"
   },
   {
@@ -1781,6 +1958,21 @@
    "title": "Ripple Kids & The Well Youth Christmas Parties"
   },
   {
+   "_slug": "fatherland-1f4688",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-20T17:02:00-06:00",
+   "id": "1f46881453c0a0a7",
+   "imageUrl": "https://comoevent.com/img/gen/8cfe378b04dc54.webp",
+   "source": "ragtag",
+   "start": "2026-12-20T15:40:00-06:00",
+   "title": "Fatherland",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "holiday-sound-bath-2ca348",
    "categories": [
     "community"
@@ -1795,6 +1987,9 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
+   "alsoOn": [
+    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+   ],
    "categories": [
     "community"
    ],
@@ -1823,6 +2018,21 @@
    "start": "2026-12-20T16:00:00-06:00",
    "title": "Visit Santa & Reindeer",
    "venue": "Tesla Supercharger"
+  },
+  {
+   "_slug": "elsinore-11c41f",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-20T18:21:00-06:00",
+   "id": "11c41fedaa1316dd",
+   "imageUrl": "https://comoevent.com/img/gen/3eee24f860d72b.webp",
+   "source": "ragtag",
+   "start": "2026-12-20T16:30:00-06:00",
+   "title": "Elsinore",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
@@ -1861,6 +2071,21 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "fatherland-489e49",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-20T19:22:00-06:00",
+   "id": "489e492f0950fa85",
+   "imageUrl": "https://comoevent.com/img/gen/8cfe378b04dc54.webp",
+   "source": "ragtag",
+   "start": "2026-12-20T18:00:00-06:00",
+   "title": "Fatherland",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "holiday-fruit-entremets-da7b05",
    "categories": [
     "community"
@@ -1897,6 +2122,21 @@
    "start": "2026-12-20T18:30:00-06:00",
    "title": "Candlelight: Christmas Carols on Strings",
    "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia, 65201, Columbia, US"
+  },
+  {
+   "_slug": "club-kid-5ab063",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-20T21:12:00-06:00",
+   "id": "5ab063fd5c01cce6",
+   "imageUrl": "https://comoevent.com/img/gen/bbb0f305028b82.webp",
+   "source": "ragtag",
+   "start": "2026-12-20T19:10:00-06:00",
+   "title": "Club Kid",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "sloppy-sunday-at-the-social-room-398943",
