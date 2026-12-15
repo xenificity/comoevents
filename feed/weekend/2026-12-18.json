@@ -311,31 +311,20 @@
    "venue": "Dive Bar"
   },
   {
-   "_slug": "craft-night-e4acf5",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "id": "e4acf588d8d833ba",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
-   "source": "allevents",
-   "start": "2026-12-18T17:00:00-06:00",
-   "title": "Craft Night"
-  },
-  {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -638,9 +627,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
     "arts",
@@ -662,8 +651,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
-    "https://allevents.in/columbia/movie-night/200031214617227"
+    "https://allevents.in/columbia/movie-night/200031214617227",
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
    ],
    "categories": [
     "arts"
@@ -725,8 +714,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -867,9 +856,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -1116,16 +1105,17 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "teen-tween-fashion-lab-3d25d4",
+   "_slug": "santa-is-coming-to-joe-machens-nissan-68155e",
    "categories": [
-    "family"
+    "community"
    ],
-   "category": "family",
-   "id": "3d25d425cf31bc3d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xNzc4NjYwM2Y4ODA2MjRjZDI4NWFiYzAxZDIyY2NjNmY3MDA2YTQ4ZGNmNmFmMDc4OWU0MGFhYWFmYTRkNDdjLXJpbWctdzEyMDAtaDY3Ni1kY2U4OThjOC1nbWlyP3Y9MTc5NzA1NjcwMA.avif",
+   "category": "community",
+   "id": "68155eac86c792cb",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84YzNjMjBlZGVkMjk1Yjk5NjQ5YjQ2OTU5YmIzZjE2NGQ4MjliZTlkMTdkNGE0M2U1MzcwYWNjYTljNjk3NzdlLXJpbWctdzEyMDAtaDEyMDAtZGMwODQ4YjgtZ21pcj92PTE3OTczMjk1Nzk.avif",
    "source": "allevents",
    "start": "2026-12-19T12:00:00-06:00",
-   "title": "Teen + Tween Fashion Lab"
+   "title": "Santa is Coming to Joe Machens Nissan!",
+   "venue": "Joe Machens Nissan"
   },
   {
    "_slug": "star-wars-unlimited-weekly-play-premiere-format-2f3937",
@@ -1238,9 +1228,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1487,6 +1477,21 @@
    "venue": "Arrow Rock Lyceum Theatre"
   },
   {
+   "_slug": "nbc-tvs-saturday-night-ec63b4",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Plan to stay up late this Saturday! Stefan Freund, Artistic Director of the Mizzou New Music Initiative, will be performing on NBC-TV’s Saturday Night Live December 19 as part of a 14-piece string ensemble accompanying British experimental singer and songwriter charli_xcx! The “Strings of Alarm Will",
+   "end": "2026-12-19T21:30:00-06:00",
+   "id": "ec63b4a42258d820",
+   "imageUrl": "https://comoevent.com/img/gen/8030eb72981b0a.webp",
+   "source": "instagram",
+   "start": "2026-12-19T19:30:00-06:00",
+   "title": "NBC-TV’s Saturday Night",
+   "venue": "Missouri Theatre"
+  },
+  {
    "_slug": "saturday-night-comedy-at-the-tokyo-club-f103ba",
    "categories": [
     "arts"
@@ -1548,8 +1553,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1581,18 +1586,6 @@
    "start": "2026-12-19T23:00:00-06:00",
    "title": "Christmas Party with Santa!",
    "venue": "Bricks & Minifigs Columbia"
-  },
-  {
-   "_slug": "deep-stretch-yoga-with-luna-bfbf08",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "bfbf086962801b91",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zZmI0MGM0ZTQ0OThkODQyNGIzNTAzMWEwYWRlYWY2ZWE1NTQ4ZWRlOWIxNWVmOWZjMmEzNjk4OWQwNzRkMzI0LXJpbWctdzk2MC1oNTQxLWRjMzgzODI4LWdtaXI_dj0xNzk1NTg0MDA5.avif",
-   "source": "allevents",
-   "start": "2026-12-19T23:00:00-06:00",
-   "title": "Deep Stretch Yoga with Luna"
   },
   {
    "_slug": "yoga-at-partner-for-better-ddfdc7",
@@ -1696,9 +1689,6 @@
   },
   {
    "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
-   "alsoOn": [
-    "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371"
-   ],
    "categories": [
     "food"
    ],
@@ -1995,9 +1985,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
@@ -2045,9 +2032,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
