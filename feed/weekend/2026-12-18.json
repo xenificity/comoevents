@@ -311,20 +311,31 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "craft-night-e4acf5",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "e4acf588d8d833ba",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
+   "source": "allevents",
+   "start": "2026-12-18T17:00:00-06:00",
+   "title": "Craft Night"
+  },
+  {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Enjoy an evening of building and choose from six ornaments to create.",
+   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
+   "source": "macaronikid",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -357,18 +368,6 @@
    "venue": "Hitt Records"
   },
   {
-   "_slug": "craft-night-e4acf5",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "id": "e4acf588d8d833ba",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
-   "source": "allevents",
-   "start": "2026-12-18T17:30:00-06:00",
-   "title": "Craft Night"
-  },
-  {
    "_slug": "fatherland-85c596",
    "categories": [
     "arts"
@@ -384,18 +383,15 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "boombox-bingo-e32871",
-   "alsoOn": [
-    "https://allevents.in/columbia/boombox-bingo/200031129827658"
-   ],
+   "_slug": "boombox-bingo-b4cdb5",
    "categories": [
     "sports"
    ],
    "category": "sports",
    "description": "Enjoy a music-filled take on bingo featuring songs from indie, alternative, new wave, disco, cult classics, and cheesy throwbacks. Listen for each track and find it on your bingo card. Rotating musical themes, singalongs, and prizes add to the fun. Come with friends or meet new people. Admission is…",
    "end": "2026-12-18T21:00:00-06:00",
-   "id": "e328716bd975af2c",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84N2RlYTk5MjkyMzE1NGRiN2FkNmM5ZGM3YWQ5ZTIxZDEzNGU2OTQ2NDExNzU4N2ExYzM4NzI0NzZkZWNiNmY2LXJpbWctdzEyMDAtaDY3Ni1kY2Y4NDhhOC1nbWlyP3Y9MTc5NTYwNzc1OA.avif",
+   "id": "b4cdb5b7986975b2",
+   "imageUrl": "https://comoevent.com/img/gen/aa117d3b08949d.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-18T18:00:00-06:00",
@@ -604,7 +600,6 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
     "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
    ],
    "categories": [
@@ -643,9 +638,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -667,8 +662,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night/200031214617227",
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
+    "https://allevents.in/columbia/movie-night/200031214617227"
    ],
    "categories": [
     "arts"
@@ -729,9 +724,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -826,19 +821,6 @@
    "title": "Crafternoon"
   },
   {
-   "_slug": "holiday-shopping-at-ladybird-f3d70e",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "f3d70e19df1fb828",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lMGIwNjU3MzI4MjM4Y2MxYWVkYjQ0Zjc3MmM0YzUzYWEyMTM0YWM0MTYyZDk1ZWQxNWUzNWVmNmNlMTY4YjYxLXJpbWctdzEyMDAtaDE2MDAtZGMwODA4MDgtZ21pcj92PTE3OTU2MDc3NTA.avif",
-   "source": "allevents",
-   "start": "2026-12-19T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Holiday Shopping at Ladybird!"
-  },
-  {
    "_slug": "pancake-breakfst-8977ca",
    "categories": [
     "food"
@@ -885,9 +867,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -1134,19 +1116,6 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "santa-is-coming-to-joe-machens-nissan-68155e",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "68155eac86c792cb",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84YzNjMjBlZGVkMjk1Yjk5NjQ5YjQ2OTU5YmIzZjE2NGQ4MjliZTlkMTdkNGE0M2U1MzcwYWNjYTljNjk3NzdlLXJpbWctdzEyMDAtaDEyMDAtZGMwODQ4YjgtZ21pcj92PTE3OTczMjk1Nzk.avif",
-   "source": "allevents",
-   "start": "2026-12-19T12:00:00-06:00",
-   "title": "Santa is Coming to Joe Machens Nissan!",
-   "venue": "Joe Machens Nissan"
-  },
-  {
    "_slug": "teen-tween-fashion-lab-3d25d4",
    "categories": [
     "family"
@@ -1269,9 +1238,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1456,9 +1425,6 @@
   },
   {
    "_slug": "tea-vinyl-e607cf",
-   "alsoOn": [
-    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
-   ],
    "categories": [
     "music"
    ],
@@ -1582,8 +1548,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
    ],
    "categories": [
     "arts"
@@ -1658,6 +1624,9 @@
   },
   {
    "_slug": "christmas-at-connect-church-76e380",
+   "alsoOn": [
+    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
+   ],
    "categories": [
     "family",
     "religious"
@@ -1666,10 +1635,11 @@
    "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
    "end": "2026-12-20T11:15:00-06:00",
    "id": "76e380b38829ef0b",
-   "imageUrl": "https://comoevent.com/img/gen/05ae4bacf5f4de.webp",
+   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
    "source": "macaronikid",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Christmas at Connect Church"
+   "title": "Christmas at Connect Church",
+   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
   },
   {
    "_slug": "fwccomo-christmas-play-ab41e4",
@@ -1816,8 +1786,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2124,19 +2094,6 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "holiday-fruit-entremets-da7b05",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "da7b0570db861801",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iZTU2MDVkZGNiNzExM2Q5NmI1MDVmNWEzMmJiNjRiOWY2ODA4Yjk2ZmJhYjI1YWEzMzE2Y2I1ZDZlMmZkODY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGM4ZDgtZ21pcj92PTE3OTQ5NDQ0MTc.avif",
-   "source": "allevents",
-   "start": "2026-12-20T18:00:00-06:00",
-   "title": "Holiday Fruit Entremets",
-   "venue": "CoMo Cooks"
-  },
-  {
    "_slug": "weaving-the-light-a-winter-solstice-ritual-w-tricia-dietrich-a84313",
    "categories": [
     "community"
@@ -2197,12 +2154,12 @@
  "friday": "2026-12-18",
  "modified": "2026-12-15",
  "picks": [
-  "e328716bd975af2c",
   "6957ca75c1065308",
   "bc5a467d69c66968",
   "7950067ce4ca87d2",
   "8e32e9b743b9cce9",
   "bac03ce6a46abc96",
+  "c6171bf26ef75877",
   "f435a60ef1494412",
   "97f439e2f556f4ba",
   "a4d66c3c33009bca",
