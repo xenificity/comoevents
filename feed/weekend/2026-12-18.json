@@ -313,17 +313,18 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
     "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -630,9 +631,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -717,8 +718,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
    ],
    "categories": [
     "arts"
@@ -873,8 +874,8 @@
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -1243,8 +1244,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
@@ -1354,7 +1355,7 @@
    ],
    "category": "community",
    "id": "71d288ccc55261c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NWJkMWViZTA0ZWQ5NGJhMDhlNWFlM2U5MWVjYTQ0YThmYTU1M2RmOThmNTU2NzAyNDM3NGViZmVlOGIyM2NjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIwMg.avif",
    "source": "allevents",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Visit Santa & Reindeer"
@@ -1417,6 +1418,9 @@
   },
   {
    "_slug": "tea-vinyl-e607cf",
+   "alsoOn": [
+    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
+   ],
    "categories": [
     "music"
    ],
@@ -1661,19 +1665,6 @@
    "venue": "Partner For Better"
   },
   {
-   "_slug": "world-meditation-day-431230",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "431230b3d4d82bce",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
-   "source": "allevents",
-   "start": "2026-12-20T11:00:00-06:00",
-   "title": "World Meditation Day",
-   "venue": "Wilson's Fitness (Forum)"
-  },
-  {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
    "categories": [
     "community"
@@ -1778,8 +1769,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
