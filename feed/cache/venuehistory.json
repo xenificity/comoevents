@@ -6043,11 +6043,6 @@
 }
 ],
 "prices": {
-"blood on the clocktower|2026-12-16": [
-5.0,
-5.0,
-"2026-12-16"
-],
 "blood on the clocktower|2027-01-06": [
 5.0,
 5.0,
@@ -6402,6 +6397,11 @@
 5,
 5,
 "2027-02-06"
+],
+"star wars unlimited: weekly play: premiere format|2027-02-13": [
+5,
+5,
+"2027-02-13"
 ],
 "ygo: advanced constructed|2026-12-22": [
 5.0,
@@ -11329,6 +11329,13 @@
 "regional economic development inc redi": {
 "name": "Regional Economic Development Inc (REDI)",
 "photos": [
+{
+"d": "2026-12-16",
+"l": "https://allevents.in/columbia/ai-business-breakfast-17/100002006833609348",
+"s": "AllEvents (Facebook & more)",
+"t": "AI Business Breakfast #17",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTc4ZjlhNDkzYzE3YzFkYjc1NmNhMDQwODQzOWVlMGY1MTRhNjBjZWJmZjJiYmMzNWIzODc4N2E2Mjc0ZWFjLXJpbWctdzEyMDAtaDgwMS1kY2Y4ZjhlOC1nbWlyLmpwZz92PTE3OTczNTQ5Njc.avif"
+},
 {
 "d": "2026-12-02",
 "l": "https://allevents.in/columbia/ai-business-breakfast-16/100002005657320035",
