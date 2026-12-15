@@ -1012,6 +1012,13 @@
 "name": "The Blue Note",
 "photos": [
 {
+"d": "2027-02-12",
+"l": "https://thebluenote.com/event/mary-halvorson-canis-major/",
+"s": "The Blue Note",
+"t": "Mary Halvorson: Canis Major",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/11/foxnvead-Rose-WEB-1.jpg"
+},
+{
 "d": "2027-02-06",
 "l": "https://thebluenote.com/event/rewind-2000s-rave/",
 "s": "The Blue Note",
@@ -1171,13 +1178,6 @@
 "s": "The Blue Note",
 "t": "The Last Waltz: Anniversary Celebration",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/08/DopeAssSneakers-RP-Web.jpg"
-},
-{
-"d": "2026-11-27",
-"l": "https://thebluenote.com/event/dope-ass-sneakers-3/",
-"s": "The Blue Note",
-"t": "Dope Ass Sneakers",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/IntergenerationalChoir-TBN-WEB.jpg"
 }
 ],
 "prices": {
@@ -3183,11 +3183,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3308,11 +3303,6 @@
 0,
 "2027-02-06"
 ],
-"kidsight vision screening|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3393,6 +3383,11 @@
 0,
 "2027-02-08"
 ],
+"sensory-friendly exploration stations|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3432,6 +3427,11 @@
 0,
 0,
 "2027-01-26"
+],
+"toddler story time|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
