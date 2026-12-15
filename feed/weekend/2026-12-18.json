@@ -313,8 +313,8 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
@@ -592,8 +592,8 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
    ],
    "categories": [
     "food"
@@ -631,9 +631,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -717,8 +717,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
     "https://thearcadedistrict.org/",
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
    ],
    "categories": [
@@ -873,8 +873,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -885,6 +886,7 @@
    "end": "2026-12-19T12:00:00-06:00",
    "id": "28dde5dba5e0f098",
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "price": "Free",
    "source": "farmersmarket",
    "start": "2026-12-19T09:00:00-06:00",
    "title": "Saturday Market (Winter)",
@@ -1242,8 +1244,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1554,8 +1557,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1630,6 +1633,9 @@
   },
   {
    "_slug": "christmas-at-connect-church-76e380",
+   "alsoOn": [
+    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
+   ],
    "categories": [
     "family",
     "religious"
@@ -1638,10 +1644,11 @@
    "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
    "end": "2026-12-20T11:15:00-06:00",
    "id": "76e380b38829ef0b",
-   "imageUrl": "https://comoevent.com/img/gen/05ae4bacf5f4de.webp",
+   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
    "source": "macaronikid",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Christmas at Connect Church"
+   "title": "Christmas at Connect Church",
+   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
   },
   {
    "_slug": "fwccomo-christmas-play-ab41e4",
@@ -1669,19 +1676,6 @@
    "start": "2026-12-20T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
-  },
-  {
-   "_slug": "world-meditation-day-431230",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "431230b3d4d82bce",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
-   "source": "allevents",
-   "start": "2026-12-20T11:00:00-06:00",
-   "title": "World Meditation Day",
-   "venue": "Wilson's Fitness (Forum)"
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
@@ -1788,8 +1782,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
