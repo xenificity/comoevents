@@ -311,10 +311,22 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "craft-night-e4acf5",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "e4acf588d8d833ba",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
+   "source": "allevents",
+   "start": "2026-12-18T17:00:00-06:00",
+   "title": "Craft Night"
+  },
+  {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
@@ -355,18 +367,6 @@
    "start": "2026-12-18T17:30:00-06:00",
    "title": "CentralMoGives Day @ Hitt Records",
    "venue": "Hitt Records"
-  },
-  {
-   "_slug": "craft-night-e4acf5",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "id": "e4acf588d8d833ba",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
-   "source": "allevents",
-   "start": "2026-12-18T17:30:00-06:00",
-   "title": "Craft Night"
   },
   {
    "_slug": "fatherland-85c596",
@@ -640,8 +640,8 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -882,9 +882,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -1399,6 +1399,19 @@
    "venue": "Serendipity Polish Pottery & Gallery, 1020 E. Walnut St., Ste. 100, Columbia, MO"
   },
   {
+   "_slug": "ecstatic-dance-h3l1x-597506",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "597506c66297ff59",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvOTM1NDFjNzhkMWFlYTE3MjRjYjkwYmNlMzhlYjQ4NTYwNDMzMDZiMzIxYmYyNmNhMWQ0MGJmZDBiOWRkYjAzZi1yaW1nLXc3MjAtaDcyMC1kYzA4MDgwOC1nbWlyP3Y9MTc5NzMyMDgyOQ.avif",
+   "source": "allevents",
+   "start": "2026-12-19T17:45:00-06:00",
+   "title": "Ecstatic Dance // H3L1X",
+   "venue": "Unitarian Universalist Church of Columbia, Missouri (UUCC)"
+  },
+  {
    "_slug": "the-return-of-the-unfashionables-and-mvnch-xp-5bdd7b",
    "categories": [
     "community"
@@ -1774,8 +1787,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2030,9 +2043,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",

@@ -520,6 +520,13 @@
 "name": "The Arcade District",
 "photos": [
 {
+"d": "2027-01-08",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Friday Night Comedy at The Tokyo Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmZlMjZlMDk4YWJhYzUzYTJlMjVmOGQ4ZWU5MDgwZjk3MjkzODE3NDExYWMxZWZhYTEzYjdhNDIyMzY2MWY3Yi1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzU0OTY1.avif"
+},
+{
 "d": "2026-12-31",
 "l": "https://thearcadedistrict.org/",
 "s": "The Arcade District",
@@ -15220,6 +15227,11 @@
 5.0,
 5.0,
 "2027-01-09"
+],
+"pathfinder society smackdown|2027-02-13": [
+5,
+5,
+"2027-02-13"
 ],
 "riftbound nexus night|2026-11-18": [
 5.0,
