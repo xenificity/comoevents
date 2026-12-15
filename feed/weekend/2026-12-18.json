@@ -313,17 +313,18 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
     "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -630,9 +631,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -717,8 +718,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1414,6 +1415,9 @@
   },
   {
    "_slug": "tea-vinyl-e607cf",
+   "alsoOn": [
+    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
+   ],
    "categories": [
     "music"
    ],
@@ -1775,8 +1779,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -2034,9 +2038,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",
