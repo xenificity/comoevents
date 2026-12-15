@@ -313,8 +313,8 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
@@ -592,8 +592,8 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
    ],
    "categories": [
     "food"
@@ -632,8 +632,8 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -655,8 +655,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
-    "https://allevents.in/columbia/movie-night/200031214617227"
+    "https://allevents.in/columbia/movie-night/200031214617227",
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
    ],
    "categories": [
     "arts"
@@ -717,9 +717,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -873,9 +873,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -1122,6 +1122,19 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "santa-is-coming-to-joe-machens-nissan-68155e",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "68155eac86c792cb",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84YzNjMjBlZGVkMjk1Yjk5NjQ5YjQ2OTU5YmIzZjE2NGQ4MjliZTlkMTdkNGE0M2U1MzcwYWNjYTljNjk3NzdlLXJpbWctdzEyMDAtaDEyMDAtZGMwODQ4YjgtZ21pcj92PTE3OTczMjk1Nzk.avif",
+   "source": "allevents",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Santa is Coming to Joe Machens Nissan!",
+   "venue": "Joe Machens Nissan"
+  },
+  {
    "_slug": "teen-tween-fashion-lab-3d25d4",
    "categories": [
     "family"
@@ -1245,8 +1258,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
     "arts",
@@ -1633,9 +1646,6 @@
   },
   {
    "_slug": "christmas-at-connect-church-76e380",
-   "alsoOn": [
-    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
-   ],
    "categories": [
     "family",
     "religious"
@@ -1644,11 +1654,10 @@
    "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
    "end": "2026-12-20T11:15:00-06:00",
    "id": "76e380b38829ef0b",
-   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
+   "imageUrl": "https://comoevent.com/img/gen/05ae4bacf5f4de.webp",
    "source": "macaronikid",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Christmas at Connect Church",
-   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
+   "title": "Christmas at Connect Church"
   },
   {
    "_slug": "fwccomo-christmas-play-ab41e4",
@@ -1676,6 +1685,19 @@
    "start": "2026-12-20T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
+  },
+  {
+   "_slug": "world-meditation-day-431230",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "431230b3d4d82bce",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "World Meditation Day",
+   "venue": "Wilson's Fitness (Forum)"
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
@@ -1782,8 +1804,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -1991,9 +2013,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
@@ -2041,8 +2060,8 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
