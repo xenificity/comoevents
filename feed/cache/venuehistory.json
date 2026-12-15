@@ -3143,11 +3143,6 @@
 0,
 "2027-01-18"
 ],
-"device advice and tech help drop-in|2027-01-15": [
-0,
-0,
-"2027-01-15"
-],
 "device advice and tech help drop-in|2027-01-19": [
 0,
 0,
@@ -3177,6 +3172,11 @@
 0,
 0,
 "2027-02-09"
+],
+"device advice and tech help drop-in|2027-02-12": [
+0,
+0,
+"2027-02-12"
 ],
 "discovery time|2027-01-26": [
 0,
@@ -3323,6 +3323,11 @@
 0,
 "2027-02-10"
 ],
+"map explorers|2027-02-12": [
+0,
+0,
+"2027-02-12"
+],
 "mario party for adults of all abilities|2027-01-27": [
 0,
 0,
@@ -3383,11 +3388,6 @@
 0,
 "2027-02-08"
 ],
-"sensory-friendly exploration stations|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3413,6 +3413,11 @@
 0,
 "2027-02-03"
 ],
+"stories and activities for adults of all abilities|2027-02-12": [
+0,
+0,
+"2027-02-12"
+],
 "take your child to the library day|2027-02-06": [
 0,
 0,
@@ -3427,11 +3432,6 @@
 0,
 0,
 "2027-01-26"
-],
-"toddler story time|2027-01-14": [
-0,
-0,
-"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -4472,6 +4472,11 @@
 0.0,
 0.0,
 "2027-01-19"
+],
+"as yet unnamed comedy show (free open mic)|2027-01-26": [
+0,
+0,
+"2027-01-26"
 ]
 }
 },
@@ -9088,6 +9093,11 @@
 0.0,
 0.0,
 "2026-12-06"
+],
+"mizzou jazz fest|2027-02-13": [
+50,
+250,
+"2027-02-13"
 ],
 "mizzou percussion concert|2026-11-01": [
 0.0,
