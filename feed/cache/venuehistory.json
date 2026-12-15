@@ -3183,11 +3183,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3308,11 +3303,6 @@
 0,
 "2027-02-06"
 ],
-"kidsight vision screening|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3393,6 +3383,11 @@
 0,
 "2027-02-08"
 ],
+"sensory-friendly exploration stations|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3432,6 +3427,11 @@
 0,
 0,
 "2027-01-26"
+],
+"toddler story time|2027-01-14": [
+0,
+0,
+"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -6223,6 +6223,11 @@
 5.0,
 "2027-02-05"
 ],
+"mtg: commander|2027-02-12": [
+5,
+5,
+"2027-02-12"
+],
 "nerd year's eve 2026|2026-12-31": [
 6,
 10,
@@ -6357,11 +6362,6 @@
 5,
 5,
 "2027-02-06"
-],
-"ygo: advanced constructed|2026-12-15": [
-5.0,
-5.0,
-"2026-12-15"
 ],
 "ygo: advanced constructed|2026-12-22": [
 5.0,
