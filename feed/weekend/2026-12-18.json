@@ -313,8 +313,8 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
@@ -639,8 +639,8 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
@@ -725,9 +725,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -882,9 +882,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -1490,21 +1490,6 @@
    "venue": "Arrow Rock Lyceum Theatre"
   },
   {
-   "_slug": "nbc-tvs-saturday-night-ec63b4",
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "description": "Plan to stay up late this Saturday! Stefan Freund, Artistic Director of the Mizzou New Music Initiative, will be performing on NBC-TV’s Saturday Night Live December 19 as part of a 14-piece string ensemble accompanying British experimental singer and songwriter charli_xcx! The “Strings of Alarm Will",
-   "end": "2026-12-19T21:30:00-06:00",
-   "id": "ec63b4a42258d820",
-   "imageUrl": "https://comoevent.com/img/gen/8030eb72981b0a.webp",
-   "source": "instagram",
-   "start": "2026-12-19T19:30:00-06:00",
-   "title": "NBC-TV’s Saturday Night",
-   "venue": "Missouri Theatre"
-  },
-  {
    "_slug": "saturday-night-comedy-at-the-tokyo-club-f103ba",
    "categories": [
     "arts"
@@ -1789,8 +1774,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -2045,9 +2030,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",

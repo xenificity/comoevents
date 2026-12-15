@@ -1529,6 +1529,7 @@
   "lng": -92.3407895,
   "name": null
  },
+ "4747 e elk park dr, columbia mo 65201, us": null,
  "4747 e elk park dr, columbia, mo": null,
  "4747 e elk park dr, columbia, mo 65201": null,
  "4840 rangeline st, columbia, mo": {
@@ -2198,6 +2199,11 @@
   "lat": 39.0210565,
   "lng": -92.265757,
   "name": "Peabody Road"
+ },
+ "elk park event center, columbia, mo": {
+  "lat": 38.9347499,
+  "lng": -92.2667927,
+  "name": "Elk Park Event Center"
  },
  "elks lodge, columbia, mo": null,
  "ellis 4b12, columbia, mo": {
