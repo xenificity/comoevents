@@ -302,6 +302,11 @@
 0.0,
 0.0,
 "2026-12-02"
+],
+"epic connection hour - morning coffee|2027-02-03": [
+0,
+0,
+"2027-02-03"
 ]
 }
 },
@@ -2691,6 +2696,13 @@
 "columbia farmers market": {
 "name": "Columbia Farmers Market",
 "photos": [
+{
+"d": "2026-12-19",
+"l": "https://baselocal.com/mo/columbia/events/#holiday-shopping",
+"s": "Base Local",
+"t": "Holiday Shopping",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zNDk2M2IyZDJiMmYwYjkxODMzYmQ5OWM4MDM4MDkxZDk0MTU2M2U2MzAzMTJhZGMzM2JkYjFhZWZiOTAyMGY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTUxODI1OTc.avif"
+},
 {
 "d": "2026-12-12",
 "l": "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622",
@@ -8096,7 +8108,13 @@
 "u": "https://dyn-image.allevents.in/generate-image?v=4&title=Voluntary+Action+Center+Bingo+Night+at+Logboat&date=Wed+Dec+09+2026+at+06%3A00+pm&bg=3"
 }
 ],
-"prices": {}
+"prices": {
+"epic connection hour - happy hour|2027-01-06": [
+0,
+0,
+"2027-01-06"
+]
+}
 },
 "love coffee where love works": {
 "name": "Love Coffee \"where love works\"",
@@ -11880,6 +11898,13 @@
 "s": "Rose Music Hall",
 "t": "Radkey",
 "u": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/09/HootenHallers-RMH-Web.jpg"
+},
+{
+"d": "2027-01-30",
+"l": "https://rosemusichall.com/event/the-hillbenders/",
+"s": "Rose Music Hall",
+"t": "The HillBenders",
+"u": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/12/Shabazz-Rose-WEB.jpg"
 },
 {
 "d": "2026-12-31",

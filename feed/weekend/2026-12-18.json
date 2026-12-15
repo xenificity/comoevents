@@ -313,8 +313,8 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
@@ -355,6 +355,18 @@
    "start": "2026-12-18T17:30:00-06:00",
    "title": "CentralMoGives Day @ Hitt Records",
    "venue": "Hitt Records"
+  },
+  {
+   "_slug": "craft-night-e4acf5",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "e4acf588d8d833ba",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
+   "source": "allevents",
+   "start": "2026-12-18T17:30:00-06:00",
+   "title": "Craft Night"
   },
   {
    "_slug": "fatherland-85c596",
@@ -628,6 +640,7 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
@@ -636,8 +649,8 @@
     "sports"
    ],
    "category": "arts",
-   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some…",
-   "end": "2026-12-18T20:30:00-06:00",
+   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
+   "end": "2026-12-18T21:00:00-06:00",
    "id": "c6171bf26ef75877",
    "imageUrl": "https://comoevent.com/img/gen/801ad66c18af2c.webp",
    "price": "$65 - $10 (Kids 5 & Under are FREE)",
@@ -712,9 +725,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
+    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://thearcadedistrict.org/"
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -809,6 +822,20 @@
    "title": "Crafternoon"
   },
   {
+   "_slug": "ice-skating-clinic-9ccd8f",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "9ccd8f5790da593b",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif",
+   "source": "allevents",
+   "start": "2026-12-19T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Ice Skating Clinic",
+   "venue": "The Kitchen Grill and Games"
+  },
+  {
    "_slug": "pancake-breakfst-8977ca",
    "categories": [
     "food"
@@ -835,9 +862,9 @@
    "title": "Holiday Mystery Coupon Draw"
   },
   {
-   "_slug": "holiday-shopping-488dcc",
+   "_slug": "holiday-shopping-a9bc64",
    "alsoOn": [
-    "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
+    "https://allevents.in/columbia/kandk-co-community-giving-day-holiday-shopping-and-giving-back-in-columbia-mo/200031088204557"
    ],
    "categories": [
     "food"
@@ -845,8 +872,8 @@
    "category": "food",
    "description": "Browse locally grown and handcrafted lavender gifts at the Columbia Farmers Market. The selection includes soaps, aromatherapy products, tea blends, culinary lavender, bath and body items, linen spray, lavender sugar, jellies, sachets, warming pillows, and more. These products are made with lavende…",
    "end": "2026-12-19T12:00:00-06:00",
-   "id": "488dcc908c30c373",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
+   "id": "a9bc6494c7335221",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zNDk2M2IyZDJiMmYwYjkxODMzYmQ5OWM4MDM4MDkxZDk0MTU2M2U2MzAzMTJhZGMzM2JkYjFhZWZiOTAyMGY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTUxODI1OTc.avif",
    "source": "baselocal",
    "start": "2026-12-19T09:00:00-06:00",
    "title": "Holiday Shopping",
@@ -855,18 +882,19 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
     "music"
    ],
    "category": "food",
-   "description": "Enjoy a winter market featuring fresh produce, meat, farm-fresh eggs, cheese, honey, artisan goods, and more. Everything is sold by the farmers and artisans who help sustain the region. SNAP payments and matching benefits are accepted, and each market offers live music and free activities for child…",
+   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "28dde5dba5e0f098",
-   "imageUrl": "https://comoevent.com/img/gen/75a6dc922c2183.webp",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
    "price": "Free",
    "source": "farmersmarket",
    "start": "2026-12-19T09:00:00-06:00",
@@ -966,18 +994,6 @@
    "start": "2026-12-19T11:00:00-06:00",
    "title": "Bottomless Mimosas at Günter Hans",
    "venue": "Günter Hans"
-  },
-  {
-   "_slug": "k-k-co-community-giving-day-holiday-shopping-giving-back-in-a9bc64",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "a9bc6494c7335221",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zNDk2M2IyZDJiMmYwYjkxODMzYmQ5OWM4MDM4MDkxZDk0MTU2M2U2MzAzMTJhZGMzM2JkYjFhZWZiOTAyMGY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTUxODI1OTc.avif",
-   "source": "allevents",
-   "start": "2026-12-19T11:00:00-06:00",
-   "title": "K&K Co. Community Giving Day: Holiday Shopping & Giving Back in Columbia, MO"
   },
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-231507",
@@ -1239,16 +1255,17 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
-    "sports",
-    "family"
+    "family",
+    "sports"
    ],
    "category": "arts",
-   "description": "Get in the spirit of the season with Merry Ol’ Missouri, a holiday spectacular that features local and professional singers and dancers. The s…",
-   "end": "2026-12-19T15:30:00-06:00",
+   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
+   "end": "2026-12-19T16:00:00-06:00",
    "id": "cca1749f4406ff48",
    "imageUrl": "https://comoevent.com/img/gen/801ad66c18af2c.webp",
    "price": "$65 - $10 (Kids 5 & Under are FREE)",
@@ -1549,8 +1566,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
    ],
    "categories": [
     "arts"
@@ -2029,6 +2046,7 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
