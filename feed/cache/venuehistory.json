@@ -520,6 +520,20 @@
 "name": "The Arcade District",
 "photos": [
 {
+"d": "2027-01-16",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Saturday Night Comedy at The Tokyo Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8yZjA2MTQxNGUzMDQ0ZDc0OWViODA2ODIzZjMzMmMwZDQwZjdhM2I1Y2I4MDQ5MWYzMmY5MjM2YjgxMmI3ZjI4LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTczNjQ5ODQ.avif"
+},
+{
+"d": "2027-01-09",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Saturday Night Comedy at The Tokyo Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMzZmNzMwYmM0NGZjMjA0ZDJiN2FmYTgxZWRiYmFhOTkwMjEzOTc1MGFhMWExOTczMjNiOTc4YTFhODY1ZjU1YS1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzY0OTI0.avif"
+},
+{
 "d": "2027-01-08",
 "l": "https://thearcadedistrict.org/",
 "s": "The Arcade District",
@@ -2923,6 +2937,13 @@
 "name": "Columbia Public Library",
 "photos": [
 {
+"d": "2027-01-05",
+"l": "https://events.dbrl.org/event/17913261",
+"s": "Daniel Boone Regional Library",
+"t": "Stories in Art, Art in Stories",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy81NzAxYmE1NGIyMjJiYWVlNzAwMmM2N2QzZjNmZDM2NjgxNWFkNGIzZTNmZmVlYWFkM2E5MjcxZGVkMGM5YzNmLXJpbWctdzEyMDAtaDYyOC1kY2E4Yjg3OC1nbWlyP3Y9MTc5NzM2NjI4MA.avif"
+},
+{
 "d": "2026-12-18",
 "l": "https://events.dbrl.org/event/17524812",
 "s": "Daniel Boone Regional Library",
@@ -3082,13 +3103,6 @@
 "s": "Base Local",
 "t": "Party With the Stars",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8wZTM0NDIxOTY0NTQyYzRlYzBkZjk2NjQxMWI1MTMwZmVkZTI1MTlkM2YxM2JlNjdlY2UxZmVhY2ViZjVkNzg0LXJpbWctdzEyMDAtaDYyOC1kYzA4MDgwOC1nbWlyP3Y9MTc5MzYwNjA4NA.avif"
-},
-{
-"d": "2026-11-12",
-"l": "https://baselocal.com/mo/columbia/events/#rags-to-riches-repurposing-worn-clothes-into-crocheted-rugs",
-"s": "Base Local",
-"t": "Rags to Riches: Repurposing Worn Clothes Into Crocheted Rugs",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zMTVmMjBiZWNlNDNiZDE4N2IzODEwMDUzZmEyZjM2OTI5YTVhNDE5NTdhNzk4ODk2MjQyNjliYzNkNzY3YmRlLXJpbWctdzEyMDAtaDYyOC1kY2U4ZDhiOC1nbWlyP3Y9MTc5Mjg0NDM5MA.avif"
 }
 ],
 "prices": {
@@ -5854,6 +5868,11 @@
 0.0,
 "2026-11-28"
 ],
+"coffee & conversation - a weekly chat|2026-12-19": [
+0,
+0,
+"2026-12-19"
+],
 "coffee & conversation|2026-11-21": [
 0.0,
 0.0,
@@ -7114,6 +7133,13 @@
 "name": "Joe Machens Toyota",
 "photos": [
 {
+"d": "2026-12-19",
+"l": "https://baselocal.com/mo/columbia/events/#milk-and-cookies-with-santa",
+"s": "Base Local",
+"t": "Milk & Cookies with Santa",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xYWFiOTVhZjc2MDU1NjYzODQwY2FhOTBkYjZiZDQ2ZjU4NzRlNGNjNWE5ZjQxYzQ2ZGU4ODQyM2M2MWJiMTVkLXJpbWctdzExNDUtaDEzNzQtZGNmOGY4ZjgtZ21pcj92PTE3OTYyMDgwNzc.avif"
+},
+{
 "d": "2026-12-11",
 "l": "https://www.visitcolumbiamo.com/event/5th-annual-cookies-with-santa-at-joe-machens-toyota/",
 "s": "Visit Columbia",
@@ -7131,6 +7157,11 @@
 0,
 0,
 "2026-12-11"
+],
+"milk & cookies with santa|2026-12-19": [
+0,
+0,
+"2026-12-19"
 ]
 }
 },
@@ -8133,6 +8164,19 @@
 "2027-01-06"
 ]
 }
+},
+"love coffee": {
+"name": "Love Coffee",
+"photos": [
+{
+"d": "2026-12-19",
+"l": "https://allevents.in/columbia/coffee-with-an-author/100002006881203704",
+"s": "AllEvents (Facebook & more)",
+"t": "Coffee With An Author",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9lNjExMmQ5MzUxM2RlZmNiYzNiODg2ZDU0NzdkZWIzYTkzODNkMDY0NGY3NDU3MTU4YTJmZTY1ODU3NTQwNjI1LXJpbWctdzk0MC1oNDcwLWRjMTgwODA4LWdtaXIuanBnP3Y9MTc5NzM2NTc2NA.avif"
+}
+],
+"prices": {}
 },
 "love coffee where love works": {
 "name": "Love Coffee \"where love works\"",
@@ -10152,6 +10196,13 @@
 "name": "Natural Nail Care Salon",
 "photos": [
 {
+"d": "2027-01-10",
+"l": "https://allevents.in/columbia/whats-your-spiritual-new-years-resolution-free-event/100002006597608463",
+"s": "AllEvents (Facebook & more)",
+"t": "What's Your Spiritual New Year's Resolution? (Free Event)",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9mNjdlOWQ5YTAwODk5MDcwNjQ1ZDM1ZGM3MmVjMWI2NGFhM2VmYWU0ZTQ3MmMzNzBlYmFmOGM2MTdhMTYzMmIzLXJpbWctdzEyMDAtaDY2Ni1kY2U4ZThlOC1nbWlyLmpwZz92PTE3OTczNjQ5MjQ.avif"
+},
+{
 "d": "2026-12-20",
 "l": "https://allevents.in/columbia/creating-communities-of-hope-free-event/100002004789951713",
 "s": "AllEvents (Facebook & more)",
@@ -10217,6 +10268,11 @@
 0.0,
 0.0,
 "2026-11-08"
+],
+"what's your spiritual new year's resolution? (free event)|2027-01-10": [
+0,
+0,
+"2027-01-10"
 ]
 }
 },
@@ -14492,6 +14548,13 @@
 "name": "The Tokyo Club",
 "photos": [
 {
+"d": "2027-01-15",
+"l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-cayce-mautino/100002006853721504",
+"s": "AllEvents (Facebook & more)",
+"t": "Live Stand-Up COMEDY at The Tokyo Club - Cayce Mautino!!!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy85Y2E2YTkwYzY2Yjg4NThlMmQ1Yzk2NWEyNzA5OTJlOGJiMTRkY2Y1NjMyNTgxNDBjNjE5YzRmNmQ1OGMyOTRlLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTczNjQ4NjQ.avif"
+},
+{
 "d": "2027-01-02",
 "l": "https://www.eventbrite.com/e/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe-tickets-2006225680015",
 "s": "Eventbrite",
@@ -15835,8 +15898,15 @@
 "prices": {}
 },
 "workshop by k&k co": {
-"name": "The Workshop By K&K Co.",
+"name": "The Workshop by K&K Co.",
 "photos": [
+{
+"d": "2026-12-19",
+"l": "https://baselocal.com/mo/columbia/events/#k-and-k-co-community-giving-day",
+"s": "Base Local",
+"t": "K&K Co. Community Giving Day",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zNDk2M2IyZDJiMmYwYjkxODMzYmQ5OWM4MDM4MDkxZDk0MTU2M2U2MzAzMTJhZGMzM2JkYjFhZWZiOTAyMGY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTUxODI1OTc.avif"
+},
 {
 "d": "2026-12-12",
 "l": "https://allevents.in/columbia/kandk-co-winter-holiday-party-holiday-shopping-hot-cocoa-in-columbia-mo/100002003837121773",
