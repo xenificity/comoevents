@@ -3183,6 +3183,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "diy digital archiving lab|2027-01-20": [
 0,
 0,
@@ -3303,6 +3308,11 @@
 0,
 "2027-02-06"
 ],
+"kidsight vision screening|2027-01-14": [
+0,
+0,
+"2027-01-14"
+],
 "kidsight vision screening|2027-02-09": [
 0,
 0,
@@ -3383,11 +3393,6 @@
 0,
 "2027-02-08"
 ],
-"sensory-friendly exploration stations|2027-01-14": [
-0,
-0,
-"2027-01-14"
-],
 "sensory-friendly story time|2027-01-20": [
 0,
 0,
@@ -3427,11 +3432,6 @@
 0,
 0,
 "2027-01-26"
-],
-"toddler story time|2027-01-14": [
-0,
-0,
-"2027-01-14"
 ],
 "toddler story time|2027-01-21": [
 0,
@@ -10408,6 +10408,11 @@
 "u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2380334_MU_Engage_Headers_and_Buttons_1280x640pdf_5_d73487a9-7819-4a4e-8c67-df8610d26159_924145424.png"
 }
 ],
+"prices": {}
+},
+"odyssey chamber music series": {
+"name": "Odyssey Chamber Music Series",
+"photos": [],
 "prices": {}
 },
 "old hawthorne": {
