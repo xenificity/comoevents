@@ -740,9 +740,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/"
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -907,9 +907,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -981,8 +981,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1151,8 +1151,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -1381,8 +1381,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
@@ -1726,8 +1726,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -1783,9 +1783,6 @@
   },
   {
    "_slug": "christmas-at-connect-church-76e380",
-   "alsoOn": [
-    "https://allevents.in/columbia/christmas-at-connect-church/200031243421207"
-   ],
    "categories": [
     "family",
     "religious"
@@ -1794,11 +1791,10 @@
    "description": "It’s the most wonderful time of the year, and we’re celebrating Connect Church’s FIRST Christmas! Join us as we celebrate the birth of Jesus,…",
    "end": "2026-12-20T11:15:00-06:00",
    "id": "76e380b38829ef0b",
-   "imageUrl": "https://comoevent.com/img/gen/35122788bdbf4b.webp",
+   "imageUrl": "https://comoevent.com/img/gen/05ae4bacf5f4de.webp",
    "source": "macaronikid",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Christmas at Connect Church",
-   "venue": "Hollywood Theaters, 2800 Goodwin Pointe, Columbia, MO"
+   "title": "Christmas at Connect Church"
   },
   {
    "_slug": "fwccomo-christmas-play-ab41e4",
@@ -1954,8 +1950,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2225,9 +2221,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
