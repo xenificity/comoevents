@@ -341,17 +341,18 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
     "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -678,7 +679,6 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
     "https://allevents.in/columbia/movie-night/200031214617227"
    ],
    "categories": [
@@ -817,7 +817,7 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-18T21:46:00-06:00",
    "id": "9d7b616d66416af1",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzk2MC1oNTQwLWRjYzg2ODc4LWdtaXI_dj0xNzk2NzY3NzY2.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzEyMDAtaDY3NS1kY2M4Njg3OC1nbWlyP3Y9MTc5NzQxMDU4NQ.avif",
    "source": "ragtag",
    "start": "2026-12-18T20:00:00-06:00",
    "title": "Rex: A Dinosaur's Story",
@@ -864,6 +864,19 @@
    "source": "baselocal",
    "start": "2026-12-19T08:00:00-06:00",
    "title": "Pancake Breakfst"
+  },
+  {
+   "_slug": "coffee-with-an-author-16437e",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "id": "16437effb1973f5e",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9lNjExMmQ5MzUxM2RlZmNiYzNiODg2ZDU0NzdkZWIzYTkzODNkMDY0NGY3NDU3MTU4YTJmZTY1ODU3NTQwNjI1LXJpbWctdzk0MC1oNDcwLWRjMTgwODA4LWdtaXIuanBnP3Y9MTc5NzM2NTc2NA.avif",
+   "source": "allevents",
+   "start": "2026-12-19T09:00:00-06:00",
+   "title": "Coffee With An Author",
+   "venue": "Love Coffee"
   },
   {
    "_slug": "holiday-mystery-coupon-draw-77e3c6",
@@ -1137,10 +1150,25 @@
    "title": "The Abominable Snowman Photos at Lizzi & Rocco's Benefiting Unchained Melodies Dog Rescue"
   },
   {
+   "_slug": "the-abominable-snowman-is-making-one-last-stop-a25d81",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "The Abominable Snowman is making one last stop at lizziandroccos before Christmas! 🎄🐾 Bring the whole family (furry members included!) for a festive photo with the Abominable snowman and help support Unchained Melodies Dog Rescue! 📅 Saturday, December 19 ⏰ 11 AM – 2 PM 📍 Lizzi & Rocco’s South (550 G",
+   "end": "2026-12-19T13:00:00-06:00",
+   "id": "a25d81b68986babc",
+   "imageUrl": "https://comoevent.com/img/gen/55d4eaa1d91fa7.webp",
+   "source": "instagram",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "The Abominable Snowman is making one last stop",
+   "venue": "Lizzi & Rocco’s South (550 Green Meadows Rd.)"
+  },
+  {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -1368,9 +1396,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1528,6 +1556,19 @@
    "venue": "Logboat Brewing Company"
   },
   {
+   "_slug": "congregational-devotional-music-in-downtown-columbia-9abfd0",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "id": "9abfd01a57360d54",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8yODZlNDY4NGViNGQzMGI1YTliYzYzNzFjYzRmOWJmZTY1MmI5OWE0ZTU5YTZiNjE3ZWM2ZThjOGIyMTQxMzJhLXJpbWctdzc0Mi1oOTYwLWRjNDgwODA4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif",
+   "source": "allevents",
+   "start": "2026-12-19T17:30:00-06:00",
+   "title": "Congregational Devotional Music in Downtown Columbia"
+  },
+  {
    "_slug": "ecstatic-dance-h3l1x-597506",
    "categories": [
     "arts"
@@ -1598,6 +1639,9 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
+   "alsoOn": [
+    "https://allevents.in/columbia/the-princess-bride/200031249632701"
+   ],
    "categories": [
     "arts"
    ],
@@ -1605,7 +1649,7 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-19T20:39:00-06:00",
    "id": "4127aa850cecece0",
-   "imageUrl": "https://comoevent.com/img/gen/ad07dfed3b6506.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xYmNhMTBiNWNjNzdkNDQxNzJhOWI4ZTg4YmE3Y2QxYzJkYmNiMGJmMDgyY2QzZThkMDAxMDExN2Q2ODY2ODNiLXJpbWctdzEyMDAtaDY3NS1kYzQ4NzhhOC1nbWlyP3Y9MTc5Njc4NDA2MA.avif",
    "source": "ragtag",
    "start": "2026-12-19T19:00:00-06:00",
    "title": "The Princess Bride",
@@ -1820,19 +1864,6 @@
    "venue": "Partner For Better"
   },
   {
-   "_slug": "world-meditation-day-431230",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "431230b3d4d82bce",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
-   "source": "allevents",
-   "start": "2026-12-20T11:00:00-06:00",
-   "title": "World Meditation Day",
-   "venue": "Wilson's Fitness (Forum)"
-  },
-  {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
    "categories": [
     "community"
@@ -1934,8 +1965,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2206,8 +2237,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",
