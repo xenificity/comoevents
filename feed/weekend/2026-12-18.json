@@ -341,17 +341,18 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
+   "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
+   "source": "allevents",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -640,8 +641,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
     "arts",
@@ -660,9 +661,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
@@ -685,7 +686,6 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
     "https://allevents.in/columbia/movie-night/200031214617227"
    ],
    "categories": [
@@ -768,8 +768,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
    ],
    "categories": [
     "music"
@@ -817,8 +817,8 @@
   {
    "_slug": "rex-a-dinosaur-s-story-9d7b61",
    "alsoOn": [
-    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627",
-    "https://tockify.com/the.district.cid/detail/1561/1797645600000"
+    "https://tockify.com/the.district.cid/detail/1561/1797645600000",
+    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627"
    ],
    "categories": [
     "arts",
@@ -905,9 +905,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -1406,8 +1406,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
@@ -1662,17 +1662,17 @@
   {
    "_slug": "the-princess-bride-4127aa",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1567/1797728400000"
+    "https://ragtagcinema.org/film/the-princess-bride/"
    ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
-   "end": "2026-12-19T20:39:00-06:00",
+   "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
+   "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
-   "imageUrl": "https://comoevent.com/img/gen/ad07dfed3b6506.webp",
-   "source": "ragtag",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22edaed18e028db9386c3f/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-19T19:00:00-06:00",
    "title": "The Princess Bride",
    "venue": "Ragtag Cinema"
@@ -1776,8 +1776,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -1876,15 +1876,24 @@
   },
   {
    "_slug": "sunday-service-9e6049",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/sunday-service/200031299994623"
    ],
-   "category": "community",
+   "categories": [
+    "party",
+    "music",
+    "arts",
+    "food"
+   ],
+   "category": "party",
+   "description": "Good music and good company on a Sunday morning. Join us for a live DJ set featuring an eclectic mix of indie pop, alternative and art pop. Come drink coffee, read the paper, write letters to friends or settle into the couch and discover some new music. Sundays | 10 AM–Noon | $5 | Free for Members",
+   "end": "2026-12-20T12:00:00-06:00",
    "id": "9e6049865bf22f3f",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f2afd18e028db9707114/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Sunday Service"
+   "title": "Sunday Service",
+   "venue": "Ladybird"
   },
   {
    "_slug": "yoga-at-partner-for-better-fc27d8",
@@ -1900,19 +1909,6 @@
    "start": "2026-12-20T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
-  },
-  {
-   "_slug": "world-meditation-day-431230",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "431230b3d4d82bce",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
-   "source": "allevents",
-   "start": "2026-12-20T11:00:00-06:00",
-   "title": "World Meditation Day",
-   "venue": "Wilson's Fitness (Forum)"
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
@@ -2016,8 +2012,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2051,8 +2047,8 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://thebluenote.com/event/taylorville/",
-    "https://allevents.in/columbia/taylorville/210003002346298"
+    "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://thebluenote.com/event/taylorville/"
    ],
    "categories": [
     "music"
@@ -2309,9 +2305,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
@@ -2428,10 +2424,10 @@
   "bc5a467d69c66968",
   "7950067ce4ca87d2",
   "8e32e9b743b9cce9",
-  "bac03ce6a46abc96",
   "f435a60ef1494412",
   "97f439e2f556f4ba",
   "a4d66c3c33009bca",
+  "9e6049865bf22f3f",
   "5a316680de47573d"
  ],
  "published": "2026-12-14"
