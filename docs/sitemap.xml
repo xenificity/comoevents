@@ -24,10 +24,10 @@
   <url><loc>https://comoevent.com/venues/the-arcade-district/</loc></url>
   <url><loc>https://comoevent.com/venues/memorial-student-union/</loc></url>
   <url><loc>https://comoevent.com/venues/partner-for-better/</loc></url>
-  <url><loc>https://comoevent.com/venues/jabberwocky-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/cafe-berlin/</loc></url>
-  <url><loc>https://comoevent.com/venues/the-blue-note/</loc></url>
+  <url><loc>https://comoevent.com/venues/jabberwocky-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/gunter-hans/</loc></url>
+  <url><loc>https://comoevent.com/venues/the-blue-note/</loc></url>
   <url><loc>https://comoevent.com/venues/dive-bar/</loc></url>
   <url><loc>https://comoevent.com/venues/southwell-complex/</loc></url>
   <url><loc>https://comoevent.com/venues/champions-drive/</loc></url>
@@ -61,17 +61,15 @@
   <url><loc>https://comoevent.com/venues/new-heights-church-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/north-moser-s-foods-parking-lot/</loc></url>
   <url><loc>https://comoevent.com/venues/security-bank-parking-lot/</loc></url>
-  <url><loc>https://comoevent.com/venues/skylark-bookshop/</loc></url>
   <url><loc>https://comoevent.com/venues/the-tokyo-club/</loc></url>
   <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
-  <url><loc>https://comoevent.com/venues/fleet-feet-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/fretboard-coffee/</loc></url>
   <url><loc>https://comoevent.com/venues/ladybird-trading-co/</loc></url>
   <url><loc>https://comoevent.com/venues/prenger-foods/</loc></url>
   <url><loc>https://comoevent.com/venues/rose-music-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/schnucks-parking-lot/</loc></url>
+  <url><loc>https://comoevent.com/venues/skylark-bookshop/</loc></url>
   <url><loc>https://comoevent.com/venues/tate-hall-110/</loc></url>
-  <url><loc>https://comoevent.com/venues/the-kitchen-grill-games/</loc></url>
   <url><loc>https://comoevent.com/venues/1600-w-broadway/</loc></url>
   <url><loc>https://comoevent.com/venues/agriculture-science-building/</loc></url>
   <url><loc>https://comoevent.com/venues/artlandish-gallery/</loc></url>
@@ -79,6 +77,7 @@
   <url><loc>https://comoevent.com/venues/columbia-independent-school/</loc></url>
   <url><loc>https://comoevent.com/venues/cornell-hall/</loc></url>
   <url><loc>https://comoevent.com/venues/drury-inn-suites-meeting-room1000-knipp-street-columbia-mo-6/</loc></url>
+  <url><loc>https://comoevent.com/venues/fleet-feet-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/info-tables-mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/launer-auditorium/</loc></url>
   <url><loc>https://comoevent.com/venues/missouri-united-methodist-church/</loc></url>
@@ -86,6 +85,7 @@
   <url><loc>https://comoevent.com/venues/old-hawthorne/</loc></url>
   <url><loc>https://comoevent.com/venues/restaurant-of-the-week/</loc></url>
   <url><loc>https://comoevent.com/venues/the-church-of-jesus-christ-of-latter-day-saints/</loc></url>
+  <url><loc>https://comoevent.com/venues/the-kitchen-grill-games/</loc></url>
   <url><loc>https://comoevent.com/venues/the-kitchen-grill-and-games/</loc></url>
   <url><loc>https://comoevent.com/venues/the-waters-house/</loc></url>
   <url><loc>https://comoevent.com/venues/wilson-s-fitness-forum/</loc></url>
@@ -144,7 +144,6 @@
   <url><loc>https://comoevent.com/venues/north-courts-mizzourec-2/</loc></url>
   <url><loc>https://comoevent.com/venues/novak-leadership-institute/</loc></url>
   <url><loc>https://comoevent.com/venues/odyssey-chamber-music-series/</loc></url>
-  <url><loc>https://comoevent.com/venues/orr-street-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/orr-street-studios-gallery/</loc></url>
   <url><loc>https://comoevent.com/venues/pappo-s-pizzaria/</loc></url>
   <url><loc>https://comoevent.com/venues/rectangle-space-mu-student-center/</loc></url>
@@ -154,7 +153,6 @@
   <url><loc>https://comoevent.com/venues/rusk-rehabilitation-hospital/</loc></url>
   <url><loc>https://comoevent.com/venues/soundcheck-practice-studios/</loc></url>
   <url><loc>https://comoevent.com/venues/south-providence-medical-park/</loc></url>
-  <url><loc>https://comoevent.com/venues/southside-pizza-pub/</loc></url>
   <url><loc>https://comoevent.com/venues/st-charles-mo/</loc></url>
   <url><loc>https://comoevent.com/venues/stoney-creek-hotel-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/stotler-lounge/</loc></url>
@@ -200,10 +198,7 @@
   <url><loc>https://comoevent.com/e/bookmobile-stop-at-sturgeon-57b7b7/</loc></url>
   <url><loc>https://comoevent.com/e/device-advice-and-tech-help-drop-in-fdadda/</loc></url>
   <url><loc>https://comoevent.com/e/epic-service-project-bee92b/</loc></url>
-  <url><loc>https://comoevent.com/e/so-just-show-03f8ee/</loc></url>
-  <url><loc>https://comoevent.com/e/board-game-night-f18e20/</loc></url>
   <url><loc>https://comoevent.com/e/merry-mahjong-9a03d2/</loc></url>
-  <url><loc>https://comoevent.com/e/riftbound-sealed-league-65bba9/</loc></url>
   <url><loc>https://comoevent.com/e/secrets-of-jesses-dome-208bb6/</loc></url>
   <url><loc>https://comoevent.com/e/silent-book-club-b13036/</loc></url>
   <url><loc>https://comoevent.com/e/standing-stones-moot-potluck-474dff/</loc></url>
@@ -214,14 +209,13 @@
   <url><loc>https://comoevent.com/e/hexagon-alley-presents-yu-gi-oh-weekly-play-3bac0c/</loc></url>
   <url><loc>https://comoevent.com/e/order-of-books-and-banter-bones-of-jade-flesh-like-ice-d83302/</loc></url>
   <url><loc>https://comoevent.com/e/paint-the-town-1f09e0/</loc></url>
-  <url><loc>https://comoevent.com/e/take-me-home-f111ed/</loc></url>
+  <url><loc>https://comoevent.com/e/take-me-home-ragtag-13e55b/</loc></url>
   <url><loc>https://comoevent.com/e/trivia-night-1324d0/</loc></url>
   <url><loc>https://comoevent.com/e/ygo-advanced-constructed-f77697/</loc></url>
-  <url><loc>https://comoevent.com/e/birds-a-poetry-reading-by-dr-peter-monacell-w-accompanying-p-4ec572/</loc></url>
+  <url><loc>https://comoevent.com/e/birds-a-poetry-reading-by-dr-peter-monacell-with-accompanyin-4ec572/</loc></url>
   <url><loc>https://comoevent.com/e/born-of-osiris-miss-may-i-fcba19/</loc></url>
   <url><loc>https://comoevent.com/e/cca-boys-middle-school-basketball-game-5333a8/</loc></url>
   <url><loc>https://comoevent.com/e/free-and-open-to-the-public-b79c60/</loc></url>
-  <url><loc>https://comoevent.com/e/mizzou-women-s-jazz-band-63b33a/</loc></url>
   <url><loc>https://comoevent.com/e/on-the-rocks-industry-night-4263d3/</loc></url>
   <url><loc>https://comoevent.com/e/tap-beginner-i-204275/</loc></url>
   <url><loc>https://comoevent.com/e/winter-orchestra-concert-rock-bridge-high-school-686566/</loc></url>
