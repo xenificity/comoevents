@@ -173,6 +173,9 @@
   },
   {
    "_slug": "30-minute-tarot-readings-c304dd",
+   "alsoOn": [
+    "https://allevents.in/columbia/30-min-tarot-readings-w-onyx/200031170348304"
+   ],
    "categories": [
     "community"
    ],
@@ -180,7 +183,7 @@
    "description": "Onyx offers 30-minute, three-card tarot readings for reflection on a topic. Ask a question, choose a topic, or request a general reading. Guidance is available across a range of areas, excluding health questions. The cost is $30, with cash and Cash App accepted. Walk-in appointments may be availabl…",
    "end": "2026-12-18T18:00:00-06:00",
    "id": "c304ddd9495a1e48",
-   "imageUrl": "https://comoevent.com/img/gen/c2b6909319adf6.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy82ZDE3YWYwMTJiZjExNWMxMDA3ZjcyMDQwNjEzNDQ2ODNiMDQ1YjhkYmVkMjg4MDQwYzgwYTM5MzI1OThmMzEyLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk1OTkxNTg0.avif",
    "source": "baselocal",
    "start": "2026-12-18T12:00:00-06:00",
    "title": "30-Minute Tarot Readings",
@@ -641,8 +644,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
     "arts",
@@ -686,7 +689,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night/200031214617227"
+    "https://allevents.in/columbia/movie-night/200031214617227",
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
    ],
    "categories": [
     "arts"
@@ -747,9 +751,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -905,8 +909,8 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
@@ -1076,6 +1080,22 @@
    "venue": "Heart, Body, & Soul"
   },
   {
+   "_slug": "event-the-spot-smashburger-da5576",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "Stop by the Forum location for lunch from The Spot Smashburger.",
+   "end": "2026-12-19T14:00:00-06:00",
+   "id": "da557685377dfe8a",
+   "imageUrl": "https://comoevent.com/img/gen/85b27d9ca29203.webp",
+   "source": "baselocal",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "EVENT: The Spot Smashburger",
+   "venue": "Clovers Natural Market on Chapel Hill"
+  },
+  {
    "_slug": "k-k-co-community-giving-day-a9bc64",
    "alsoOn": [
     "https://allevents.in/columbia/kandk-co-community-giving-day-holiday-shopping-and-giving-back-in-columbia-mo/200031088204557"
@@ -1113,8 +1133,8 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559",
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
    ],
    "categories": [
     "family"
@@ -1128,22 +1148,6 @@
    "start": "2026-12-19T11:00:00-06:00",
    "title": "Pet Photos with The Abominable Snowman – Lizzi & Rocco’s",
    "venue": "Lizzi & Rocco’s"
-  },
-  {
-   "_slug": "pop-up-with-the-spot-smashburger-186142",
-   "categories": [
-    "religious",
-    "community"
-   ],
-   "category": "community",
-   "description": "Stop by the Forum location for lunch from The Spot Smashburger.",
-   "end": "2026-12-19T14:00:00-06:00",
-   "id": "1861426c2e2f8814",
-   "imageUrl": "https://comoevent.com/img/gen/8ff5e808461f27.webp",
-   "source": "baselocal",
-   "start": "2026-12-19T11:00:00-06:00",
-   "title": "Pop Up with The Spot Smashburger",
-   "venue": "Clovers Natural Market on Chapel Hill"
   },
   {
    "_slug": "the-abominable-snowman-photos-at-lizzi-rocco-s-benefiting-un-3dfd71",
@@ -1178,7 +1182,7 @@
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
     "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1393,22 +1397,28 @@
   },
   {
    "_slug": "crafternoon-9aff57",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/crafternoon/200031129828815"
    ],
-   "category": "community",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Spend an afternoon crafting at Ladybird. Bring a project you’re already working on, browse free craft supplies, or choose from drop-in activities such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are available to make on-site or take home. Button…",
+   "end": "2026-12-19T19:00:00-06:00",
    "id": "9aff578248593e04",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-19T14:00:00-06:00",
-   "title": "Crafternoon"
+   "title": "Crafternoon",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1461,6 +1471,9 @@
   },
   {
    "_slug": "crafternoon-saturdays-1ce29e",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays"
+   ],
    "categories": [
     "arts"
    ],
@@ -1471,7 +1484,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb5d2649b9323bd2fa4b22/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-19T15:00:00-06:00",
-   "title": "Crafternoon Saturdays"
+   "title": "Crafternoon Saturdays",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "i-m-dreaming-of-a-cowboy-christmas-fundraiser-hosted-by-ceda-d47a9a",
@@ -1529,6 +1543,9 @@
   },
   {
    "_slug": "women-in-wellness-social-503530",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#women-in-wellness-social"
+   ],
    "categories": [
     "community"
    ],
@@ -1560,6 +1577,7 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
     "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
    ],
    "categories": [
@@ -1633,6 +1651,10 @@
   },
   {
    "_slug": "tea-vinyl-e607cf",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
+   ],
    "categories": [
     "music"
    ],
@@ -1643,7 +1665,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-19T19:00:00-06:00",
-   "title": "Tea & Vinyl"
+   "title": "Tea & Vinyl",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "the-lion-in-winter-355511",
@@ -1776,8 +1799,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -1911,6 +1934,34 @@
    "venue": "Partner For Better"
   },
   {
+   "_slug": "holiday-fruit-entremets-406f32",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Discover individual fruit mousse entremets featuring layers of flavors and textures, inspired by French pastry chef Cedric Grolet. Tidbits & Sweets will offer a variety of flavors at select holiday-season pop-ups, including lemon blueberry, lemon curd, blueberry, mango chili, raspberry, espresso, h…",
+   "end": "2026-12-20T13:00:00-06:00",
+   "id": "406f328a44c03c1d",
+   "imageUrl": "https://comoevent.com/img/gen/d51b4616cbf75d.webp",
+   "source": "baselocal",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "Holiday Fruit Entremets",
+   "venue": "City of Refuge"
+  },
+  {
+   "_slug": "world-meditation-day-431230",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "431230b3d4d82bce",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "World Meditation Day",
+   "venue": "Wilson's Fitness (Forum)"
+  },
+  {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
    "categories": [
     "community"
@@ -1925,6 +1976,9 @@
   },
   {
    "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#columbia-coffee-club-foodies-new-friends"
+   ],
    "categories": [
     "food"
    ],
@@ -1992,8 +2046,23 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "gym-leader-challenge-tournament-dec-26-7a1062",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Columbia Pokemon League’s monthly Gym Leader Challenge tournament features best-of-one Swiss rounds and divisions for all ages. Decklists are not required, and participation is free. Winners in each age group receive Series 8 Prize Packs. GLC is a Singleton, Monotype, Non Rule Box format using expa…",
+   "id": "7a1062ccedc49c32",
+   "imageUrl": "https://comoevent.com/img/gen/917aa7a275e3d3.webp",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Gym Leader Challenge Tournament Dec '26"
+  },
+  {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://hexagonalley.com/events/"
    ],
    "categories": [
@@ -2010,10 +2079,26 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "mahjong-pop-up-open-play-76b302",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy a free afternoon of open-play Mahjong with a holiday theme.",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "76b302f6d46a7a3b",
+   "imageUrl": "https://comoevent.com/img/gen/448c6042692e85.webp",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-20T13:00:00-06:00",
+   "title": "Mahjong Pop Up - Open Play",
+   "venue": "Serendipity Polish Pottery & Gallery"
+  },
+  {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2045,26 +2130,6 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "taylorville-c661c5",
-   "alsoOn": [
-    "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://thebluenote.com/event/taylorville/"
-   ],
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "description": "https://thebluenote.com/event/taylorville/",
-   "end": "2026-12-20T16:00:00-06:00",
-   "id": "c661c51194325e15",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f156d18e028db9621cad/scaled_1152.jpg",
-   "source": "district",
-   "start": "2026-12-20T13:00:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/taylorville-columbia-missouri-12-20-2026/event/0600651311AB197B",
-   "title": "Taylorville",
-   "venue": "The Blue Note"
-  },
-  {
    "_slug": "josephine-b2526e",
    "categories": [
     "arts"
@@ -2081,6 +2146,9 @@
   },
   {
    "_slug": "a-loin-in-winter-b11402",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#a-loin-in-winter-talking-horse-productions"
+   ],
    "categories": [
     "family"
    ],
@@ -2091,7 +2159,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-20T14:00:00-06:00",
-   "title": "A Loin in Winter"
+   "title": "A Loin in Winter",
+   "venue": "Dogmaster Distillery"
   },
   {
    "_slug": "coopers-upstairs-sarah-and-mark-641c9c",
@@ -2122,6 +2191,27 @@
    "start": "2026-12-20T14:00:00-06:00",
    "title": "Holiday Mahjong Pop Up FREE Open Play",
    "venue": "Serendipity Polish Pottery & Gallery"
+  },
+  {
+   "_slug": "taylorville-c661c5",
+   "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
+    "https://baselocal.com/mo/columbia/events/#taylorville",
+    "https://allevents.in/columbia/taylorville/210003002346298"
+   ],
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Taylorville takes place at The Blue Note in Columbia, Missouri.",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "c661c51194325e15",
+   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/KayBrothersChristmas-TBN-Web.jpg",
+   "source": "bluenote",
+   "start": "2026-12-20T14:00:00-06:00",
+   "ticketUrl": "https://www.ticketmaster.com/taylorville-columbia-missouri-12-20-2026/event/0600651311AB197B",
+   "title": "Taylorville",
+   "venue": "The Blue Note"
   },
   {
    "_slug": "the-writers-room-643f00",
@@ -2157,6 +2247,9 @@
   },
   {
    "_slug": "collage-without-a-cause-6a9435",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+   ],
    "categories": [
     "community"
    ],
@@ -2167,7 +2260,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-20T15:00:00-06:00",
-   "title": "Collage Without a Cause"
+   "title": "Collage Without a Cause",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "creating-communities-of-hope-free-event-3ee320",
@@ -2428,7 +2522,7 @@
   "97f439e2f556f4ba",
   "a4d66c3c33009bca",
   "9e6049865bf22f3f",
-  "5a316680de47573d"
+  "c661c51194325e15"
  ],
  "published": "2026-12-14"
 }

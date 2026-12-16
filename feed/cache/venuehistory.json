@@ -4254,6 +4254,19 @@
 ],
 "prices": {}
 },
+"dogmaster distillery": {
+"name": "Dogmaster Distillery",
+"photos": [
+{
+"d": "2026-12-20",
+"l": "https://tockify.com/the.district.cid/detail/1519/1797796800000",
+"s": "The District",
+"t": "A Loin in Winter",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg"
+}
+],
+"prices": {}
+},
 "downtown columbia": {
 "name": "Downtown Columbia",
 "photos": [
@@ -5924,6 +5937,13 @@
 "name": "Heart, Body, & Soul",
 "photos": [
 {
+"d": "2026-12-18",
+"l": "https://baselocal.com/mo/columbia/events/#30-minute-tarot-readings",
+"s": "Base Local",
+"t": "30-Minute Tarot Readings",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy82ZDE3YWYwMTJiZjExNWMxMDA3ZjcyMDQwNjEzNDQ2ODNiMDQ1YjhkYmVkMjg4MDQwYzgwYTM5MzI1OThmMzEyLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk1OTkxNTg0.avif"
+},
+{
 "d": "2026-11-08",
 "l": "https://allevents.in/columbia/welcoming-winter-through-psyche-soma-and-soul-a-mini-retreat/100002003930106894",
 "s": "AllEvents (Facebook & more)",
@@ -5973,6 +5993,11 @@
 40.0,
 40.0,
 "2026-11-28"
+],
+"intuitive tarot readings|2026-12-17": [
+40,
+40,
+"2026-12-17"
 ]
 }
 },
@@ -7773,6 +7798,13 @@
 "ladybird trading co": {
 "name": "Ladybird Trading Co.",
 "photos": [
+{
+"d": "2026-12-19",
+"l": "https://tockify.com/the.district.cid/detail/1501/1797728400000",
+"s": "The District",
+"t": "Tea & Vinyl",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg"
+},
 {
 "d": "2026-12-16",
 "l": "https://baselocal.com/mo/columbia/events/#not-your-mamas-paint-and-sip",
@@ -12739,6 +12771,11 @@
 0.0,
 0.0,
 "2026-11-06"
+],
+"mahjong pop up - open play|2026-12-20": [
+0,
+0,
+"2026-12-20"
 ]
 }
 },
