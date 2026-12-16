@@ -13,19 +13,6 @@
    "title": "Commencement Weekend, Fall 2026"
   },
   {
-   "_slug": "craft-night-e4acf5",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "id": "e4acf588d8d833ba",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
-   "source": "allevents",
-   "start": "2026-12-18T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Craft Night"
-  },
-  {
    "_slug": "fall-2026-semester-ends-f46b29",
    "alsoOn": [
     "https://calendar.missouri.edu/live/events/15835-second-8-week-session-ends-fall-2026"
@@ -337,6 +324,18 @@
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Charity Bingo",
    "venue": "Logboat Brewing Company"
+  },
+  {
+   "_slug": "craft-night-e4acf5",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "e4acf588d8d833ba",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDk2NWNiNTQ0MWZlZWU3ZTQ2ZGQ0NGJlYjc4MDY4MzRiMzU5OGNjMGQwNmU1MTdiZWI0NzFhOWY3YzE1YjBlLXJpbWctdzk2MC1oNTQxLWRjNThjOGQ4LWdtaXI_dj0xNzk3MzI5NTgx.avif",
+   "source": "allevents",
+   "start": "2026-12-18T17:00:00-06:00",
+   "title": "Craft Night"
   },
   {
    "_slug": "let-s-build-an-ornament-3035a0",
@@ -655,8 +654,8 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
@@ -741,8 +740,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
@@ -908,6 +907,7 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
@@ -920,6 +920,7 @@
    "end": "2026-12-19T12:00:00-06:00",
    "id": "28dde5dba5e0f098",
    "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "price": "Free",
    "source": "farmersmarket",
    "start": "2026-12-19T09:00:00-06:00",
    "title": "Saturday Market (Winter)",
@@ -1150,8 +1151,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1381,6 +1382,7 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
@@ -1721,8 +1723,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
    ],
    "categories": [
     "party"
@@ -1829,6 +1831,19 @@
    "start": "2026-12-20T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
+  },
+  {
+   "_slug": "world-meditation-day-431230",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "431230b3d4d82bce",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "World Meditation Day",
+   "venue": "Wilson's Fitness (Forum)"
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
@@ -2204,8 +2219,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
