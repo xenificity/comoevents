@@ -341,18 +341,17 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Enjoy an evening of building and choose from six ornaments to create.",
+   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
+   "source": "macaronikid",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -655,9 +654,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -679,6 +678,7 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
     "https://allevents.in/columbia/movie-night/200031214617227"
    ],
    "categories": [
@@ -741,8 +741,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
    ],
    "categories": [
     "arts"
@@ -817,7 +817,7 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-18T21:46:00-06:00",
    "id": "9d7b616d66416af1",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzEyMDAtaDY3NS1kY2M4Njg3OC1nbWlyP3Y9MTc5NzQxMDU4NQ.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzk2MC1oNTQwLWRjYzg2ODc4LWdtaXI_dj0xNzk2NzY3NzY2.avif",
    "source": "ragtag",
    "start": "2026-12-18T20:00:00-06:00",
    "title": "Rex: A Dinosaur's Story",
@@ -866,19 +866,6 @@
    "title": "Pancake Breakfst"
   },
   {
-   "_slug": "coffee-with-an-author-16437e",
-   "categories": [
-    "food"
-   ],
-   "category": "food",
-   "id": "16437effb1973f5e",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9lNjExMmQ5MzUxM2RlZmNiYzNiODg2ZDU0NzdkZWIzYTkzODNkMDY0NGY3NDU3MTU4YTJmZTY1ODU3NTQwNjI1LXJpbWctdzk0MC1oNDcwLWRjMTgwODA4LWdtaXIuanBnP3Y9MTc5NzM2NTc2NA.avif",
-   "source": "allevents",
-   "start": "2026-12-19T09:00:00-06:00",
-   "title": "Coffee With An Author",
-   "venue": "Love Coffee"
-  },
-  {
    "_slug": "holiday-mystery-coupon-draw-77e3c6",
    "categories": [
     "community"
@@ -908,9 +895,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -1103,8 +1090,8 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559",
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
    ],
    "categories": [
     "family"
@@ -1703,8 +1690,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1723,8 +1710,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
    ],
    "categories": [
     "party"
@@ -1831,6 +1818,19 @@
    "start": "2026-12-20T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
+  },
+  {
+   "_slug": "world-meditation-day-431230",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "431230b3d4d82bce",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "source": "allevents",
+   "start": "2026-12-20T11:00:00-06:00",
+   "title": "World Meditation Day",
+   "venue": "Wilson's Fitness (Forum)"
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
@@ -2205,9 +2205,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
