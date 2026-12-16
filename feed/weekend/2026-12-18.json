@@ -654,9 +654,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -741,8 +741,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -907,8 +907,8 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -1100,8 +1100,8 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559",
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
    ],
    "categories": [
     "family"
@@ -1379,8 +1379,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1536,19 +1536,6 @@
    "start": "2026-12-19T17:00:00-06:00",
    "title": "Charity Bingo",
    "venue": "Logboat Brewing Company"
-  },
-  {
-   "_slug": "congregational-devotional-music-in-downtown-columbia-9abfd0",
-   "categories": [
-    "religious",
-    "community"
-   ],
-   "category": "community",
-   "id": "9abfd01a57360d54",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8yODZlNDY4NGViNGQzMGI1YTliYzYzNzFjYzRmOWJmZTY1MmI5OWE0ZTU5YTZiNjE3ZWM2ZThjOGIyMTQxMzJhLXJpbWctdzc0Mi1oOTYwLWRjNDgwODA4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif",
-   "source": "allevents",
-   "start": "2026-12-19T17:30:00-06:00",
-   "title": "Congregational Devotional Music in Downtown Columbia"
   },
   {
    "_slug": "ecstatic-dance-h3l1x-597506",
@@ -1716,8 +1703,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002005093276967"
    ],
    "categories": [
     "arts"
@@ -1736,8 +1723,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -2231,9 +2218,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
