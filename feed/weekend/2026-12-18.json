@@ -654,9 +654,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -741,8 +741,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -824,20 +824,6 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "ice-skating-clinic-9ccd8f",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "9ccd8f5790da593b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif",
-   "source": "allevents",
-   "start": "2026-12-19T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Ice Skating Clinic",
-   "venue": "The Kitchen Grill and Games"
-  },
-  {
    "_slug": "santa-is-coming-to-joe-machens-nissan-68155e",
    "categories": [
     "community"
@@ -864,6 +850,19 @@
    "source": "baselocal",
    "start": "2026-12-19T08:00:00-06:00",
    "title": "Pancake Breakfst"
+  },
+  {
+   "_slug": "coffee-with-an-author-16437e",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "id": "16437effb1973f5e",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9lNjExMmQ5MzUxM2RlZmNiYzNiODg2ZDU0NzdkZWIzYTkzODNkMDY0NGY3NDU3MTU4YTJmZTY1ODU3NTQwNjI1LXJpbWctdzk0MC1oNDcwLWRjMTgwODA4LWdtaXIuanBnP3Y9MTc5NzM2NTc2NA.avif",
+   "source": "allevents",
+   "start": "2026-12-19T09:00:00-06:00",
+   "title": "Coffee With An Author",
+   "venue": "Love Coffee"
   },
   {
    "_slug": "holiday-mystery-coupon-draw-77e3c6",
@@ -895,8 +894,8 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
@@ -945,6 +944,19 @@
    "source": "baselocal",
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Holiday Shopping at Ladybird!"
+  },
+  {
+   "_slug": "ice-skating-clinic-9ccd8f",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "9ccd8f5790da593b",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif",
+   "source": "allevents",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Ice Skating Clinic",
+   "venue": "The Kitchen Grill and Games"
   },
   {
    "_slug": "is-your-child-on-track-b1eeeb",
@@ -1090,8 +1102,8 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559",
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
    ],
    "categories": [
     "family"
@@ -1383,9 +1395,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
     "arts",
@@ -1543,19 +1555,6 @@
    "venue": "Logboat Brewing Company"
   },
   {
-   "_slug": "congregational-devotional-music-in-downtown-columbia-9abfd0",
-   "categories": [
-    "religious",
-    "community"
-   ],
-   "category": "community",
-   "id": "9abfd01a57360d54",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8yODZlNDY4NGViNGQzMGI1YTliYzYzNzFjYzRmOWJmZTY1MmI5OWE0ZTU5YTZiNjE3ZWM2ZThjOGIyMTQxMzJhLXJpbWctdzc0Mi1oOTYwLWRjNDgwODA4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif",
-   "source": "allevents",
-   "start": "2026-12-19T17:30:00-06:00",
-   "title": "Congregational Devotional Music in Downtown Columbia"
-  },
-  {
    "_slug": "ecstatic-dance-h3l1x-597506",
    "categories": [
     "arts"
@@ -1626,9 +1625,6 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "alsoOn": [
-    "https://allevents.in/columbia/the-princess-bride/200031249632701"
-   ],
    "categories": [
     "arts"
    ],
@@ -1636,7 +1632,7 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-19T20:39:00-06:00",
    "id": "4127aa850cecece0",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xYmNhMTBiNWNjNzdkNDQxNzJhOWI4ZTg4YmE3Y2QxYzJkYmNiMGJmMDgyY2QzZThkMDAxMDExN2Q2ODY2ODNiLXJpbWctdzEyMDAtaDY3NS1kYzQ4NzhhOC1nbWlyP3Y9MTc5Njc4NDA2MA.avif",
+   "imageUrl": "https://comoevent.com/img/gen/ad07dfed3b6506.webp",
    "source": "ragtag",
    "start": "2026-12-19T19:00:00-06:00",
    "title": "The Princess Bride",
@@ -2219,9 +2215,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",
