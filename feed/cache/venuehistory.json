@@ -1868,6 +1868,11 @@
 0,
 "2027-01-20"
 ],
+"geeks who drink trivia at café berlin|2027-01-27": [
+0,
+0,
+"2027-01-27"
+],
 "jazz combo concert|2026-10-29": [
 0.0,
 0.0,
@@ -3161,11 +3166,6 @@
 0,
 "2027-02-05"
 ],
-"craft supply swap|2027-01-16": [
-0,
-0,
-"2027-01-16"
-],
 "crafternoon|2027-01-21": [
 0,
 0,
@@ -3266,6 +3266,11 @@
 0,
 "2027-01-21"
 ],
+"faith on film: documenting columbia’s black churches|2027-02-13": [
+0,
+0,
+"2027-02-13"
+],
 "family and relationships research network|2027-02-11": [
 0,
 0,
@@ -3290,11 +3295,6 @@
 0,
 0,
 "2027-02-03"
-],
-"friends of the columbia public library lobby book sale|2027-01-16": [
-0,
-0,
-"2027-01-16"
 ],
 "friends of the columbia public library lobby book sale|2027-01-20": [
 0,
@@ -3326,10 +3326,10 @@
 0,
 "2027-02-10"
 ],
-"is your child on track?|2027-01-16": [
+"friends of the columbia public library lobby book sale|2027-02-13": [
 0,
 0,
-"2027-01-16"
+"2027-02-13"
 ],
 "is your child on track?|2027-02-03": [
 0,
@@ -3490,6 +3490,11 @@
 0,
 0,
 "2027-02-11"
+],
+"tryps theater: live at eleven|2027-02-13": [
+0,
+0,
+"2027-02-13"
 ],
 "winter garden forum|2027-02-07": [
 0,
@@ -4559,7 +4564,15 @@
 },
 "elk park event center": {
 "name": "Elk Park Event Center",
-"photos": [],
+"photos": [
+{
+"d": "2027-02-06",
+"l": "/events/galentines-day-presented-by-delight-events-2-6-2027-248536",
+"s": "COMO Tickets",
+"t": "Galentines Day Presented by Delight Events",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kYWU0ZjViYjg0MzUwMDAwMjY1NDFiNjY3ZmNhY2VkODY2ODI5ZTYzYjk4NWE0Nzc5ZTkxYmQ3MTRhNGVlZjUxLXJpbWctdzc2OC1oOTYwLWRjZjhkOGI4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif"
+}
+],
 "prices": {
 "galentines day presented by delight events|2027-02-06": [
 60.4,
@@ -11377,6 +11390,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "AI Business Breakfast - Dec. 16th",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84ZjU0YmNiNzA4NmJlMGExNmQwZDU0OTE3ZTdmYzNjNDBlMmI1Y2QwZjZkNGY2MmJiOGIwOGZkMTRhZTYyMzg4LXJpbWctdzk2MC1oNjQwLWRjZjhmOGU4LWdtaXI_dj0xNzk2NzUzMjY3.avif"
+}
+],
+"prices": {}
+},
+"redi office training room": {
+"name": "REDI Office (Training Room)",
+"photos": [
+{
+"d": "2027-01-19",
+"l": "https://www.eventbrite.com/e/mix-mingle-make-connections-a-lunch-learn-networking-event-tickets-2006882263875",
+"s": "Eventbrite",
+"t": "Mix, Mingle & Make Connections - A Lunch & Learn Networking Event",
+"u": "https://cdn.evbuc.com/images/1199859352/537303992063/1/original.20261215-203736"
 }
 ],
 "prices": {}
