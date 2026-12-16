@@ -341,18 +341,17 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
    ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "Enjoy an evening of building and choose from six ornaments to create.",
+   "description": "Join us for a fun evening of building. We will be building an ornament of your choice. We have 6 ornaments to choose from! Sign up today https://ca…",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
-   "source": "allevents",
+   "imageUrl": "https://comoevent.com/img/gen/14c04d60f44919.webp",
+   "source": "macaronikid",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -372,16 +371,21 @@
    "venue": "Jabberwocky Studios"
   },
   {
-   "_slug": "centralmogives-day-hitt-records-311a76",
-   "categories": [
-    "community"
+   "_slug": "centralmogives-day-311a76",
+   "alsoOn": [
+    "https://allevents.in/columbia/centralmogives-day-hitt-records/200031129824546"
    ],
-   "category": "community",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join the Jazz Series for a CentralMoGives concert at Hitt Records! The Trinity Trio feat. Trinity Kimbrough, Jackson Riley, and Huckleberry Hall will play from 5:30-7:30 pm. Enjoy some live jazz and tasty drinks all in support of your favorite Jazz Series! https://www.facebook.com/share/1CWrdqLHX8/",
+   "end": "2026-12-18T19:30:00-06:00",
    "id": "311a76c16eedddad",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xYzk5MGIzMzU3ZDkxZWIyNGY2N2UzODJiMTQwZDllM2I0YTY5OTAzNTVjNjcwNjI2YTZjZTE1YTg1MWNlYjIzLXJpbWctdzEyMDAtaDcyMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NTYwNzc0NQ.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ec41d18e028db928cec3/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-18T17:30:00-06:00",
-   "title": "CentralMoGives Day @ Hitt Records",
+   "title": "CentralMoGives Day",
    "venue": "Hitt Records"
   },
   {
@@ -636,28 +640,30 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
     "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
    ],
    "categories": [
-    "music",
-    "arts"
+    "arts",
+    "music"
    ],
-   "category": "music",
-   "description": "Enjoy an evening of contra dancing with live music from Old Jeff City and the Shortleaf Band, with Heidi Stallman calling the dances. Beginners are welcome, and a lesson or refresher is offered before the dancing begins. Admission is $10, $5 for listeners and guests ages 18 to 25, and free for ages…",
+   "category": "arts",
+   "description": "https://www.facebook.com/share/1AJQyENEpn/",
    "end": "2026-12-18T22:00:00-06:00",
    "id": "bac03ce6a46abc96",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OTc2OTA4ODViYTkxNjA4YjFlYjQ2NzY5OTViZTE3ZGUzZDA5ZGExYjE1N2ExMDNmYjRkMjE5ZDRmYmFmMjgzLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5NzI1OTkzMQ.avif",
-   "source": "baselocal",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb4f2649b9323bd2633506/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-18T19:00:00-06:00",
    "title": "MMTD Contra Dance",
-   "venue": "First Christian Church-Disciples of Christ"
+   "venue": "The First Christian Church of Columbia"
   },
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
     "arts",
@@ -679,8 +685,8 @@
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
    "alsoOn": [
-    "https://allevents.in/columbia/movie-night/200031214617227",
-    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627"
+    "https://allevents.in/columbia/movie-night-ft-the-santa-clause-at-berthas-beans-cat-cafe/200031253297627",
+    "https://allevents.in/columbia/movie-night/200031214617227"
    ],
    "categories": [
     "arts"
@@ -741,8 +747,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
@@ -762,6 +768,7 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
     "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
@@ -769,6 +776,7 @@
    ],
    "category": "music",
    "description": "with Lesley Lyons Band and The Stardust Cowboys",
+   "end": "2026-12-18T23:30:00-06:00",
    "id": "f435a60ef1494412",
    "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/008c13ff-c45e-4f3c-add4-7c93ce265499_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "source": "bluenote",
@@ -809,10 +817,12 @@
   {
    "_slug": "rex-a-dinosaur-s-story-9d7b61",
    "alsoOn": [
-    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627"
+    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627",
+    "https://tockify.com/the.district.cid/detail/1561/1797645600000"
    ],
    "categories": [
-    "arts"
+    "arts",
+    "sports"
    ],
    "category": "arts",
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
@@ -895,8 +905,8 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
@@ -1167,8 +1177,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#2026-powerhouse-winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1397,8 +1407,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1419,15 +1429,20 @@
   },
   {
    "_slug": "vision-boards-welcoming-in-2027-b2f327",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/vision-boards-welcoming-in-2027/200031220535418"
    ],
-   "category": "community",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Where has the year gone? Did you find yourself wishing you had completed a goal but it was out of sight, out of mind? Third Space is hosting a cozy vision board craft social to get your 2027 goals + intentions set. There is magic in manifesting. Vision boards help with keeping what you want for your",
+   "end": "2026-12-19T19:00:00-06:00",
    "id": "b2f32739c1cb798c",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9kOTNlNDY2NzNjYTQ2ZmZjOTdiOWU3ZDZiMzQxNDU0NTY3Y2Y5MGM1N2FiOTM2ZWIwOTllZjY5MzMwZmJiZmUzLXJpbWctdzEyMDAtaDY3NS1kY2U4ZDhkOC1nbWlyP3Y9MTc5NzE4NjE5Ng.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ee1dd18e028db93c2776/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-19T14:00:00-06:00",
-   "title": "Vision Boards - Welcoming in 2027"
+   "title": "Vision Boards: Welcoming in 2027"
   },
   {
    "_slug": "back-water-upstairs-at-coopers-797256",
@@ -1513,6 +1528,21 @@
    "title": "Visit Santa & Reindeer"
   },
   {
+   "_slug": "women-in-wellness-social-503530",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Come shop holistic health products and meet some of the amazing entrepreneurial Columbia women in the wellness industry and learn about a variety of services they offer, including chiropractic care, counseling services, yoga, reiki, and so much more! Businesses/Entrepreneurs who will be in attendanc",
+   "end": "2026-12-19T19:00:00-06:00",
+   "id": "503530365b1788f6",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ed54d18e028db9343706/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-19T16:00:00-06:00",
+   "title": "Women in Wellness Social",
+   "venue": "Samadhi Yoga & Wellness"
+  },
+  {
    "_slug": "club-kid-3d782d",
    "categories": [
     "arts"
@@ -1529,16 +1559,21 @@
   },
   {
    "_slug": "mandala-journal-workshop-c18cfc",
+   "alsoOn": [
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
+   "description": "You’ll learn step-by-step how to create your own intricate dot-mandala journal, no experience necessary, and all supplies are included. Keep it for your 2027 goals and reflections, or cross someone off your list with a truly unique handmade gift. Class is taught by the talented artist behind Mandala",
+   "end": "2026-12-19T18:30:00-06:00",
    "id": "c18cfcd3c0852381",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy84MWExNDc3MmQyYzI5NzllYjNkOGJiODQwMmIxNTU3MjkwYzlhMzY5MDIwZjVmNTc5MGNiZWE2NWYxOGRlZWU3LXJpbWctdzEyMDAtaDE1NTMtZGNmOGU4ZDgtZ21pcj92PTE3OTcxODYxNzg.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ee6ed18e028db940a76e/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-19T16:30:00-06:00",
    "title": "Mandala Journal Workshop",
-   "venue": "Serendipity Polish Pottery & Gallery, 1020 E. Walnut St., Ste. 100, Columbia, MO"
+   "venue": "Serendipity Polish Pottery & Gallery"
   },
   {
    "_slug": "charity-bingo-b0016f",
@@ -1626,6 +1661,9 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
+   "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1567/1797728400000"
+   ],
    "categories": [
     "arts"
    ],
@@ -1752,6 +1790,22 @@
    "start": "2026-12-19T23:00:00-06:00",
    "title": "Christmas Party with Santa!",
    "venue": "Bricks & Minifigs Columbia"
+  },
+  {
+   "_slug": "christmas-cantata-first-christian-church-disciples-of-christ-b2bfad",
+   "categories": [
+    "music",
+    "religious"
+   ],
+   "category": "music",
+   "description": "Our annual Christmas Cantata will be held on Sunday, December 20 at both 8:30 & 10:30 worship services. we hope you'll join us for another unforgettable performance by the chancel choir!",
+   "end": "2026-12-20T10:30:00-06:00",
+   "id": "b2bfad97acf9cc91",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f0e4d18e028db95d6c8e/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T08:30:00-06:00",
+   "title": "Christmas Cantata @First Christian Church-Disciples of Christ",
+   "venue": "First Christian Church-Disciples of Christ"
   },
   {
    "_slug": "christmas-service-a23486",
@@ -1962,8 +2016,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -1993,6 +2047,26 @@
    "start": "2026-12-20T13:00:00-06:00",
    "title": "Rex: A Dinosaur's Story",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "taylorville-c661c5",
+   "alsoOn": [
+    "https://thebluenote.com/event/taylorville/",
+    "https://allevents.in/columbia/taylorville/210003002346298"
+   ],
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "https://thebluenote.com/event/taylorville/",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "c661c51194325e15",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f156d18e028db9621cad/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T13:00:00-06:00",
+   "ticketUrl": "https://www.ticketmaster.com/taylorville-columbia-missouri-12-20-2026/event/0600651311AB197B",
+   "title": "Taylorville",
+   "venue": "The Blue Note"
   },
   {
    "_slug": "josephine-b2526e",
@@ -2039,33 +2113,37 @@
    "venue": "Cooper's Landing"
   },
   {
-   "_slug": "taylorville-c661c5",
-   "alsoOn": [
-    "https://allevents.in/columbia/taylorville/210003002346298"
-   ],
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "id": "c661c51194325e15",
-   "imageUrl": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/KayBrothersChristmas-TBN-Web.jpg",
-   "source": "bluenote",
-   "start": "2026-12-20T14:00:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/taylorville-columbia-missouri-12-20-2026/event/0600651311AB197B",
-   "title": "Taylorville",
-   "venue": "The Blue Note"
-  },
-  {
-   "_slug": "the-writers-room-643f00",
+   "_slug": "holiday-mahjong-pop-up-free-open-play-7066ec",
    "categories": [
     "community"
    ],
    "category": "community",
-   "id": "643f00400ae5e8b9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81Yjc5NmUwN2M5YjdiY2I0MjIyODkwZjQxNTY2MmJjMzJiODkyMjFiMWE2M2ZhZDRjNjQ1NmVjYTAwMmI5ZjhlLXJpbWctdzEyMDAtaDY3Ni1kYzI4NDg0OC1nbWlyP3Y9MTc5NzE4NjE3MA.avif",
-   "source": "allevents",
+   "description": "Join us for a Holiday Mahjong Pop Up FREE open play afternoon. The time is 1.00 - 4.00pm. https://www.facebook.com/share/1EjgNJ2BfZ/",
+   "end": "2026-12-20T17:00:00-06:00",
+   "id": "7066ec896e347b7b",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22eed0d18e028db94501ef/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-20T14:00:00-06:00",
-   "title": "The Writers' Room"
+   "title": "Holiday Mahjong Pop Up FREE Open Play",
+   "venue": "Serendipity Polish Pottery & Gallery"
+  },
+  {
+   "_slug": "the-writers-room-643f00",
+   "alsoOn": [
+    "https://allevents.in/columbia/the-writers-room/200031287335250"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "A weekly gathering for writers, aspiring writers and people who would simply like to write more. We'll start with a writing prompt, spend 30 minutes writing independently and dedicate the remainder of our time to reading and discussing our work. Sharing is entirely optional. This is a writing group,",
+   "end": "2026-12-20T15:00:00-06:00",
+   "id": "643f00400ae5e8b9",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f21bd18e028db96a402e/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T14:00:00-06:00",
+   "title": "The Writers’ Room",
+   "venue": "Ladybird"
   },
   {
    "_slug": "sunday-bingo-d69e76",
@@ -2123,6 +2201,21 @@
    "source": "allevents",
    "start": "2026-12-20T15:00:00-06:00",
    "title": "Ripple Kids & The Well Youth Christmas Parties"
+  },
+  {
+   "_slug": "the-sunday-letter-project-90a8a9",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "One letter, every Sunday. Ladybird is an official Letter-Keeper for The Sunday Letter Project, a worldwide initiative that began in a little stationery shop in Cheltenham, England, with the aim of reviving the art of handwritten correspondence. Come spend an hour each Sunday writing letters to frien",
+   "end": "2026-12-20T16:00:00-06:00",
+   "id": "90a8a9a0425108b4",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f1bad18e028db9669d3d/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-20T15:00:00-06:00",
+   "title": "The Sunday Letter Project",
+   "venue": "Ladybird"
   },
   {
    "_slug": "fatherland-1f4688",
@@ -2216,8 +2309,8 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
@@ -2278,16 +2371,21 @@
   },
   {
    "_slug": "candlelight-christmas-carols-on-strings-5a3166",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626"
    ],
-   "category": "community",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "The Historic Grand Ballroom, Tiger Hotel is hosting this Candlelight: Christmas Carols on Strings in Columbia! Get your concert tickets today! https://www.facebook.com/share/1CkNVCZK3W/",
+   "end": "2026-12-20T19:30:00-06:00",
    "id": "5a316680de47573d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8xYWQ1Y2I1NGFmNTdiNzdlODgyZDQ2ZDY1MGIxM2I3MDZhNjFlNThkNGRmMmQzMjAwMzExYTk0NmE4ZWM1OWZmLXJpbWctdzc2OC1oNzY4LWRjZjhjODA4LWdtaXI_dj0xNzk2MTI5MzY1.avif",
-   "source": "allevents",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ef3fd18e028db94a3aae/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-20T18:30:00-06:00",
    "title": "Candlelight: Christmas Carols on Strings",
-   "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia, 65201, Columbia, US"
+   "venue": "Tiger Hotel"
   },
   {
    "_slug": "club-kid-5ab063",
@@ -2325,16 +2423,16 @@
  "friday": "2026-12-18",
  "modified": "2026-12-16",
  "picks": [
+  "311a76c16eedddad",
   "6957ca75c1065308",
   "bc5a467d69c66968",
   "7950067ce4ca87d2",
   "8e32e9b743b9cce9",
   "bac03ce6a46abc96",
-  "c6171bf26ef75877",
   "f435a60ef1494412",
   "97f439e2f556f4ba",
   "a4d66c3c33009bca",
-  "c661c51194325e15"
+  "5a316680de47573d"
  ],
  "published": "2026-12-14"
 }

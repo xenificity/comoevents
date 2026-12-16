@@ -1569,8 +1569,22 @@
 },
 "broadway brewery": {
 "name": "Broadway Brewery",
-"photos": [],
-"prices": {}
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://tockify.com/the.district.cid/detail/1553/1797469200000",
+"s": "The District",
+"t": "Mobile Funk Unit",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22e847d18e028db9fd8097/scaled_1152.jpg"
+}
+],
+"prices": {
+"mobile funk unit|2026-12-16": [
+0,
+0,
+"2026-12-16"
+]
+}
 },
 "broadway christian church": {
 "name": "Broadway Christian Church",
@@ -5059,6 +5073,11 @@
 0.0,
 0.0,
 "2026-11-08"
+],
+"voice/fortepiano recital|2027-02-14": [
+0,
+0,
+"2027-02-14"
 ]
 }
 },
@@ -5112,6 +5131,13 @@
 "first christian church disciples of christ": {
 "name": "First Christian Church-Disciples of Christ",
 "photos": [
+{
+"d": "2026-12-20",
+"l": "https://tockify.com/the.district.cid/detail/1572/1797777000000",
+"s": "The District",
+"t": "Christmas Cantata @First Christian Church-Disciples of Christ",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f0e4d18e028db95d6c8e/scaled_1152.jpg"
+},
 {
 "d": "2026-12-18",
 "l": "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
@@ -5195,9 +5221,29 @@
 ],
 "prices": {}
 },
+"first christian church of columbia": {
+"name": "The First Christian Church of Columbia",
+"photos": [
+{
+"d": "2026-12-18",
+"l": "https://tockify.com/the.district.cid/detail/1562/1797642000000",
+"s": "The District",
+"t": "MMTD Contra Dance",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb4f2649b9323bd2633506/scaled_1152.jpg"
+}
+],
+"prices": {}
+},
 "first presbyterian church": {
 "name": "First Presbyterian Church",
 "photos": [
+{
+"d": "2026-12-21",
+"l": "https://tockify.com/the.district.cid/detail/1576/1797895800000",
+"s": "The District",
+"t": "Blue Christmas Longest Night Service",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f25dd18e028db96ce192/scaled_1152.jpg"
+},
 {
 "d": "2026-12-05",
 "l": "https://cco.missouri.org/2026-2027-season.html",
@@ -5682,8 +5728,15 @@
 "prices": {}
 },
 "harpos": {
-"name": "Harpo’s",
+"name": "Harpo's",
 "photos": [
+{
+"d": "2026-12-16",
+"l": "https://tockify.com/the.district.cid/detail/1554/1797465600000",
+"s": "The District",
+"t": "2026 Local Motion Member Party",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22e8aad18e028db901e8a6/scaled_1152.jpg"
+},
 {
 "d": "2026-12-12",
 "l": "https://tockify.com/the.district.cid/detail/1529/1797091200000",
@@ -6544,6 +6597,13 @@
 "name": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia",
 "photos": [
 {
+"d": "2027-02-14",
+"l": "https://allevents.in/columbia/candlelight-valentines-day-special-columbia/200030009590029",
+"s": "AllEvents (Facebook & more)",
+"t": "Candlelight: Valentine’s Day Special | Columbia",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8yYTg0ODA4YTBkMDNjOWFiNzYwODc3YTBjODBiOGI3ZWIwY2Y0NDE4NTlkZDlkMDE5NjdmZTRkZTgwYjMyMTgxLXJpbWctdzc2OC1oNzY4LWRjMDgwODA4LWdtaXI_dj0xNzg4ODAwNTEy.avif"
+},
+{
 "d": "2027-01-15",
 "l": "https://allevents.in/columbia/candlelight-coldplay-and-imagine-dragons-columbia/200030009590130",
 "s": "AllEvents (Facebook & more)",
@@ -6670,6 +6730,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "CentralMoGives Day @ Hitt Records",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xYzk5MGIzMzU3ZDkxZWIyNGY2N2UzODJiMTQwZDllM2I0YTY5OTAzNTVjNjcwNjI2YTZjZTE1YTg1MWNlYjIzLXJpbWctdzEyMDAtaDcyMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NTYwNzc0NQ.avif"
+},
+{
+"d": "2026-12-18",
+"l": "https://tockify.com/the.district.cid/detail/1563/1797636600000",
+"s": "The District",
+"t": "CentralMoGives Day",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ec41d18e028db928cec3/scaled_1152.jpg"
 },
 {
 "d": "2026-11-14",
@@ -7625,6 +7692,33 @@
 ],
 "prices": {}
 },
+"ladybird": {
+"name": "Ladybird",
+"photos": [
+{
+"d": "2026-12-23",
+"l": "https://tockify.com/the.district.cid/detail/1565/1798048800000",
+"s": "The District",
+"t": "Project Ladybird: Tween & Teen Fashion Lab",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ecf8d18e028db9306ce3/scaled_1152.jpg"
+},
+{
+"d": "2026-12-20",
+"l": "https://tockify.com/the.district.cid/detail/1575/1797796800000",
+"s": "The District",
+"t": "The Writers’ Room",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f21bd18e028db96a402e/scaled_1152.jpg"
+},
+{
+"d": "2026-12-20",
+"l": "https://tockify.com/the.district.cid/detail/1574/1797800400000",
+"s": "The District",
+"t": "The Sunday Letter Project",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f1bad18e028db9669d3d/scaled_1152.jpg"
+}
+],
+"prices": {}
+},
 "ladybird cafe": {
 "name": "Ladybird Cafe",
 "photos": [
@@ -8396,6 +8490,11 @@
 15,
 15,
 "2027-02-13"
+],
+"the addams family a new musical|2027-02-14": [
+15,
+15,
+"2027-02-14"
 ]
 }
 },
@@ -9357,6 +9456,13 @@
 "missouri united methodist church": {
 "name": "Missouri United Methodist Church",
 "photos": [
+{
+"d": "2026-12-17",
+"l": "https://tockify.com/the.district.cid/detail/1559/1797544800000",
+"s": "The District",
+"t": "Job Point’s Winter Graduation",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22eab0d18e028db9195fb5/scaled_1152.jpg"
+},
 {
 "d": "2026-12-06",
 "l": "https://tockify.com/the.district.cid/detail/1508/1796587200000",
@@ -12300,6 +12406,13 @@
 "name": "Samadhi Yoga & Wellness",
 "photos": [
 {
+"d": "2026-12-19",
+"l": "https://tockify.com/the.district.cid/detail/1566/1797717600000",
+"s": "The District",
+"t": "Women in Wellness Social",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ed54d18e028db9343706/scaled_1152.jpg"
+},
+{
 "d": "2026-12-12",
 "l": "https://tockify.com/the.district.cid/detail/1535/1797105600000",
 "s": "The District",
@@ -12521,6 +12634,20 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Speed Mahjong with Mahj Mates",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iMTZhMjM2YjQ4ZGY2ZWJiNGQ1Yzc3OTAwNDc2Yjg5NThmZGYxMzNkMmZjNjE1Y2U1YWI4MThhN2Q3MDlhMmJiLXJpbWctdzExMjItaDE0MDItZGNmOGY4ZjgtZ21pcj92PTE3OTY5MDQ1MjE.avif"
+},
+{
+"d": "2026-12-20",
+"l": "https://tockify.com/the.district.cid/detail/1570/1797796800000",
+"s": "The District",
+"t": "Holiday Mahjong Pop Up FREE Open Play",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22eed0d18e028db94501ef/scaled_1152.jpg"
+},
+{
+"d": "2026-12-19",
+"l": "https://tockify.com/the.district.cid/detail/1569/1797719400000",
+"s": "The District",
+"t": "Mandala Journal Workshop",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ee6ed18e028db940a76e/scaled_1152.jpg"
 },
 {
 "d": "2026-12-14",
@@ -13317,6 +13444,19 @@
 "2026-11-13"
 ]
 }
+},
+"skylark": {
+"name": "Skylark",
+"photos": [
+{
+"d": "2026-12-16",
+"l": "https://tockify.com/the.district.cid/detail/1552/1797467400000",
+"s": "The District",
+"t": "New Romantics: As We Fall Through Time, by Claire North",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22e7dcd18e028db9f8c478/scaled_1152.jpg"
+}
+],
+"prices": {}
 },
 "skylark bookshop": {
 "name": "Skylark Bookshop",
@@ -14514,6 +14654,13 @@
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6af60e9f33339b9bfd543075/scaled_1152.jpg"
 },
 {
+"d": "2026-12-20",
+"l": "https://tockify.com/the.district.cid/detail/1571/1797813000000",
+"s": "The District",
+"t": "Candlelight: Christmas Carols on Strings",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ef3fd18e028db94a3aae/scaled_1152.jpg"
+},
+{
 "d": "2026-12-17",
 "l": "https://allevents.in/columbia/holiday-party-in-the-vault/200031248026819",
 "s": "AllEvents (Facebook & more)",
@@ -15502,6 +15649,19 @@
 "s": "Base Local",
 "t": "James Hardie Fall Parade of Homes",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8zMmZmYWQ0ZDg5N2QxNGRjNDM2M2EzYjZlMzcxODhhOTRmOWNhYzczMjVlMmM0MmE5ZjYxMTUwZWVhNmE1MDQ1LXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyP3Y9MTc4ODA4MDg0NQ.avif"
+}
+],
+"prices": {}
+},
+"vault": {
+"name": "The Vault",
+"photos": [
+{
+"d": "2026-12-17",
+"l": "https://tockify.com/the.district.cid/detail/1560/1797552000000",
+"s": "The District",
+"t": "Holiday Party",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22eb21d18e028db91d2dc8/scaled_1152.jpg"
 }
 ],
 "prices": {}
