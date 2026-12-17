@@ -641,8 +641,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
     "arts",
@@ -662,9 +662,9 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://tockify.com/the.district.cid/detail/1555/1797602400000"
    ],
    "categories": [
     "arts",
@@ -747,9 +747,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/"
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -920,8 +920,8 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
     "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
@@ -1144,8 +1144,8 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559",
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
    ],
    "categories": [
     "family"
@@ -1427,8 +1427,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
@@ -1588,8 +1588,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
    ],
    "categories": [
     "community"
@@ -2219,9 +2219,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://allevents.in/columbia/taylorville/210003002346298",
     "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
