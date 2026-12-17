@@ -341,8 +341,8 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
@@ -641,8 +641,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
    ],
    "categories": [
     "arts",
@@ -661,8 +661,8 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
@@ -748,8 +748,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -768,8 +768,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
     "music"
@@ -1007,8 +1007,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1192,8 +1192,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1428,8 +1428,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1588,8 +1588,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
    ],
    "categories": [
     "community"
@@ -1679,8 +1679,8 @@
   {
    "_slug": "tea-vinyl-e607cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
    ],
    "categories": [
     "music"
@@ -1711,13 +1711,10 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "alsoOn": [
-    "https://ragtagcinema.org/film/the-princess-bride/"
-   ],
    "categories": [
-    "arts"
+    "community"
    ],
-   "category": "arts",
+   "category": "community",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1826,8 +1823,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -2089,8 +2086,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -2314,7 +2311,7 @@
    ],
    "category": "party",
    "id": "b2cfef45a93d62e7",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84NGE5MmY3MDE2ZjExNDNkZTU1NGRhNmRhY2U4ZWUwNDVhMTIwM2I3NWNmM2U5ZjI1ZmNmY2U4ZmVjYTY4MjAxLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Njg2NDkwNQ.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84NGE5MmY3MDE2ZjExNDNkZTU1NGRhNmRhY2U4ZWUwNDVhMTIwM2I3NWNmM2U5ZjI1ZmNmY2U4ZmVjYTY4MjAxLXJpbWctdzk2MC1oNTQwLWRjZjhmOGU4LWdtaXI_dj0xNzk3NDkwNzY5.avif",
    "source": "allevents",
    "start": "2026-12-20T15:00:00-06:00",
    "title": "Ripple Kids & The Well Youth Christmas Parties"
@@ -2427,8 +2424,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",
