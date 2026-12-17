@@ -4745,6 +4745,19 @@
 ]
 }
 },
+"fairview park columbia missouri": {
+"name": "Fairview Park, Columbia, Missouri",
+"photos": [
+{
+"d": "2026-12-20",
+"l": "https://allevents.in/columbia/fairview-ace-race-winter-league-style-10am-12-20-26/200031307585823",
+"s": "AllEvents (Facebook & more)",
+"t": "Fairview Ace Race Winter league style 10AM! 12/20/26",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif"
+}
+],
+"prices": {}
+},
 "fairview united methodist church": {
 "name": "Fairview United Methodist Church",
 "photos": [
@@ -6303,6 +6316,11 @@
 5,
 "2027-02-07"
 ],
+"mtg pauper weekly play|2027-02-14": [
+5,
+5,
+"2027-02-14"
+],
 "mtg: casual commander|2026-12-21": [
 5.0,
 5.0,
@@ -6437,11 +6455,6 @@
 5,
 5,
 "2027-02-08"
-],
-"riftbound nexus night: organized play|2026-12-17": [
-5.0,
-5.0,
-"2026-12-17"
 ],
 "riftbound nexus night: organized play|2026-12-24": [
 5.0,

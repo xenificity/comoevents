@@ -661,10 +661,10 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://tockify.com/the.district.cid/detail/1555/1797602400000"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
     "arts",
@@ -748,8 +748,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://thearcadedistrict.org/",
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -768,8 +768,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
     "music"
@@ -905,9 +905,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
    ],
    "categories": [
     "food",
@@ -992,8 +992,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1129,8 +1129,8 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559",
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
+    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
    ],
    "categories": [
     "family"
@@ -1605,6 +1605,19 @@
    "venue": "Logboat Brewing Company"
   },
   {
+   "_slug": "congregational-devotional-music-in-downtown-columbia-9abfd0",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "id": "9abfd01a57360d54",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8yODZlNDY4NGViNGQzMGI1YTliYzYzNzFjYzRmOWJmZTY1MmI5OWE0ZTU5YTZiNjE3ZWM2ZThjOGIyMTQxMzJhLXJpbWctdzc0Mi1oOTYwLWRjNDgwODA4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif",
+   "source": "allevents",
+   "start": "2026-12-19T17:30:00-06:00",
+   "title": "Congregational Devotional Music in Downtown Columbia"
+  },
+  {
    "_slug": "ecstatic-dance-h3l1x-597506",
    "categories": [
     "arts"
@@ -1894,6 +1907,19 @@
    "title": "FWCCOMO Christmas Play"
   },
   {
+   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "id": "8e1dda2b765815f9",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
+   "source": "allevents",
+   "start": "2026-12-20T10:00:00-06:00",
+   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
+   "venue": "Fairview Park, Columbia, Missouri"
+  },
+  {
    "_slug": "sunday-service-9e6049",
    "alsoOn": [
     "https://allevents.in/columbia/sunday-service/200031299994623"
@@ -2058,8 +2084,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2093,8 +2119,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2191,9 +2217,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
+    "https://baselocal.com/mo/columbia/events/#taylorville"
    ],
    "categories": [
     "music"
@@ -2396,8 +2422,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
