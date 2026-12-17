@@ -341,8 +341,8 @@
   {
    "_slug": "let-s-build-an-ornament-3035a0",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7",
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament"
+    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
+    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
    ],
    "categories": [
     "family"
@@ -406,6 +406,9 @@
   },
   {
    "_slug": "boombox-bingo-b4cdb5",
+   "alsoOn": [
+    "https://allevents.in/columbia/boombox-bingo/200031129827658"
+   ],
    "categories": [
     "sports"
    ],
@@ -413,7 +416,7 @@
    "description": "Enjoy a music-filled take on bingo featuring songs from indie, alternative, new wave, disco, cult classics, and cheesy throwbacks. Listen for each track and find it on your bingo card. Rotating musical themes, singalongs, and prizes add to the fun. Come with friends or meet new people. Admission is…",
    "end": "2026-12-18T21:00:00-06:00",
    "id": "b4cdb5b7986975b2",
-   "imageUrl": "https://comoevent.com/img/gen/aa117d3b08949d.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84N2RlYTk5MjkyMzE1NGRiN2FkNmM5ZGM3YWQ5ZTIxZDEzNGU2OTQ2NDExNzU4N2ExYzM4NzI0NzZkZWNiNmY2LXJpbWctdzEyMDAtaDY3Ni1kY2Y4NDhhOC1nbWlyP3Y9MTc5NTYwNzc1OA.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-18T18:00:00-06:00",
@@ -622,7 +625,8 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
    ],
    "categories": [
     "food"
@@ -661,10 +665,10 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -747,9 +751,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -920,9 +924,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -1007,8 +1011,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1192,8 +1196,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -1427,9 +1431,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1588,8 +1592,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
    ],
    "categories": [
     "community"
@@ -1679,8 +1683,8 @@
   {
    "_slug": "tea-vinyl-e607cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
@@ -1711,10 +1715,13 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://ragtagcinema.org/film/the-princess-bride/"
    ],
-   "category": "community",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -2086,8 +2093,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -2219,9 +2226,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
     "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
@@ -2423,9 +2430,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
@@ -2538,9 +2545,9 @@
  "modified": "2026-12-17",
  "picks": [
   "311a76c16eedddad",
+  "b4cdb5b7986975b2",
   "6957ca75c1065308",
   "bc5a467d69c66968",
-  "7950067ce4ca87d2",
   "8e32e9b743b9cce9",
   "f435a60ef1494412",
   "97f439e2f556f4ba",

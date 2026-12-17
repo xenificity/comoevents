@@ -1115,6 +1115,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mMzU5ZmZiZDhhNDA0NGQ1MGJmMjA5YmQ2NDk0YTdiMDYyMTVmMWZlMTE5MjRiMTBkZmJhZDhmMzdhNjQyNmIwLXJpbWctdzEwMjQtaDU3Ni1kYzQ4NDg0OC1nbWlyLmpwZz92PTE3OTM3NTI2ODY.avif"
 },
 {
+"d": "2026-12-31",
+"l": "https://allevents.in/columbia/black-and-white-new-years-eve-celebration-ages-18/210002794729186",
+"s": "AllEvents (Facebook & more)",
+"t": "Black & White New Year's Eve Celebration (Ages 18+)",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xNDlmNWFlNTlhNDBkMTA4NWU0ZDEyM2RiZWQ3Nzc4MzY2YmEyYTMwNDU1ZDAyYjU4YzViMDkwZGVkMWJkMjM3LXJpbWctdzEwMjQtaDU3Ni1kYzI4MjgyOC1nbWlyLmpwZz92PTE3OTQ3MzM2MzU.avif"
+},
+{
 "d": "2026-12-20",
 "l": "https://allevents.in/columbia/taylorville/210003002346298",
 "s": "AllEvents (Facebook & more)",
@@ -1204,13 +1211,6 @@
 "s": "The Blue Note",
 "t": "Josiah and the Bonnevilles",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/TheLastWaltz-TBN-WEB.jpg"
-},
-{
-"d": "2026-11-28",
-"l": "https://thebluenote.com/event/the-last-waltz-anniversary-celebration-2/",
-"s": "The Blue Note",
-"t": "The Last Waltz: Anniversary Celebration",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/08/DopeAssSneakers-RP-Web.jpg"
 }
 ],
 "prices": {
@@ -3171,11 +3171,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3215,6 +3210,11 @@
 0,
 0,
 "2027-02-06"
+],
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -5691,6 +5691,11 @@
 },
 "grind coffee house": {
 "name": "The Grind Coffee House",
+"photos": [],
+"prices": {}
+},
+"grind south 4603 john garry dr": {
+"name": "The Grind South, 4603 John Garry Dr",
 "photos": [],
 "prices": {}
 },
