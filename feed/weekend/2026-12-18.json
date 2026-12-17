@@ -679,9 +679,9 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -765,8 +765,8 @@
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
    ],
    "categories": [
     "arts"
@@ -785,8 +785,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
     "music"
@@ -867,6 +867,20 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "ice-skating-clinic-9ccd8f",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "9ccd8f5790da593b",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif",
+   "source": "allevents",
+   "start": "2026-12-19T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Ice Skating Clinic",
+   "venue": "The Kitchen Grill and Games"
+  },
+  {
    "_slug": "santa-is-coming-to-joe-machens-nissan-68155e",
    "categories": [
     "community"
@@ -937,9 +951,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -989,19 +1003,6 @@
    "title": "Holiday Shopping at Ladybird!"
   },
   {
-   "_slug": "ice-skating-clinic-9ccd8f",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "9ccd8f5790da593b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif",
-   "source": "allevents",
-   "start": "2026-12-19T10:00:00-06:00",
-   "title": "Ice Skating Clinic",
-   "venue": "The Kitchen Grill and Games"
-  },
-  {
    "_slug": "is-your-child-on-track-b1eeeb",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#is-your-child-on-track"
@@ -1024,8 +1025,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1209,8 +1210,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1240,6 +1241,20 @@
    "start": "2026-12-19T12:00:00-06:00",
    "title": "Blood on the Clocktower",
    "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "columbia-petsmart-adoption-event-6012a7",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Come meet adorable adoptable kittens and cats on Saturday noon-3:00 and Sunday 1:00-3:00.",
+   "end": "2026-12-20T15:00:00-06:00",
+   "id": "6012a76e453069e6",
+   "imageUrl": "https://comoevent.com/img/gen/62a0a20abc84c2.webp",
+   "source": "macaronikid",
+   "start": "2026-12-19T12:00:00-06:00",
+   "title": "Columbia Petsmart Adoption Event"
   },
   {
    "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-e9866c",
@@ -1441,8 +1456,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
@@ -1833,8 +1848,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
    ],
    "categories": [
     "arts"
@@ -2141,8 +2156,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2275,8 +2290,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://allevents.in/columbia/taylorville/210003002346298"
+    "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://baselocal.com/mo/columbia/events/#taylorville"
    ],
    "categories": [
     "music"
@@ -2493,8 +2508,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",

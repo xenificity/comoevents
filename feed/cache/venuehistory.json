@@ -263,6 +263,11 @@
 "photos": [],
 "prices": {}
 },
+"616 big bear blvd": {
+"name": "616 Big Bear Blvd",
+"photos": [],
+"prices": {}
+},
 "901 rollins mu student centermain level 2500 mu student center901 rollins columbia miss 65211 united states": {
 "name": "901 Rollins MU Student CenterMain Level 2500 MU Student Center901 Rollins Columbia Miss 65211 United States",
 "photos": [
@@ -3171,11 +3176,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3215,6 +3215,11 @@
 0,
 0,
 "2027-02-06"
+],
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -8741,6 +8746,13 @@
 "name": "Memorial Student Union",
 "photos": [
 {
+"d": "2027-01-26",
+"l": "https://calendar.missouri.edu/live/events/22250-study-abroad-returnee-reunion",
+"s": "Mizzou Calendar",
+"t": "Study Abroad Returnee Reunion",
+"u": "https://calendar.missouri.edu/live/image/gid/21/width/80/height/80/crop/1/src_region/0,0,1200,600/1306_Returnee_event-3.png"
+},
+{
 "d": "2026-12-08",
 "l": "https://calendar.missouri.edu/live/events/21688-muck-annual-holiday-pottery-sale",
 "s": "Mizzou Calendar",
@@ -8900,13 +8912,6 @@
 "s": "Mizzou Calendar",
 "t": "Open Minds Initiative: Jacob Mchangama",
 "u": "https://calendar.missouri.edu/live/image/gid/18/width/80/height/80/crop/1/src_region/0,0,960,720/1142_Untitled_-_October_08_2026_at_15.08.39.png"
-},
-{
-"d": "2026-10-20",
-"l": "https://calendar.missouri.edu/internatonal-programs/event/19565-study-abroad-info-session-argentina-chile",
-"s": "Mizzou Calendar",
-"t": "Study Abroad Info Session: Argentina & Chile programs",
-"u": "https://calendar.missouri.edu/live/image/gid/21/width/80/height/80/crop/1/src_region/0,0,1450,950/985_Argentina_2.png"
 }
 ],
 "prices": {
@@ -12079,6 +12084,20 @@
 "name": "Rose Music Hall",
 "photos": [
 {
+"d": "2027-02-05",
+"l": "https://www.visitcolumbiamo.com/event/radkey-rose-music-hall/",
+"s": "Visit Columbia",
+"t": "Radkey @ Rose Music Hall",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Radkey-live-at-Rose-Music-Hall.jpg"
+},
+{
+"d": "2027-01-30",
+"l": "https://www.visitcolumbiamo.com/event/dismal-niche-presents-shabazz-palaces-2/",
+"s": "Visit Columbia",
+"t": "The Hillbenders @ Rose Music Hall",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/The-Hillbenders-live-at-Rose-Music-Hall.jpg"
+},
+{
 "d": "2026-12-31",
 "l": "https://www.visitcolumbiamo.com/event/the-hooten-hallers-rose-music-hall/",
 "s": "Visit Columbia",
@@ -12231,20 +12250,6 @@
 "s": "Visit Columbia",
 "t": "Dance of the Dead – Rose Music Hall",
 "u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/10/Dance-of-the-Dead-at-Rose-Music-Hall.jpg"
-},
-{
-"d": "2026-10-27",
-"l": "https://www.visitcolumbiamo.com/event/brother-ali-rose-music-hall/",
-"s": "Visit Columbia",
-"t": "Brother Ali – Rose Music Hall",
-"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/10/Brother-Ali-at-Rose-Music-Hall.jpg"
-},
-{
-"d": "2026-10-25",
-"l": "https://www.visitcolumbiamo.com/event/hang-your-hate-rose-music-hall/",
-"s": "Visit Columbia",
-"t": "Hang Your Hate – Rose Music Hall",
-"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/10/Hang-Your-Hate-at-Rose-Music-Hall.png"
 }
 ],
 "prices": {

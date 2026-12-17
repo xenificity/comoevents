@@ -174,6 +174,12 @@
   "name": null
  },
  "1013 e walnut st, columbia, mo": null,
+ "1013 park ave columbia, mo 65201": {
+  "lat": 38.9548056,
+  "lng": -92.325182,
+  "name": "Rose Park"
+ },
+ "1013 park ave columbia, mo 65201 columbia, mo 65201": null,
  "1013 park ave, columbia, mo": {
   "lat": 38.9548056,
   "lng": -92.325182,
@@ -607,6 +613,7 @@
   "lng": -92.3551098,
   "name": null
  },
+ "1615 business loop 70 w, columbia, mo 65202 columbia, mo 65202": null,
  "1676 s olivet rd, columbia, mo": {
   "lat": 38.9308222,
   "lng": -92.2284448,
@@ -698,6 +705,7 @@
   "name": "Columbia Farmers Market"
  },
  "1781 lindberg dr, columbia, mo": null,
+ "1800 nelwood dr, columbia, mo 65202 columbia, mo 65202": null,
  "1800 nelwood drive columbia, mo 65202": {
   "lat": 38.9701897,
   "lng": -92.296934,
@@ -750,6 +758,7 @@
   "lng": -92.33409,
   "name": null
  },
+ "2001 e broadway, columbia, mo 65201 columbia, mo 65201": null,
  "2002 grindstone pkwy, columbia, mo 65201": {
   "lat": 38.9134495,
   "lng": -92.3101463,
@@ -966,6 +975,7 @@
   "name": "The Tiger Hotel"
  },
  "23 s 8th st, columbia, mo 65201 columbia, mo 65201": null,
+ "2300 bernadette dr ste 228, columbia, mo 65203 columbia, mo 65203": null,
  "2300 bernadette dr suite 228, columbia, mo 65203": null,
  "2300 bernadette dr, columbia, missouri, 65203": {
   "lat": 38.9638232,
@@ -1638,6 +1648,11 @@
   "lng": -92.3253026,
   "name": null
  },
+ "518 hitt st, columbia, mo 65211": {
+  "lat": 38.9450184,
+  "lng": -92.3253026,
+  "name": null
+ },
  "518 hitt street, columbia, mo 65211, united states": {
   "lat": 38.9450184,
   "lng": -92.3253026,
@@ -1693,6 +1708,11 @@
  "5550 us-63, columbia, mo 65201": {
   "lat": 38.8823356,
   "lng": -92.2596793,
+  "name": null
+ },
+ "5575 mo-163, columbia, mo": {
+  "lat": 38.887573,
+  "lng": -92.34043,
   "name": null
  },
  "5695 clark ln ste j, columbia, mo 65202": null,
@@ -1814,6 +1834,11 @@
   "lat": 38.9537143,
   "lng": -92.3304364,
   "name": null
+ },
+ "616 big bear blvd, columbia, mo": {
+  "lat": 38.9766994,
+  "lng": -92.329012,
+  "name": "Central Missouri Humane Society"
  },
  "6701 w gillespie bridge rd, columbia, mo 65203": {
   "lat": 38.9310483,
@@ -1961,6 +1986,7 @@
   "lng": -92.3279766,
   "name": "The Understudy"
  },
+ "8250 north tradewinds parkway columbia, mo 65201": null,
  "900 e stadium blvd, columbia 65201, united states": {
   "lat": 38.933639,
   "lng": -92.3273012,
