@@ -44,10 +44,9 @@
   <url><loc>https://comoevent.com/venues/fine-arts-building/</loc></url>
   <url><loc>https://comoevent.com/venues/on-the-rocks/</loc></url>
   <url><loc>https://comoevent.com/venues/the-social-room/</loc></url>
-  <url><loc>https://comoevent.com/venues/cafe-berlin-2/</loc></url>
   <url><loc>https://comoevent.com/venues/sinquefield-music-center/</loc></url>
+  <url><loc>https://comoevent.com/venues/cafe-berlin-2/</loc></url>
   <url><loc>https://comoevent.com/venues/facebook-live/</loc></url>
-  <url><loc>https://comoevent.com/venues/ladybird-trading-co/</loc></url>
   <url><loc>https://comoevent.com/venues/mizzou-arena/</loc></url>
   <url><loc>https://comoevent.com/venues/mu-student-center/</loc></url>
   <url><loc>https://comoevent.com/venues/pierpont-general-store/</loc></url>
@@ -56,6 +55,7 @@
   <url><loc>https://comoevent.com/venues/arrow-rock-lyceum-theatre/</loc></url>
   <url><loc>https://comoevent.com/venues/hearnes-center/</loc></url>
   <url><loc>https://comoevent.com/venues/jesse-auditorium/</loc></url>
+  <url><loc>https://comoevent.com/venues/ladybird-trading-co/</loc></url>
   <url><loc>https://comoevent.com/venues/logboat-brewing-company/</loc></url>
   <url><loc>https://comoevent.com/venues/macklanburg-playhouse/</loc></url>
   <url><loc>https://comoevent.com/venues/heart-body-soul/</loc></url>
@@ -73,7 +73,6 @@
   <url><loc>https://comoevent.com/venues/1600-w-broadway/</loc></url>
   <url><loc>https://comoevent.com/venues/agriculture-science-building/</loc></url>
   <url><loc>https://comoevent.com/venues/artlandish-gallery/</loc></url>
-  <url><loc>https://comoevent.com/venues/birdie-s-deli/</loc></url>
   <url><loc>https://comoevent.com/venues/bond-life-sciences-center/</loc></url>
   <url><loc>https://comoevent.com/venues/bricks-minifigs-columbia/</loc></url>
   <url><loc>https://comoevent.com/venues/columbia-independent-school/</loc></url>
@@ -95,6 +94,7 @@
   <url><loc>https://comoevent.com/venues/back-2-basics-cooking/</loc></url>
   <url><loc>https://comoevent.com/venues/bertha-s-beans-cat-cafe/</loc></url>
   <url><loc>https://comoevent.com/venues/bethel-ridge-estates/</loc></url>
+  <url><loc>https://comoevent.com/venues/birdie-s-deli/</loc></url>
   <url><loc>https://comoevent.com/venues/boone-county-history-culture-center/</loc></url>
   <url><loc>https://comoevent.com/venues/breathe-at-jj-s-folly/</loc></url>
   <url><loc>https://comoevent.com/venues/bur-oak-brewery-8250-e-trade-center-dr-columbia-mo-65201/</loc></url>
@@ -211,11 +211,9 @@
   <url><loc>https://comoevent.com/e/mu-poets-weekly-club-meeting-7e2792/</loc></url>
   <url><loc>https://comoevent.com/e/steak-night-with-penn-pals-900b35/</loc></url>
   <url><loc>https://comoevent.com/e/league-nights-at-midway-golf-games-acfd3d/</loc></url>
-  <url><loc>https://comoevent.com/e/blood-on-the-clocktower-41d503/</loc></url>
   <url><loc>https://comoevent.com/e/geeks-who-drink-trivia-at-cafe-berlin-4d21fd/</loc></url>
   <url><loc>https://comoevent.com/e/single-awareness-dinner-columbia-foodies-new-friends-5aba78/</loc></url>
   <url><loc>https://comoevent.com/e/wednesday-night-at-the-social-room-46587f/</loc></url>
-  <url><loc>https://comoevent.com/e/josephine-3cc5f7/</loc></url>
   <url><loc>https://comoevent.com/e/club-kid-9c96c3/</loc></url>
   <url><loc>https://comoevent.com/e/choir-concert-hickman-high-school-34d56d/</loc></url>
   <url><loc>https://comoevent.com/e/community-chest-day-no-game-pass-fees-9f2556/</loc></url>
@@ -462,6 +460,7 @@
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-8fb475/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-8b7ad9/</loc></url>
   <url><loc>https://comoevent.com/e/club-kid-5c1cf2/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-679be6/</loc></url>
   <url><loc>https://comoevent.com/e/one-piece-tcg-organized-play-23b6ba/</loc></url>
   <url><loc>https://comoevent.com/e/chiefs-game-day-at-the-kitchen-7b1093/</loc></url>
   <url><loc>https://comoevent.com/e/josephine-8e8e5b/</loc></url>
@@ -621,7 +620,8 @@
   <url><loc>https://comoevent.com/e/paint-night-245123/</loc></url>
   <url><loc>https://comoevent.com/e/werwulf-486816/</loc></url>
   <url><loc>https://comoevent.com/e/columbia-college-women-s-basketball-at-university-of-missour-21197e/</loc></url>
-  <url><loc>https://comoevent.com/e/one-piece-open-weekly-play-at-hexagon-alley-4257c2/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-4257c2/</loc></url>
+  <url><loc>https://comoevent.com/e/one-piece-open-weekly-play-at-hexagon-alley-688dba/</loc></url>
   <url><loc>https://comoevent.com/e/the-debut-e7bbfd/</loc></url>
   <url><loc>https://comoevent.com/e/werwulf-44543f/</loc></url>
   <url><loc>https://comoevent.com/e/weird-kids-school-s-out-club-c89038/</loc></url>
@@ -729,6 +729,7 @@
   <url><loc>https://comoevent.com/e/friends-of-the-columbia-public-library-lobby-book-sale-d10a8d/</loc></url>
   <url><loc>https://comoevent.com/e/project-ladybird-tween-teen-fashion-lab-cc3fe3/</loc></url>
   <url><loc>https://comoevent.com/e/star-wars-unlimited-weekly-play-premiere-format-a6e051/</loc></url>
+  <url><loc>https://comoevent.com/e/january-restorative-sound-immersion-1a5f9d/</loc></url>
   <url><loc>https://comoevent.com/e/skirmish-saturday-for-tabletop-minis-060a3d/</loc></url>
   <url><loc>https://comoevent.com/e/daggerheart-rpg-open-play-4540b9/</loc></url>
   <url><loc>https://comoevent.com/e/bhagwad-gita-class-bcf07d/</loc></url>
@@ -765,7 +766,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-dd6652/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-6730a6/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-e971ea/</loc></url>
-  <url><loc>https://comoevent.com/e/one-piece-tcg-organized-play-5758f1/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-5758f1/</loc></url>
   <url><loc>https://comoevent.com/e/shiva-abhishekam-09813a/</loc></url>
   <url><loc>https://comoevent.com/e/drop-in-genealogy-help-96193c/</loc></url>
   <url><loc>https://comoevent.com/e/preschool-story-time-b065fe/</loc></url>
@@ -903,7 +904,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-b8cd1a/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-6b8ad3/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-b5af07/</loc></url>
-  <url><loc>https://comoevent.com/e/one-piece-tcg-organized-play-7e8168/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-7e8168/</loc></url>
   <url><loc>https://comoevent.com/e/nourish-bc0a9e/</loc></url>
   <url><loc>https://comoevent.com/e/preschool-story-time-cc4d98/</loc></url>
   <url><loc>https://comoevent.com/e/family-and-relationships-research-network-0d3235/</loc></url>
@@ -950,7 +951,6 @@
   <url><loc>https://comoevent.com/e/kidsight-vision-screening-20c772/</loc></url>
   <url><loc>https://comoevent.com/e/toddler-story-time-5128c8/</loc></url>
   <url><loc>https://comoevent.com/e/diy-digital-archiving-lab-c0b530/</loc></url>
-  <url><loc>https://comoevent.com/e/west-end-junction-live-at-birdie-s-deli-922701/</loc></url>
   <url><loc>https://comoevent.com/e/columbia-college-women-s-basketball-vs-central-baptist-colle-0a3415/</loc></url>
   <url><loc>https://comoevent.com/e/d-d-open-play-3362d2/</loc></url>
   <url><loc>https://comoevent.com/e/sensory-friendly-exploration-stations-4ec7d6/</loc></url>
@@ -1041,7 +1041,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-a2b51e/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-fe8f6e/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-2f3a4d/</loc></url>
-  <url><loc>https://comoevent.com/e/one-piece-tcg-organized-play-3141e2/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-3141e2/</loc></url>
   <url><loc>https://comoevent.com/e/epic-breakfast-komu-8-news-876a3e/</loc></url>
   <url><loc>https://comoevent.com/e/study-abroad-101-575c68/</loc></url>
   <url><loc>https://comoevent.com/e/drop-in-genealogy-help-eac798/</loc></url>
@@ -1176,7 +1176,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-b88b6e/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-dc58d5/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-5ef8e9/</loc></url>
-  <url><loc>https://comoevent.com/e/one-piece-tcg-organized-play-497e65/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-497e65/</loc></url>
   <url><loc>https://comoevent.com/e/chess-club-weekly-meeting-93e060/</loc></url>
   <url><loc>https://comoevent.com/e/discovery-time-360dbc/</loc></url>
   <url><loc>https://comoevent.com/e/discovery-time-bfc0be/</loc></url>
@@ -1448,7 +1448,7 @@
   <url><loc>https://comoevent.com/e/mtg-casual-commander-914b71/</loc></url>
   <url><loc>https://comoevent.com/e/majh-mondays-open-play-e448bc/</loc></url>
   <url><loc>https://comoevent.com/e/paint-night-187853/</loc></url>
-  <url><loc>https://comoevent.com/e/one-piece-tcg-organized-play-13016c/</loc></url>
+  <url><loc>https://comoevent.com/e/gundam-organized-play-13016c/</loc></url>
   <url><loc>https://comoevent.com/e/chess-club-weekly-meeting-2f4b04/</loc></url>
   <url><loc>https://comoevent.com/e/meng-chieh-liu-guest-artist-piano-recital-0aaf0e/</loc></url>
   <url><loc>https://comoevent.com/e/preschool-story-time-487c06/</loc></url>
