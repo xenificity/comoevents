@@ -3176,11 +3176,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3220,6 +3215,11 @@
 0,
 0,
 "2027-02-06"
+],
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -7189,6 +7189,13 @@
 "name": "Jesse Hall",
 "photos": [
 {
+"d": "2027-01-29",
+"l": "https://calendar.missouri.edu/kinder/event/18654-who-owns-patriot-culture-three-answers-from-black-poli",
+"s": "Mizzou Calendar",
+"t": "Who Owns Patriot Culture? Three Answers from Black Political Thought",
+"u": "https://calendar.missouri.edu/live/image/gid/23/width/80/height/80/crop/1/src_region/0,0,260,279/848_K._Roy_Cropped.png"
+},
+{
 "d": "2026-12-15",
 "l": "https://baselocal.com/mo/columbia/events/#secrets-of-jesses-dome",
 "s": "Base Local",
@@ -7251,6 +7258,11 @@
 0.0,
 0.0,
 "2026-12-04"
+],
+"who owns patriot culture? three answers from black political|2027-01-29": [
+0,
+0,
+"2027-01-29"
 ]
 }
 },
