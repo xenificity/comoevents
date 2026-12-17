@@ -3171,6 +3171,11 @@
 0,
 "2027-01-20"
 ],
+"baby story & play time|2027-01-18": [
+0,
+0,
+"2027-01-18"
+],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3210,11 +3215,6 @@
 0,
 0,
 "2027-02-06"
-],
-"crow party|2027-01-18": [
-0,
-0,
-"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -16014,6 +16014,13 @@
 "we always swing jazz series": {
 "name": "We Always Swing Jazz Series",
 "photos": [
+{
+"d": "2027-02-12",
+"l": "https://www.wealwaysswing.org/season/2026-2027/event.php?id=221",
+"s": "We Always Swing Jazz Series",
+"t": "Mary Halvorson Quartet",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Mary-Halvorson-live-at-The-Blue-Note.png"
+},
 {
 "d": "2026-12-13",
 "l": "https://www.wealwaysswing.org/season/2026-2027/event.php?id=219",
