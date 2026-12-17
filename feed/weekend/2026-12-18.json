@@ -390,19 +390,6 @@
    "venue": "Hitt Records"
   },
   {
-   "_slug": "ugly-sweater-discglo-party-98949a",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "98949a3a4c904fae",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85NjU3MTJkZmMxMzllYjM2OTVjN2JlMmIzYjE3MDk1MzRjMjRhYzM1MWQ1Y2UyYmM1YmEwNDA2YWM3ZjI4NWZhLXJpbWctdzk2MC1oNjM3LWRjMDgwODA4LWdtaXI_dj0xNzk3NDkwNzY5.avif",
-   "source": "allevents",
-   "start": "2026-12-18T17:30:00-06:00",
-   "title": "Ugly Sweater DiscGlo Party",
-   "venue": "Fairview Park Disc Golf Course"
-  },
-  {
    "_slug": "fatherland-85c596",
    "categories": [
     "arts"
@@ -654,8 +641,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
    ],
    "categories": [
     "arts",
@@ -675,9 +662,9 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -760,9 +747,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://baselocal.com/mo/columbia/events/#larry-greene",
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -781,8 +768,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
     "music"
@@ -845,8 +832,8 @@
   {
    "_slug": "rex-a-dinosaur-s-story-9d7b61",
    "alsoOn": [
-    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627",
-    "https://tockify.com/the.district.cid/detail/1561/1797645600000"
+    "https://tockify.com/the.district.cid/detail/1561/1797645600000",
+    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627"
    ],
    "categories": [
     "arts",
@@ -1205,8 +1192,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1441,8 +1428,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1601,8 +1588,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
    ],
    "categories": [
     "community"
@@ -1692,8 +1679,8 @@
   {
    "_slug": "tea-vinyl-e607cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
@@ -1839,8 +1826,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
    ],
    "categories": [
     "party"
@@ -2236,8 +2223,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://allevents.in/columbia/taylorville/210003002346298"
+    "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
    ],
    "categories": [
     "music"
@@ -2439,9 +2426,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",
