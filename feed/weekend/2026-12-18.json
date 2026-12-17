@@ -625,8 +625,8 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
    ],
    "categories": [
     "food"
@@ -665,9 +665,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
@@ -751,8 +751,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://thearcadedistrict.org/",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362"
    ],
    "categories": [
@@ -836,8 +836,8 @@
   {
    "_slug": "rex-a-dinosaur-s-story-9d7b61",
    "alsoOn": [
-    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627",
-    "https://tockify.com/the.district.cid/detail/1561/1797645600000"
+    "https://tockify.com/the.district.cid/detail/1561/1797645600000",
+    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627"
    ],
    "categories": [
     "arts",
@@ -924,9 +924,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -1196,8 +1196,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -1428,8 +1428,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
@@ -1589,8 +1589,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
    ],
    "categories": [
     "community"
@@ -1951,19 +1951,6 @@
    "title": "FWCCOMO Christmas Play"
   },
   {
-   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
-   "categories": [
-    "sports"
-   ],
-   "category": "sports",
-   "id": "8e1dda2b765815f9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
-   "source": "allevents",
-   "start": "2026-12-20T10:00:00-06:00",
-   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
-   "venue": "Fairview Park, Columbia, Missouri"
-  },
-  {
    "_slug": "sunday-service-9e6049",
    "alsoOn": [
     "https://allevents.in/columbia/sunday-service/200031299994623"
@@ -2128,8 +2115,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2261,9 +2248,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville"
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
@@ -2465,9 +2452,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
