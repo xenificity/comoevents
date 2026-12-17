@@ -3176,11 +3176,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3220,6 +3215,11 @@
 0,
 0,
 "2027-02-06"
+],
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -6010,6 +6010,13 @@
 "heart body & soul": {
 "name": "Heart, Body, & Soul",
 "photos": [
+{
+"d": "2026-12-20",
+"l": "https://baselocal.com/mo/columbia/events/#weaving-the-light-a-winter-solstice-ritual",
+"s": "Base Local",
+"t": "Weaving the Light: A Winter Solstice Ritual",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9iODJkODgzNzRmNTRiNGFhMDk1ZjVkNTdiNzJlNjlhMGYyNGFmZDIzNThlNjhiMmNkM2NhM2YyOTZhMTg3NWQ3LXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk0NDU0OTU3.avif"
+},
 {
 "d": "2026-12-18",
 "l": "https://baselocal.com/mo/columbia/events/#30-minute-tarot-readings",
