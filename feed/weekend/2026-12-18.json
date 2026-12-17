@@ -390,6 +390,19 @@
    "venue": "Hitt Records"
   },
   {
+   "_slug": "ugly-sweater-discglo-party-98949a",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "98949a3a4c904fae",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85NjU3MTJkZmMxMzllYjM2OTVjN2JlMmIzYjE3MDk1MzRjMjRhYzM1MWQ1Y2UyYmM1YmEwNDA2YWM3ZjI4NWZhLXJpbWctdzk2MC1oNjM3LWRjMDgwODA4LWdtaXI_dj0xNzk3NDkwNzY5.avif",
+   "source": "allevents",
+   "start": "2026-12-18T17:30:00-06:00",
+   "title": "Ugly Sweater DiscGlo Party",
+   "venue": "Fairview Park Disc Golf Course"
+  },
+  {
    "_slug": "fatherland-85c596",
    "categories": [
     "arts"
@@ -626,8 +639,8 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677",
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
+    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
    ],
    "categories": [
     "food"
@@ -646,8 +659,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
     "arts",
@@ -667,9 +680,9 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
     "arts",
@@ -752,8 +765,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://baselocal.com/mo/columbia/events/#larry-greene",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://thearcadedistrict.org/"
    ],
    "categories": [
@@ -773,8 +786,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
    ],
    "categories": [
     "music"
@@ -939,9 +952,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -1013,8 +1026,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
    ],
    "categories": [
     "family"
@@ -1838,8 +1851,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1873,8 +1886,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -2183,8 +2196,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2282,8 +2295,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
+    "https://baselocal.com/mo/columbia/events/#taylorville"
    ],
    "categories": [
     "music"
@@ -2387,7 +2400,7 @@
    ],
    "category": "party",
    "id": "b2cfef45a93d62e7",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84NGE5MmY3MDE2ZjExNDNkZTU1NGRhNmRhY2U4ZWUwNDVhMTIwM2I3NWNmM2U5ZjI1ZmNmY2U4ZmVjYTY4MjAxLXJpbWctdzk2MC1oNTQwLWRjZjhmOGU4LWdtaXI_dj0xNzk3NDkwNzY5.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84NGE5MmY3MDE2ZjExNDNkZTU1NGRhNmRhY2U4ZWUwNDVhMTIwM2I3NWNmM2U5ZjI1ZmNmY2U4ZmVjYTY4MjAxLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Njg2NDkwNQ.avif",
    "source": "allevents",
    "start": "2026-12-20T15:00:00-06:00",
    "title": "Ripple Kids & The Well Youth Christmas Parties"
