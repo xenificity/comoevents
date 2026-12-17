@@ -641,8 +641,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
     "arts",
@@ -662,9 +662,9 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -784,6 +784,21 @@
    "ticketUrl": "https://www.ticketmaster.com/preston-ary-band-columbia-missouri-12-18-2026/event/0600654CD898E198",
    "title": "Preston Ary Band",
    "venue": "Rose Music Hall (Inside)"
+  },
+  {
+   "_slug": "friday-night-at-the-social-room-ba8942",
+   "categories": [
+    "nightlife"
+   ],
+   "category": "nightlife",
+   "description": "This Friday Come party at Social Room Doors at 8, kitchen open late See you there Xoxo💋 (from @socialroomcomo on Instagram)",
+   "end": "2026-12-19T01:30:00-06:00",
+   "id": "ba8942b6e21bb170",
+   "imageUrl": "https://comoevent.com/img/gen/19a6e1a753b491.webp",
+   "source": "instagram",
+   "start": "2026-12-18T20:00:00-06:00",
+   "title": "Friday Night at The Social Room",
+   "venue": "The Social Room"
   },
   {
    "_slug": "jeff-noah-collective-5a74e7",
@@ -1177,8 +1192,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -1413,8 +1428,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1605,19 +1620,6 @@
    "venue": "Logboat Brewing Company"
   },
   {
-   "_slug": "congregational-devotional-music-in-downtown-columbia-9abfd0",
-   "categories": [
-    "religious",
-    "community"
-   ],
-   "category": "community",
-   "id": "9abfd01a57360d54",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8yODZlNDY4NGViNGQzMGI1YTliYzYzNzFjYzRmOWJmZTY1MmI5OWE0ZTU5YTZiNjE3ZWM2ZThjOGIyMTQxMzJhLXJpbWctdzc0Mi1oOTYwLWRjNDgwODA4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif",
-   "source": "allevents",
-   "start": "2026-12-19T17:30:00-06:00",
-   "title": "Congregational Devotional Music in Downtown Columbia"
-  },
-  {
    "_slug": "ecstatic-dance-h3l1x-597506",
    "categories": [
     "arts"
@@ -1677,8 +1679,8 @@
   {
    "_slug": "tea-vinyl-e607cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
@@ -1709,10 +1711,13 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://ragtagcinema.org/film/the-princess-bride/"
    ],
-   "category": "community",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1821,8 +1826,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
    ],
    "categories": [
     "party"
@@ -1918,19 +1923,6 @@
    "source": "allevents",
    "start": "2026-12-20T10:00:00-06:00",
    "title": "FWCCOMO Christmas Play"
-  },
-  {
-   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
-   "categories": [
-    "sports"
-   ],
-   "category": "sports",
-   "id": "8e1dda2b765815f9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
-   "source": "allevents",
-   "start": "2026-12-20T10:00:00-06:00",
-   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
-   "venue": "Fairview Park, Columbia, Missouri"
   },
   {
    "_slug": "sunday-service-9e6049",
@@ -2097,8 +2089,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2230,8 +2222,8 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://tockify.com/the.district.cid/detail/1573/1797793200000"
    ],
    "categories": [
@@ -2434,8 +2426,8 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
