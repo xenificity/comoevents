@@ -3171,11 +3171,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3215,6 +3210,11 @@
 0,
 0,
 "2027-02-06"
+],
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -4787,6 +4787,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Fairview Ace Race Winter league style 10AM! 12/20/26",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif"
+}
+],
+"prices": {}
+},
+"fairview park disc golf course": {
+"name": "Fairview Park Disc Golf Course",
+"photos": [
+{
+"d": "2026-12-18",
+"l": "https://allevents.in/columbia/ugly-sweater-discglo-party/200031310247529",
+"s": "AllEvents (Facebook & more)",
+"t": "Ugly Sweater DiscGlo Party",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85NjU3MTJkZmMxMzllYjM2OTVjN2JlMmIzYjE3MDk1MzRjMjRhYzM1MWQ1Y2UyYmM1YmEwNDA2YWM3ZjI4NWZhLXJpbWctdzk2MC1oNjM3LWRjMDgwODA4LWdtaXI_dj0xNzk3NDkwNzY5.avif"
 }
 ],
 "prices": {}
