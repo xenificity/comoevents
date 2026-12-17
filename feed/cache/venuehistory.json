@@ -1894,6 +1894,11 @@
 0,
 "2027-01-27"
 ],
+"geeks who drink trivia|2026-12-16": [
+0,
+0,
+"2026-12-16"
+],
 "jazz combo concert|2026-10-29": [
 0.0,
 0.0,
@@ -3152,11 +3157,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3516,6 +3516,11 @@
 0,
 0,
 "2027-02-13"
+],
+"tunes at two|2027-02-14": [
+0,
+0,
+"2027-02-14"
 ],
 "winter garden forum|2027-02-07": [
 0,
@@ -9864,6 +9869,17 @@
 }
 ],
 "prices": {}
+},
+"mosers foods": {
+"name": "Moser's Foods",
+"photos": [],
+"prices": {
+"bookmobile stop|2026-12-16": [
+0,
+0,
+"2026-12-16"
+]
+}
 },
 "mu bond life sciences center": {
 "name": "MU Bond Life Sciences Center",
