@@ -1155,6 +1155,11 @@
  },
  "30 n 2nd st, hartsburg, mo 65039": null,
  "30 w pershing rd, kansas city mo 64108, us": null,
+ "300 corporate plaza dr, columbia, mo": {
+  "lat": 38.8986045,
+  "lng": -92.3366776,
+  "name": null
+ },
  "300 n 10th st suite 100, columbia mo, 65201": {
   "lat": 38.9546634,
   "lng": -92.3262491,

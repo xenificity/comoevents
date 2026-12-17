@@ -3176,6 +3176,11 @@
 0,
 "2027-01-20"
 ],
+"baby story & play time|2027-01-18": [
+0,
+0,
+"2027-01-18"
+],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3215,11 +3220,6 @@
 0,
 0,
 "2027-02-06"
-],
-"crow party|2027-01-18": [
-0,
-0,
-"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -9215,6 +9215,13 @@
 "u": "https://calendar.missouri.edu/live/image/gid/47/width/80/height/80/crop/1/src_region/0,0,1080,1350/1048_JustinWillman_COLMO_1080x1350.jpg"
 },
 {
+"d": "2026-12-18",
+"l": "https://tockify.com/the.district.cid/detail/1555/1797602400000",
+"s": "The District",
+"t": "Merry Ol’ Missouri: A Family Christmas Spectacular",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22e984d18e028db90bc133/scaled_1152.jpg"
+},
+{
 "d": "2026-12-17",
 "l": "https://calendar.missouri.edu/missouri-theatre/event/18715-merry-ol-missouri",
 "s": "Mizzou Calendar",
@@ -9353,13 +9360,6 @@
 "s": "Visit Columbia",
 "t": "Theresa Caputo Live: The Experience!",
 "u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/08/Theresa-Caputo-business-headshot.jpg"
-},
-{
-"d": "2026-10-25",
-"l": "https://calendar.missouri.edu/music/event/18028-university-symphony-orchestra-concert",
-"s": "Mizzou Calendar",
-"t": "University Symphony Orchestra Concert",
-"u": "https://calendar.missouri.edu/live/image/gid/27/width/80/height/80/crop/1/src_region/0,0,1920,1080/1151_10.25.26_orchestra.png"
 }
 ],
 "prices": {
@@ -9442,6 +9442,11 @@
 51.93,
 51.93,
 "2027-01-15"
+],
+"merry ol’ missouri: a family christmas spectacular|2026-12-18": [
+0,
+65,
+"2026-12-18"
 ],
 "merry ol’ missouri|2026-12-17": [
 0.0,
