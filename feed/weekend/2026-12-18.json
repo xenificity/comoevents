@@ -82,6 +82,30 @@
    "title": "Creative Morning Presents: A vintage Christmas craft morning for December’s theme: Gönül"
   },
   {
+   "_slug": "merry-ol-missouri-a-family-christmas-spectacular-c6171b",
+   "alsoOn": [
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://calendar.missouri.edu/missouri-theatre/event/18716-merry-ol-missouri",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
+   ],
+   "categories": [
+    "family",
+    "arts",
+    "sports"
+   ],
+   "category": "family",
+   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
+   "end": "2026-12-18T08:00:00-06:00",
+   "id": "c6171bf26ef75877",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22e984d18e028db90bc133/scaled_1152.jpg",
+   "price": "$65 - $10 (Kids 5 & Under are FREE)",
+   "source": "district",
+   "start": "2026-12-18T08:00:00-06:00",
+   "ticketUrl": "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+   "title": "Merry Ol’ Missouri: A Family Christmas Spectacular",
+   "venue": "Missouri Theatre"
+  },
+  {
    "_slug": "passport-walk-in-hours-93ef76",
    "categories": [
     "campus"
@@ -674,8 +698,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
    ],
    "categories": [
     "arts",
@@ -690,31 +714,6 @@
    "start": "2026-12-18T19:00:00-06:00",
    "title": "MMTD Contra Dance",
    "venue": "The First Christian Church of Columbia"
-  },
-  {
-   "_slug": "merry-ol-missouri-c6171b",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
-   ],
-   "categories": [
-    "arts",
-    "family",
-    "sports"
-   ],
-   "category": "arts",
-   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
-   "end": "2026-12-18T21:00:00-06:00",
-   "id": "c6171bf26ef75877",
-   "imageUrl": "https://comoevent.com/img/gen/801ad66c18af2c.webp",
-   "price": "$65 - $10 (Kids 5 & Under are FREE)",
-   "source": "mizzou",
-   "start": "2026-12-18T19:00:00-06:00",
-   "ticketUrl": "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-   "title": "Merry Ol’ Missouri",
-   "venue": "Missouri Theatre"
   },
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
@@ -883,20 +882,6 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "ice-skating-clinic-9ccd8f",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "9ccd8f5790da593b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81YWIxNjY2MDBhNDgzNTVlZjcwMWJhZWFjZTc2ZjhhZjM5MzIxNDRmNDBlNGQwMDk0ZDUyMzJkZjJjMjlhY2M1LXJpbWctdzEyMDAtaDYwMC1kY2E4YzhlOC1nbWlyLmpwZz92PTE3OTY2ODQ3MDQ.avif",
-   "source": "allevents",
-   "start": "2026-12-19T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Ice Skating Clinic",
-   "venue": "The Kitchen Grill and Games"
-  },
-  {
    "_slug": "santa-is-coming-to-joe-machens-nissan-68155e",
    "categories": [
     "community"
@@ -967,19 +952,18 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
     "music"
    ],
    "category": "food",
-   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
+   "description": "Enjoy a winter market featuring fresh produce, meat, farm-fresh eggs, cheese, honey, artisan goods, and more. Everything is sold by the farmers and artisans who help sustain the region. SNAP payments and matching benefits are accepted, and each market offers live music and free activities for child…",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "28dde5dba5e0f098",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "imageUrl": "https://comoevent.com/img/gen/75a6dc922c2183.webp",
    "price": "Free",
    "source": "farmersmarket",
    "start": "2026-12-19T09:00:00-06:00",
@@ -1019,6 +1003,25 @@
    "title": "Holiday Shopping at Ladybird!"
   },
   {
+   "_slug": "ice-skating-clinic-9ccd8f",
+   "alsoOn": [
+    "https://allevents.in/columbia/ice-skating-clinic/100002006082051418"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Build confidence on the ice, learn new skating skills & enjoy free hot cocoa! Ages 8–15. $16 includes skate rental.",
+   "end": "2026-12-19T11:00:00-06:00",
+   "id": "9ccd8f5790da593b",
+   "imageUrl": "https://cdn.evbuc.com/images/1199773541/2276365863483/1/original.20261214-175003",
+   "source": "eventbrite",
+   "start": "2026-12-19T10:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/ice-skating-clinic-tickets-2006742325315",
+   "title": "Ice Skating Clinic",
+   "venue": "The Kitchen Grill and Games"
+  },
+  {
    "_slug": "is-your-child-on-track-b1eeeb",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#is-your-child-on-track"
@@ -1041,8 +1044,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1226,8 +1229,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1487,18 +1490,17 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
-    "family",
-    "sports"
+    "sports",
+    "family"
    ],
    "category": "arts",
-   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
-   "end": "2026-12-19T16:00:00-06:00",
+   "description": "Get in the spirit of the season with Merry Ol’ Missouri, a holiday spectacular that features local and professional singers and dancers. The s…",
+   "end": "2026-12-19T15:30:00-06:00",
    "id": "cca1749f4406ff48",
    "imageUrl": "https://comoevent.com/img/gen/801ad66c18af2c.webp",
    "price": "$65 - $10 (Kids 5 & Under are FREE)",
@@ -1648,8 +1650,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
    ],
    "categories": [
     "community"
@@ -1784,13 +1786,10 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "alsoOn": [
-    "https://ragtagcinema.org/film/the-princess-bride/"
-   ],
    "categories": [
-    "arts"
+    "community"
    ],
-   "category": "arts",
+   "category": "community",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1879,8 +1878,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -2336,8 +2335,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://allevents.in/columbia/taylorville/210003002346298"
+    "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
    ],
    "categories": [
     "music"
@@ -2559,7 +2558,6 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
@@ -2627,8 +2625,8 @@
   {
    "_slug": "candlelight-christmas-carols-on-strings-5a3166",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings",
-    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626"
+    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626",
+    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings"
    ],
    "categories": [
     "music"
