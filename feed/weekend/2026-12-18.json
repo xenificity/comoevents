@@ -450,9 +450,6 @@
   },
   {
    "_slug": "boombox-bingo-b4cdb5",
-   "alsoOn": [
-    "https://allevents.in/columbia/boombox-bingo/200031129827658"
-   ],
    "categories": [
     "sports"
    ],
@@ -460,7 +457,7 @@
    "description": "Enjoy a music-filled take on bingo featuring songs from indie, alternative, new wave, disco, cult classics, and cheesy throwbacks. Listen for each track and find it on your bingo card. Rotating musical themes, singalongs, and prizes add to the fun. Come with friends or meet new people. Admission is…",
    "end": "2026-12-18T21:00:00-06:00",
    "id": "b4cdb5b7986975b2",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84N2RlYTk5MjkyMzE1NGRiN2FkNmM5ZGM3YWQ5ZTIxZDEzNGU2OTQ2NDExNzU4N2ExYzM4NzI0NzZkZWNiNmY2LXJpbWctdzEyMDAtaDY3Ni1kY2Y4NDhhOC1nbWlyP3Y9MTc5NTYwNzc1OA.avif",
+   "imageUrl": "https://comoevent.com/img/gen/aa117d3b08949d.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-18T18:00:00-06:00",
@@ -670,8 +667,7 @@
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends",
-    "https://allevents.in/columbia/columbia-social-club-monthly-foodies-new-friends/100001994069875677"
+    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
    ],
    "categories": [
     "food"
@@ -710,9 +706,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
    ],
    "categories": [
     "arts",
@@ -795,8 +791,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
@@ -816,8 +812,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
     "music"
@@ -968,9 +964,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -1061,8 +1057,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
    ],
    "categories": [
     "family"
@@ -1246,8 +1242,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1491,6 +1487,9 @@
   },
   {
    "_slug": "crafternoon-9aff57",
+   "alsoOn": [
+    "https://allevents.in/columbia/crafternoon/200031129828815"
+   ],
    "categories": [
     "arts"
    ],
@@ -1498,7 +1497,7 @@
    "description": "Spend an afternoon crafting at Ladybird. Bring a project you’re already working on, browse free craft supplies, or choose from drop-in activities such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are available to make on-site or take home. Button…",
    "end": "2026-12-19T19:00:00-06:00",
    "id": "9aff578248593e04",
-   "imageUrl": "https://comoevent.com/img/gen/f85c81eec86e6c.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
    "source": "baselocal",
    "start": "2026-12-19T14:00:00-06:00",
    "title": "Crafternoon",
@@ -1507,8 +1506,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
@@ -1772,8 +1771,8 @@
   {
    "_slug": "tea-vinyl-e607cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
@@ -1804,13 +1803,10 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "alsoOn": [
-    "https://ragtagcinema.org/film/the-princess-bride/"
-   ],
    "categories": [
-    "arts"
+    "community"
    ],
-   "category": "arts",
+   "category": "community",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1914,8 +1910,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
    ],
    "categories": [
     "arts"
@@ -1963,18 +1959,6 @@
    "start": "2026-12-19T23:00:00-06:00",
    "title": "Christmas Party with Santa!",
    "venue": "Bricks & Minifigs Columbia"
-  },
-  {
-   "_slug": "smilin-jack-at-old-plank-tavern-db6ae0",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "db6ae0616f8b7c52",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9jYzY0ZTQ3OGU3Yzc3MWNmYjgwNGI2MjRmNzM3M2YzNjI0ZWY3Mzk3NDg2YmZkZGQzNzY1NTZmOGU3ZGJlMzkwLXJpbWctdzEyMDAtaDkwMC1kY2Y4MDgxOC1nbWlyP3Y9MTc4ODYxMTU1Nw.avif",
-   "source": "allevents",
-   "start": "2026-12-19T23:00:00-06:00",
-   "title": "Smilin' Jack at Old Plank Tavern"
   },
   {
    "_slug": "christmas-cantata-first-christian-church-disciples-of-christ-b2bfad",
@@ -2224,8 +2208,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2357,9 +2341,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://allevents.in/columbia/taylorville/210003002346298",
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://baselocal.com/mo/columbia/events/#taylorville"
+    "https://baselocal.com/mo/columbia/events/#taylorville",
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
@@ -2702,9 +2686,9 @@
  "modified": "2026-12-18",
  "picks": [
   "311a76c16eedddad",
-  "b4cdb5b7986975b2",
   "6957ca75c1065308",
   "f0348818b780f777",
+  "bc5a467d69c66968",
   "8e32e9b743b9cce9",
   "f435a60ef1494412",
   "97f439e2f556f4ba",
