@@ -694,10 +694,10 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://tockify.com/the.district.cid/detail/1555/1797602400000",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -780,9 +780,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
+    "https://baselocal.com/mo/columbia/events/#larry-greene",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -953,8 +953,8 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
     "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
@@ -1492,8 +1492,8 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
@@ -1934,8 +1934,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -2257,8 +2257,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -2268,7 +2268,7 @@
    "description": "Join us at Hearnes Center as the Mizzou Wrestling team takes on Little Rock for Holidays in Hearnes! Mizzou Wrestling Legend Ben Askren will be making his return to Hearnes. The first 500 fans will receive a replica Ben Askren wig, as well as a Ben Askren trading card! Admission is free for all Mizz",
    "end": "2026-12-20T15:00:00-06:00",
    "id": "ee55b259dbc14a6b",
-   "imageUrl": "https://comoevent.com/img/gen/3426ab3c3a856e.webp",
+   "imageUrl": "https://comoevent.com/img/gen/p-b4033fca41c142.webp",
    "source": "engage",
    "start": "2026-12-20T13:00:00-06:00",
    "title": "Mizzou Wrestling vs. Little Rock - BEN ASKREN WIG GIVEAWAY",
@@ -2355,9 +2355,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville"
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
@@ -2578,8 +2578,8 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
@@ -2647,8 +2647,8 @@
   {
    "_slug": "candlelight-christmas-carols-on-strings-5a3166",
    "alsoOn": [
-    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626",
-    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings"
+    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings",
+    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626"
    ],
    "categories": [
     "music"
