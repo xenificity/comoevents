@@ -1317,6 +1317,11 @@
 }
 ],
 "prices": {
+"a missouri noël|2026-12-17": [
+0,
+0,
+"2026-12-17"
+],
 "blind boone piano concert: a missouri noël by landlocked ope|2026-12-17": [
 0,
 0,
@@ -3176,6 +3181,11 @@
 0,
 "2027-01-20"
 ],
+"baby story & play time|2027-01-18": [
+0,
+0,
+"2027-01-18"
+],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3215,11 +3225,6 @@
 0,
 0,
 "2027-02-06"
-],
-"crow party|2027-01-18": [
-0,
-0,
-"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -6424,10 +6429,10 @@
 5,
 "2027-02-08"
 ],
-"mtg: commander|2026-12-18": [
-5.0,
-5.0,
-"2026-12-18"
+"mtg: casual commander|2027-02-15": [
+5,
+5,
+"2027-02-15"
 ],
 "mtg: commander|2026-12-25": [
 5.0,
@@ -11019,6 +11024,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "11th Annual \"Farewell To Christmas\" Concert",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82ZjI4NTlmZjZlMmJlYjgzODZhMzkyZTFmZDQ0MTBmNzY5NmMwZWE1OTE1MjAwMWQ5MTdkOWU2ZmU2Yzc1NGRhLXJpbWctdzEyMDAtaDE1NTItZGMwODQ4NDgtZ21pcj92PTE3OTcxODYxNDc.avif"
+}
+],
+"prices": {}
+},
+"pancheros mexican grill columbia stadium": {
+"name": "Pancheros Mexican Grill (Columbia - Stadium)",
+"photos": [
+{
+"d": "2027-01-15",
+"l": "https://allevents.in/columbia/pancheros-giveback-event/200031282741436",
+"s": "AllEvents (Facebook & more)",
+"t": "Pancheros Giveback Event",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy81MDE4M2VhMTFkYzg1Yjc2N2Y1MjBiMGFhYzQ1ZDYxMDI1NjIxZWZlMDY2M2E4YmFkMGVjNTA2OGZiZjY1YWVjLXJpbWctdzk2MC1oNTAxLWRjZjhmOGY4LWdtaXI_dj0xNzk3MTYwODk2.avif"
 }
 ],
 "prices": {}
