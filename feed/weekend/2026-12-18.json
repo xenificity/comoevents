@@ -674,8 +674,8 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance",
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251"
+    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
+    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
     "arts",
@@ -694,9 +694,9 @@
   {
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
-    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
     "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
+    "https://tockify.com/the.district.cid/detail/1555/1797602400000",
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/"
    ],
    "categories": [
@@ -780,9 +780,9 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene",
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
     "arts"
@@ -801,8 +801,8 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
    ],
    "categories": [
     "music"
@@ -1226,8 +1226,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -2237,8 +2237,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2559,8 +2559,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
