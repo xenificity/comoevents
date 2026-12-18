@@ -3181,11 +3181,6 @@
 0,
 "2027-01-20"
 ],
-"baby story & play time|2027-01-18": [
-0,
-0,
-"2027-01-18"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3225,6 +3220,11 @@
 0,
 0,
 "2027-02-06"
+],
+"crow party|2027-01-18": [
+0,
+0,
+"2027-01-18"
 ],
 "device advice and tech help drop-in|2027-01-19": [
 0,
@@ -13272,6 +13272,25 @@
 0.0,
 0.0,
 "2026-10-29"
+]
+}
+},
+"show 1": {
+"name": "Show 1",
+"photos": [
+{
+"d": "2026-12-17",
+"l": "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-1/",
+"s": "Visit Columbia",
+"t": "Merry Ol’ Missouri: A Family Christmas Spectacular – Show 1",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Merry-Ol-Missouri.jpg"
+}
+],
+"prices": {
+"merry ol’ missouri: a family christmas spectacular – show 1|2026-12-17": [
+12.24,
+22.94,
+"2026-12-17"
 ]
 }
 },
