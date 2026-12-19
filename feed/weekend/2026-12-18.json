@@ -53,21 +53,6 @@
    "title": "Final Examinations end, Fall 2026"
   },
   {
-   "_slug": "visual-studies-faculty-showcase-6e2389",
-   "allDay": true,
-   "categories": [
-    "campus"
-   ],
-   "category": "campus",
-   "end": "2027-02-11T00:00:00-06:00",
-   "id": "6e2389f2d75dec14",
-   "imageUrl": "https://calendar.missouri.edu/live/image/gid/37/width/1600/src_region/0,0,720,542/1264_PXL_20241104_215713625_1.jpg",
-   "source": "mizzou",
-   "start": "2026-12-18T00:00:00-06:00",
-   "title": "Visual Studies Faculty Showcase",
-   "venue": "Fine Arts Building"
-  },
-  {
    "_slug": "creative-morning-presents-a-vintage-christmas-craft-morning-a1929b",
    "categories": [
     "arts"
@@ -179,7 +164,6 @@
    "description": "Join us for a cookie creation celebration! We’ll provide the icing, toppings and cookies. All you need to bring is your appetite for fun! This program is designed for adults with disabilities. Adults and a caregiver.",
    "end": "2026-12-18T10:45:00-06:00",
    "id": "f91a4b6f52c234fa",
-   "imageUrl": "https://comoevent.com/img/gen/b05d1532e4d7ff.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-18T10:00:00-06:00",
@@ -195,7 +179,6 @@
    "description": "Onyx offers 30-minute, three-card tarot readings for reflection on a topic. Ask a question, choose a topic, or request a general reading. Guidance is available across a range of areas, excluding health questions. The cost is $30, with cash and Cash App accepted. Walk-in appointments may be availabl…",
    "end": "2026-12-18T18:00:00-06:00",
    "id": "c304ddd9495a1e48",
-   "imageUrl": "https://comoevent.com/img/gen/c2b6909319adf6.webp",
    "source": "baselocal",
    "start": "2026-12-18T12:00:00-06:00",
    "title": "30-Minute Tarot Readings",
@@ -241,7 +224,6 @@
    "description": "On board, you'll find books, music, DVDs and other services for all ages. You can browse several thousand titles or pick up items you've requested online or over the phone.",
    "end": "2026-12-18T18:00:00-06:00",
    "id": "e680d89045c31b68",
-   "imageUrl": "https://comoevent.com/img/gen/189e452e3ee87c.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-18T13:30:00-06:00",
@@ -289,7 +271,6 @@
    "description": "Visit our computer lab to enhance your technology skills. Library trainers can help you with the basic functions of your Windows, Chrome, Android or Apple laptop or device. You can also use self-paced tutorials to work on keyboarding skills. Staff are unable to troubleshoot or repair malfunctioning ",
    "end": "2026-12-18T15:30:00-06:00",
    "id": "547493d4fffecf95",
-   "imageUrl": "https://comoevent.com/img/gen/5293fdbcd054d6.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-18T14:00:00-06:00",
@@ -371,19 +352,14 @@
   },
   {
    "_slug": "let-s-build-an-ornament-3035a0",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#lets-build-an-ornament",
-    "https://columbiamo.macaronikid.com/events/6b158d3bbc6b370257bf11e7"
-   ],
    "categories": [
-    "family"
+    "community"
    ],
-   "category": "family",
+   "category": "community",
    "description": "Enjoy an evening of building and choose from six ornaments to create.",
    "end": "2026-12-18T18:30:00-06:00",
    "id": "3035a0c3c1cdedc7",
-   "imageUrl": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Fri+Dec+18+2026+at+05%3A00+pm&bg=4",
-   "source": "allevents",
+   "source": "baselocal",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Let's Build an Ornament",
    "venue": "Bricks & Minifigs Columbia"
@@ -404,9 +380,6 @@
   },
   {
    "_slug": "centralmogives-day-311a76",
-   "alsoOn": [
-    "https://allevents.in/columbia/centralmogives-day-hitt-records/200031129824546"
-   ],
    "categories": [
     "music"
    ],
@@ -585,7 +558,6 @@
    "category": "food",
    "description": "Rib dinner night — sold out.",
    "id": "38d1d5a62320ad57",
-   "imageUrl": "https://comoevent.com/img/gen/19344103829ccd.webp",
    "source": "pierpont",
    "start": "2026-12-18T18:00:00-06:00",
    "title": "Rib Dinner Night",
@@ -686,7 +658,6 @@
   {
    "_slug": "mmtd-contra-dance-bac03c",
    "alsoOn": [
-    "https://allevents.in/columbia/mmtd-contra-dance-at-the-first-christian-church-of-columbia/200031237444251",
     "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
    ],
    "categories": [
@@ -707,8 +678,8 @@
    "_slug": "merry-ol-missouri-c6171b",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2/",
-    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-18-2026",
+    "https://columbiamo.macaronikid.com/events/6aba49366d26cdb83c5ae01d"
    ],
    "categories": [
     "arts",
@@ -729,33 +700,17 @@
   },
   {
    "_slug": "movie-night-ft-the-santa-clause-5c01ce",
-   "alsoOn": [
-    "https://allevents.in/columbia/movie-night/200031214617227"
-   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
    "description": "Enjoy a festive screening of The Santa Clause, with a ticket that includes three hours in the cat room and bottomless popcorn.",
    "id": "5c01ce31a258f863",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xN2NlNzA4ZjAwZjNhOTFlZDk1ZDZiMzFmM2RjZmNmOGVmYTc2MTg2ZDNiY2NhMGU5ZjczNGU1NzBiOTZmNTYwLXJpbWctdzExMDItaDE0MjctZGNmOGY4ZjgtZ21pcj92PTE3OTY0NDE5MDc.avif",
+   "imageUrl": "https://comoevent.com/img/gen/fb037ccaf33992.webp",
    "source": "baselocal",
    "start": "2026-12-18T19:00:00-06:00",
    "title": "Movie Night ft. The Santa Clause",
    "venue": "Bertha's Beans Cat Café"
-  },
-  {
-   "_slug": "paint-your-date-b63c97",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "b63c9767d1bb4c1f",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iZWRiNzYzYTU5MTM0ODlmODNlMzg2ODcxOWNhYWMzNTRkZDAyNjdjNmFmMWVmMThiYWIxY2VlZGFjMzhkNmU3LXJpbWctdzk2MC1oNTQwLWRjNzg5ODk4LWdtaXI_dj0xNzk1NjkzNjM0.avif",
-   "source": "allevents",
-   "start": "2026-12-18T19:00:00-06:00",
-   "title": "Paint Your Date",
-   "venue": "Third Space Como"
   },
   {
    "_slug": "the-lion-in-winter-01d55b",
@@ -772,27 +727,9 @@
    "title": "The Lion in Winter"
   },
   {
-   "_slug": "a-christmas-carol-2026-db5a3f",
-   "categories": [
-    "arts",
-    "family"
-   ],
-   "category": "arts",
-   "description": "A holiday tradition for the whole family, now in its twelfth year! The Lyceum is pleased to bring to life the familiar story of a seemingly heartless miser given one last chance at redemption by four visiting ghosts. On Christmas Eve, Ebenezer Scrooge undergoes an incredible transformation as he is ",
-   "end": "2026-12-18T22:00:00-06:00",
-   "id": "db5a3f504fd37fbc",
-   "imageUrl": "/servlet/servlet.ImageServer?id=015PX00000BsCHC&oid=00D1N000002AnTT&lastMod=1796235733",
-   "source": "lyceum",
-   "start": "2026-12-18T19:30:00-06:00",
-   "ticketUrl": "https://lyceumtheatre.my.salesforce-sites.com/ticket//#/instances/a0FPX000005zjyD2AQ",
-   "title": "A Christmas Carol 2026",
-   "venue": "Arrow Rock Lyceum Theatre"
-  },
-  {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
     "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns/100002005091737362",
     "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
@@ -808,26 +745,6 @@
    "ticketUrl": "https://www.eventbrite.com/e/live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-tickets-2005091737362",
    "title": "Live Stand-Up COMEDY at The Tokyo Club - Larry Greene Returns!!!",
    "venue": "The Tokyo Club"
-  },
-  {
-   "_slug": "preston-ary-band-f435a6",
-   "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000",
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
-   ],
-   "categories": [
-    "music"
-   ],
-   "category": "music",
-   "description": "with Lesley Lyons Band and The Stardust Cowboys",
-   "end": "2026-12-18T23:30:00-06:00",
-   "id": "f435a60ef1494412",
-   "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/008c13ff-c45e-4f3c-add4-7c93ce265499_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "source": "bluenote",
-   "start": "2026-12-18T19:30:00-06:00",
-   "ticketUrl": "https://www.ticketmaster.com/preston-ary-band-columbia-missouri-12-18-2026/event/0600654CD898E198",
-   "title": "Preston Ary Band",
-   "venue": "Rose Music Hall (Inside)"
   },
   {
    "_slug": "friday-night-at-the-social-room-ba8942",
@@ -874,23 +791,42 @@
    "venue": "Eastside Tavern"
   },
   {
-   "_slug": "rex-a-dinosaur-s-story-9d7b61",
+   "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://allevents.in/columbia/rex-a-dinosaurs-story/200031248021627",
-    "https://tockify.com/the.district.cid/detail/1561/1797645600000"
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
+    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
    ],
    "categories": [
-    "arts",
-    "sports"
+    "music"
    ],
-   "category": "arts",
-   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
-   "end": "2026-12-18T21:46:00-06:00",
-   "id": "9d7b616d66416af1",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzEyMDAtaDY3NS1kY2M4Njg3OC1nbWlyP3Y9MTc5NzQxMDU4NQ.avif",
-   "source": "ragtag",
+   "category": "music",
+   "description": "with Lesley Lyons Band and The Stardust Cowboys",
+   "end": "2026-12-18T23:30:00-06:00",
+   "id": "f435a60ef1494412",
+   "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/008c13ff-c45e-4f3c-add4-7c93ce265499_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "source": "bluenote",
    "start": "2026-12-18T20:00:00-06:00",
-   "title": "Rex: A Dinosaur's Story",
+   "ticketUrl": "https://www.ticketmaster.com/preston-ary-band-columbia-missouri-12-18-2026/event/0600654CD898E198",
+   "title": "Preston Ary Band",
+   "venue": "Rose Music Hall (Inside)"
+  },
+  {
+   "_slug": "rex-a-dinosaurs-story-9d7b61",
+   "alsoOn": [
+    "https://ragtagcinema.org/film/rex-a-dinosaurs-story/"
+   ],
+   "categories": [
+    "sports",
+    "arts"
+   ],
+   "category": "sports",
+   "description": "Chie (Yumi Adachi), the young daughter of a paleontologist, befriends an adorable baby T-Rex after her father nurtures a lair of lost dinosaur eggs. When forces conspire to exploit the major dino-discovery for profit, the pair find themselves on the run from shady men in black who force Rex to act a",
+   "end": "2026-12-18T22:30:00-06:00",
+   "id": "9d7b616d66416af1",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22eb7cd18e028db920894c/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-18T20:00:00-06:00",
+   "title": "Rex: A Dinosaur’s Story",
    "venue": "Ragtag Cinema"
   },
   {
@@ -906,6 +842,21 @@
    "timeTBD": true,
    "title": "Santa is Coming to Joe Machens Nissan!",
    "venue": "Joe Machens Nissan"
+  },
+  {
+   "_slug": "visual-studies-faculty-showcase-6e2389",
+   "allDay": true,
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "end": "2027-02-11T00:00:00-06:00",
+   "id": "6e2389f2d75dec14",
+   "imageUrl": "https://calendar.missouri.edu/live/image/gid/37/width/1600/src_region/0,0,720,542/1264_PXL_20241104_215713625_1.jpg",
+   "source": "mizzou",
+   "start": "2026-12-19T00:00:00-06:00",
+   "title": "Visual Studies Faculty Showcase",
+   "venue": "Fine Arts Building"
   },
   {
    "_slug": "pancake-breakfst-8977ca",
@@ -1242,8 +1193,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
    ],
    "categories": [
     "family"
@@ -1363,21 +1314,6 @@
    "venue": "Cooper's Landing"
   },
   {
-   "_slug": "30-min-tarot-readings-w-onyx-c97ec7",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "description": "Onyx offers 30-minute, three-card tarot readings for reflection on a topic. You can ask a question, name a topic, or request a general reading. Readings offer guidance in many areas, excluding health questions. The cost is $30, with cash and Cash App accepted. Call to book an appointment, and walk-…",
-   "end": "2026-12-19T18:00:00-06:00",
-   "id": "c97ec705852d8275",
-   "imageUrl": "https://comoevent.com/img/gen/492af8aa3a96e6.webp",
-   "source": "baselocal",
-   "start": "2026-12-19T12:30:00-06:00",
-   "title": "30-min Tarot Readings w/ Onyx",
-   "venue": "Heart, Body, & Soul"
-  },
-  {
    "_slug": "star-wars-unlimited-weekly-play-premiere-format-2f3937",
    "categories": [
     "community"
@@ -1391,6 +1327,24 @@
    "start": "2026-12-19T12:30:00-06:00",
    "title": "Star Wars Unlimited: Weekly Play: Premiere Format",
    "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "tarot-readings-88845f",
+   "alsoOn": [
+    "https://allevents.in/columbia/30-min-tarot-readings-w-onyx/200031170348304"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Onyx offers 30-minute, three-card tarot readings for reflection on a topic. You can ask a question, name a topic, or request a general reading. Readings offer guidance in many areas, excluding health questions. The cost is $30, with cash and Cash App accepted. Call to book an appointment, and walk-…",
+   "end": "2026-12-19T18:00:00-06:00",
+   "id": "88845f9392cd6dc8",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy82ZDE3YWYwMTJiZjExNWMxMDA3ZjcyMDQwNjEzNDQ2ODNiMDQ1YjhkYmVkMjg4MDQwYzgwYTM5MzI1OThmMzEyLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk1OTkxNTg0.avif",
+   "source": "baselocal",
+   "start": "2026-12-19T12:30:00-06:00",
+   "title": "Tarot Readings",
+   "venue": "Heart, Body, & Soul"
   },
   {
    "_slug": "elsinore-7f2ab2",
@@ -1507,8 +1461,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
     "arts",
@@ -1803,10 +1757,13 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://ragtagcinema.org/film/the-princess-bride/"
    ],
-   "category": "community",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1945,8 +1902,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -2042,6 +1999,19 @@
    "source": "allevents",
    "start": "2026-12-20T10:00:00-06:00",
    "title": "FWCCOMO Christmas Play"
+  },
+  {
+   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "id": "8e1dda2b765815f9",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
+   "source": "allevents",
+   "start": "2026-12-20T10:00:00-06:00",
+   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
+   "venue": "Fairview Park, Columbia, Missouri"
   },
   {
    "_slug": "sunday-service-9e6049",
@@ -2199,17 +2169,18 @@
    "category": "community",
    "description": "Columbia Pokemon League’s monthly Gym Leader Challenge tournament features best-of-one Swiss rounds and divisions for all ages. Decklists are not required, and participation is free. Winners in each age group receive Series 8 Prize Packs. GLC is a Singleton, Monotype, Non Rule Box format using expa…",
    "id": "7a1062ccedc49c32",
-   "imageUrl": "https://comoevent.com/img/gen/917aa7a275e3d3.webp",
+   "imageUrl": "https://comoevent.com/img/gen/f5cc715bcab38f.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-20T13:00:00-06:00",
-   "title": "Gym Leader Challenge Tournament Dec '26"
+   "title": "Gym Leader Challenge Tournament Dec '26",
+   "venue": "Magelings Games"
   },
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -2243,8 +2214,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2293,7 +2264,7 @@
   {
    "_slug": "a-loin-in-winter-b11402",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#a-loin-in-winter-talking-horse-productions"
+    "https://baselocal.com/mo/columbia/events/#a-loin-in-winter"
    ],
    "categories": [
     "family"
@@ -2306,7 +2277,7 @@
    "source": "district",
    "start": "2026-12-20T14:00:00-06:00",
    "title": "A Loin in Winter",
-   "venue": "Dogmaster Distillery"
+   "venue": "Talking Horse Productions"
   },
   {
    "_slug": "coopers-upstairs-sarah-and-mark-641c9c",
@@ -2342,8 +2313,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://allevents.in/columbia/taylorville/210003002346298"
+    "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://baselocal.com/mo/columbia/events/#taylorville"
    ],
    "categories": [
     "music"
@@ -2408,7 +2379,7 @@
   {
    "_slug": "collage-without-a-cause-6a9435",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
     "community"
@@ -2564,9 +2535,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",

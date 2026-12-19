@@ -245,6 +245,7 @@
   "name": null
  },
  "1023 e walnut st, columbia, mo 65201 columbia, mo 65201": null,
+ "1023 e. walnut street suite 101, columbia, mo": null,
  "1023 e. walnut street, suite 101, columbia, mo, united states, missouri 65201": null,
  "1025 e broadway, columbia, mo": {
   "lat": 38.9517523,
@@ -282,6 +283,7 @@
   "lng": -92.3249265,
   "name": null
  },
+ "107 north ninth st columbia, mo 65201 columbia, mo 65201": null,
  "10962 s hardwick ln, columbia, mo": null,
  "11 n 9th st, columbia, missouri, 65201": {
   "lat": 38.951983,
@@ -999,6 +1001,11 @@
   "name": "Columbia Mall"
  },
  "2300 bernadette drive, columbia, mo 65203 columbia, mo 65203": null,
+ "2311 e walnut st, columbia, mo": {
+  "lat": 38.9525466,
+  "lng": -92.3255445,
+  "name": null
+ },
  "2410 parker st, columbia, mo": {
   "lat": 38.9756496,
   "lng": -92.3120025,
@@ -1017,6 +1024,11 @@
  },
  "2501 grindstone pkwy, columbia, mo 65201": null,
  "2513 n stadium blvd, columbia, mo 65202 columbia, mo 65202": null,
+ "2525 bernadette dr, columbia, mo": {
+  "lat": 38.9669274,
+  "lng": -92.3764089,
+  "name": "Valhalla's Gate Games"
+ },
  "2525 n stadium blvd, columbia, mo columbia, mo 65202": {
   "lat": 38.9813192,
   "lng": -92.3746347,
@@ -1430,6 +1442,11 @@
  },
  "3908 peach tree dr, columbia, mo": null,
  "3908 peachtree dr, columbia, mo 65203": {
+  "lat": 38.9083187,
+  "lng": -92.3386135,
+  "name": null
+ },
+ "3908 peachtree drive, columbia, mo": {
   "lat": 38.9083187,
   "lng": -92.3386135,
   "name": null
@@ -2059,6 +2076,7 @@
   "lng": -92.3274059,
   "name": null
  },
+ "904 elm street suite 212, columbia, mo": null,
  "9105 n creekland dr, columbia, mo": null,
  "912 rain forest pkwy, columbia, mo": {
   "lat": 38.9886003,
@@ -2410,6 +2428,7 @@
   "name": "Kuhlman Court"
  },
  "ladybird cafe, columbia, mo": null,
+ "ladybird trading co., columbia, mo": null,
  "ladybird trading, columbia, mo": null,
  "ladybird, columbia, mo": null,
  "lakota coffee, columbia, mo": {

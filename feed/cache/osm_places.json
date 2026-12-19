@@ -1,5 +1,5 @@
 {
- "at": 1797024545.620969,
+ "at": 1797641931.2530365,
  "elements": [
   {
    "id": 1486437904,
@@ -1017,16 +1017,6 @@
     "outdoor_seating": "yes",
     "phone": "+1 573-499-9901",
     "website": "https://lakotacoffee.com/locations/#south"
-   },
-   "type": "node"
-  },
-  {
-   "id": 11762123618,
-   "lat": 38.9637887,
-   "lon": -92.3255413,
-   "tags": {
-    "amenity": "bar",
-    "name": "The Thirsty Turtle"
    },
    "type": "node"
   },
@@ -2615,6 +2605,26 @@
    "type": "node"
   },
   {
+   "id": 14495998982,
+   "lat": 38.9513076,
+   "lon": -92.3260573,
+   "tags": {
+    "addr:city": "Columbia",
+    "addr:housenumber": "1010",
+    "addr:postcode": "65201",
+    "addr:state": "MO",
+    "addr:street": "East Broadway",
+    "addr:unit": "2",
+    "amenity": "restaurant",
+    "email": "Sava.eats@gmail.com",
+    "name": "Sava",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+1-573-397-5161",
+    "website": "https://savagrill.com/"
+   },
+   "type": "node"
+  },
+  {
    "center": {
     "lat": 38.952252,
     "lon": -92.3041805
@@ -3970,20 +3980,6 @@
   },
   {
    "center": {
-    "lat": 38.9656579,
-    "lon": -92.3513164
-   },
-   "id": 555334616,
-   "tags": {
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "chinese",
-    "name": "Teppanyaki Grill"
-   },
-   "type": "way"
-  },
-  {
-   "center": {
     "lat": 38.965312,
     "lon": -92.3522148
    },
@@ -4069,7 +4065,8 @@
    "id": 556539155,
    "tags": {
     "amenity": "bar",
-    "building": "yes"
+    "building": "yes",
+    "name": "The Thirsty Turtle"
    },
    "type": "way"
   },

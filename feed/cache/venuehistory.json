@@ -367,6 +367,11 @@
 0.0,
 0.0,
 "2026-11-04"
+],
+"ehs’ lab safety awareness week|2027-02-11": [
+0,
+0,
+"2027-02-11"
 ]
 }
 },
@@ -1268,6 +1273,11 @@
 }
 ],
 "prices": {
+"ehs’ lab safety awareness week|2027-02-10": [
+0,
+0,
+"2027-02-10"
+],
 "elevate your lab’s discoveries with nikon axr|2027-01-13": [
 0.0,
 0.0,
@@ -1860,6 +1870,11 @@
 0,
 0,
 "2026-12-16"
+],
+"geeks who drink trivia at cafe b|2026-12-23": [
+0,
+0,
+"2026-12-23"
 ],
 "geeks who drink trivia at café berlin|2026-11-18": [
 0.0,
@@ -4761,7 +4776,15 @@
 },
 "endwell taverna": {
 "name": "Endwell Taverna",
-"photos": [],
+"photos": [
+{
+"d": "2026-12-31",
+"l": "https://www.visitcolumbiamo.com/event/new-years-feast-at-endwell-taverna/",
+"s": "Visit Columbia",
+"t": "New Year’s Feast at Endwell Taverna",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Endwell-Taverna-New-Years-Eve-Feast.jpg"
+}
+],
 "prices": {}
 },
 "expo center 2200 interstate 70 dr sw columbia mo 65203 columbia mo united states missouri 65203": {
@@ -6314,11 +6337,6 @@
 5,
 "2027-02-15"
 ],
-"hexagon alley lorcana weekly play|2026-12-20": [
-5,
-5,
-"2026-12-20"
-],
 "hexagon alley lorcana weekly play|2026-12-27": [
 5.0,
 5.0,
@@ -6653,6 +6671,11 @@
 5,
 5,
 "2027-02-09"
+],
+"ygo: advanced constructed|2027-02-16": [
+5,
+5,
+"2027-02-16"
 ]
 }
 },
@@ -7930,6 +7953,13 @@
 "name": "Ladybird Trading Co.",
 "photos": [
 {
+"d": "2026-12-22",
+"l": "https://allevents.in/columbia/restorative-sound-bath/200031281068139",
+"s": "AllEvents (Facebook & more)",
+"t": "Restorative Sound Bath",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80OTJkZmI1NTc3OGQxMWNlM2E3NGQ2M2FlMmUwMGI0YmQ3OWVkNzU3NWNiYzQ4MzRjOThiYmY5MWM2MzU3MDc3LXJpbWctdzEyMDAtaDE3NTMtZGNmOGY4ZjgtZ21pcj92PTE3OTcxMzUzMzg.avif"
+},
+{
 "d": "2026-12-19",
 "l": "https://tockify.com/the.district.cid/detail/1501/1797728400000",
 "s": "The District",
@@ -7998,6 +8028,11 @@
 0,
 0,
 "2026-12-16"
+],
+"(not your mama's) paint and sip|2026-12-23": [
+0,
+0,
+"2026-12-23"
 ],
 "boombox bingo|2026-12-11": [
 0.0,
@@ -8691,6 +8726,11 @@
 0,
 0,
 "2026-12-13"
+],
+"gym leader challenge tournament dec '26|2026-12-20": [
+0,
+0,
+"2026-12-20"
 ],
 "gym leader challenge tournament nov '26|2026-11-29": [
 0.0,
@@ -10091,6 +10131,17 @@
 ]
 }
 },
+"mu student center & veterinary medicine building": {
+"name": "MU Student Center & Veterinary Medicine Building",
+"photos": [],
+"prices": {
+"ehs’ lab safety awareness week|2027-02-09": [
+0,
+0,
+"2027-02-09"
+]
+}
+},
 "mu student center 2203": {
 "name": "MU Student Center 2203",
 "photos": [
@@ -11462,6 +11513,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NmQyNmE4NDAxN2FlY2YwM2EzMGVkYzNmMTUxMzFkZjEzZDgxNTY3Y2I1NmZmNjAwN2ExYWQ0ZjgwOTM0ZDZlLXJpbWctdzk2MC1oNTQwLWRjYzg2ODc4LWdtaXI_dj0xNzk2NzY3NzY2.avif"
 },
 {
+"d": "2026-12-18",
+"l": "https://tockify.com/the.district.cid/detail/1561/1797645600000",
+"s": "The District",
+"t": "Rex: A Dinosaur’s Story",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22eb7cd18e028db920894c/scaled_1152.jpg"
+},
+{
 "d": "2026-12-15",
 "l": "https://ragtagcinema.org/film/take-me-home/",
 "s": "Ragtag Cinema",
@@ -12169,6 +12227,13 @@
 "u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/The-Hillbenders-live-at-Rose-Music-Hall.jpg"
 },
 {
+"d": "2027-01-23",
+"l": "https://allevents.in/columbia/65-hertz-ages-18/210002515205976",
+"s": "AllEvents (Facebook & more)",
+"t": "65 Hertz (Ages 18+)",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9kYmY0MTVlNGZkMjJjNmY1M2QyZmJmZDI3NWU5ZGExMDE2MWE3OTYwMDMzOGIyZWRjZGNhMzJlYTQ3ZmE1ZGUyLXJpbWctdzEwMjQtaDU3Ni1kYzI4MjgyOC1nbWlyLmpwZz92PTE3OTc2Mjg0NDU.avif"
+},
+{
 "d": "2026-12-31",
 "l": "https://www.visitcolumbiamo.com/event/the-hooten-hallers-rose-music-hall/",
 "s": "Visit Columbia",
@@ -12314,13 +12379,6 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Dance Of The Dead Ft. Drona, Shnolk, Slow Fast Hazel, & Marc Renz",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84OTM2OWNjMGYwOWQ2ODg0MzU5NmJlZWNmMDVjYzk2ZDliYTMzMWU2M2E0YTk5OTcxZWYzNDUyNWUxMTk4YzVjLXJpbWctdzEwMjQtaDU3Ni1kYzA4MDgwOC1nbWlyLmpwZz92PTE3ODk1ODU4NjQ.avif"
-},
-{
-"d": "2026-10-30",
-"l": "https://www.visitcolumbiamo.com/event/dance-of-the-dead-rose-music-hall/",
-"s": "Visit Columbia",
-"t": "Dance of the Dead – Rose Music Hall",
-"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/10/Dance-of-the-Dead-at-Rose-Music-Hall.jpg"
 }
 ],
 "prices": {
@@ -12506,6 +12564,11 @@
 }
 ],
 "prices": {
+"ehs’ lab safety awareness week|2027-02-12": [
+0,
+0,
+"2027-02-12"
+],
 "nextgen discovery series “five years of impact: nextgen prec|2026-10-20": [
 0.0,
 0.0,
@@ -15737,6 +15800,11 @@
 5,
 5,
 "2027-02-09"
+],
+"mtg commander night|2027-02-16": [
+5,
+5,
+"2027-02-16"
 ],
 "pathfinder society smackdown|2026-12-12": [
 5.0,
