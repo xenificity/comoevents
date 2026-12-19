@@ -878,7 +878,6 @@
    "description": "Enjoy a breakfast featuring pancakes, sausage, scrambled eggs, biscuits and gravy, with orange juice, milk, coffee and water. Learn about the VFW’s work in the community for Veterans and their families. The meal costs $13.",
    "end": "2026-12-19T11:00:00-06:00",
    "id": "8977ca40bcd764b5",
-   "imageUrl": "https://comoevent.com/img/gen/06721ac6d23863.webp",
    "source": "baselocal",
    "start": "2026-12-19T08:00:00-06:00",
    "title": "Pancake Breakfst"
@@ -895,6 +894,27 @@
    "start": "2026-12-19T09:00:00-06:00",
    "title": "Coffee With An Author",
    "venue": "Love Coffee"
+  },
+  {
+   "_slug": "columbia-farmers-market-winter-season-28dde5",
+   "alsoOn": [
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+   ],
+   "categories": [
+    "food",
+    "music"
+   ],
+   "category": "food",
+   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
+   "end": "2026-12-19T12:00:00-06:00",
+   "id": "28dde5dba5e0f098",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
+   "price": "Free",
+   "source": "visitcolumbia",
+   "start": "2026-12-19T09:00:00-06:00",
+   "title": "Columbia Farmers Market – Winter Season",
+   "venue": "Winter Season"
   },
   {
    "_slug": "holiday-mystery-coupon-draw-77e3c6",
@@ -927,41 +947,15 @@
    "venue": "Columbia Farmers Market"
   },
   {
-   "_slug": "saturday-market-winter-28dde5",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
-   ],
-   "categories": [
-    "food",
-    "music"
-   ],
-   "category": "food",
-   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
-   "end": "2026-12-19T12:00:00-06:00",
-   "id": "28dde5dba5e0f098",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
-   "price": "Free",
-   "source": "farmersmarket",
-   "start": "2026-12-19T09:00:00-06:00",
-   "title": "Saturday Market (Winter)",
-   "venue": "Columbia Farmers Market"
-  },
-  {
    "_slug": "gentle-yoga-with-rebecca-peters-wellness-47d4fd",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#gentle-yoga-with-rebecca-peters-wellness"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Join us for a gentle yoga practice, welcoming to all! We practice yoga poses and breathing practices l.facebook.com/l.php?u=https%3A%2F%2Frebeccapeters.as.me%2Fgentlehatha%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExdmszMXFuZXl5Y1pVSjBnMHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7fhWuwkYBDP6w-iXZmsiV0qUR9SHX",
+   "description": "Enjoy a gentle yoga practice welcoming to all, with yoga poses and breathing practices.",
    "end": "2026-12-19T11:00:00-06:00",
    "id": "47d4fdc519e789ba",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/69651bee3324f3379c8eece1/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Gentle Yoga with Rebecca Peters Wellness",
    "venue": "Rebecca Peters Wellness"
@@ -1015,7 +1009,6 @@
    "description": "The Boone County Early Childhood Coalition offers a quick, free screening to assess your child's well-being and social-emotional health. For Boone County families with ages 2 mos. to 5 yrs.",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "b1eeeb099283479b",
-   "imageUrl": "https://comoevent.com/img/gen/5b71bcc2ba92e1.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-19T10:00:00-06:00",
@@ -1025,8 +1018,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1076,6 +1069,20 @@
    "venue": "Hearnes Center"
   },
   {
+   "_slug": "bottomless-mimosas-7b8dc1",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy bottomless mimosas at Günter Hans.",
+   "end": "2026-12-19T13:00:00-06:00",
+   "id": "7b8dc189b4ee6566",
+   "source": "baselocal",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Bottomless Mimosas",
+   "venue": "Günter Hans"
+  },
+  {
    "_slug": "bottomless-mimosas-at-gunter-hans-36a6d1",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#bottomless-mimosas"
@@ -1102,7 +1109,6 @@
    "description": "This free, informal weekly gathering offers a relaxed, welcoming space to explore a different topic each week and connect with neighbors and new friends through meaningful, fun conversation. Bring your drink of choice, whether it’s coffee, tea, or a smoothie. There’s no preparation needed, and you…",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "6d748a4e1c8b7762",
-   "imageUrl": "https://comoevent.com/img/gen/aa2377bfa286a5.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-19T11:00:00-06:00",
@@ -1202,7 +1208,6 @@
    "description": "The Abominable Snowman is coming to lizziandroccos TODAY! Join us for one last round of holiday photos before Christmas. Bring the whole family, including your furry friends, and help support Unchained Melodies Dog Rescue! 📅 Saturday, December 19 ⏰ 11 AM – 2 PM 📍 Lizzi & Rocco’s South (550 Green Mea",
    "end": "2026-12-19T13:00:00-06:00",
    "id": "c3a89a1234672424",
-   "imageUrl": "https://comoevent.com/img/gen/58593b3d1f1cd3.webp",
    "source": "instagram",
    "start": "2026-12-19T11:00:00-06:00",
    "title": "The Abominable Snowman is coming to lizziandroccos TODAY",
@@ -1217,7 +1222,6 @@
    "description": "The Abominable Snowman is making one last stop at lizziandroccos before Christmas! 🎄🐾 Bring the whole family (furry members included!) for a festive photo with the Abominable snowman and help support Unchained Melodies Dog Rescue! 📅 Saturday, December 19 ⏰ 11 AM – 2 PM 📍 Lizzi & Rocco’s South (550 G",
    "end": "2026-12-19T13:00:00-06:00",
    "id": "a25d81b68986babc",
-   "imageUrl": "https://comoevent.com/img/gen/55d4eaa1d91fa7.webp",
    "source": "instagram",
    "start": "2026-12-19T11:00:00-06:00",
    "title": "The Abominable Snowman is making one last stop",
@@ -1226,8 +1230,8 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#winter-wonderland",
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127"
+    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
+    "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
     "family"
@@ -1493,9 +1497,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
     "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
    ],
    "categories": [
     "arts",
@@ -1613,7 +1617,7 @@
    ],
    "category": "community",
    "id": "71d288ccc55261c3",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85NWJkMWViZTA0ZWQ5NGJhMDhlNWFlM2U5MWVjYTQ0YThmYTU1M2RmOThmNTU2NzAyNDM3NGViZmVlOGIyM2NjLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIwMg.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
    "source": "allevents",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Visit Santa & Reindeer"
@@ -1749,8 +1753,8 @@
    "_slug": "tea-vinyl-ae873d",
    "alsoOn": [
     "https://allevents.in/columbia/tea-and-vinyl/200031149695950",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
    ],
    "categories": [
     "music"
@@ -1781,13 +1785,10 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "alsoOn": [
-    "https://ragtagcinema.org/film/the-princess-bride/"
-   ],
    "categories": [
-    "arts"
+    "community"
    ],
-   "category": "arts",
+   "category": "community",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1926,8 +1927,7 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
    ],
    "categories": [
     "party"
@@ -2085,7 +2085,7 @@
    ],
    "category": "community",
    "id": "431230b3d4d82bce",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzA3NzEwNg.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9jNTlhNWViZDNlZWE1MGJlY2VlOWU2MGZiYTdiODNhZWIwMjdjZTc1MzdkYTRhZDNhNGU1YjFkYjIwZTFiOWNhLXJpbWctdzEyMDAtaDY1MS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzcwNzE4Mw.avif",
    "source": "allevents",
    "start": "2026-12-20T11:00:00-06:00",
    "title": "World Meditation Day",
@@ -2327,8 +2327,8 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://tockify.com/the.district.cid/detail/1573/1797793200000"
    ],
    "categories": [
@@ -2557,8 +2557,8 @@
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",

@@ -3258,11 +3258,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-01-19": [
-0,
-0,
-"2027-01-19"
-],
 "device advice and tech help drop-in|2027-01-22": [
 0,
 0,
@@ -3482,6 +3477,11 @@
 0,
 0,
 "2027-02-09"
+],
+"read harder challenge 2027 kickoff|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
 "read harder challenge check-in|2027-02-16": [
 0,
@@ -4287,6 +4287,13 @@
 "dive bar": {
 "name": "Dive Bar",
 "photos": [
+{
+"d": "2026-12-31",
+"l": "https://allevents.in/columbia/new-years-eve-karaoke-at-the-dive/100002007321035252",
+"s": "AllEvents (Facebook & more)",
+"t": "New Year's Eve Karaoke at the Dive",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNjc5YTc0YjIyMTgzZjIyYmI2NzcyZDliNWQ0NDEzZmEyZTMxYWQwOGQzNzA3YTk2NzEwYWRlZjQyMDk4NDYxOC1yaW1nLXcxMDgwLWgxMzUwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NzY4MTY3Mg.avif"
+},
 {
 "d": "2026-12-09",
 "l": "https://allevents.in/columbia/dennis-layne-dive-bar-steak-night-with-elza-goodlow/200030911006500",
@@ -13952,6 +13959,13 @@
 "social room north 8th street columbia mo usa": {
 "name": "The Social Room, North 8th Street, Columbia, MO, USA",
 "photos": [
+{
+"d": "2026-12-31",
+"l": "https://allevents.in/columbia/miami-vice-new-years-eve-2027/100002006470334784",
+"s": "AllEvents (Facebook & more)",
+"t": "MIAMI VICE: NEW YEARS EVE 2027",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9lMThlMzIwMTVhNjdmMWZmNDMzNGZlOTk2MzI0NDgwMzY2YTljN2VkM2UyMzNmZWRlZmFmZmM1MjIxMTRmN2Y3LXJpbWctdzkwNC1oMTM3Mi1kY2Y4ZThjOC1nbWlyLmpwZz92PTE3OTc2ODE2NjQ.avif"
+},
 {
 "d": "2026-10-31",
 "l": "https://allevents.in/columbia/ghouls-night-out-vip/100002003991267828",
