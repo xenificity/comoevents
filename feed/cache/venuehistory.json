@@ -2396,6 +2396,13 @@
 "name": "City of Refuge",
 "photos": [
 {
+"d": "2026-12-20",
+"l": "https://baselocal.com/mo/columbia/events/#holiday-fruit-entremets",
+"s": "Base Local",
+"t": "Holiday Fruit Entremets",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iZTU2MDVkZGNiNzExM2Q5NmI1MDVmNWEzMmJiNjRiOWY2ODA4Yjk2ZmJhYjI1YWEzMzE2Y2I1ZDZlMmZkODY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGM4ZDgtZ21pcj92PTE3OTQ5NDQ0MTc.avif"
+},
+{
 "d": "2026-12-05",
 "l": "https://baselocal.com/mo/columbia/events/#4th-annual-holiday-market-presented-by-missouri-business-referrals",
 "s": "Base Local",
@@ -3251,6 +3258,11 @@
 0,
 "2027-02-06"
 ],
+"device advice and tech help drop-in|2027-01-19": [
+0,
+0,
+"2027-01-19"
+],
 "device advice and tech help drop-in|2027-01-22": [
 0,
 0,
@@ -3470,11 +3482,6 @@
 0,
 0,
 "2027-02-09"
-],
-"read harder challenge 2027 kickoff|2027-01-19": [
-0,
-0,
-"2027-01-19"
 ],
 "read harder challenge check-in|2027-02-16": [
 0,
@@ -7906,6 +7913,13 @@
 "s": "The District",
 "t": "Sunday Service",
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f2afd18e028db9707114/scaled_1152.jpg"
+},
+{
+"d": "2026-12-19",
+"l": "https://tockify.com/the.district.cid/detail/1501/1797728400000",
+"s": "The District",
+"t": "Tea & Vinyl",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg"
 }
 ],
 "prices": {}
@@ -16457,6 +16471,19 @@
 "s": "The District",
 "t": "Color Me Merry",
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb637649b9323bd23c20e9/scaled_1152.jpg"
+}
+],
+"prices": {}
+},
+"womens center": {
+"name": "Women's Center",
+"photos": [
+{
+"d": "2027-01-28",
+"l": "https://engage.missouri.edu/rsvp?id=454490",
+"s": "MU Engage · student organizations",
+"t": "Showcase Your Involvement: Drop-In & Level Up",
+"u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2512975_Showcase_75d504f8-09f3-48b1-acd7-6f977ccf4dd2_1218142422.jpeg"
 }
 ],
 "prices": {}

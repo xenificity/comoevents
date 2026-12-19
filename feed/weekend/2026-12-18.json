@@ -748,6 +748,19 @@
    "venue": "The Tokyo Club"
   },
   {
+   "_slug": "preston-ary-band-fdc0bd",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Preston Ary Band performs with Lesley Lyons Band and The Stardust Cowboys at Rose Music Hall.",
+   "id": "fdc0bd7cd81fb219",
+   "source": "baselocal",
+   "start": "2026-12-18T19:30:00-06:00",
+   "title": "Preston Ary Band",
+   "venue": "Rose Music Hall"
+  },
+  {
    "_slug": "friday-night-at-the-social-room-ba8942",
    "categories": [
     "nightlife"
@@ -897,6 +910,9 @@
   },
   {
    "_slug": "holiday-shopping-485850",
+   "alsoOn": [
+    "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
+   ],
    "categories": [
     "food"
    ],
@@ -904,7 +920,7 @@
    "description": "Browse locally grown and handcrafted lavender gifts at the Columbia Farmers Market. The selection includes soaps, aromatherapy products, tea blends, culinary lavender, bath and body items, linen spray, lavender sugar, jellies, sachets, warming pillows, and more. These products are made with lavende…",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "4858501f3f8e5444",
-   "imageUrl": "https://comoevent.com/img/gen/2ed2e4d532eddb.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
    "source": "baselocal",
    "start": "2026-12-19T09:00:00-06:00",
    "title": "Holiday Shopping",
@@ -913,9 +929,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -952,6 +968,9 @@
   },
   {
    "_slug": "holiday-shopping-at-ladybird-85cfa3",
+   "alsoOn": [
+    "https://allevents.in/columbia/holiday-shopping-at-ladybird/200031129826351"
+   ],
    "categories": [
     "family"
    ],
@@ -959,7 +978,7 @@
    "description": "Stop by Ladybird for holiday shopping and browse new items, including handmade jewelry, paint-your-own plaster pieces, crafting kits for kids and adults, affordable vintage and secondhand clothing, accessories, and gifts.",
    "end": "2026-12-19T18:00:00-06:00",
    "id": "85cfa3503ae39834",
-   "imageUrl": "https://comoevent.com/img/gen/a08e6a5ceadbcc.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lMGIwNjU3MzI4MjM4Y2MxYWVkYjQ0Zjc3MmM0YzUzYWEyMTM0YWM0MTYyZDk1ZWQxNWUzNWVmNmNlMTY4YjYxLXJpbWctdzEyMDAtaDE2MDAtZGMwODA4MDgtZ21pcj92PTE3OTU2MDc3NTA.avif",
    "source": "baselocal",
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Holiday Shopping at Ladybird!"
@@ -1006,8 +1025,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
    ],
    "categories": [
     "family"
@@ -1026,7 +1045,8 @@
   {
    "_slug": "deep-stretch-yoga-w-luna-98c4ed",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna"
+    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna",
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210"
    ],
    "categories": [
     "community"
@@ -1172,6 +1192,21 @@
    "source": "macaronikid",
    "start": "2026-12-19T11:00:00-06:00",
    "title": "The Abominable Snowman Photos at Lizzi & Rocco's Benefiting Unchained Melodies Dog Rescue"
+  },
+  {
+   "_slug": "the-abominable-snowman-is-coming-to-lizziandroccos-today-c3a89a",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "The Abominable Snowman is coming to lizziandroccos TODAY! Join us for one last round of holiday photos before Christmas. Bring the whole family, including your furry friends, and help support Unchained Melodies Dog Rescue! 📅 Saturday, December 19 ⏰ 11 AM – 2 PM 📍 Lizzi & Rocco’s South (550 Green Mea",
+   "end": "2026-12-19T13:00:00-06:00",
+   "id": "c3a89a1234672424",
+   "imageUrl": "https://comoevent.com/img/gen/58593b3d1f1cd3.webp",
+   "source": "instagram",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "The Abominable Snowman is coming to lizziandroccos TODAY",
+   "venue": "Lizzi & Rocco’s South (550 Green Meadows Rd.)"
   },
   {
    "_slug": "the-abominable-snowman-is-making-one-last-stop-a25d81",
@@ -1459,8 +1494,8 @@
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
-    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
    ],
    "categories": [
     "arts",
@@ -1651,19 +1686,6 @@
    "venue": "Logboat Brewing Company"
   },
   {
-   "_slug": "congregational-devotional-music-in-downtown-columbia-9abfd0",
-   "categories": [
-    "religious",
-    "community"
-   ],
-   "category": "community",
-   "id": "9abfd01a57360d54",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8yODZlNDY4NGViNGQzMGI1YTliYzYzNzFjYzRmOWJmZTY1MmI5OWE0ZTU5YTZiNjE3ZWM2ZThjOGIyMTQxMzJhLXJpbWctdzc0Mi1oOTYwLWRjNDgwODA4LWdtaXI_dj0xNzk3Mzk4Mzgw.avif",
-   "source": "allevents",
-   "start": "2026-12-19T17:30:00-06:00",
-   "title": "Congregational Devotional Music in Downtown Columbia"
-  },
-  {
    "_slug": "ecstatic-dance-h3l1x-597506",
    "categories": [
     "arts"
@@ -1706,6 +1728,9 @@
   },
   {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-fd06e4",
+   "alsoOn": [
+    "https://allevents.in/columbia/single-awareness-dinner-columbia-foodies-new-friends/100001990430837215"
+   ],
    "categories": [
     "food"
    ],
@@ -1721,10 +1746,11 @@
    "venue": "Restaurant of the Week"
   },
   {
-   "_slug": "tea-vinyl-e607cf",
+   "_slug": "tea-vinyl-ae873d",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
+    "https://allevents.in/columbia/tea-and-vinyl/200031149695950",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
@@ -1732,12 +1758,12 @@
    "category": "music",
    "description": "Come get cozy with us at Tea & Vinyl, Ladybird's listening lounge. Each gathering will feature a different guest curator who will choose an album for us to listen to in its entirety. After that, we'll open up the turntable to everyone. Bring a record you'd love to share or just come discover some ne",
    "end": "2026-12-19T21:00:00-06:00",
-   "id": "e607cfc53ce815b8",
+   "id": "ae873d337e9f3412",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-19T19:00:00-06:00",
    "title": "Tea & Vinyl",
-   "venue": "Ladybird Trading Co."
+   "venue": "Ladybird"
   },
   {
    "_slug": "the-lion-in-winter-355511",
@@ -1865,8 +1891,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1900,8 +1926,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
    ],
    "categories": [
     "party"
@@ -2036,6 +2062,9 @@
   },
   {
    "_slug": "holiday-fruit-entremets-406f32",
+   "alsoOn": [
+    "https://allevents.in/columbia/holiday-fruit-entremets/200031066492717"
+   ],
    "categories": [
     "community"
    ],
@@ -2043,7 +2072,7 @@
    "description": "Discover individual fruit mousse entremets featuring layers of flavors and textures, inspired by French pastry chef Cedric Grolet. Tidbits & Sweets will offer a variety of flavors at select holiday-season pop-ups, including lemon blueberry, lemon curd, blueberry, mango chili, raspberry, espresso, h…",
    "end": "2026-12-20T13:00:00-06:00",
    "id": "406f328a44c03c1d",
-   "imageUrl": "https://comoevent.com/img/gen/d51b4616cbf75d.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iZTU2MDVkZGNiNzExM2Q5NmI1MDVmNWEzMmJiNjRiOWY2ODA4Yjk2ZmJhYjI1YWEzMzE2Y2I1ZDZlMmZkODY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGM4ZDgtZ21pcj92PTE3OTQ5NDQ0MTc.avif",
    "source": "baselocal",
    "start": "2026-12-20T11:00:00-06:00",
    "title": "Holiday Fruit Entremets",
@@ -2078,7 +2107,8 @@
   {
    "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-coffee-club-foodies-new-friends"
+    "https://baselocal.com/mo/columbia/events/#columbia-coffee-club-foodies-new-friends",
+    "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371"
    ],
    "categories": [
     "food"
@@ -2164,8 +2194,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -2297,9 +2327,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
+    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville"
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
    ],
    "categories": [
     "music"
@@ -2349,6 +2379,9 @@
   },
   {
    "_slug": "sunday-bingo-d69e76",
+   "alsoOn": [
+    "https://allevents.in/columbia/bingo-every-sunday-funday/100002007329020135"
+   ],
    "categories": [
     "community"
    ],
@@ -2458,6 +2491,9 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
+   "alsoOn": [
+    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+   ],
    "categories": [
     "community"
    ],
@@ -2520,9 +2556,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
    ],
    "categories": [
     "sports",
@@ -2589,8 +2625,8 @@
   {
    "_slug": "candlelight-christmas-carols-on-strings-5a3166",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings",
-    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626"
+    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626",
+    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings"
    ],
    "categories": [
     "music"
