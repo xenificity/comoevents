@@ -3186,11 +3186,6 @@
 0,
 "2027-02-11"
 ],
-"american red cross blood drive|2027-01-19": [
-0,
-0,
-"2027-01-19"
-],
 "android basics|2027-01-27": [
 0,
 0,
@@ -3220,6 +3215,11 @@
 0,
 0,
 "2027-02-15"
+],
+"black history month preschool story time|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ],
 "blues in concert|2027-02-15": [
 0,
@@ -3251,11 +3251,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-01-19": [
-0,
-0,
-"2027-01-19"
-],
 "device advice and tech help drop-in|2027-01-22": [
 0,
 0,
@@ -3285,6 +3280,11 @@
 0,
 0,
 "2027-02-12"
+],
+"device advice and tech help drop-in|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ],
 "discovery time|2027-01-26": [
 0,
@@ -3321,15 +3321,15 @@
 0,
 "2027-02-11"
 ],
-"drop-in genealogy help|2027-01-19": [
-0,
-0,
-"2027-01-19"
-],
 "drop-in genealogy help|2027-02-02": [
 0,
 0,
 "2027-02-02"
+],
+"drop-in genealogy help|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ],
 "easy english café|2027-01-21": [
 0,
@@ -3461,11 +3461,6 @@
 0,
 "2027-01-20"
 ],
-"preschool story time|2027-01-19": [
-0,
-0,
-"2027-01-19"
-],
 "preschool story time|2027-02-02": [
 0,
 0,
@@ -3480,6 +3475,11 @@
 0,
 0,
 "2027-01-19"
+],
+"read harder challenge check-in|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ],
 "reading to rover|2027-02-08": [
 0,
@@ -3731,6 +3731,41 @@
 "name": "Cooper's Landing",
 "photos": [
 {
+"d": "2027-01-24",
+"l": "https://cooperslandingmo.com/event2022/bumblebee-3/",
+"s": "Cooper's Landing",
+"t": "Bumblebee",
+"u": "https://cooperslandingmo.com/wp-content/uploads/2025/08/BumbleBee-83-scaled.jpg"
+},
+{
+"d": "2027-01-23",
+"l": "https://cooperslandingmo.com/event2022/trail-boss-bbq-14/",
+"s": "Cooper's Landing",
+"t": "Trail Boss BBQ",
+"u": "https://cooperslandingmo.com/wp-content/uploads/2024/11/Trail-Boss-BBQ.jpg"
+},
+{
+"d": "2027-01-15",
+"l": "https://cooperslandingmo.com/event2022/ty-toomsen-his-twang-city-smokers-2/",
+"s": "Cooper's Landing",
+"t": "Ty Toomsen & His Twang City Smokers",
+"u": "https://cooperslandingmo.com/wp-content/uploads/2025/05/ty-toomsen.jpg"
+},
+{
+"d": "2027-01-10",
+"l": "https://cooperslandingmo.com/event2022/nightbloom-2/",
+"s": "Cooper's Landing",
+"t": "Nightbloom",
+"u": "https://cooperslandingmo.com/wp-content/uploads/2026/10/798274647_10216527438975607_1926078804090218337_n.jpg"
+},
+{
+"d": "2027-01-09",
+"l": "https://cooperslandingmo.com/event2022/luna-hawk-trio-6/",
+"s": "Cooper's Landing",
+"t": "Luna Hawk Trio",
+"u": "https://cooperslandingmo.com/wp-content/uploads/2026/07/att.z4UF0hHVimEFyKGkjyDPOJncN_w7GMjsy3xVOqtlt1A-1.jpg"
+},
+{
 "d": "2026-12-05",
 "l": "https://cooperslandingmo.com/event2022/joe-lewis-band-3/",
 "s": "Cooper's Landing",
@@ -3862,41 +3897,6 @@
 "s": "Cooper's Landing",
 "t": "Sarah and Mark",
 "u": "https://cooperslandingmo.com/wp-content/uploads/2021/09/Sarah-and-Mark.jpg"
-},
-{
-"d": "2026-11-03",
-"l": "https://cooperslandingmo.com/event2022/lillys-cantina-33/",
-"s": "Cooper's Landing",
-"t": "Lilly’s Cantina",
-"u": "https://cooperslandingmo.com/wp-content/uploads/2024/09/292322620_438856154913341_3617524217107407630_n.jpg"
-},
-{
-"d": "2026-11-03",
-"l": "https://cooperslandingmo.com/event2022/trivia-night-with-lets-get-trivial-10/2026-11-03/",
-"s": "Cooper's Landing",
-"t": "Trivia Night with Let’s Get Trivial",
-"u": "https://cooperslandingmo.com/wp-content/uploads/2025/08/IMG_1517.jpeg"
-},
-{
-"d": "2026-11-01",
-"l": "https://cooperslandingmo.com/event2022/zydecos-cajun-kitchen-16/",
-"s": "Cooper's Landing",
-"t": "Zydeco’s Cajun Kitchen",
-"u": "https://cooperslandingmo.com/wp-content/uploads/2024/11/Zydeco-Cajun-Kitchen-food-truck-shrimp-po-boy.jpg"
-},
-{
-"d": "2026-11-01",
-"l": "https://cooperslandingmo.com/event2022/the-barroom-billies-3/",
-"s": "Cooper's Landing",
-"t": "The Barroom Billies",
-"u": "https://cooperslandingmo.com/wp-content/uploads/2026/02/BB-Light.jpg"
-},
-{
-"d": "2026-10-31",
-"l": "https://cooperslandingmo.com/event2022/cancelled-due-to-heat-the-diddy-wah-daddies/",
-"s": "Cooper's Landing",
-"t": "The Diddy Wah Daddies",
-"u": "https://cooperslandingmo.com/wp-content/uploads/2025/05/diddy-wah.jpg"
 }
 ],
 "prices": {}
@@ -4555,6 +4555,11 @@
 0,
 0,
 "2027-02-09"
+],
+"\"the as yet unnamed comedy show\" at eastside tavern|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ],
 "as yet unnamed comedy show (free open mic)|2026-11-17": [
 0.0,
@@ -11398,6 +11403,11 @@
 0.0,
 0.0,
 "2027-02-02"
+],
+"bookmobile stop at sturgeon|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ]
 }
 },
@@ -11498,6 +11508,27 @@
 "ragtag cinema": {
 "name": "Ragtag Cinema",
 "photos": [
+{
+"d": "2027-01-28",
+"l": "https://ragtagcinema.org/film/the-dark-knight/",
+"s": "Ragtag Cinema",
+"t": "The Dark Knight",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YzQwN2FlMjQ5MDViYWViZjJjZWJhZGVjMGUyMmIzM2NmZWEzNzUzNTIyM2FiOWQxZTczMDA5NzcxOWUzNzk5LXJpbWctdzEyMDAtaDY3NS1kYzI4MTgyOC1nbWlyP3Y9MTc5NzY2NjY3OA.avif"
+},
+{
+"d": "2027-01-19",
+"l": "https://ragtagcinema.org/film/the-truman-show/",
+"s": "Ragtag Cinema",
+"t": "The Truman Show",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZDFjZWNlOWRjMTc5NDc4MmM1NTgyM2M2MDE4Y2M0ZWMwZGI2M2UyZjBjMmYzNTFhYTcxY2QwNjJmZjkxNWQzNS1yaW1nLXcxMjAwLWg2NzUtZGNjODg4ODgtZ21pcj92PTE3OTc2NjY2NTQ.avif"
+},
+{
+"d": "2027-01-09",
+"l": "https://ragtagcinema.org/film/song-of-the-sea/",
+"s": "Ragtag Cinema",
+"t": "Song of the Sea",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9jYTRlYzYwNWZkMTlhOGY4NDZhZjYxMzQ0YzBiYzViYzlmYzc5MjJiMWM3ZTcwMTU0Y2U0ODk0MGRmNjE4ZDlhLXJpbWctdzEyMDAtaDY3NS1kYzI4Njg5OC1nbWlyP3Y9MTc5NzY2NzcyNQ.avif"
+},
 {
 "d": "2026-12-19",
 "l": "https://ragtagcinema.org/film/the-princess-bride/",

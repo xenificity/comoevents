@@ -154,18 +154,14 @@
   },
   {
    "_slug": "cookie-decorating-for-adults-of-all-abilities-f91a4b",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#cookie-decorating-for-adults-of-all-abilities"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Join us for a cookie creation celebration! We’ll provide the icing, toppings and cookies. All you need to bring is your appetite for fun! This program is designed for adults with disabilities. Adults and a caregiver.",
+   "description": "Adults with disabilities and a caregiver can take part in a cookie-decorating program. Cookies, icing, and toppings are provided.",
    "end": "2026-12-18T10:45:00-06:00",
    "id": "f91a4b6f52c234fa",
-   "price": "Free",
-   "source": "dbrl",
+   "source": "baselocal",
    "start": "2026-12-18T10:00:00-06:00",
    "title": "Cookie Decorating for Adults of All Abilities",
    "venue": "Columbia Public Library"
@@ -329,7 +325,6 @@
    "category": "music",
    "end": "2026-12-18T20:00:00-06:00",
    "id": "40c7fc942005b374",
-   "imageUrl": "https://comoevent.com/img/gen/8d2aa3cf53bd2a.webp",
    "source": "divebar",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Anthony Wilkerson",
@@ -372,7 +367,6 @@
    "category": "community",
    "end": "2026-12-18T19:00:00-06:00",
    "id": "060ad5ba68362576",
-   "imageUrl": "https://comoevent.com/img/gen/609f0c5a5500a4.webp",
    "source": "jabberwocky",
    "start": "2026-12-18T17:00:00-06:00",
    "title": "Zumba/Remi",
@@ -430,7 +424,6 @@
    "description": "Enjoy a music-filled take on bingo featuring songs from indie, alternative, new wave, disco, cult classics, and cheesy throwbacks. Listen for each track and find it on your bingo card. Rotating musical themes, singalongs, and prizes add to the fun. Come with friends or meet new people. Admission is…",
    "end": "2026-12-18T21:00:00-06:00",
    "id": "b4cdb5b7986975b2",
-   "imageUrl": "https://comoevent.com/img/gen/aa117d3b08949d.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-18T18:00:00-06:00",
@@ -486,6 +479,20 @@
    "start": "2026-12-18T18:00:00-06:00",
    "title": "Dave & Max at The Tasting Room",
    "venue": "The Tasting Room"
+  },
+  {
+   "_slug": "friday-night-commander-fa8b63",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "A lively casual night of Magic with more players and prizes, including weekly door prizes. Players of all skill levels are welcome, with pods suited to different experience levels. Pick 2 Draft pick-ups and rotating Commander variants are also featured throughout the month.",
+   "end": "2026-12-18T21:00:00-06:00",
+   "id": "fa8b636070f39d06",
+   "source": "baselocal",
+   "start": "2026-12-18T18:00:00-06:00",
+   "title": "Friday Night Commander",
+   "venue": "Hexagon Alley"
   },
   {
    "_slug": "friday-night-commander-at-hexagon-alley-c4ead2",
@@ -657,22 +664,18 @@
   },
   {
    "_slug": "mmtd-contra-dance-bac03c",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mmtd-contra-dance"
-   ],
    "categories": [
-    "arts",
-    "music"
+    "music",
+    "arts"
    ],
-   "category": "arts",
-   "description": "https://www.facebook.com/share/1AJQyENEpn/",
+   "category": "music",
+   "description": "Enjoy an evening of contra dancing with live music from Old Jeff City and the Shortleaf Band, with Heidi Stallman calling the dances. Beginners are welcome, and a lesson or refresher is offered before the dancing begins. Admission is $10, $5 for listeners and guests ages 18 to 25, and free for ages…",
    "end": "2026-12-18T22:00:00-06:00",
    "id": "bac03ce6a46abc96",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb4f2649b9323bd2633506/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-18T19:00:00-06:00",
    "title": "MMTD Contra Dance",
-   "venue": "The First Christian Church of Columbia"
+   "venue": "First Christian Church-Disciples of Christ"
   },
   {
    "_slug": "merry-ol-missouri-c6171b",
@@ -706,7 +709,6 @@
    "category": "arts",
    "description": "Enjoy a festive screening of The Santa Clause, with a ticket that includes three hours in the cat room and bottomless popcorn.",
    "id": "5c01ce31a258f863",
-   "imageUrl": "https://comoevent.com/img/gen/fb037ccaf33992.webp",
    "source": "baselocal",
    "start": "2026-12-18T19:00:00-06:00",
    "title": "Movie Night ft. The Santa Clause",
@@ -729,7 +731,6 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#larry-greene"
    ],
    "categories": [
@@ -769,7 +770,6 @@
    "category": "music",
    "end": "2026-12-18T23:00:00-06:00",
    "id": "5a74e7574f60f8c3",
-   "imageUrl": "https://comoevent.com/img/gen/f19dc7e9a76b16.webp",
    "source": "divebar",
    "start": "2026-12-18T20:00:00-06:00",
    "title": "Jeff & Noah Collective",
@@ -793,15 +793,13 @@
   {
    "_slug": "preston-ary-band-f435a6",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#preston-ary-band",
-    "https://tockify.com/the.district.cid/detail/1564/1797642000000"
+    "https://baselocal.com/mo/columbia/events/#preston-ary-band"
    ],
    "categories": [
     "music"
    ],
    "category": "music",
    "description": "with Lesley Lyons Band and The Stardust Cowboys",
-   "end": "2026-12-18T23:30:00-06:00",
    "id": "f435a60ef1494412",
    "imageUrl": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/008c13ff-c45e-4f3c-add4-7c93ce265499_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "source": "bluenote",
@@ -915,9 +913,9 @@
   {
    "_slug": "saturday-market-winter-28dde5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
     "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
+    "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5/"
    ],
    "categories": [
     "food",
@@ -1008,8 +1006,8 @@
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
    "alsoOn": [
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817",
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a"
+    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
+    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
    ],
    "categories": [
     "family"
@@ -1460,9 +1458,9 @@
   {
    "_slug": "merry-ol-missouri-cca174",
    "alsoOn": [
-    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
+    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/",
     "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html",
-    "https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-3/"
+    "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026"
    ],
    "categories": [
     "arts",
@@ -1621,8 +1619,8 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop",
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410"
+    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
+    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
    ],
    "categories": [
     "community"
@@ -1725,8 +1723,8 @@
   {
    "_slug": "tea-vinyl-e607cf",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
    ],
    "categories": [
     "music"
@@ -1902,8 +1900,8 @@
   {
    "_slug": "christmas-party-with-santa-a4d66c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa",
-    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721"
+    "https://columbiamo.macaronikid.com/events/6afac1d326cb6a2acde5d721",
+    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
    ],
    "categories": [
     "party"
@@ -1999,19 +1997,6 @@
    "source": "allevents",
    "start": "2026-12-20T10:00:00-06:00",
    "title": "FWCCOMO Christmas Play"
-  },
-  {
-   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
-   "categories": [
-    "sports"
-   ],
-   "category": "sports",
-   "id": "8e1dda2b765815f9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
-   "source": "allevents",
-   "start": "2026-12-20T10:00:00-06:00",
-   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
-   "venue": "Fairview Park, Columbia, Missouri"
   },
   {
    "_slug": "sunday-service-9e6049",
@@ -2179,8 +2164,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2535,9 +2520,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
@@ -2654,7 +2639,7 @@
   }
  ],
  "friday": "2026-12-18",
- "modified": "2026-12-18",
+ "modified": "2026-12-19",
  "picks": [
   "311a76c16eedddad",
   "6957ca75c1065308",
