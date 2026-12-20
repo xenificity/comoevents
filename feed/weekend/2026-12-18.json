@@ -645,9 +645,6 @@
   },
   {
    "_slug": "columbia-social-club-monthly-foodies-new-friends-8e32e9",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-social-club-monthly-foodies-new-friends"
-   ],
    "categories": [
     "food"
    ],
@@ -730,9 +727,6 @@
   },
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-larry-greene-returns-97f439",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#larry-greene"
-   ],
    "categories": [
     "arts"
    ],
@@ -855,21 +849,6 @@
    "venue": "Joe Machens Nissan"
   },
   {
-   "_slug": "visual-studies-faculty-showcase-6e2389",
-   "allDay": true,
-   "categories": [
-    "campus"
-   ],
-   "category": "campus",
-   "end": "2027-02-11T00:00:00-06:00",
-   "id": "6e2389f2d75dec14",
-   "imageUrl": "https://calendar.missouri.edu/live/image/gid/37/width/1600/src_region/0,0,720,542/1264_PXL_20241104_215713625_1.jpg",
-   "source": "mizzou",
-   "start": "2026-12-19T00:00:00-06:00",
-   "title": "Visual Studies Faculty Showcase",
-   "venue": "Fine Arts Building"
-  },
-  {
    "_slug": "pancake-breakfst-8977ca",
    "categories": [
     "food"
@@ -898,8 +877,8 @@
   {
    "_slug": "columbia-farmers-market-winter-season-28dde5",
    "alsoOn": [
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html",
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season"
+    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
+    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
    ],
    "categories": [
     "food",
@@ -930,9 +909,6 @@
   },
   {
    "_slug": "holiday-shopping-485850",
-   "alsoOn": [
-    "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
-   ],
    "categories": [
     "food"
    ],
@@ -940,7 +916,6 @@
    "description": "Browse locally grown and handcrafted lavender gifts at the Columbia Farmers Market. The selection includes soaps, aromatherapy products, tea blends, culinary lavender, bath and body items, linen spray, lavender sugar, jellies, sachets, warming pillows, and more. These products are made with lavende…",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "4858501f3f8e5444",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
    "source": "baselocal",
    "start": "2026-12-19T09:00:00-06:00",
    "title": "Holiday Shopping",
@@ -959,6 +934,25 @@
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Gentle Yoga with Rebecca Peters Wellness",
    "venue": "Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "holiday-shopping-300992",
+   "alsoOn": [
+    "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
+   ],
+   "categories": [
+    "family",
+    "food"
+   ],
+   "category": "family",
+   "description": "Stop by Ladybird for holiday shopping and browse new items, including handmade jewelry, paint-your-own plaster pieces, crafting kits for kids and adults, affordable vintage and secondhand clothing, accessories, and gifts.",
+   "end": "2026-12-19T18:00:00-06:00",
+   "id": "3009921d7d58bd7e",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
+   "source": "baselocal",
+   "start": "2026-12-19T10:00:00-06:00",
+   "title": "Holiday Shopping",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "holiday-shopping-at-ladybird-85cfa3",
@@ -1017,10 +1011,6 @@
   },
   {
    "_slug": "milk-cookies-with-santa-ee9c90",
-   "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b10bba6ceb9cac8662e010a",
-    "https://allevents.in/columbia/milk-and-cookies-with-santa-at-joe-machens-toyota/200031191653817"
-   ],
    "categories": [
     "family"
    ],
@@ -1028,7 +1018,6 @@
    "description": "Enjoy free family fun with cookies and an opportunity to meet Santa at Joe Machens Toyota.",
    "end": "2026-12-19T15:00:00-06:00",
    "id": "ee9c9090161573d9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xYWFiOTVhZjc2MDU1NjYzODQwY2FhOTBkYjZiZDQ2ZjU4NzRlNGNjNWE5ZjQxYzQ2ZGU4ODQyM2M2MWJiMTVkLXJpbWctdzExNDUtaDEzNzQtZGNmOGY4ZjgtZ21pcj92PTE3OTYyMDgwNzc.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-19T10:00:00-06:00",
@@ -1052,6 +1041,19 @@
    "source": "district",
    "start": "2026-12-19T10:30:00-06:00",
    "title": "Deep Stretch Yoga w/Luna"
+  },
+  {
+   "_slug": "deep-stretch-yoga-with-luna-e705b4",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Explore each pose at a thoughtful pace, with time to consider alignment, mental habits, and emotional responses. This practice offers deep physical effects and an opportunity for meaningful changes in the psyche. All levels of yoga experience are welcome, with variations offered and encouraged. Aft…",
+   "end": "2026-12-19T13:30:00-06:00",
+   "id": "e705b42f4892cf9c",
+   "source": "baselocal",
+   "start": "2026-12-19T10:30:00-06:00",
+   "title": "Deep Stretch Yoga with Luna"
   },
   {
    "_slug": "trulaske-fall-2026-commencement-56fdbb",
@@ -1101,6 +1103,19 @@
    "venue": "Günter Hans"
   },
   {
+   "_slug": "christmas-party-with-santa-d87cfe",
+   "categories": [
+    "party"
+   ],
+   "category": "party",
+   "description": "Celebrate Christmas with LEGO fun and Santa at a festive party. More information will be shared later.",
+   "id": "d87cfeef72a8567f",
+   "source": "baselocal",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Christmas Party with Santa!",
+   "venue": "Bricks & Minifigs Columbia"
+  },
+  {
    "_slug": "coffee-conversation-a-weekly-chat-6d748a",
    "categories": [
     "food"
@@ -1125,7 +1140,6 @@
    "description": "Stop by the Forum location for lunch from The Spot Smashburger.",
    "end": "2026-12-19T14:00:00-06:00",
    "id": "da557685377dfe8a",
-   "imageUrl": "https://comoevent.com/img/gen/85b27d9ca29203.webp",
    "source": "baselocal",
    "start": "2026-12-19T11:00:00-06:00",
    "title": "EVENT: The Spot Smashburger",
@@ -1133,20 +1147,30 @@
   },
   {
    "_slug": "k-k-co-community-giving-day-a9bc64",
-   "alsoOn": [
-    "https://allevents.in/columbia/kandk-co-community-giving-day-holiday-shopping-and-giving-back-in-columbia-mo/200031088204557"
-   ],
    "categories": [
     "family"
    ],
    "category": "family",
    "description": "K&K Co. is hosting a community giving day in support of Mary Lee Johnston Community Learning Center and its work with children and families. Visitors can shop K&K Co. products and explore in-store experiences. K&K Co. will donate 15% of sales generated during the day to the center, supporting its c…",
    "id": "a9bc6494c7335221",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zNDk2M2IyZDJiMmYwYjkxODMzYmQ5OWM4MDM4MDkxZDk0MTU2M2U2MzAzMTJhZGMzM2JkYjFhZWZiOTAyMGY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTUxODI1OTc.avif",
    "source": "baselocal",
    "start": "2026-12-19T11:00:00-06:00",
    "title": "K&K Co. Community Giving Day",
    "venue": "The Workshop by K&K Co."
+  },
+  {
+   "_slug": "kids-club-saturdays-31033d",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Kids in kindergarten through eighth grade can learn new games from counselors or enjoy familiar favorites with friends. Magic: The Gathering, Dungeons and Dragons, and Warhammer are taught on a rotating schedule, and no experience is needed. Lunch is provided. The cost is $45 per day.",
+   "end": "2026-12-19T14:00:00-06:00",
+   "id": "31033d0fb200231b",
+   "source": "baselocal",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Kids Club Saturdays",
+   "venue": "Hexagon Alley"
   },
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-231507",
@@ -1169,8 +1193,7 @@
   {
    "_slug": "pet-photos-with-the-abominable-snowman-lizzi-roccos-b68655",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos",
-    "https://allevents.in/columbia/the-abominable-snowman-photos-at-lizzi-and-roccos-benefiting-unchained-melodies-dog-rescue/200031158723559"
+    "https://baselocal.com/mo/columbia/events/#the-abominable-snowman-photos"
    ],
    "categories": [
     "family"
@@ -1230,7 +1253,6 @@
   {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
-    "https://allevents.in/columbia/2026-powerhouse-winter-wonderland/200031024769127",
     "https://baselocal.com/mo/columbia/events/#winter-wonderland"
    ],
    "categories": [
@@ -1240,7 +1262,6 @@
    "description": "Join Powerhouse for it’s Winter Wonderland, a festive community celebration Saturday, December 19, 2026 11:00 AM to 4:00 PM 601 Business Loop 70W (East Side Entrance) Columbia, MO This family-friendly event will feature local vendors, nonprofit & community resource agencies, children’s activities, S",
    "end": "2026-12-19T16:00:00-06:00",
    "id": "8d58220e4141b858",
-   "imageUrl": "https://comoevent.com/img/gen/c92438625cb2c9.webp",
    "price": "Free",
    "source": "visitcolumbia",
    "start": "2026-12-19T11:00:00-06:00",
@@ -1285,7 +1306,6 @@
    "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
    "end": "2026-12-19T15:00:00-06:00",
    "id": "e9866cbb229ca0b1",
-   "imageUrl": "https://comoevent.com/img/gen/b8bee4f91807ca.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-19T12:00:00-06:00",
@@ -1344,7 +1364,6 @@
    "description": "@ Get a taste of some Munch with a Punch! Serving a variety of food including sandwiches, tacos and more. The Munch Box keeps their menu and their food nice and fresh! Come see what all the munch is about!",
    "end": "2026-12-19T18:00:00-06:00",
    "id": "70b5300a42e55660",
-   "imageUrl": "https://comoevent.com/img/gen/9f71f037561dce.webp",
    "source": "cooperslanding",
    "start": "2026-12-19T12:00:00-06:00",
    "title": "The Munchbox",
@@ -1367,9 +1386,6 @@
   },
   {
    "_slug": "tarot-readings-88845f",
-   "alsoOn": [
-    "https://allevents.in/columbia/30-min-tarot-readings-w-onyx/200031170348304"
-   ],
    "categories": [
     "community"
    ],
@@ -1377,7 +1393,6 @@
    "description": "Onyx offers 30-minute, three-card tarot readings for reflection on a topic. You can ask a question, name a topic, or request a general reading. Readings offer guidance in many areas, excluding health questions. The cost is $30, with cash and Cash App accepted. Call to book an appointment, and walk-…",
    "end": "2026-12-19T18:00:00-06:00",
    "id": "88845f9392cd6dc8",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy82ZDE3YWYwMTJiZjExNWMxMDA3ZjcyMDQwNjEzNDQ2ODNiMDQ1YjhkYmVkMjg4MDQwYzgwYTM5MzI1OThmMzEyLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk1OTkxNTg0.avif",
    "source": "baselocal",
    "start": "2026-12-19T12:30:00-06:00",
    "title": "Tarot Readings",
@@ -1478,9 +1493,6 @@
   },
   {
    "_slug": "crafternoon-9aff57",
-   "alsoOn": [
-    "https://allevents.in/columbia/crafternoon/200031129828815"
-   ],
    "categories": [
     "arts"
    ],
@@ -1488,7 +1500,7 @@
    "description": "Spend an afternoon crafting at Ladybird. Bring a project you’re already working on, browse free craft supplies, or choose from drop-in activities such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are available to make on-site or take home. Button…",
    "end": "2026-12-19T19:00:00-06:00",
    "id": "9aff578248593e04",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
+   "imageUrl": "https://comoevent.com/img/gen/f85c81eec86e6c.webp",
    "source": "baselocal",
    "start": "2026-12-19T14:00:00-06:00",
    "title": "Crafternoon",
@@ -1517,6 +1529,25 @@
    "ticketUrl": "/events/merry-ol-missouri-a-family-christmas-spectacular-2026-12-19-2026",
    "title": "Merry Ol’ Missouri",
    "venue": "Missouri Theatre"
+  },
+  {
+   "_slug": "merry-ol-missouri-a-family-christmas-spectacular-show-3-2ff8fe",
+   "alsoOn": [
+    "https://www.voxmagazine.com/calendar/merry-ol-missouri/event_8d3f506c-840e-452d-946f-11478cdfe745.html"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Created and produced by Show Me Theatricals, Merry Ol’ Missouri is an 80 minute holiday spectacular perfect for the whole family. Featuring some of your favorite holiday music, singers and dancers, and even Jolly Old Saint Nicholas, the show is sure to put you and your loved ones in the holiday spir",
+   "end": "2026-12-19T16:00:00-06:00",
+   "id": "2ff8fe656ec42e04",
+   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Merry-Ol-Missouri.jpg",
+   "price": "$22.94–81.80; $12.24–28.29",
+   "source": "visitcolumbia",
+   "start": "2026-12-19T14:00:00-06:00",
+   "title": "Merry Ol’ Missouri: A Family Christmas Spectacular – Show 3",
+   "venue": "Show 3"
   },
   {
    "_slug": "vision-boards-welcoming-in-2027-b2f327",
@@ -1552,18 +1583,14 @@
   },
   {
    "_slug": "crafternoon-saturdays-1ce29e",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays"
-   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "Come spend the afternoon making stuff at Ladybird! Crafternoon is our weekly open crafting hangout. Bring whatever you’re working on, grab something from our cabinet of free craft supplies, or choose from the paid projects we’ll have available that week. We’ll set up Collage Without a Cause every we",
+   "description": "Spend an afternoon crafting at Ladybird’s weekly open hangout. Bring a project you’re already working on, browse the cabinet of free craft supplies, or choose from the paid projects available that week. Collage Without a Cause is offered each week, with magazines, scissors, glue, and supplies for c…",
    "end": "2026-12-19T18:00:00-06:00",
    "id": "1ce29e5571aa5183",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb5d2649b9323bd2fa4b22/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-19T15:00:00-06:00",
    "title": "Crafternoon Saturdays",
    "venue": "Ladybird Trading Co."
@@ -1658,7 +1685,6 @@
   {
    "_slug": "mandala-journal-workshop-c18cfc",
    "alsoOn": [
-    "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
     "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
    ],
    "categories": [
@@ -1732,9 +1758,6 @@
   },
   {
    "_slug": "single-awareness-dinner-columbia-foodies-new-friends-fd06e4",
-   "alsoOn": [
-    "https://allevents.in/columbia/single-awareness-dinner-columbia-foodies-new-friends/100001990430837215"
-   ],
    "categories": [
     "food"
    ],
@@ -1750,11 +1773,10 @@
    "venue": "Restaurant of the Week"
   },
   {
-   "_slug": "tea-vinyl-ae873d",
+   "_slug": "tea-vinyl-79d549",
    "alsoOn": [
-    "https://allevents.in/columbia/tea-and-vinyl/200031149695950",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2",
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
@@ -1762,12 +1784,12 @@
    "category": "music",
    "description": "Come get cozy with us at Tea & Vinyl, Ladybird's listening lounge. Each gathering will feature a different guest curator who will choose an album for us to listen to in its entirety. After that, we'll open up the turntable to everyone. Bring a record you'd love to share or just come discover some ne",
    "end": "2026-12-19T21:00:00-06:00",
-   "id": "ae873d337e9f3412",
+   "id": "79d5496e2ca08a9b",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-19T19:00:00-06:00",
    "title": "Tea & Vinyl",
-   "venue": "Ladybird"
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "the-lion-in-winter-355511",
@@ -1785,10 +1807,13 @@
   },
   {
    "_slug": "the-princess-bride-4127aa",
-   "categories": [
-    "community"
+   "alsoOn": [
+    "https://ragtagcinema.org/film/the-princess-bride/"
    ],
-   "category": "community",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
    "description": "In this beloved fairy tale from director Rob Reiner and adapted by writer William Goldman from his novel of the same name, the beautiful Princess Buttercup (Robin Wright) and the handsome swashbuckling farmhand Westley (Cary Elwes) must overcome many obstacles in order to find happiness together. Al",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "4127aa850cecece0",
@@ -1892,7 +1917,6 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
     "https://thearcadedistrict.org/"
    ],
    "categories": [
@@ -1925,21 +1949,32 @@
    "venue": "Lizzi & Rocco's Natural Pet Market"
   },
   {
-   "_slug": "christmas-party-with-santa-a4d66c",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#christmas-party-with-santa"
-   ],
+   "_slug": "holiday-shopping-at-ladybird-f3d70e",
    "categories": [
-    "party"
+    "community"
    ],
-   "category": "party",
-   "description": "Celebrate Christmas with LEGO fun and Santa at a festive party. More information will be shared later.",
-   "id": "a4d66c3c33009bca",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iZjE5ZjIyNDRjYjhjMzA0NDdlNmQ4ZTQ3ZDRhNmZiNDFkOTM4YzVjOTU1YTdkYjU5Y2RkMmU1ZWM5NzM5M2E4LXJpbWctdzEyMDAtaDYzMC1kY2Y4ZjhlOC1nbWlyP3Y9MTc5NDg2MjEyNA.avif",
+   "category": "community",
+   "id": "f3d70e19df1fb828",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lMGIwNjU3MzI4MjM4Y2MxYWVkYjQ0Zjc3MmM0YzUzYWEyMTM0YWM0MTYyZDk1ZWQxNWUzNWVmNmNlMTY4YjYxLXJpbWctdzEyMDAtaDE2MDAtZGMwODA4MDgtZ21pcj92PTE3OTU2MDc3NTA.avif",
    "source": "allevents",
-   "start": "2026-12-19T23:00:00-06:00",
-   "title": "Christmas Party with Santa!",
-   "venue": "Bricks & Minifigs Columbia"
+   "start": "2026-12-20T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Holiday Shopping at Ladybird!"
+  },
+  {
+   "_slug": "visual-studies-faculty-showcase-6e2389",
+   "allDay": true,
+   "categories": [
+    "campus"
+   ],
+   "category": "campus",
+   "end": "2027-02-11T00:00:00-06:00",
+   "id": "6e2389f2d75dec14",
+   "imageUrl": "https://calendar.missouri.edu/live/image/gid/37/width/1600/src_region/0,0,720,542/1264_PXL_20241104_215713625_1.jpg",
+   "source": "mizzou",
+   "start": "2026-12-20T00:00:00-06:00",
+   "title": "Visual Studies Faculty Showcase",
+   "venue": "Fine Arts Building"
   },
   {
    "_slug": "christmas-cantata-first-christian-church-disciples-of-christ-b2bfad",
@@ -2023,6 +2058,19 @@
    "source": "allevents",
    "start": "2026-12-20T10:00:00-06:00",
    "title": "FWCCOMO Christmas Play"
+  },
+  {
+   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "id": "8e1dda2b765815f9",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
+   "source": "allevents",
+   "start": "2026-12-20T10:00:00-06:00",
+   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
+   "venue": "Fairview Park, Columbia, Missouri"
   },
   {
    "_slug": "sunday-service-9e6049",
@@ -2178,13 +2226,16 @@
   },
   {
    "_slug": "gym-leader-challenge-tournament-dec-26-7a1062",
+   "alsoOn": [
+    "https://allevents.in/columbia/gym-leader-challenge-tournament-dec-26/200031290111251"
+   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "Columbia Pokemon League’s monthly Gym Leader Challenge tournament features best-of-one Swiss rounds and divisions for all ages. Decklists are not required, and participation is free. Winners in each age group receive Series 8 Prize Packs. GLC is a Singleton, Monotype, Non Rule Box format using expa…",
    "id": "7a1062ccedc49c32",
-   "imageUrl": "https://comoevent.com/img/gen/f5cc715bcab38f.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mY2JhNzkxZjQ5YTdkMzljNjgzYmMzMGYxM2YyNWMyOGNiNWE1ZGNjMmU2NTJhMjNlOTRjMjA3OWEzMjU3OThlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzI0MTEzMQ.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-20T13:00:00-06:00",
@@ -2327,9 +2378,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
     "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
+    "https://baselocal.com/mo/columbia/events/#taylorville"
    ],
    "categories": [
     "music"
@@ -2556,9 +2607,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
