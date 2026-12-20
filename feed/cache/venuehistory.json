@@ -3263,11 +3263,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-01-19": [
-0,
-0,
-"2027-01-19"
-],
 "device advice and tech help drop-in|2027-01-22": [
 0,
 0,
@@ -3487,6 +3482,11 @@
 0,
 0,
 "2027-02-09"
+],
+"read harder challenge 2027 kickoff|2027-01-19": [
+0,
+0,
+"2027-01-19"
 ],
 "read harder challenge check-in|2027-02-16": [
 0,
@@ -6328,10 +6328,10 @@
 5.0,
 "2027-02-03"
 ],
-"gundam organized play|2026-12-21": [
-5.0,
-5.0,
-"2026-12-21"
+"blood on the clocktower|2027-02-17": [
+5,
+5,
+"2027-02-17"
 ],
 "gundam organized play|2026-12-28": [
 5.0,
@@ -6753,6 +6753,11 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9lYzEwODFlYmZjYWRjNjNhY2IyMzFlMTg0YzNjNDMzMzgzNDRhZjNiZWM2N2M3ZjY0Nzg1M2Q3NmFhMzFjZjA2LXJpbWctdzg4OC1oMTM2OC1kY2I4YzhjOC1nbWlyP3Y9MTc5NDk5NjcwMA.avif"
 }
 ],
+"prices": {}
+},
+"hillcrest community center": {
+"name": "the Hillcrest Community Center",
+"photos": [],
 "prices": {}
 },
 "hilton garden inn columbia mo columbia mo": {

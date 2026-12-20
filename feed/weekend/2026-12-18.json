@@ -937,18 +937,13 @@
   },
   {
    "_slug": "holiday-shopping-300992",
-   "alsoOn": [
-    "https://allevents.in/columbia/lavender-holiday-shopping-visit-us-saturday-at-the-columbia-farmers-market/200031176225622"
-   ],
    "categories": [
-    "family",
-    "food"
+    "family"
    ],
    "category": "family",
    "description": "Stop by Ladybird for holiday shopping and browse new items, including handmade jewelry, paint-your-own plaster pieces, crafting kits for kids and adults, affordable vintage and secondhand clothing, accessories, and gifts.",
    "end": "2026-12-19T18:00:00-06:00",
    "id": "3009921d7d58bd7e",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZGUyNWQ4ODkyMzI2MzlmNWI3MDE3Yjc4ODJiMjcyMTRlYzc5Y2IyYzUzYzAyN2E3N2VmMDdhMTBmOTlkNWYwLXJpbWctdzEwODAtaDEwODAtZGNmOGY4ZjgtZ21pcj92PTE3OTYwNTkxNjI.avif",
    "source": "baselocal",
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Holiday Shopping",
@@ -973,9 +968,6 @@
   },
   {
    "_slug": "ice-skating-clinic-9ccd8f",
-   "alsoOn": [
-    "https://allevents.in/columbia/ice-skating-clinic/100002006082051418"
-   ],
    "categories": [
     "community"
    ],
@@ -1500,7 +1492,6 @@
    "description": "Spend an afternoon crafting at Ladybird. Bring a project you’re already working on, browse free craft supplies, or choose from drop-in activities such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are available to make on-site or take home. Button…",
    "end": "2026-12-19T19:00:00-06:00",
    "id": "9aff578248593e04",
-   "imageUrl": "https://comoevent.com/img/gen/f85c81eec86e6c.webp",
    "source": "baselocal",
    "start": "2026-12-19T14:00:00-06:00",
    "title": "Crafternoon",
@@ -1651,18 +1642,14 @@
   },
   {
    "_slug": "women-in-wellness-social-503530",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#women-in-wellness-social"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Come shop holistic health products and meet some of the amazing entrepreneurial Columbia women in the wellness industry and learn about a variety of services they offer, including chiropractic care, counseling services, yoga, reiki, and so much more! Businesses/Entrepreneurs who will be in attendanc",
+   "description": "Explore holistic health products and meet women entrepreneurs in Columbia’s wellness industry. Learn about services such as chiropractic care, counseling, yoga, reiki, physical therapy, women’s rehabilitation, and shamanic drum making. The gathering also offers a chance to support local, women-owne…",
    "end": "2026-12-19T19:00:00-06:00",
    "id": "503530365b1788f6",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ed54d18e028db9343706/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-19T16:00:00-06:00",
    "title": "Women in Wellness Social",
    "venue": "Samadhi Yoga & Wellness"
@@ -1684,18 +1671,14 @@
   },
   {
    "_slug": "mandala-journal-workshop-c18cfc",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#mandala-journal-workshop"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "You’ll learn step-by-step how to create your own intricate dot-mandala journal, no experience necessary, and all supplies are included. Keep it for your 2027 goals and reflections, or cross someone off your list with a truly unique handmade gift. Class is taught by the talented artist behind Mandala",
+   "description": "Learn step by step how to create an intricate dot-mandala journal in a workshop suitable for beginners. All supplies are included. Keep your journal for goals and reflections, or make a unique handmade gift. The class is taught by Mayuri, the artist behind Mandala by Mayu.",
    "end": "2026-12-19T18:30:00-06:00",
    "id": "c18cfcd3c0852381",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ee6ed18e028db940a76e/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-19T16:30:00-06:00",
    "title": "Mandala Journal Workshop",
    "venue": "Serendipity Polish Pottery & Gallery"
@@ -1775,18 +1758,16 @@
   {
    "_slug": "tea-vinyl-79d549",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
     "https://baselocal.com/mo/columbia/events/#tea-and-vinyl-2"
    ],
    "categories": [
     "music"
    ],
    "category": "music",
-   "description": "Come get cozy with us at Tea & Vinyl, Ladybird's listening lounge. Each gathering will feature a different guest curator who will choose an album for us to listen to in its entirety. After that, we'll open up the turntable to everyone. Bring a record you'd love to share or just come discover some ne",
+   "description": "Settle in for a cozy listening lounge where a guest curator selects an album to enjoy from beginning to end. Afterward, the turntable opens to everyone, so you can bring a record to share or discover new music. Sip a cup of tea and relax on the couch or floor for a quieter alternative to a night ou…",
    "end": "2026-12-19T21:00:00-06:00",
    "id": "79d5496e2ca08a9b",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-19T19:00:00-06:00",
    "title": "Tea & Vinyl",
    "venue": "Ladybird Trading Co."
@@ -1893,7 +1874,6 @@
    "category": "music",
    "end": "2026-12-19T23:00:00-06:00",
    "id": "01c116bd9a20e40f",
-   "imageUrl": "https://comoevent.com/img/gen/278cca1476ca07.webp",
    "source": "divebar",
    "start": "2026-12-19T20:00:00-06:00",
    "title": "Relatively Balanced",
@@ -2155,8 +2135,8 @@
   {
    "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-coffee-club-foodies-new-friends",
-    "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371"
+    "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371",
+    "https://baselocal.com/mo/columbia/events/#columbia-coffee-club-foodies-new-friends"
    ],
    "categories": [
     "food"
@@ -2245,8 +2225,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -2280,8 +2260,8 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974",
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
+    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
    ],
    "categories": [
     "sports",
@@ -2379,8 +2359,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville"
+    "https://baselocal.com/mo/columbia/events/#taylorville",
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
@@ -2561,6 +2541,9 @@
   },
   {
    "_slug": "visit-santa-reindeer-0f645a",
+   "alsoOn": [
+    "https://allevents.in/columbia/visit-santa-and-reindeer/200030981353303"
+   ],
    "categories": [
     "family"
    ],
@@ -2607,9 +2590,9 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
    ],
    "categories": [
     "sports",
