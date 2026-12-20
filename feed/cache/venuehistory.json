@@ -1404,6 +1404,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kMzg4ZmJmYmNkZjJlZmU5NzFiMjI5MjI2ZmY0NjYxNzliNzEwZGIyZDdlZTlmYzJkMTMyZmFhMzE3ZDJjYWUxLXJpbWctdzc0Mi1oOTYwLWRjMDg5OGQ4LWdtaXI_dj0xNzk3NDkwNzcx.avif"
 },
 {
+"d": "2026-12-21",
+"l": "https://allevents.in/columbia/lets-build-an-ornament/200031325124115",
+"s": "AllEvents (Facebook & more)",
+"t": "Let's Build an Ornament",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Let%27s+Build+an+Ornament+&date=Mon+Dec+21+2026+at+12%3A00+pm&bg=1"
+},
+{
 "d": "2026-12-19",
 "l": "https://allevents.in/columbia/christmas-party-with-santa/200031059299544",
 "s": "AllEvents (Facebook & more)",
@@ -3203,11 +3210,6 @@
 0,
 "2027-01-27"
 ],
-"around the campfire poetry reading & open mic|2027-01-20": [
-0,
-0,
-"2027-01-20"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3303,11 +3305,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-20": [
-0,
-0,
-"2027-01-20"
-],
 "diy digital archiving lab|2027-01-21": [
 0,
 0,
@@ -3348,6 +3345,11 @@
 0,
 "2027-01-21"
 ],
+"excel for beginners|2027-02-17": [
+0,
+0,
+"2027-02-17"
+],
 "faith on film: documenting columbia’s black churches|2027-02-13": [
 0,
 0,
@@ -3378,11 +3380,6 @@
 0,
 "2027-02-03"
 ],
-"friends of the columbia public library lobby book sale|2027-01-20": [
-0,
-0,
-"2027-01-20"
-],
 "friends of the columbia public library lobby book sale|2027-01-23": [
 0,
 0,
@@ -3412,6 +3409,11 @@
 0,
 0,
 "2027-02-13"
+],
+"friends of the columbia public library lobby book sale|2027-02-17": [
+0,
+0,
+"2027-02-17"
 ],
 "is your child on track?|2027-02-03": [
 0,
@@ -3473,6 +3475,11 @@
 0,
 "2027-01-20"
 ],
+"pokémon club|2027-02-17": [
+0,
+0,
+"2027-02-17"
+],
 "preschool story time|2027-02-02": [
 0,
 0,
@@ -3482,11 +3489,6 @@
 0,
 0,
 "2027-02-09"
-],
-"read harder challenge 2027 kickoff|2027-01-19": [
-0,
-0,
-"2027-01-19"
 ],
 "read harder challenge check-in|2027-02-16": [
 0,
@@ -3502,6 +3504,11 @@
 0,
 0,
 "2027-01-20"
+],
+"sensory-friendly story time|2027-02-17": [
+0,
+0,
+"2027-02-17"
 ],
 "silent book club|2027-01-26": [
 0,
@@ -6333,6 +6340,11 @@
 5,
 "2027-02-17"
 ],
+"gundam organized play|2026-12-21": [
+5,
+5,
+"2026-12-21"
+],
 "gundam organized play|2026-12-28": [
 5.0,
 5.0,
@@ -6447,11 +6459,6 @@
 5,
 5,
 "2027-02-14"
-],
-"mtg: casual commander|2026-12-21": [
-5.0,
-5.0,
-"2026-12-21"
 ],
 "mtg: casual commander|2026-12-28": [
 5.0,
@@ -10901,6 +10908,11 @@
 0.0,
 0.0,
 "2027-02-03"
+],
+"bookmobile stop at north rangeline|2027-02-17": [
+0,
+0,
+"2027-02-17"
 ]
 }
 },
@@ -11262,6 +11274,11 @@
 "u": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195877559%2F1876126533573%2F1%2Foriginal.20261015-161631?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0d16264ca8d42bb30fa23ef4565a9fe2"
 }
 ],
+"prices": {}
+},
+"parkade plaza": {
+"name": "Parkade Plaza",
+"photos": [],
 "prices": {}
 },
 "parker millard funeral service & crematory": {
@@ -14013,6 +14030,11 @@
 0,
 0,
 "2027-01-24"
+],
+"sloppy sunday at the social room|2027-01-31": [
+0,
+0,
+"2027-01-31"
 ]
 }
 },
@@ -14998,6 +15020,27 @@
 "third space como": {
 "name": "Third Space Como",
 "photos": [
+{
+"d": "2027-01-29",
+"l": "https://allevents.in/columbia/paint-your-date-jan-29th/200031332447940",
+"s": "AllEvents (Facebook & more)",
+"t": "Paint Your Date - Jan 29th",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84MmU1NWNmYTZlZTY2ZWNjYTE1YzM4NGVlNmU3OWRhZWI5OWU1ZDZhY2NjZmI4ZGRjODc5MDcxNjcyMzNhZmI0LXJpbWctdzEwNjAtaDUzMC1kYzc4OTg5OC1nbWlyP3Y9MTc5Nzc2NjE4MA.avif"
+},
+{
+"d": "2027-01-20",
+"l": "https://allevents.in/columbia/knit-rave/200031332443249",
+"s": "AllEvents (Facebook & more)",
+"t": "Knit Rave",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy81YjI3MWI5YzkxM2U1YmM3MWYxYTY3MDBhOTE0M2E5YmQ3NTAwNGE3ZjQ4ODkzM2E5MzBlYTJjMWRhMzdlZTM0LXJpbWctdzk2MC1oNDgwLWRjZjhmOGY4LWdtaXI_dj0xNzk3NzY2MTI4.avif"
+},
+{
+"d": "2027-01-11",
+"l": "https://allevents.in/columbia/felt-prize-ribbons/200031332444057",
+"s": "AllEvents (Facebook & more)",
+"t": "Felt Prize Ribbons",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9hZjM5MDg2ZTljNTI4ZjE1NjAwZWExMjU4OTU3OTdiNjAyYzY3MjAxYjlkZmVmNTk2ZWZhYmE2NjRmYWU0YzY2LXJpbWctdzEwNjAtaDUzMC1kY2I4Yzg1OC1nbWlyP3Y9MTc5Nzc2NjEzNw.avif"
+},
 {
 "d": "2026-12-18",
 "l": "https://allevents.in/columbia/paint-your-date/200031141884215",

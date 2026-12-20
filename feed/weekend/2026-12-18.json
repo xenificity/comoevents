@@ -876,24 +876,18 @@
   },
   {
    "_slug": "columbia-farmers-market-winter-season-28dde5",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#columbia-farmers-market-winter-season",
-    "https://www.voxmagazine.com/calendar/columbia-farmers-market---winter-season/event_7fa2dab5-72e0-423c-a8a3-e7805b997572.html"
-   ],
    "categories": [
-    "food",
-    "music"
+    "music",
+    "food"
    ],
-   "category": "food",
-   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market! Visit us during the Winter Season: every Saturday from 9 a.m.- noon (November-March) in the heated MU Health Care Pavilion at Columbia’s Agriculture Park. You will find fresh produce, meat, farm fresh eggs, cheese, honey, ar",
+   "category": "music",
+   "description": "Enjoy a winter market featuring fresh produce, meat, farm-fresh eggs, cheese, honey, artisan goods, and more. Everything is sold by the farmers and artisans who help sustain the region. SNAP payments and matching benefits are accepted, and each market offers live music and free activities for child…",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "28dde5dba5e0f098",
-   "imageUrl": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/05/FarmersMarket2.jpeg",
-   "price": "Free",
-   "source": "visitcolumbia",
+   "source": "baselocal",
    "start": "2026-12-19T09:00:00-06:00",
-   "title": "Columbia Farmers Market – Winter Season",
-   "venue": "Winter Season"
+   "title": "Columbia Farmers Market - Winter Season",
+   "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
    "_slug": "holiday-mystery-coupon-draw-77e3c6",
@@ -984,19 +978,16 @@
   },
   {
    "_slug": "is-your-child-on-track-b1eeeb",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#is-your-child-on-track"
-   ],
    "categories": [
     "sports",
     "family"
    ],
    "category": "sports",
-   "description": "The Boone County Early Childhood Coalition offers a quick, free screening to assess your child's well-being and social-emotional health. For Boone County families with ages 2 mos. to 5 yrs.",
+   "description": "The Boone County Early Childhood Coalition offers Boone County families a quick, free screening to assess the well-being and social-emotional health of children from 2 months to 5 years old.",
    "end": "2026-12-19T12:00:00-06:00",
    "id": "b1eeeb099283479b",
    "price": "Free",
-   "source": "dbrl",
+   "source": "baselocal",
    "start": "2026-12-19T10:00:00-06:00",
    "title": "Is Your Child on Track?",
    "venue": "Columbia Public Library"
@@ -1243,6 +1234,20 @@
    "venue": "Lizzi & Rocco’s South (550 Green Meadows Rd.)"
   },
   {
+   "_slug": "winter-wonderland-20a4ec",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Powerhouse’s Winter Wonderland is a family-friendly community celebration featuring local vendors, nonprofit and community resource agencies, children’s activities, photos with Santa, holiday entertainment, games, and festive treats. Proceeds benefit Powerhouse Community Development’s Youth and Fam…",
+   "end": "2026-12-19T16:00:00-06:00",
+   "id": "20a4ec85cde90fbb",
+   "source": "baselocal",
+   "start": "2026-12-19T11:00:00-06:00",
+   "title": "Winter Wonderland",
+   "venue": "Parkade Plaza"
+  },
+  {
    "_slug": "winter-wonderland-presented-by-powerhouse-community-developm-8d5822",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#winter-wonderland"
@@ -1482,6 +1487,20 @@
    "start": "2026-12-19T14:00:00-06:00",
    "title": "Bhagwad Gita Class",
    "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "crafternoon-327934",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Spend an afternoon crafting at Ladybird. Bring a project you’re already working on, browse free craft supplies, or choose from drop-in activities such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are available to make on-site or take home. Button…",
+   "end": "2026-12-19T19:00:00-06:00",
+   "id": "3279349349f3c6b3",
+   "source": "baselocal",
+   "start": "2026-12-19T14:00:00-06:00",
+   "title": "Crafternoon",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "crafternoon-9aff57",
@@ -1896,9 +1915,6 @@
   },
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-dec79c",
-   "alsoOn": [
-    "https://thearcadedistrict.org/"
-   ],
    "categories": [
     "arts"
    ],
@@ -2038,19 +2054,6 @@
    "source": "allevents",
    "start": "2026-12-20T10:00:00-06:00",
    "title": "FWCCOMO Christmas Play"
-  },
-  {
-   "_slug": "fairview-ace-race-winter-league-style-10am-12-20-26-8e1dda",
-   "categories": [
-    "sports"
-   ],
-   "category": "sports",
-   "id": "8e1dda2b765815f9",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81Yjg3NTEzMzJmYjYzOWU1Y2E1YTMyZjE3ZDQwOTYxMzMzN2IwMjg2ZmYxM2E4N2FhNDIyNDc3MmJiNzRkZTc2LXJpbWctdzEwNzgtaDc5Ni1kY2U4ZThlOC1nbWlyP3Y9MTc5NzQ0ODE2Mw.avif",
-   "source": "allevents",
-   "start": "2026-12-20T10:00:00-06:00",
-   "title": "Fairview Ace Race Winter league style 10AM! 12/20/26",
-   "venue": "Fairview Park, Columbia, Missouri"
   },
   {
    "_slug": "sunday-service-9e6049",
@@ -2206,16 +2209,13 @@
   },
   {
    "_slug": "gym-leader-challenge-tournament-dec-26-7a1062",
-   "alsoOn": [
-    "https://allevents.in/columbia/gym-leader-challenge-tournament-dec-26/200031290111251"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "Columbia Pokemon League’s monthly Gym Leader Challenge tournament features best-of-one Swiss rounds and divisions for all ages. Decklists are not required, and participation is free. Winners in each age group receive Series 8 Prize Packs. GLC is a Singleton, Monotype, Non Rule Box format using expa…",
    "id": "7a1062ccedc49c32",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mY2JhNzkxZjQ5YTdkMzljNjgzYmMzMGYxM2YyNWMyOGNiNWE1ZGNjMmU2NTJhMjNlOTRjMjA3OWEzMjU3OThlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzI0MTEzMQ.avif",
+   "imageUrl": "https://comoevent.com/img/gen/f5cc715bcab38f.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-20T13:00:00-06:00",
@@ -2225,8 +2225,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -2260,8 +2260,7 @@
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock",
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=453974"
+    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
    ],
    "categories": [
     "sports",
@@ -2271,7 +2270,7 @@
    "description": "Join us at Hearnes Center as the Mizzou Wrestling team takes on Little Rock for Holidays in Hearnes! Mizzou Wrestling Legend Ben Askren will be making his return to Hearnes. The first 500 fans will receive a replica Ben Askren wig, as well as a Ben Askren trading card! Admission is free for all Mizz",
    "end": "2026-12-20T15:00:00-06:00",
    "id": "ee55b259dbc14a6b",
-   "imageUrl": "https://comoevent.com/img/gen/p-b4033fca41c142.webp",
+   "imageUrl": "https://comoevent.com/img/gen/3426ab3c3a856e.webp",
    "source": "engage",
    "start": "2026-12-20T13:00:00-06:00",
    "title": "Mizzou Wrestling vs. Little Rock - BEN ASKREN WIG GIVEAWAY",
@@ -2359,8 +2358,8 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1573/1797793200000",
-    "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://allevents.in/columbia/taylorville/210003002346298"
+    "https://allevents.in/columbia/taylorville/210003002346298",
+    "https://baselocal.com/mo/columbia/events/#taylorville"
    ],
    "categories": [
     "music"
@@ -2590,9 +2589,8 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://engage.missouri.edu/MizzouAthletics/rsvp?id=454409",
-    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/",
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay"
+    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
+    "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
     "sports",
@@ -2602,7 +2600,7 @@
    "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against Austin Peay for the annual Holiday Hoops game! Enjoy holiday activities, pictures with Santa, and a free cookie cutter giveaway for the first 400 fans! Tipoff is scheduled for 5:00 PM. Admission is free for all Mizzou stu",
    "end": "2026-12-20T19:00:00-06:00",
    "id": "28cfa529785ec5f7",
-   "imageUrl": "https://comoevent.com/img/gen/p-355c208cd36f30.webp",
+   "imageUrl": "https://comoevent.com/img/gen/c28b5fc94d5d42.webp",
    "source": "engage",
    "start": "2026-12-20T17:00:00-06:00",
    "title": "Mizzou Women's Basketball Holiday Hoops",
@@ -2709,7 +2707,7 @@
   }
  ],
  "friday": "2026-12-18",
- "modified": "2026-12-19",
+ "modified": "2026-12-20",
  "picks": [
   "311a76c16eedddad",
   "6957ca75c1065308",
