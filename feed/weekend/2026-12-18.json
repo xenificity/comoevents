@@ -2057,24 +2057,15 @@
   },
   {
    "_slug": "sunday-service-9e6049",
-   "alsoOn": [
-    "https://allevents.in/columbia/sunday-service/200031299994623"
-   ],
    "categories": [
-    "party",
-    "music",
-    "arts",
-    "food"
+    "community"
    ],
-   "category": "party",
-   "description": "Good music and good company on a Sunday morning. Join us for a live DJ set featuring an eclectic mix of indie pop, alternative and art pop. Come drink coffee, read the paper, write letters to friends or settle into the couch and discover some new music. Sundays | 10 AM–Noon | $5 | Free for Members",
-   "end": "2026-12-20T12:00:00-06:00",
+   "category": "community",
    "id": "9e6049865bf22f3f",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f2afd18e028db9707114/scaled_1152.jpg",
-   "source": "district",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif",
+   "source": "allevents",
    "start": "2026-12-20T10:00:00-06:00",
-   "title": "Sunday Service",
-   "venue": "Ladybird"
+   "title": "Sunday Service"
   },
   {
    "_slug": "yoga-at-partner-for-better-fc27d8",
@@ -2123,19 +2114,6 @@
    "venue": "Wilson's Fitness (Forum)"
   },
   {
-   "_slug": "candlelight-christmas-carols-on-strings-columbia-bc633b",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "bc633bcc1f508f12",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yMjdmY2RkZmM5YTAxZWY2ZTZkOTBjZWUzNjZlYmE5YmZhYzAzNGI5MDExZGQ2M2RjMjY4ODE3ZWQyZDQ1M2U5LXJpbWctdzc2OC1oNzY4LWRjMDgwODA4LWdtaXI_dj0xNzg4NTkwMTIy.avif",
-   "source": "allevents",
-   "start": "2026-12-20T11:30:00-06:00",
-   "title": "Candlelight: Christmas Carols on Strings | Columbia",
-   "venue": "The Historic Grand Ballroom - Tiger Hotel, 23 South 8th Street, Columbia"
-  },
-  {
    "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
    "alsoOn": [
     "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371",
@@ -2173,23 +2151,18 @@
   },
   {
    "_slug": "family-day-at-the-museum-92eadc",
-   "alsoOn": [
-    "https://calendar.missouri.edu/live/events/15901-family-day-at-the-museum"
-   ],
    "categories": [
     "arts",
-    "family",
-    "campus"
+    "family"
    ],
    "category": "arts",
-   "description": "Special activities for kids and docent-led tours. Stop in anytime 1 to 3 p.m.; free, no registration required.",
    "end": "2026-12-20T15:00:00-06:00",
    "id": "92eadc894654c8b9",
    "imageUrl": "https://comoevent.com/img/gen/152702a736827f.webp",
    "price": "Free",
    "source": "mizzou",
    "start": "2026-12-20T13:00:00-06:00",
-   "title": "Family Day at the Museum",
+   "title": "Family Day at the museum",
    "venue": "Museum of Art and Archaeology"
   },
   {
@@ -2215,7 +2188,6 @@
    "category": "community",
    "description": "Columbia Pokemon League’s monthly Gym Leader Challenge tournament features best-of-one Swiss rounds and divisions for all ages. Decklists are not required, and participation is free. Winners in each age group receive Series 8 Prize Packs. GLC is a Singleton, Monotype, Non Rule Box format using expa…",
    "id": "7a1062ccedc49c32",
-   "imageUrl": "https://comoevent.com/img/gen/f5cc715bcab38f.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-20T13:00:00-06:00",
@@ -2259,9 +2231,6 @@
   },
   {
    "_slug": "mizzou-wrestling-vs-little-rock-ben-askren-wig-giveaway-ee55b2",
-   "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20535-wrestling-missouri-vs-little-rock"
-   ],
    "categories": [
     "sports",
     "campus"
@@ -2357,9 +2326,9 @@
   {
    "_slug": "taylorville-c661c5",
    "alsoOn": [
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000",
+    "https://baselocal.com/mo/columbia/events/#taylorville",
     "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://baselocal.com/mo/columbia/events/#taylorville"
+    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
    ],
    "categories": [
     "music"
@@ -2622,6 +2591,18 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "veterans-united-holiday-lights-drive-thru-d5a92b",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "d5a92b5bc967d079",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9hOGY0ZDRlZjA4YzdhMTJhN2VlNjY0OWIzYjNmYjc5MDYwZjBjYzQwY2Q4NWM2ZTJmZDU5ZWRmYmY5NjBkNWJlLXJpbWctdzEyMDAtaDg3Mi1kYzg4YjhlOC1nbWlyP3Y9MTc5Nzc4MzY5OQ.avif",
+   "source": "allevents",
+   "start": "2026-12-20T17:30:00-06:00",
+   "title": "Veterans United Holiday Lights Drive Thru"
+  },
+  {
    "_slug": "fatherland-489e49",
    "categories": [
     "arts"
@@ -2655,10 +2636,10 @@
    "venue": "Heart, Body, & Soul"
   },
   {
-   "_slug": "candlelight-christmas-carols-on-strings-5a3166",
+   "_slug": "candlelight-christmas-carols-on-strings-bc633b",
    "alsoOn": [
-    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings/200031183558626",
-    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings"
+    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings",
+    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings-columbia/200030049522535"
    ],
    "categories": [
     "music"
@@ -2666,7 +2647,7 @@
    "category": "music",
    "description": "The Historic Grand Ballroom, Tiger Hotel is hosting this Candlelight: Christmas Carols on Strings in Columbia! Get your concert tickets today! https://www.facebook.com/share/1CkNVCZK3W/",
    "end": "2026-12-20T19:30:00-06:00",
-   "id": "5a316680de47573d",
+   "id": "bc633bcc1f508f12",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22ef3fd18e028db94a3aae/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-20T18:30:00-06:00",

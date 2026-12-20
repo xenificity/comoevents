@@ -2076,6 +2076,20 @@
 "name": "Calvary Episcopal Church, Columbia, MO",
 "photos": [
 {
+"d": "2027-01-19",
+"l": "https://allevents.in/columbia/scout-and-parent-meeting/200031332328946",
+"s": "AllEvents (Facebook & more)",
+"t": "Scout & Parent Meeting",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZjRiM2MwMmUwMTEwNWM3NmFhY2UwZmZlOTVkMDU3MjYyNzdhN2MxZmY1ZmIyM2UyNmJjN2M3MTU2OTQzN2U3Ny1yaW1nLXcxMjAwLWgxNjAwLWRjNTg0ODM4LWdtaXI_dj0xNzk3NzY1MjI2.avif"
+},
+{
+"d": "2027-01-05",
+"l": "https://allevents.in/columbia/scout-meeting/200031332322755",
+"s": "AllEvents (Facebook & more)",
+"t": "Scout Meeting",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Scout+Meeting&date=Tue+Jan+05+2027+at+07%3A00+pm&bg=1"
+},
+{
 "d": "2026-11-10",
 "l": "https://allevents.in/columbia/scout-and-parent-meeting/200030952754550",
 "s": "AllEvents (Facebook & more)",
@@ -3210,6 +3224,11 @@
 0,
 "2027-01-27"
 ],
+"around the campfire poetry reading & open mic|2027-01-20": [
+0,
+0,
+"2027-01-20"
+],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3380,6 +3399,11 @@
 0,
 "2027-02-03"
 ],
+"friends of the columbia public library lobby book sale|2027-01-20": [
+0,
+0,
+"2027-01-20"
+],
 "friends of the columbia public library lobby book sale|2027-01-23": [
 0,
 0,
@@ -3470,11 +3494,6 @@
 0,
 "2027-02-11"
 ],
-"pokémon club|2027-01-20": [
-0,
-0,
-"2027-01-20"
-],
 "pokémon club|2027-02-17": [
 0,
 0,
@@ -3499,11 +3518,6 @@
 0,
 0,
 "2027-02-08"
-],
-"sensory-friendly story time|2027-01-20": [
-0,
-0,
-"2027-01-20"
 ],
 "sensory-friendly story time|2027-02-17": [
 0,
@@ -6340,11 +6354,6 @@
 5,
 "2027-02-17"
 ],
-"gundam organized play|2026-12-21": [
-5,
-5,
-"2026-12-21"
-],
 "gundam organized play|2026-12-28": [
 5.0,
 5.0,
@@ -6459,6 +6468,11 @@
 5,
 5,
 "2027-02-14"
+],
+"mtg: casual commander|2026-12-21": [
+5,
+5,
+"2026-12-21"
 ],
 "mtg: casual commander|2026-12-28": [
 5.0,
@@ -8226,6 +8240,11 @@
 "u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2498011_V2_d3dc5210-1561-4e12-8e8c-c61c37f66d6a_101215717.png"
 }
 ],
+"prices": {}
+},
+"lee room columbia college": {
+"name": "Lee Room, Columbia College",
+"photos": [],
 "prices": {}
 },
 "lees asian market c": {
