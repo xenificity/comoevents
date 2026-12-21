@@ -513,6 +513,19 @@
 "photos": [],
 "prices": {}
 },
+"api elite": {
+"name": "API ELITE",
+"photos": [
+{
+"d": "2027-01-02",
+"l": "https://allevents.in/columbia/new-years-wellness-therapy-api-elite/200031340257406",
+"s": "AllEvents (Facebook & more)",
+"t": "New Years Wellness Therapy @ API Elite",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8yZWE5MDllYTk0ODU2OGUyYzAwNzA5NDA0NTNkYTYzY2Y4OWI0NzViZGJiZmNjNmVhZWYwMDYzMjA5YmJiZGJmLXJpbWctdzk2MC1oNjQwLWRjZjhmOGU4LWdtaXI_dj0xNzk3ODAxMzA2.avif"
+}
+],
+"prices": {}
+},
 "applebees grill + bar": {
 "name": "Applebee's Grill + Bar",
 "photos": [],
@@ -735,6 +748,13 @@
 "artlandish": {
 "name": "Artlandish",
 "photos": [
+{
+"d": "2026-12-24",
+"l": "https://allevents.in/columbia/transparencies-glass-art-by-mira-stoddart/200031319289537",
+"s": "AllEvents (Facebook & more)",
+"t": "Transparencies-Glass art by Mira Stoddart",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy9kMzMxNWJjYjM0MGI5Y2VmMWE4ZmQxMmM1YWNiZWI0YzIwNTY0ZTQwODYzNTA2MWFjNzkyYjA1Y2EwOTMzYmEyLXJpbWctdzk2MC1oNTExLWRjMDg1ODY4LWdtaXI_dj0xNzk3NTk1NDE3.avif"
+},
 {
 "d": "2026-12-17",
 "l": "https://baselocal.com/mo/columbia/events/#transparencies-the-glass-art-of-carol-mira-stoddart",
@@ -2026,6 +2046,13 @@
 "name": "Cafe of the Month",
 "photos": [
 {
+"d": "2027-01-17",
+"l": "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371",
+"s": "AllEvents (Facebook & more)",
+"t": "Columbia Coffee Club | Foodies + New Friends",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8xM2M5MjQ4MWFiZTkzNmUwMzM5MzBkNTgwYWEzMWFlZDJkOTBjYTY3ZGI0OTZmZWMzYjMyZDJmNjQwMjBhNjg5LXJpbWctdzEyMDAtaDkwMC1kYzE2MTUxOS1nbWlyLmpwZz92PTE3ODMzNTgyMzM.avif"
+},
+{
 "d": "2026-11-15",
 "l": "https://www.eventbrite.com/e/columbia-coffee-club-foodies-new-friends-tickets-1992938691274",
 "s": "Eventbrite",
@@ -3224,11 +3251,6 @@
 0,
 "2027-01-27"
 ],
-"around the campfire poetry reading & open mic|2027-01-20": [
-0,
-0,
-"2027-01-20"
-],
 "baby story & play time|2027-01-25": [
 0,
 0,
@@ -3324,6 +3346,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-20": [
+0,
+0,
+"2027-01-20"
+],
 "diy digital archiving lab|2027-01-21": [
 0,
 0,
@@ -3398,11 +3425,6 @@
 0,
 0,
 "2027-02-03"
-],
-"friends of the columbia public library lobby book sale|2027-01-20": [
-0,
-0,
-"2027-01-20"
 ],
 "friends of the columbia public library lobby book sale|2027-01-23": [
 0,
@@ -3493,6 +3515,11 @@
 0,
 0,
 "2027-02-11"
+],
+"pokémon club|2027-01-20": [
+0,
+0,
+"2027-01-20"
 ],
 "pokémon club|2027-02-17": [
 0,
@@ -5124,6 +5151,11 @@
 0,
 "2027-02-11"
 ],
+"convocation #4: convocation recital #1|2027-02-18": [
+0,
+0,
+"2027-02-18"
+],
 "convocation #9: convocation recital #1|2026-10-22": [
 0.0,
 0.0,
@@ -6200,6 +6232,13 @@
 "name": "Hexagon Alley",
 "photos": [
 {
+"d": "2027-01-03",
+"l": "https://hexagonalley.com/events/",
+"s": "Hexagon Alley",
+"t": "Lorcana Weekly Play",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvY2VlZWQ2MjU0OGY5OThhN2I5ODk2M2M0MGMyMmY2M2E4OTgwYjNiNzczNmVhYjk0YmM2NTk4ZDMwOWY1NjJmOS1yaW1nLXc5NjAtaDU0MC1kYzI4Mjg0OC1nbWlyP3Y9MTc5NzgwMTMxMQ.avif"
+},
+{
 "d": "2026-12-31",
 "l": "https://allevents.in/columbia/2027-new-years-eve-drag-show-with-nclusion-plus/200031144783727",
 "s": "AllEvents (Facebook & more)",
@@ -6469,11 +6508,6 @@
 5,
 "2027-02-14"
 ],
-"mtg: casual commander|2026-12-21": [
-5,
-5,
-"2026-12-21"
-],
 "mtg: casual commander|2026-12-28": [
 5.0,
 5.0,
@@ -6648,6 +6682,11 @@
 5,
 5,
 "2027-02-11"
+],
+"riftbound nexus night: organized play|2027-02-18": [
+5,
+5,
+"2027-02-18"
 ],
 "star wars unlimited: weekly play: premiere format|2026-12-26": [
 5.0,
@@ -8124,6 +8163,11 @@
 8,
 8,
 "2026-12-13"
+],
+"collage without a cause|2026-12-20": [
+8,
+8,
+"2026-12-20"
 ],
 "open crafting @ ladybird trading co!|2026-11-25": [
 0.0,
@@ -14212,6 +14256,13 @@
 "name": "Southside Pizza & Pub",
 "photos": [
 {
+"d": "2026-12-22",
+"l": "https://baselocal.com/mo/columbia/events/#trivia-with-tommy",
+"s": "Base Local",
+"t": "Trivia with Tommy",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Trivia+with+Tommy+%40+Southside+Pizza&date=Tue+Dec+22+2026+at+06%3A00+pm&bg=2"
+},
+{
 "d": "2026-11-17",
 "l": "https://allevents.in/columbia/trivia-with-tommy-south-side-pizza-and-pub/100002004834979392",
 "s": "AllEvents (Facebook & more)",
@@ -15923,6 +15974,11 @@
 5,
 5,
 "2027-02-11"
+],
+"card game social|2027-02-18": [
+5,
+5,
+"2027-02-18"
 ],
 "mtg commander night|2026-11-17": [
 5.0,

@@ -2084,9 +2084,6 @@
   },
   {
    "_slug": "holiday-fruit-entremets-406f32",
-   "alsoOn": [
-    "https://allevents.in/columbia/holiday-fruit-entremets/200031066492717"
-   ],
    "categories": [
     "community"
    ],
@@ -2094,7 +2091,6 @@
    "description": "Discover individual fruit mousse entremets featuring layers of flavors and textures, inspired by French pastry chef Cedric Grolet. Tidbits & Sweets will offer a variety of flavors at select holiday-season pop-ups, including lemon blueberry, lemon curd, blueberry, mango chili, raspberry, espresso, h…",
    "end": "2026-12-20T13:00:00-06:00",
    "id": "406f328a44c03c1d",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iZTU2MDVkZGNiNzExM2Q5NmI1MDVmNWEzMmJiNjRiOWY2ODA4Yjk2ZmJhYjI1YWEzMzE2Y2I1ZDZlMmZkODY1LXJpbWctdzEyMDAtaDE1NTMtZGNmOGM4ZDgtZ21pcj92PTE3OTQ5NDQ0MTc.avif",
    "source": "baselocal",
    "start": "2026-12-20T11:00:00-06:00",
    "title": "Holiday Fruit Entremets",
@@ -2116,7 +2112,6 @@
   {
    "_slug": "columbia-coffee-club-foodies-new-friends-a35db5",
    "alsoOn": [
-    "https://allevents.in/columbia/columbia-coffee-club-foodies-new-friends/100001992938389371",
     "https://baselocal.com/mo/columbia/events/#columbia-coffee-club-foodies-new-friends"
    ],
    "categories": [
@@ -2196,19 +2191,14 @@
   },
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-650858",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
+   "description": "Take part in weekly Lorcana play, where the House of Mouse meets Hexagon Alley. Play is in the Standard format, with a $5 entry fee.",
    "end": "2026-12-20T16:00:00-06:00",
    "id": "6508584c33204737",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-20T13:00:00-06:00",
    "title": "Hexagon Alley Lorcana Weekly Play",
    "venue": "Hexagon Alley"
@@ -2222,7 +2212,6 @@
    "description": "Enjoy a free afternoon of open-play Mahjong with a holiday theme.",
    "end": "2026-12-20T16:00:00-06:00",
    "id": "76b302f6d46a7a3b",
-   "imageUrl": "https://comoevent.com/img/gen/448c6042692e85.webp",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-20T13:00:00-06:00",
@@ -2239,7 +2228,6 @@
    "description": "Join us at Hearnes Center as the Mizzou Wrestling team takes on Little Rock for Holidays in Hearnes! Mizzou Wrestling Legend Ben Askren will be making his return to Hearnes. The first 500 fans will receive a replica Ben Askren wig, as well as a Ben Askren trading card! Admission is free for all Mizz",
    "end": "2026-12-20T15:00:00-06:00",
    "id": "ee55b259dbc14a6b",
-   "imageUrl": "https://comoevent.com/img/gen/3426ab3c3a856e.webp",
    "source": "engage",
    "start": "2026-12-20T13:00:00-06:00",
    "title": "Mizzou Wrestling vs. Little Rock - BEN ASKREN WIG GIVEAWAY",
@@ -2277,18 +2265,14 @@
   },
   {
    "_slug": "a-loin-in-winter-b11402",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#a-loin-in-winter"
-   ],
    "categories": [
     "family"
    ],
    "category": "family",
-   "description": "It's Christmas 1183, and the royal family is gathering for the holidays. But there's little peace and goodwill to be found in the court of King Henry II. With the future of the throne hanging in the balance, Henry, his estranged wife Eleanor of Aquitaine, and their three ambitious sons engage in a r",
+   "description": "Set during Christmas in 1183, this drama follows King Henry II, his estranged wife Eleanor of Aquitaine, and their three ambitious sons as they contend for the throne. In the royal court, family rivalry, deception, and sharp-witted conflict leave little room for peace or goodwill.",
    "end": "2026-12-20T16:00:00-06:00",
    "id": "b11402d9df44d27b",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b170d5225e47472c51ef8ea/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-20T14:00:00-06:00",
    "title": "A Loin in Winter",
    "venue": "Talking Horse Productions"
@@ -2327,15 +2311,13 @@
    "_slug": "taylorville-c661c5",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#taylorville",
-    "https://allevents.in/columbia/taylorville/210003002346298",
-    "https://tockify.com/the.district.cid/detail/1573/1797793200000"
+    "https://allevents.in/columbia/taylorville/210003002346298"
    ],
    "categories": [
     "music"
    ],
    "category": "music",
    "description": "Taylorville takes place at The Blue Note in Columbia, Missouri.",
-   "end": "2026-12-20T16:00:00-06:00",
    "id": "c661c51194325e15",
    "imageUrl": "https://comoevent.com/img/gen/p-4ee687ccf4a137.webp",
    "source": "bluenote",
@@ -2378,16 +2360,12 @@
   },
   {
    "_slug": "sunday-bingo-d69e76",
-   "alsoOn": [
-    "https://allevents.in/columbia/bingo-every-sunday-funday/100002007329020135"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "end": "2026-12-20T17:30:00-06:00",
    "id": "d69e765500cb1503",
-   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
    "source": "divebar",
    "start": "2026-12-20T14:30:00-06:00",
    "title": "Sunday Bingo",
@@ -2395,18 +2373,14 @@
   },
   {
    "_slug": "collage-without-a-cause-6a9435",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
+   "description": "Explore collage-making by combining magazine images and other materials in your own way. Supplies are provided, and you are welcome to bring magazines, photos, paper, stickers, or other items you would like to use. The cost is $8, with supplies included.",
    "end": "2026-12-20T18:00:00-06:00",
    "id": "6a9435af3141db53",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-20T15:00:00-06:00",
    "title": "Collage Without a Cause",
    "venue": "Ladybird Trading Co."
@@ -2472,9 +2446,6 @@
   },
   {
    "_slug": "holiday-sound-bath-2ca348",
-   "alsoOn": [
-    "https://allevents.in/columbia/holiday-sound-bath/200031176226123"
-   ],
    "categories": [
     "community"
    ],
@@ -2482,7 +2453,6 @@
    "description": "Step away from the holiday bustle for a festive social and a relaxing sound bath at Helmi’s Gardens. The experience includes a chance to shop privately, enjoy spiced cider and spa water, and take photos with Santa. Candice Swee of Inner Bloom Wellness and Amy LaHue of Enlightened Breath will guide…",
    "end": "2026-12-20T17:30:00-06:00",
    "id": "2ca34894ab731a65",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mOGJiYjIwNDdmOGE1ZmY3YjdiM2IzOTkzMTExYWZmNTg5NDRlZWY3Mjg0ZWMwMTMzMThkMmY0OWFkN2NiNjIyLXJpbWctdzk2MC1oNTQwLWRjODgxODE4LWdtaXI_dj0xNzk2MDU5MTYy.avif",
    "source": "baselocal",
    "start": "2026-12-20T16:00:00-06:00",
    "title": "Holiday Sound Bath",
@@ -2490,9 +2460,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
@@ -2509,21 +2476,15 @@
   },
   {
    "_slug": "visit-santa-reindeer-0f645a",
-   "alsoOn": [
-    "https://allevents.in/columbia/visit-santa-and-reindeer/200030981353303"
-   ],
    "categories": [
-    "family"
+    "community"
    ],
-   "category": "family",
-   "description": "Santa and his reindeer are making a special stop at Hy-Vee on West Broadway! Bring the whole family to our Reindeer Walk! Meet Santa, see the Show…",
-   "end": "2026-12-20T18:00:00-06:00",
+   "category": "community",
    "id": "0f645aa5684d686f",
-   "imageUrl": "https://comoevent.com/img/gen/faced316826147.webp",
-   "source": "macaronikid",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9hYWI4MDMyZmM5ZDIzZjUzYzYyODMwMzUzNGNjMTVkY2Y5MjMyYzJlYWU0ODY1YTNkMTNhY2U1Nzc4M2ZkMDc0LXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5Mzk0MjIyMw.avif",
+   "source": "allevents",
    "start": "2026-12-20T16:00:00-06:00",
-   "title": "Visit Santa & Reindeer",
-   "venue": "Tesla Supercharger"
+   "title": "Visit Santa & Reindeer"
   },
   {
    "_slug": "elsinore-11c41f",
@@ -2558,7 +2519,6 @@
   {
    "_slug": "mizzou-women-s-basketball-holiday-hoops-28cfa5",
    "alsoOn": [
-    "https://calendar.missouri.edu/athletics/event/20561-womens-basketball-missouri-vs-austin-peay",
     "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-austin-peay/"
    ],
    "categories": [
@@ -2569,7 +2529,7 @@
    "description": "Join us at Mizzou Arena as the Mizzou Women's Basketball team tips off against Austin Peay for the annual Holiday Hoops game! Enjoy holiday activities, pictures with Santa, and a free cookie cutter giveaway for the first 400 fans! Tipoff is scheduled for 5:00 PM. Admission is free for all Mizzou stu",
    "end": "2026-12-20T19:00:00-06:00",
    "id": "28cfa529785ec5f7",
-   "imageUrl": "https://comoevent.com/img/gen/c28b5fc94d5d42.webp",
+   "imageUrl": "https://comoevent.com/img/gen/p-6ec984a6a90fc1.webp",
    "source": "engage",
    "start": "2026-12-20T17:00:00-06:00",
    "title": "Mizzou Women's Basketball Holiday Hoops",
@@ -2619,9 +2579,6 @@
   },
   {
    "_slug": "weaving-the-light-a-winter-solstice-ritual-a84313",
-   "alsoOn": [
-    "https://allevents.in/columbia/weaving-the-light-a-winter-solstice-ritual-w-tricia-dietrich/200031028060638"
-   ],
    "categories": [
     "community"
    ],
@@ -2629,7 +2586,7 @@
    "description": "Celebrate the Winter Solstice with a ritual centered on reflection, weaving, and renewal. Through journaling, guided journeywork, candle-gazing meditation, and creative ornament-making, participants will reflect on the year’s accomplishments and lessons, release what no longer serves, and journey t…",
    "end": "2026-12-20T20:00:00-06:00",
    "id": "a843139d8ba344da",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9iODJkODgzNzRmNTRiNGFhMDk1ZjVkNTdiNzJlNjlhMGYyNGFmZDIzNThlNjhiMmNkM2NhM2YyOTZhMTg3NWQ3LXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk0NDU0OTU3.avif",
+   "imageUrl": "https://comoevent.com/img/gen/96b116acab45d1.webp",
    "source": "baselocal",
    "start": "2026-12-20T18:00:00-06:00",
    "title": "Weaving the Light: A Winter Solstice Ritual",
@@ -2638,8 +2595,8 @@
   {
    "_slug": "candlelight-christmas-carols-on-strings-bc633b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings",
-    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings-columbia/200030049522535"
+    "https://allevents.in/columbia/candlelight-christmas-carols-on-strings-columbia/200030049522535",
+    "https://baselocal.com/mo/columbia/events/#candlelight-christmas-carols-on-strings"
    ],
    "categories": [
     "music"
