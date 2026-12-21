@@ -1,0 +1,1016 @@
+{
+ "events": [
+  {
+   "_slug": "annual-christmas-day-lunch-dinner-d71f45",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "id": "d71f45effc94d7c8",
+   "imageUrl": "https://comoevent.com/img/gen/e9dab16bb89d10.webp",
+   "source": "divebar",
+   "start": "2026-12-25T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Annual Christmas Day Lunch & Dinner",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "creative-morning-presents-a-vintage-christmas-craft-morning-58535c",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "https://creativemornings.com/cities/cou",
+   "end": "2026-12-25T10:00:00-06:00",
+   "id": "58535c566cbf2f38",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b171d70c16125e6258ce570/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-25T08:00:00-06:00",
+   "title": "Creative Morning Presents: A vintage Christmas craft morning for December’s theme: Gönül"
+  },
+  {
+   "_slug": "lakshmi-abhishekam-848cdf",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-25T10:30:00-06:00",
+   "id": "848cdf67c01262bc",
+   "imageUrl": "https://comoevent.com/img/gen/73166460077eb9.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-25T09:30:00-06:00",
+   "title": "Lakshmi Abhishekam",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "the-debut-a06491",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-25T15:45:00-06:00",
+   "id": "a06491befadd4789",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-25T14:00:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-a4ed4e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-25T16:50:00-06:00",
+   "id": "a4ed4e665c6030e1",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-25T14:50:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "the-debut-d5456e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-25T18:25:00-06:00",
+   "id": "d5456e039fd836ee",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-25T16:40:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-1f8744",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-25T19:40:00-06:00",
+   "id": "1f8744ef839b8e04",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-25T17:40:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "friday-night-commander-at-hexagon-alley-d0a06e",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
+   ],
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "You're invited to our MARQUEE NIGHT. DOOR PRIZES EVERY WEEK! This is the big one—more players, more prizes, more energy. Whether you're just getting into Magic or a seasoned spell-slinger, we'll point you toward a pod that fits. Looking to shake things up? We run PICK 2 DRAFT pick-ups and feature ro",
+   "end": "2026-12-25T21:00:00-06:00",
+   "id": "d0a06e74f87529bf",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6960043844ec806eefaff16c/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-25T18:00:00-06:00",
+   "title": "Friday Night Commander at Hexagon Alley",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "mtg-friday-night-draft-a4b64a",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Join us for MTG Friday Night Magic (FNM)! FNM is usually a draft event, but players are also welcome to play Commander. Connect with other players on our discord.\\NEntry fee is based on price of booster being drafted.\\NLearn to play or find rules/regulations at: MTG Booster Draft",
+   "end": "2026-12-25T22:00:00-06:00",
+   "id": "a4b64a45cd8d93dd",
+   "imageUrl": "https://comoevent.com/img/gen/fdda7af0f80b0b.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-25T18:00:00-06:00",
+   "title": "MTG Friday Night Draft",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "third-fridays-open-mic-night-7371b5",
+   "categories": [
+    "music",
+    "food"
+   ],
+   "category": "music",
+   "description": "Fretboard Coffee hosts an open mic night on the third Friday of each month.",
+   "end": "2026-12-25T21:00:00-06:00",
+   "id": "7371b53bf2961465",
+   "imageUrl": "https://comoevent.com/img/gen/5c54edbb653335.webp",
+   "source": "baselocal",
+   "start": "2026-12-25T18:00:00-06:00",
+   "title": "Third Fridays, Open Mic Night",
+   "venue": "Fretboard Coffee"
+  },
+  {
+   "_slug": "traveller-rpg-open-play-7af6d2",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Welcome to Valhalla’s Gate’s new Season of Roleplaying Open Play!New to the VG roleplaying lineup is a Friday Traveller campaign. Your Referee will be Jess.Campaign: Into the Borderlands - Adventures in the Trojan ReachPlayers will need: The Traveller RPG, a character, and a journal to track your ad",
+   "end": "2026-12-25T22:00:00-06:00",
+   "id": "7af6d282322195e3",
+   "imageUrl": "https://comoevent.com/img/gen/7665bf11fe1a91.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-25T18:00:00-06:00",
+   "title": "Traveller RPG Open Play",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "lakshmi-sahasranama-and-kumkuma-archana-f0394b",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-25T19:30:00-06:00",
+   "id": "f0394b1de398da44",
+   "imageUrl": "https://comoevent.com/img/gen/b3496d30abf892.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-25T18:30:00-06:00",
+   "title": "Lakshmi Sahasranama and Kumkuma Archana",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "the-debut-f54469",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-25T21:00:00-06:00",
+   "id": "f544696496a6984e",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-25T19:15:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "karaoke-at-eastside-tavern-d1e8a6",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join",
+   "end": "2026-12-27T22:00:00-06:00",
+   "id": "d1e8a6b33459c1b9",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/689b5462e04ad459f997236b/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-25T20:00:00-06:00",
+   "title": "Karaoke at Eastside Tavern",
+   "venue": "Eastside Tavern"
+  },
+  {
+   "_slug": "werwulf-9379da",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-25T22:30:00-06:00",
+   "id": "9379da9c3db86021",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-25T20:30:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "opening-at-12pm-0dfc61",
+   "allDay": true,
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "end": "2026-12-27T00:00:00-06:00",
+   "id": "0dfc61a1d9f4f9c4",
+   "imageUrl": "https://comoevent.com/img/gen/5f34f79b968ac7.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-26T00:00:00-06:00",
+   "title": "OPENING AT 12PM",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "columbia-farmers-market-winter-season-e5089f",
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market. Visit the market from 9 a.m. to noon every Saturday from November …",
+   "end": "2026-12-26T12:00:00-06:00",
+   "id": "e5089fb044fe7bda",
+   "imageUrl": "https://comoevent.com/img/gen/4ea920ec9880cf.webp",
+   "price": "Free",
+   "source": "vox",
+   "start": "2026-12-26T09:00:00-06:00",
+   "title": "Columbia Farmers Market - Winter Season",
+   "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
+  },
+  {
+   "_slug": "gentle-yoga-with-rebecca-peters-wellness-3b43f7",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#gentle-yoga-with-rebecca-peters-wellness"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Join us for a gentle yoga practice, welcoming to all! We practice yoga poses and breathing practices l.facebook.com/l.php?u=https%3A%2F%2Frebeccapeters.as.me%2Fgentlehatha%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExdmszMXFuZXl5Y1pVSjBnMHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7fhWuwkYBDP6w-iXZmsiV0qUR9SHX",
+   "end": "2026-12-26T11:00:00-06:00",
+   "id": "3b43f70ed2605833",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/69651bee3324f3379c8eece1/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T10:00:00-06:00",
+   "title": "Gentle Yoga with Rebecca Peters Wellness",
+   "venue": "Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "deep-stretch-yoga-w-luna-96173f",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "This class relishes in the poses, taking time to explore both our alignment and our mental habits + emotional reactions. The physical effects of this practice are deep, but it is the changes we make in our psyche that are profound. All levels of yoga experience are welcome. Variations are offered an",
+   "end": "2026-12-26T13:30:00-06:00",
+   "id": "96173f35793c8dfe",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a41b6b7eb123f99c0f77/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T10:30:00-06:00",
+   "title": "Deep Stretch Yoga w/Luna"
+  },
+  {
+   "_slug": "bottomless-mimosas-at-gunter-hans-8cbf27",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#bottomless-mimosas-at-g-nter-hans"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy bottomless mimosas at Günter Hans.",
+   "end": "2026-12-26T13:00:00-06:00",
+   "id": "8cbf27b799e65d79",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6894cffde04ad459f9937f56/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T11:00:00-06:00",
+   "title": "Bottomless Mimosas at Günter Hans",
+   "venue": "Günter Hans"
+  },
+  {
+   "_slug": "coffee-conversation-a-weekly-chat-6d748a",
+   "alsoOn": [
+    "https://allevents.in/columbia/coffee-and-conversation-a-weekly-chat/200031297684926"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Coffee & Conversation is a free, informal weekly gathering featuring a different topic each week in a relaxed, welcoming setting. Bring a coffee, tea, smoothie, or another drink of your choice, and enjoy meaningful, fun conversation with neighbors and new friends. There is no preparation required,…",
+   "end": "2026-12-26T12:00:00-06:00",
+   "id": "6d748a4e1c8b7762",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8xODkyNjU1MzgyNjU5ZjRhYWMzOTkxNjhmNTY1YzRiOWI2ZDc2Y2I3Y2RlNWZkMmE1NDZlOTE1MzMyNWRlOTYxLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk3MzM2ODY1.avif",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2026-12-26T11:00:00-06:00",
+   "title": "Coffee & Conversation - A Weekly Chat",
+   "venue": "Heart, Body, & Soul"
+  },
+  {
+   "_slug": "kids-club-saturdays-at-hexagon-alley-f2a7d4",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays-at-hexagon-alley"
+   ],
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Our Saturday Kids Club is every Saturday from 11 am - 2 pm, at $45/day. Kids have the opportunity to learn new games from our counselors or play their favorites with their friends! We will be teaching Magic: The Gathering, Dungeons and Dragons, and Warhammer on a rotating schedule. No experience is ",
+   "end": "2026-12-26T14:00:00-06:00",
+   "id": "f2a7d44322a6a745",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6960060444ec806eefaff4b1/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T11:00:00-06:00",
+   "title": "Kids Club Saturdays at Hexagon Alley",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "friends-of-the-columbia-public-library-lobby-book-sale-b2904b",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
+   "end": "2026-12-26T15:00:00-06:00",
+   "id": "b2904b63ccd94186",
+   "imageUrl": "https://comoevent.com/img/gen/b8bee4f91807ca.webp",
+   "price": "Free",
+   "source": "dbrl",
+   "start": "2026-12-26T12:00:00-06:00",
+   "title": "Friends of the Columbia Public Library Lobby Book Sale",
+   "venue": "Columbia Public Library"
+  },
+  {
+   "_slug": "star-wars-unlimited-weekly-play-premiere-format-c0a999",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Best of 3, $5 entry!",
+   "end": "2026-12-26T15:30:00-06:00",
+   "id": "c0a999f5b01980a1",
+   "imageUrl": "https://comoevent.com/img/gen/f2f58bf34929a3.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-26T12:30:00-06:00",
+   "title": "Star Wars Unlimited: Weekly Play: Premiere Format",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "the-debut-1376f0",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T14:45:00-06:00",
+   "id": "1376f04d936cb184",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T13:00:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "daggerheart-rpg-open-play-dfe0b2",
+   "categories": [
+    "sports"
+   ],
+   "category": "sports",
+   "description": "Welcome to Valhalla’s Gate’s new Season of Roleplaying Open Play!\\NThis season the Saturday group will be playing Daggerheart RPG. Your Dungeon Master (DM) will be Izzy. Our DM philosophy is that if everyone at the table is having fun, then you are doing it right. Players will need: The Daggerheart ",
+   "end": "2026-12-26T16:30:00-06:00",
+   "id": "dfe0b2d11b5416f7",
+   "imageUrl": "https://comoevent.com/img/gen/64326b5b54c51d.webp",
+   "source": "valhallasgate",
+   "start": "2026-12-26T13:30:00-06:00",
+   "title": "Daggerheart RPG Open Play",
+   "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "werwulf-4e2702",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T15:50:00-06:00",
+   "id": "4e2702591e8cefb6",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T13:50:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "bhagwad-gita-class-eedc32",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-26T15:30:00-06:00",
+   "id": "eedc3265e4de6e37",
+   "imageUrl": "https://comoevent.com/img/gen/d93054b781bd4f.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-26T14:00:00-06:00",
+   "title": "Bhagwad Gita Class",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "crafternoon-327934",
+   "alsoOn": [
+    "https://allevents.in/columbia/crafternoon/200031129828815"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Spend an afternoon getting creative at Ladybird. Bring a project you’re already working on, use free craft supplies, or choose from drop-in projects such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are also available to make on-site or take home.…",
+   "end": "2026-12-26T19:00:00-06:00",
+   "id": "3279349349f3c6b3",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
+   "source": "baselocal",
+   "start": "2026-12-26T14:00:00-06:00",
+   "title": "Crafternoon",
+   "venue": "Ladybird Trading Co."
+  },
+  {
+   "_slug": "crafternoon-saturdays-b5fda5",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays-ladybird-craft-cafe"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Come spend the afternoon making stuff at Ladybird! Crafternoon is our weekly open crafting hangout. Bring whatever you’re working on, grab something from our cabinet of free craft supplies, or choose from the paid projects we’ll have available that week. We’ll set up Collage Without a Cause every we",
+   "end": "2026-12-26T18:00:00-06:00",
+   "id": "b5fda58d15c9c063",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb5d2649b9323bd2fa4b22/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T15:00:00-06:00",
+   "title": "Crafternoon Saturdays",
+   "venue": "Ladybird Trading Co."
+  },
+  {
+   "_slug": "the-debut-5b41f2",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T17:25:00-06:00",
+   "id": "5b41f2264b0aa280",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T15:40:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-3c41d1",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T18:40:00-06:00",
+   "id": "3c41d12f82d70b34",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T16:40:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "the-debut-b8e87a",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T20:00:00-06:00",
+   "id": "b8e87a9fd906b55d",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T18:15:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "sita-rama-pooja-bhajan-81e6ac",
+   "categories": [
+    "religious",
+    "community"
+   ],
+   "category": "community",
+   "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
+   "end": "2026-12-26T20:00:00-06:00",
+   "id": "81e6ac09b17f4dfd",
+   "imageUrl": "https://comoevent.com/img/gen/0ec8b20aab3966.webp",
+   "source": "shanthimandir",
+   "start": "2026-12-26T18:30:00-06:00",
+   "title": "Sita Rama pooja/Bhajan",
+   "venue": "Shanthi Mandir"
+  },
+  {
+   "_slug": "tea-vinyl-79d549",
+   "alsoOn": [
+    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
+   ],
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Settle in for a cozy listening lounge gathering featuring a guest curator’s album, played from beginning to end. Afterward, the turntable opens to everyone, so you can bring a record to share or simply discover new music. Sip a cup of tea and get comfortable on the couch or floor for a quieter alte…",
+   "end": "2026-12-26T21:00:00-06:00",
+   "id": "79d5496e2ca08a9b",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9jN2MxZWMyNDQzNDk1MmYxN2U0MjI5Mzg1NGU5YWFhZjRlNGMwZWM0Mjg0MWJlZmRlMjZjNDEzMmY1OTY5ZDY4LXJpbWctdzk2MC1oNTQxLWRjMTgxODE4LWdtaXI_dj0xNzk1NzcyODEw.avif",
+   "source": "baselocal",
+   "start": "2026-12-26T19:00:00-06:00",
+   "title": "Tea & Vinyl"
+  },
+  {
+   "_slug": "michael-olrdroyd-77bfc7",
+   "alsoOn": [
+    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-michael-olrdroyd/100002005155899272"
+   ],
+   "categories": [
+    "sports",
+    "arts"
+   ],
+   "category": "sports",
+   "description": "Michael Oldroyd brings his comedy to The Tokyo Club, drawing on stories from his time as a Missouri Tigers walk-on wide receiver and his transition from football to comedy. A two-time winner of Mid-Missouri’s Last Comic Standing competition, he has since performed around the world and studied at th…",
+   "end": "2026-12-26T21:00:00-06:00",
+   "id": "77bfc7cd22b58387",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNmE3OWQ2MGZkMDVhOGE0ZTBlNDAzNzI2ZWY0ZmQ4ZTFlNDM5MjM3OTE3OTM5MzczNWM5NTNiOTczYzc1MDNmNC1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk1MjI0NzI0.avif",
+   "source": "baselocal",
+   "start": "2026-12-26T19:30:00-06:00",
+   "title": "Michael Olrdroyd",
+   "venue": "The Tokyo Club"
+  },
+  {
+   "_slug": "saturday-night-comedy-at-the-tokyo-club-017bd3",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 5 PM Show is at 7:30 PM ⭐ Headliner: Michael Oldroyd ⭐ Featuring: Ryan Kanavich 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fay St Suite 105",
+   "end": "2026-12-26T21:00:00-06:00",
+   "id": "017bd31b5ee493b6",
+   "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
+   "source": "arcadedistrict",
+   "start": "2026-12-26T19:30:00-06:00",
+   "title": "Saturday Night Comedy at The Tokyo Club",
+   "venue": "The Arcade District"
+  },
+  {
+   "_slug": "werwulf-9edcb2",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T21:30:00-06:00",
+   "id": "9edcb2dba028650d",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T19:30:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "jack-s-bf0a7a",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "end": "2026-12-26T23:00:00-06:00",
+   "id": "bf0a7af4c78823f6",
+   "imageUrl": "https://comoevent.com/img/gen/83ed1f6c01cf9e.webp",
+   "source": "divebar",
+   "start": "2026-12-26T20:00:00-06:00",
+   "title": "Jack S",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "karaoke-at-eastside-tavern-bea9fe",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "Join",
+   "end": "2026-12-28T22:00:00-06:00",
+   "id": "bea9fe6c7f7e39fa",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/689b5462e04ad459f997236b/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T20:00:00-06:00",
+   "title": "Karaoke at Eastside Tavern",
+   "venue": "Eastside Tavern"
+  },
+  {
+   "_slug": "the-debut-53660f",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-26T22:35:00-06:00",
+   "id": "53660f49f813b7fd",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-26T20:50:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "hardcore-comedy-at-the-tokyo-club-c12c60",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+   ],
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "🎤 Hardcore Comedy at The Tokyo Club! Doors Open at 8:30 PM Show is at 9 PM 🔥 Crowd Work Special with Lady Moe Joe ⭐ Featuring: Ryan Kanavich 🤣 No scripts. No filters. Just pure crowd interaction! Comics will be working the room, roasting, riffing, and turning your stories into comedy gold. Come see ",
+   "end": "2026-12-26T22:30:00-06:00",
+   "id": "c12c606ec10de701",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9lODU5MTFkOGUwNzcwZTBkYTViNDU0M2YwZWQwZTA2MjRhNmUyYmZhN2VlNDg0MWZmNzZhNmIzNDBhMTJlNDIwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTM3ODI4ODE.avif",
+   "source": "arcadedistrict",
+   "start": "2026-12-26T21:00:00-06:00",
+   "title": "Hardcore Comedy at The Tokyo Club",
+   "venue": "The Arcade District"
+  },
+  {
+   "_slug": "shattered-ac9da2",
+   "categories": [
+    "party"
+   ],
+   "category": "party",
+   "description": "This night is directly inspired by Columbia’s most legendary club — the one and only Shattered. Goth, house, rave, synthpop, new wave, industrial, disco, and everything in between, with a heavy ’80s/’90s lens. Were you there? Or have you just heard about it? Obviously this is a multigenerational gat",
+   "end": "2026-12-26T21:00:00-06:00",
+   "id": "ac9da283355aa05e",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab443a1cd7aa68c2c588c3a/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T21:00:00-06:00",
+   "title": "Shattered",
+   "venue": "Ladybird Trading"
+  },
+  {
+   "_slug": "christmas-cantata-first-christian-church-disciples-of-christ-633c0c",
+   "categories": [
+    "music",
+    "religious"
+   ],
+   "category": "music",
+   "description": "Our annual Christmas Cantata will be held on Sunday, December 20 at both 8:30 & 10:30 worship services. we hope you'll join us for another unforgettable performance by the chancel choir!",
+   "end": "2026-12-27T10:30:00-06:00",
+   "id": "633c0cad5c5c1824",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f0e4d18e028db95d6c8e/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T08:30:00-06:00",
+   "title": "Christmas Cantata @First Christian Church-Disciples of Christ",
+   "venue": "First Christian Church-Disciples of Christ"
+  },
+  {
+   "_slug": "yoga-at-partner-for-better-fa13d3",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Sign Up Here",
+   "end": "2026-12-27T10:00:00-06:00",
+   "id": "fa13d38851c1fe24",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6a1eeec09301fa25d864cb9a/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T09:00:00-06:00",
+   "title": "Yoga at Partner For Better",
+   "venue": "Partner For Better"
+  },
+  {
+   "_slug": "sunday-service-c9c3ba",
+   "categories": [
+    "party",
+    "music",
+    "arts",
+    "food"
+   ],
+   "category": "party",
+   "description": "Enjoy a Sunday morning with coffee, good company, and a live DJ set featuring indie pop, alternative, and art pop. Read the paper, write letters to friends, relax on the couch, or discover new music. Admission is $5, and free for members.",
+   "end": "2026-12-27T12:00:00-06:00",
+   "id": "c9c3ba74bb096f44",
+   "imageUrl": "https://comoevent.com/img/gen/8b8fd33b6a7992.webp",
+   "source": "baselocal",
+   "start": "2026-12-27T10:00:00-06:00",
+   "title": "Sunday Service",
+   "venue": "Ladybird Trading Co."
+  },
+  {
+   "_slug": "yoga-at-partner-for-better-60a867",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Sign Up Here",
+   "end": "2026-12-27T11:30:00-06:00",
+   "id": "60a8675917e9bd4b",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6a1eeec09301fa25d864cb9a/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T10:30:00-06:00",
+   "title": "Yoga at Partner For Better",
+   "venue": "Partner For Better"
+  },
+  {
+   "_slug": "sunday-reset-sound-bath-edb3a7",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Take some time for yourself before the week begins with an hour of immersive sound featuring crystal singing bowls, chimes, and other instruments. Get cozy, close your eyes, and enjoy a Sunday afternoon devoted to deep rest.",
+   "end": "2026-12-27T23:00:00-06:00",
+   "id": "edb3a7f57e87b17f",
+   "imageUrl": "https://comoevent.com/img/gen/f96a0822768a33.webp",
+   "source": "baselocal",
+   "start": "2026-12-27T12:30:00-06:00",
+   "title": "Sunday Reset Sound Bath",
+   "venue": "Ladybird Trading Co."
+  },
+  {
+   "_slug": "flesh-and-blood-armory-night-0bf768",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Flesh and Blood revolves around playing as a powerful Hero, equipped with unique weapons, armours, with a wide arsenal of skills and abilities at your disposal. Players compete in various 1v1 or multiplayer formats, where only the most hardened of heroes will emerge victorious! This is a beginner fr",
+   "end": "2026-12-27T15:00:00-06:00",
+   "id": "0bf768962446e908",
+   "imageUrl": "https://comoevent.com/img/gen/4518aece36a390.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-27T13:00:00-06:00",
+   "title": "Flesh And Blood: Armory Night",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "hexagon-alley-lorcana-weekly-play-241c01",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2",
+    "https://hexagonalley.com/events/"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
+   "end": "2026-12-27T16:00:00-06:00",
+   "id": "241c01a981499044",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T13:00:00-06:00",
+   "title": "Hexagon Alley Lorcana Weekly Play",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "the-debut-c4d0d2",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-27T14:45:00-06:00",
+   "id": "c4d0d200d0b4042e",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-27T13:00:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-21d59b",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-27T15:50:00-06:00",
+   "id": "21d59b6915e26536",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-27T13:50:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "the-writers-room-6c445b",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#the-writers-room"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "A weekly gathering for writers, aspiring writers and people who would simply like to write more. We'll start with a writing prompt, spend 30 minutes writing independently and dedicate the remainder of our time to reading and discussing our work. Sharing is entirely optional. This is a writing group,",
+   "end": "2026-12-27T15:00:00-06:00",
+   "id": "6c445b90ba359034",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f21bd18e028db96a402e/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T14:00:00-06:00",
+   "title": "The Writers’ Room",
+   "venue": "Ladybird"
+  },
+  {
+   "_slug": "sunday-bingo-bb2d68",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "end": "2026-12-27T17:30:00-06:00",
+   "id": "bb2d684757a6fa52",
+   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
+   "source": "divebar",
+   "start": "2026-12-27T14:30:00-06:00",
+   "title": "Sunday Bingo",
+   "venue": "Dive Bar"
+  },
+  {
+   "_slug": "collage-without-a-cause-256c6c",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
+   "end": "2026-12-27T18:00:00-06:00",
+   "id": "256c6cef93399723",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T15:00:00-06:00",
+   "title": "Collage Without a Cause"
+  },
+  {
+   "_slug": "the-sunday-letter-project-fab49c",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#the-sunday-letter-project"
+   ],
+   "categories": [
+    "arts",
+    "family"
+   ],
+   "category": "arts",
+   "description": "One letter, every Sunday. Ladybird is an official Letter-Keeper for The Sunday Letter Project, a worldwide initiative that began in a little stationery shop in Cheltenham, England, with the aim of reviving the art of handwritten correspondence. Come spend an hour each Sunday writing letters to frien",
+   "end": "2026-12-27T16:00:00-06:00",
+   "id": "fab49cea82854431",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f1bad18e028db9669d3d/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-27T15:00:00-06:00",
+   "title": "The Sunday Letter Project",
+   "venue": "Ladybird"
+  },
+  {
+   "_slug": "the-debut-695a58",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-27T17:25:00-06:00",
+   "id": "695a58d660862a47",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-27T15:40:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-4bec7d",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-27T18:40:00-06:00",
+   "id": "4bec7dafce2be13a",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-27T16:40:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "mtg-pauper-weekly-play-db966d",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Pauper is a 60 card mtg format where you can play any card in mtg, is long as it has been printed at common. Show up with your favorite deck brew and bring some friends. The event starts at 5:30 and entry is $5. The event itself consists of three rounds of Swiss with prize support for the top finish",
+   "end": "2026-12-27T21:30:00-06:00",
+   "id": "db966db029bb8037",
+   "imageUrl": "https://comoevent.com/img/gen/13d159536c2f0e.webp",
+   "source": "hexagonalley",
+   "start": "2026-12-27T17:30:00-06:00",
+   "title": "Mtg Pauper Weekly Play",
+   "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "the-debut-bb01c3",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-27T20:00:00-06:00",
+   "id": "bb01c30fab7c27cd",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2026-12-27T18:15:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "vintage-costume-gold-and-silver-jewelry-auction-7678dd",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Explore a single-estate collection of quality vintage costume, gold, and silver jewelry, featuring a range of designs by Eisenberg, Trifari, Weiss, Kramer, and other makers. The collection also includes handmade art glass bead jewelry and beads. The pieces are described as being in excellent condit…",
+   "id": "7678dd6bb84efb3f",
+   "imageUrl": "https://comoevent.com/img/gen/0b509f8dd04f9f.webp",
+   "source": "baselocal",
+   "start": "2026-12-27T19:00:00-06:00",
+   "title": "Vintage Costume, Gold and Silver Jewelry Auction",
+   "venue": "Mid Missouri Auctions"
+  },
+  {
+   "_slug": "werwulf-92022e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2026-12-27T21:30:00-06:00",
+   "id": "92022e9b0b520249",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2026-12-27T19:30:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "sloppy-sunday-at-the-social-room-267213",
+   "categories": [
+    "nightlife",
+    "food"
+   ],
+   "category": "nightlife",
+   "description": "Weekly Sunday party at the downtown lounge and nightclub. Free pizza while it lasts (come early), $2 wells, pickle shots, tequila shots and social bombs, and local DJs. Doors at 8 PM, open until 1:30 AM. Kitchen closed on Sundays.",
+   "end": "2026-12-28T01:30:00-06:00",
+   "id": "2672133e4b4c268e",
+   "imageUrl": "https://comoevent.com/img/gen/3fcf6ff1dab284.webp",
+   "price": "Free entry, $2 drink specials",
+   "source": "weekly",
+   "start": "2026-12-27T20:00:00-06:00",
+   "title": "Sloppy Sunday at The Social Room",
+   "venue": "The Social Room"
+  }
+ ],
+ "friday": "2026-12-25",
+ "modified": "2026-12-21",
+ "picks": [
+  "7371b53bf2961465",
+  "d1e8a6b33459c1b9",
+  "e5089fb044fe7bda",
+  "6d748a4e1c8b7762",
+  "79d5496e2ca08a9b",
+  "77bfc7cd22b58387",
+  "ac9da283355aa05e",
+  "c12c606ec10de701",
+  "c9c3ba74bb096f44",
+  "2672133e4b4c268e"
+ ],
+ "published": "2026-12-21"
+}

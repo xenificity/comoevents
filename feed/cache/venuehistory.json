@@ -569,6 +569,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmZlMjZlMDk4YWJhYzUzYTJlMjVmOGQ4ZWU5MDgwZjk3MjkzODE3NDExYWMxZWZhYTEzYjdhNDIyMzY2MWY3Yi1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzU0OTY1.avif"
 },
 {
+"d": "2027-01-01",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Friday Night Comedy at The Tokyo Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lZjgzN2JmOWE3ZGIzMmE4MTI2ZmFmODk3YTA2YzRlYTNmNjM1ZDJkYjY1NTFhMDVkMjgwZjZlZTY2OTRiZDQ1LXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTY3ODcxODY.avif"
+},
+{
 "d": "2026-12-31",
 "l": "https://thearcadedistrict.org/",
 "s": "The Arcade District",
@@ -1080,6 +1087,13 @@
 "name": "The Blue Note",
 "photos": [
 {
+"d": "2027-02-18",
+"l": "https://thebluenote.com/event/rumours-atl-a-fleetwood-mac-tribute-2/",
+"s": "The Blue Note",
+"t": "Rumours ATL: A Fleetwood Mac Tribute",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/11/CranberriesTribute-TBN-Web.jpg"
+},
+{
 "d": "2027-02-12",
 "l": "https://thebluenote.com/event/mary-halvorson-canis-major/",
 "s": "The Blue Note",
@@ -1239,13 +1253,6 @@
 "s": "The Blue Note",
 "t": "Chris Porter",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/MAIN-PRESS-PHOTO-redlinetour-josiahthebonnevilles.kayleneliza-25-scaled-e1789423211311.jpg"
-},
-{
-"d": "2026-12-01",
-"l": "https://thebluenote.com/event/josiah-and-the-bonnevilles/",
-"s": "The Blue Note",
-"t": "Josiah and the Bonnevilles",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/TheLastWaltz-TBN-WEB.jpg"
 }
 ],
 "prices": {
@@ -1787,6 +1794,11 @@
 0,
 0,
 "2026-12-24"
+],
+"dj trivia thursdays @ burnt barrel brewery & distillery (lak|2026-12-31": [
+0,
+0,
+"2026-12-31"
 ]
 }
 },
@@ -1907,6 +1919,11 @@
 0,
 0,
 "2026-12-23"
+],
+"geeks who drink trivia at cafe b|2026-12-30": [
+0,
+0,
+"2026-12-30"
 ],
 "geeks who drink trivia at café berlin|2026-11-18": [
 0.0,
@@ -3276,6 +3293,11 @@
 0,
 "2027-02-16"
 ],
+"black history month toddler story time|2027-02-18": [
+0,
+0,
+"2027-02-18"
+],
 "blues in concert|2027-02-15": [
 0,
 0,
@@ -3295,11 +3317,6 @@
 0,
 0,
 "2027-02-05"
-],
-"crafternoon|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "crafternoon|2027-02-06": [
 0,
@@ -3346,11 +3363,6 @@
 0,
 "2027-01-26"
 ],
-"diy digital archiving lab|2027-01-20": [
-0,
-0,
-"2027-01-20"
-],
 "diy digital archiving lab|2027-01-21": [
 0,
 0,
@@ -3376,6 +3388,11 @@
 0,
 "2027-02-11"
 ],
+"diy digital archiving lab|2027-02-18": [
+0,
+0,
+"2027-02-18"
+],
 "drop-in genealogy help|2027-02-02": [
 0,
 0,
@@ -3390,6 +3407,11 @@
 0,
 0,
 "2027-01-21"
+],
+"easy english café|2027-02-18": [
+0,
+0,
+"2027-02-18"
 ],
 "excel for beginners|2027-02-17": [
 0,
@@ -3515,11 +3537,6 @@
 0,
 0,
 "2027-02-11"
-],
-"pokémon club|2027-01-20": [
-0,
-0,
-"2027-01-20"
 ],
 "pokémon club|2027-02-17": [
 0,
@@ -6508,6 +6525,11 @@
 5,
 "2027-02-14"
 ],
+"mtg: casual commander|2026-12-21": [
+5,
+5,
+"2026-12-21"
+],
 "mtg: casual commander|2026-12-28": [
 5.0,
 5.0,
@@ -6592,11 +6614,6 @@
 6,
 10,
 "2026-12-31"
-],
-"one piece open weekly play at hexagon alley|2026-12-21": [
-5.0,
-5.0,
-"2026-12-21"
 ],
 "one piece open weekly play at hexagon alley|2026-12-28": [
 5.0,
@@ -6831,6 +6848,11 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hOGJhYWE4ZmE0NThlMzcxY2Q4ZTU3M2IyYjBjYmZkM2YxZmVkY2UwMzJiODRhZmM3M2RhMzI2YTE1ODFiN2EzLXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyP3Y9MTc5Mjc4MDEzMw.avif"
 }
 ],
+"prices": {}
+},
+"historic grand ballroom tiger hotel": {
+"name": "The Historic Grand Ballroom - Tiger Hotel",
+"photos": [],
 "prices": {}
 },
 "historic grand ballroom tiger hotel 23 south 8th street columbia": {
@@ -11025,6 +11047,13 @@
 "name": "North Village Arts District",
 "photos": [
 {
+"d": "2027-01-01",
+"l": "https://tockify.com/the.district.cid/detail/1482/1798848000000",
+"s": "The District",
+"t": "First Friday",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ae8fa17581a5a50258ca58c/scaled_1152.jpg"
+},
+{
 "d": "2026-12-04",
 "l": "https://northvillageartsdistrict.org/first-fridays/",
 "s": "North Village Arts District",
@@ -11054,6 +11083,11 @@
 0.0,
 0.0,
 "2026-12-04"
+],
+"first friday|2027-01-01": [
+0,
+0,
+"2027-01-01"
 ]
 }
 },
@@ -13022,6 +13056,11 @@
 0.0,
 0.0,
 "2027-02-04"
+],
+"bookmobile stop at auxvasse|2027-02-18": [
+0,
+0,
+"2027-02-18"
 ]
 }
 },
@@ -15112,6 +15151,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9hZjM5MDg2ZTljNTI4ZjE1NjAwZWExMjU4OTU3OTdiNjAyYzY3MjAxYjlkZmVmNTk2ZWZhYmE2NjRmYWU0YzY2LXJpbWctdzEwNjAtaDUzMC1kY2I4Yzg1OC1nbWlyP3Y9MTc5Nzc2NjEzNw.avif"
 },
 {
+"d": "2027-01-02",
+"l": "https://allevents.in/columbia/beaded-suncatchers/200031287340119",
+"s": "AllEvents (Facebook & more)",
+"t": "Beaded Suncatchers",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80ZWNiYmQ3NDZhMjA5NGYzNzBiMDZjZTI1ZWJkNGY2NzkzZTA2ZTRmYjIzMWE1N2EyNTczNTdjNWFhZTdlNTVmLXJpbWctdzk2MC1oNDgwLWRjZjhiOGM4LWdtaXI_dj0xNzk3ODAxMzMx.avif"
+},
+{
 "d": "2026-12-18",
 "l": "https://allevents.in/columbia/paint-your-date/200031141884215",
 "s": "AllEvents (Facebook & more)",
@@ -15442,7 +15488,13 @@
 "u": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193849360%2F1544611459373%2F1%2Foriginal.20260918-162019?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4aa740573238b0038f54cd7a0bc16721"
 }
 ],
-"prices": {}
+"prices": {
+"live stand-up comedy - new year's eve epic comedy showcase!!|2026-12-31": [
+0,
+0,
+"2026-12-31"
+]
+}
 },
 "top ten wines": {
 "name": "Top Ten Wines",
