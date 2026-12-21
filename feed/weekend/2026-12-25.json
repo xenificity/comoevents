@@ -649,8 +649,7 @@
   {
    "_slug": "hardcore-comedy-at-the-tokyo-club-c12c60",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe"
    ],
    "categories": [
     "arts"
@@ -659,7 +658,7 @@
    "description": "🎤 Hardcore Comedy at The Tokyo Club! Doors Open at 8:30 PM Show is at 9 PM 🔥 Crowd Work Special with Lady Moe Joe ⭐ Featuring: Ryan Kanavich 🤣 No scripts. No filters. Just pure crowd interaction! Comics will be working the room, roasting, riffing, and turning your stories into comedy gold. Come see ",
    "end": "2026-12-26T22:30:00-06:00",
    "id": "c12c606ec10de701",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9lODU5MTFkOGUwNzcwZTBkYTViNDU0M2YwZWQwZTA2MjRhNmUyYmZhN2VlNDg0MWZmNzZhNmIzNDBhMTJlNDIwLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTM3ODI4ODE.avif",
+   "imageUrl": "https://comoevent.com/img/gen/127a68bdfaf6e8.webp",
    "source": "arcadedistrict",
    "start": "2026-12-26T21:00:00-06:00",
    "title": "Hardcore Comedy at The Tokyo Club",
@@ -713,6 +712,9 @@
   },
   {
    "_slug": "sunday-service-c9c3ba",
+   "alsoOn": [
+    "https://allevents.in/columbia/sunday-service/200031299994623"
+   ],
    "categories": [
     "party",
     "music",
@@ -723,7 +725,7 @@
    "description": "Enjoy a Sunday morning with coffee, good company, and a live DJ set featuring indie pop, alternative, and art pop. Read the paper, write letters to friends, relax on the couch, or discover new music. Admission is $5, and free for members.",
    "end": "2026-12-27T12:00:00-06:00",
    "id": "c9c3ba74bb096f44",
-   "imageUrl": "https://comoevent.com/img/gen/8b8fd33b6a7992.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif",
    "source": "baselocal",
    "start": "2026-12-27T10:00:00-06:00",
    "title": "Sunday Service",
@@ -777,8 +779,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-241c01",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2"
    ],
    "categories": [
     "community"
@@ -826,6 +828,7 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
+    "https://allevents.in/columbia/the-writers-room/200031287335250",
     "https://baselocal.com/mo/columbia/events/#the-writers-room"
    ],
    "categories": [

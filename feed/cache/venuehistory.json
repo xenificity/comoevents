@@ -668,6 +668,11 @@
 }
 ],
 "prices": {
+"thursday, dec 31st new year's eve dj dance party!!!|2026-12-31": [
+15,
+15,
+"2026-12-31"
+],
 "vintage & vinyl festival|2026-10-24": [
 0.0,
 0.0,
@@ -2751,6 +2756,19 @@
 ]
 }
 },
+"columbia club": {
+"name": "Columbia Club",
+"photos": [
+{
+"d": "2027-01-23",
+"l": "https://allevents.in/columbia/shell-rock-river-dinner/200031278601710",
+"s": "AllEvents (Facebook & more)",
+"t": "Shell Rock River Dinner",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Shell+Rock+River+Dinner+&date=Sat+Jan+23+2027+at+04%3A00+pm&bg=1"
+}
+],
+"prices": {}
+},
 "columbia college": {
 "name": "Columbia College",
 "photos": [],
@@ -3089,6 +3107,13 @@
 "name": "Columbia Public Library",
 "photos": [
 {
+"d": "2027-01-07",
+"l": "https://events.dbrl.org/event/17868086",
+"s": "Daniel Boone Regional Library",
+"t": "First Thursday Book Discussion",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84YTBlMDQyYzliOWE0MmE3ZmVjNzkxNDQyN2NiOTIwZTUwMTU0YTNmMGZmYWRhOWVkMWU2ZTFiNmI5ZTFkZWE4LXJpbWctdzk2MC1oNTAzLWRjYjhkOGU4LWdtaXI_dj0xNzk3NjIzMjIz.avif"
+},
+{
 "d": "2027-01-05",
 "l": "https://events.dbrl.org/event/17913261",
 "s": "Daniel Boone Regional Library",
@@ -3248,13 +3273,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "The Boone’s Lick Road",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy82M2Y0NTk1OTljODRiN2IwNjFjMTJjNWFmZDczOGNlMjBiNDUyNzdlOGMxMjdmMDQ2YWY2MzZlNjMyYjY5MTc5LXJpbWctdzEyMDAtaDYyOC1kYzQ4NDg0OC1nbWlyP3Y9MTc5MzMyNjUwNw.avif"
-},
-{
-"d": "2026-11-13",
-"l": "https://baselocal.com/mo/columbia/events/#party-with-the-stars",
-"s": "Base Local",
-"t": "Party With the Stars",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8wZTM0NDIxOTY0NTQyYzRlYzBkZjk2NjQxMWI1MTMwZmVkZTI1MTlkM2YxM2JlNjdlY2UxZmVhY2ViZjVkNzg0LXJpbWctdzEyMDAtaDYyOC1kYzA4MDgwOC1nbWlyP3Y9MTc5MzYwNjA4NA.avif"
 }
 ],
 "prices": {
@@ -3318,6 +3336,11 @@
 0,
 "2027-02-05"
 ],
+"crafternoon|2027-01-21": [
+0,
+0,
+"2027-01-21"
+],
 "crafternoon|2027-02-06": [
 0,
 0,
@@ -3362,11 +3385,6 @@
 0,
 0,
 "2027-01-26"
-],
-"diy digital archiving lab|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "diy digital archiving lab|2027-01-27": [
 0,
@@ -6249,6 +6267,13 @@
 "name": "Hexagon Alley",
 "photos": [
 {
+"d": "2027-01-10",
+"l": "https://hexagonalley.com/events/",
+"s": "Hexagon Alley",
+"t": "Lorcana Weekly Play",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8zYTlhY2EyNjY0YzU2OTk1YmRmMzE3ZWZlNGM5MjMyNWY0ZDUyMGRlZWY2YjRkNGQxYTM4Y2QzMGI5NTdiYjZmLXJpbWctdzEyMDAtaDY3NS1kYzI4Mjg0OC1nbWlyP3Y9MTc5MjQyODMzNQ.avif"
+},
+{
 "d": "2027-01-03",
 "l": "https://hexagonalley.com/events/",
 "s": "Hexagon Alley",
@@ -6410,6 +6435,11 @@
 5,
 "2027-02-17"
 ],
+"gundam organized play|2026-12-21": [
+5,
+5,
+"2026-12-21"
+],
 "gundam organized play|2026-12-28": [
 5.0,
 5.0,
@@ -6524,11 +6554,6 @@
 5,
 5,
 "2027-02-14"
-],
-"mtg: casual commander|2026-12-21": [
-5,
-5,
-"2026-12-21"
 ],
 "mtg: casual commander|2026-12-28": [
 5.0,
@@ -8082,6 +8107,13 @@
 "ladybird trading co": {
 "name": "Ladybird Trading Co.",
 "photos": [
+{
+"d": "2026-12-27",
+"l": "https://baselocal.com/mo/columbia/events/#sunday-service",
+"s": "Base Local",
+"t": "Sunday Service",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif"
+},
 {
 "d": "2026-12-22",
 "l": "https://allevents.in/columbia/restorative-sound-bath/200031281068139",
@@ -10962,7 +10994,15 @@
 },
 "north mosers foods parking lot": {
 "name": "North Moser's Foods parking lot",
-"photos": [],
+"photos": [
+{
+"d": "2027-01-06",
+"l": "https://events.dbrl.org/event/17520796",
+"s": "Daniel Boone Regional Library",
+"t": "Bookmobile Stop at North Rangeline",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zNmMxZDcyYzk5OWZlNzhmZjYwMGVhYjQzM2IzYTI2NzBjNjg3NDRkNWY3ZWNkNjdmYjlhOTNlOWEzMDhmNDE5LXJpbWctdzEyMDAtaDYyOC1kY2I4YzhmOC1nbWlyP3Y9MTc5NTA0MjEyNw.avif"
+}
+],
 "prices": {
 "bookmobile stop at north rangeline|2026-11-18": [
 0.0,
@@ -12123,6 +12163,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Evening of Gratitude: Free Thanksgiving Meals",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYWZiOTg0NTg3ZWZkZjlkODg2NmNiNGI5ZTI0NWJiMWZiMTNjZDhjYmIwYWVjNzVjMTU1ZTQ4YWUwNjkzMjA3Yy1yaW1nLXcxMjAwLWgxNTQzLWRjZjhlOGQ4LWdtaXI_dj0xNzk0NDU0OTQ4.avif"
+}
+],
+"prices": {}
+},
+"reign bar": {
+"name": "Reign Bar",
+"photos": [
+{
+"d": "2026-12-31",
+"l": "https://allevents.in/columbia/nye-masquerade/100002007544066344",
+"s": "AllEvents (Facebook & more)",
+"t": "NYE MASQUERADE",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xYzY1NWIzNmUzNzcyOGE5ZjQ0MjIyMGU2ZWY0NDRmOTI5NDZkMzk3ZDc4NDBkOGM1NjgzMTkzNzk1NjczMGI5LXJpbWctdzEyMDAtaDYwMC1kY2Q4YzhkOC1nbWlyLmpwZz92PTE3OTc4Mjc0NjY.avif"
 }
 ],
 "prices": {}
@@ -15149,6 +15202,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Felt Prize Ribbons",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9hZjM5MDg2ZTljNTI4ZjE1NjAwZWExMjU4OTU3OTdiNjAyYzY3MjAxYjlkZmVmNTk2ZWZhYmE2NjRmYWU0YzY2LXJpbWctdzEwNjAtaDUzMC1kY2I4Yzg1OC1nbWlyP3Y9MTc5Nzc2NjEzNw.avif"
+},
+{
+"d": "2027-01-06",
+"l": "https://allevents.in/columbia/dream-journal-craft-night-thirdspacecomo/200031343900944",
+"s": "AllEvents (Facebook & more)",
+"t": "Dream Journal Craft Night @ThirdSpaceComo!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8zOWZhYjkzYTIyMTc0ZmFmZTUzODlkOTE1ZTE0ZDAzYTliZWIzYjVjMmYwYzQ1MWQ0ODJmNTVjNjhkNmVmMWRlLXJpbWctdzk2MC1oNDgwLWRjMDgwODQ4LWdtaXI_dj0xNzk3ODQ4MTQz.avif"
 },
 {
 "d": "2027-01-02",
