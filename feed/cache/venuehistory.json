@@ -3128,6 +3128,13 @@
 "name": "Columbia Public Library",
 "photos": [
 {
+"d": "2027-01-10",
+"l": "https://events.dbrl.org/event/17913968",
+"s": "Daniel Boone Regional Library",
+"t": "Tunes at Two",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9jMmY3NGZhMmQ0Y2E1MzY2NTI1M2NkZDJmZGUxYjBmNzY5OTAwNzE3ZjgyM2QxNjBiYzk1MWYyNTM2ZGM4NmVmLXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk3OTUzODg3.avif"
+},
+{
 "d": "2027-01-07",
 "l": "https://events.dbrl.org/event/17868086",
 "s": "Daniel Boone Regional Library",
@@ -3135,11 +3142,39 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84YTBlMDQyYzliOWE0MmE3ZmVjNzkxNDQyN2NiOTIwZTUwMTU0YTNmMGZmYWRhOWVkMWU2ZTFiNmI5ZTFkZWE4LXJpbWctdzk2MC1oNTAzLWRjYjhkOGU4LWdtaXI_dj0xNzk3NjIzMjIz.avif"
 },
 {
+"d": "2027-01-07",
+"l": "https://events.dbrl.org/event/17940711",
+"s": "Daniel Boone Regional Library",
+"t": "Toddler Story Time",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9lNWIwYzRiMGViY2IzZWIxMjhlMDFiNjc5M2NkNDY3MzJiYTE2NTAyMGUxNTRlZGFiNjJiMDM1NmQ0M2MxNDAxLXJpbWctdzk2MC1oNTAzLWRjZjhiODA4LWdtaXI_dj0xNzk3OTUzOTA2.avif"
+},
+{
+"d": "2027-01-07",
+"l": "https://events.dbrl.org/event/17940858",
+"s": "Daniel Boone Regional Library",
+"t": "Parents as Teachers",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9hOTU4M2E3NjYzZGM4MGRlODA5Njc5ZDdjZTE3MDk1M2M4MTBhYzUzOWE2MTk4MTM4ZWRmMmQzYmE1ZDA4MjM2LXJpbWctdzk2MC1oNTAzLWRjZDhkOGQ4LWdtaXI_dj0xNzk3OTUzOTEw.avif"
+},
+{
+"d": "2027-01-06",
+"l": "https://events.dbrl.org/event/17932167",
+"s": "Daniel Boone Regional Library",
+"t": "Is Your Child on Track?",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iYzY2OWY5YjNkMjc2YmU1YWYwZWY3M2JjNmNlYTQwMzZlYTU2NWQ2N2MyOGRmNzA4NmRmNTIyZWM3MTBhYmRlLXJpbWctdzk2MC1oNTAzLWRjNDgzODI4LWdtaXI_dj0xNzk3OTUzOTA2.avif"
+},
+{
 "d": "2027-01-05",
 "l": "https://events.dbrl.org/event/17913261",
 "s": "Daniel Boone Regional Library",
 "t": "Stories in Art, Art in Stories",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy81NzAxYmE1NGIyMjJiYWVlNzAwMmM2N2QzZjNmZDM2NjgxNWFkNGIzZTNmZmVlYWFkM2E5MjcxZGVkMGM5YzNmLXJpbWctdzEyMDAtaDYyOC1kY2E4Yjg3OC1nbWlyP3Y9MTc5NzM2NjI4MA.avif"
+},
+{
+"d": "2027-01-05",
+"l": "https://events.dbrl.org/event/17931901",
+"s": "Daniel Boone Regional Library",
+"t": "Preschool Story Time",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy83ZDg1ZDIyODUwYTUyMWFiN2RmOTM1ZjJiZjhjZmJlNGQ2MDg5MDFhMDFlMjBmOGQyYWU1ZDhkZTRlMTM0ZTRlLXJpbWctdzk2MC1oNTAzLWRjOThjOGM4LWdtaXI_dj0xNzk3OTUzOTEy.avif"
 },
 {
 "d": "2027-01-04",
@@ -3259,41 +3294,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "Is Your Child on Track?",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MDlkZDZkMzg4NTUxNTVlY2RkZTFlY2QyNDUwZjRlODJjMjEzMjYxMzM2NGFiYjI5ZTI2ZmIzZDY0NGFkZDMwLXJpbWctdzEyMDAtaDYyOC1kYzQ4NTgwOC1nbWlyP3Y9MTc5NDAxMjQ1NQ.avif"
-},
-{
-"d": "2026-11-20",
-"l": "https://events.dbrl.org/event/17470077",
-"s": "Daniel Boone Regional Library",
-"t": "After Hours Open Mic Night",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82MGE5NjRkZDZhNjgyYzc2ZDAwYjQzYTM1MTc2YWE3YjVmNTEyM2VhMzk4OGUzMjE3Zjg2OTQyYjZiYjcxZGFiLXJpbWctdzEyMDAtaDYyOC1kYzA4MDgwOC1nbWlyP3Y9MTc5NDAxMjQ1Mg.avif"
-},
-{
-"d": "2026-11-17",
-"l": "https://events.dbrl.org/event/17537061",
-"s": "Daniel Boone Regional Library",
-"t": "Science Exploration",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy81ZDVjMTFiZjhiNTMyZDFjYmNlM2JhZjY4MmI2NGNjNmYyMDc3ZDJmOTM2NDIwNWEzNTAyYWU2ZjgyM2Y5ZjQ4LXJpbWctdzEyMDAtaDYyOC1kYzI4MTgzOC1nbWlyP3Y9MTc5Mzc4MTczMg.avif"
-},
-{
-"d": "2026-11-17",
-"l": "https://events.dbrl.org/event/17435441",
-"s": "Daniel Boone Regional Library",
-"t": "The Grasslands Neighborhood and the Rollins Legacy",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mYjlkM2IzNzMyZTI3N2U4YmM2NjNlMTljN2U5NDc0ZTdmZTk0NGFjNjM4ZjVmNjNlM2QyMzJhMmYzMDBmM2FkLXJpbWctdzEyMDAtaDYyOC1kYzE4MTgwOC1nbWlyP3Y9MTc5Mzc1MjkzNg.avif"
-},
-{
-"d": "2026-11-16",
-"l": "https://baselocal.com/mo/columbia/events/#exploring-chatgpt",
-"s": "Base Local",
-"t": "Exploring ChatGPT",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xYjE3NGU5MDdiZDMwNWMyMDVmYjFhYzY5NzhmMzg4ZDI0Yzc5YmUxYjVhNDAwMTkwODc5MzU3NjkyNzUyZmUzLXJpbWctdzEyMDAtaDYyOC1kY2M4ZThkOC1nbWlyP3Y9MTc5NDA4MDc5OA.avif"
-},
-{
-"d": "2026-11-14",
-"l": "https://events.dbrl.org/event/17488457",
-"s": "Daniel Boone Regional Library",
-"t": "TRYPS Theater: Live at Eleven",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy81M2IzMGU2NjhhODJlZDgxNjU0YzQ3ZDU3MzM2MDVhMTI0Yzc2MzYzZDVkNGI1NmFhODcxNmQyZjgzODg4OTI0LXJpbWctdzEyMDAtaDYyOC1kY2Q4ZDhkOC1nbWlyP3Y9MTc5MzMyNjUwOQ.avif"
 }
 ],
 "prices": {
@@ -3361,11 +3361,6 @@
 0,
 0,
 "2027-02-05"
-],
-"crafternoon|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "crafternoon|2027-02-06": [
 0,
@@ -3451,6 +3446,11 @@
 0,
 0,
 "2027-02-16"
+],
+"easy english café|2027-01-21": [
+0,
+0,
+"2027-01-21"
 ],
 "easy english café|2027-02-18": [
 0,
@@ -6360,6 +6360,13 @@
 "u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/New-Years-Eve-Drag-Show-at-Hexagon-Alley.jpg"
 },
 {
+"d": "2026-12-28",
+"l": "https://hexagonalley.com/events/",
+"s": "Hexagon Alley",
+"t": "One-Piece TCG Organized Play",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9iZGM4NjJhMjIzZTYxNGFjNDQyMmFlYTY1ODg4YTkzNTI3MjkyNWZlNDVhNDhlZjQ4OGZhMTc5NTY5MjJiZWUxLXJpbWctdzk2MC1oNTQwLWRjZjhlOGM4LWdtaXI_dj0xNzk3OTUzODkw.avif"
+},
+{
 "d": "2026-12-21",
 "l": "https://hexagonalley.com/events/",
 "s": "Hexagon Alley",
@@ -6705,14 +6712,14 @@
 10,
 "2026-12-31"
 ],
-"one piece open weekly play at hexagon alley|2026-12-21": [
-5,
-5,
-"2026-12-21"
-],
 "one piece open weekly play at hexagon alley|2026-12-28": [
 5.0,
 5.0,
+"2026-12-28"
+],
+"one-piece tcg organized play|2026-12-28": [
+5,
+5,
 "2026-12-28"
 ],
 "one-piece tcg organized play|2027-01-04": [
@@ -6835,10 +6842,10 @@
 5,
 "2027-02-13"
 ],
-"ygo: advanced constructed|2026-12-22": [
-5.0,
-5.0,
-"2026-12-22"
+"star wars unlimited: weekly play: premiere format|2027-02-20": [
+5,
+5,
+"2027-02-20"
 ],
 "ygo: advanced constructed|2026-12-29": [
 5.0,
@@ -6893,6 +6900,13 @@
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd2d/scaled_1152.jpg"
 },
 {
+"d": "2026-12-28",
+"l": "https://tockify.com/the.district.cid/detail/1587/1798504200000",
+"s": "The District",
+"t": "Gundam Weekly Play at Hexagon Alley",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bfe2/scaled_1152.jpg"
+},
+{
 "d": "2026-12-27",
 "l": "https://tockify.com/the.district.cid/detail/1586/1798398000000",
 "s": "The District",
@@ -6905,6 +6919,11 @@
 5,
 5,
 "2026-12-27"
+],
+"gundam weekly play at hexagon alley|2026-12-28": [
+5,
+5,
+"2026-12-28"
 ],
 "yu-gi-oh! weekly play at hexagon alley|2026-12-29": [
 5,
@@ -7402,6 +7421,13 @@
 "jesse auditorium": {
 "name": "Jesse Auditorium",
 "photos": [
+{
+"d": "2027-02-14",
+"l": "https://engage.missouri.edu/rsvp?id=453986",
+"s": "MU Engage · student organizations",
+"t": "China Night 2027",
+"u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2494736_c933ca9892a659d2560b14c031a36da8jpg_e1b19003-f796-4a3b-9adc-487572309731_111516719.jpeg"
+},
 {
 "d": "2026-12-13",
 "l": "https://mizzouarts.missouri.edu/event/who-brought-the-humbug/",
@@ -11931,6 +11957,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YzQwN2FlMjQ5MDViYWViZjJjZWJhZGVjMGUyMmIzM2NmZWEzNzUzNTIyM2FiOWQxZTczMDA5NzcxOWUzNzk5LXJpbWctdzEyMDAtaDY3NS1kYzI4MTgyOC1nbWlyP3Y9MTc5NzY2NjY3OA.avif"
 },
 {
+"d": "2027-01-21",
+"l": "https://ragtagcinema.org/film/riverbillies-a-missouri-river-renaissance/",
+"s": "Ragtag Cinema",
+"t": "Riverbillies: A Missouri River Renaissance",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iNGEwMzI4YmRmYTg1ZDY1ODAyYTM3ODhiYjg1Zjk4MGQ5YTgyNGIwNDBiN2QzMGVjOTA0MTNjOTA3NDU3ZTYxLXJpbWctdzEyMDAtaDYyOC1kYzA4MDgwOC1nbWlyP3Y9MTc5Nzg5NDM4MA.avif"
+},
+{
 "d": "2027-01-19",
 "l": "https://ragtagcinema.org/film/the-truman-show/",
 "s": "Ragtag Cinema",
@@ -12083,13 +12116,6 @@
 "s": "Ragtag Cinema",
 "t": "Ken Russell's The Devils",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85YzU0ODI3OGEwYTZlNWE1ODgxZDkwNjViMjFiMjc0N2ZkZTFjMGMxN2NkYmFkNmRiMjZkYjkyNGFiYzAwYjg5LXJpbWctdzEyMDAtaDY3NS1kYzg4MjhhOC1nbWlyP3Y9MTc5Mjk2ODM3OQ.avif"
-},
-{
-"d": "2026-10-24",
-"l": "https://ragtagcinema.org/film/the-love-witch/",
-"s": "Ragtag Cinema",
-"t": "The Love Witch",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9kOGQzZGEwNWQyYWIyOGFlNTRhZjVjZWZlMjYyYTg4NDAwYWU2MjY1MWQ2ZjgwNTFlYzIxOGI4ZTE2ODZiNjRlLXJpbWctdzEyMDAtaDY3NS1kY2Q4Mjg2OC1nbWlyP3Y9MTc5Mjc4MDEzMA.avif"
 }
 ],
 "prices": {
@@ -16565,6 +16591,11 @@
 "2026-12-25"
 ]
 }
+},
+"valhallas gate games": {
+"name": "Valhalla's Gate Games",
+"photos": [],
+"prices": {}
 },
 "various locations": {
 "name": "Various locations",

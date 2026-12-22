@@ -575,6 +575,11 @@
  "14020 w hwy bb rocheport, mo 65279": null,
  "14020 w hwy bb, rocheport, mo": null,
  "14020 w hwy bb, rocheport, mo 65279": null,
+ "1407 cinnamon hill ln, columbia, mo 65201": {
+  "lat": 38.9337656,
+  "lng": -92.2929084,
+  "name": null
+ },
  "1450 spring mountain dr, columbia, mo": {
   "lat": 38.932095,
   "lng": -92.2665636,
@@ -1040,6 +1045,11 @@
  },
  "2513 n stadium blvd, columbia, mo 65202 columbia, mo 65202": null,
  "2525 bernadette dr, columbia, mo": {
+  "lat": 38.9669274,
+  "lng": -92.3764089,
+  "name": "Valhalla's Gate Games"
+ },
+ "2525 bernadette dr, columbia, mo 65203": {
   "lat": 38.9669274,
   "lng": -92.3764089,
   "name": "Valhalla's Gate Games"
