@@ -548,6 +548,20 @@
 "name": "The Arcade District",
 "photos": [
 {
+"d": "2027-01-23",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Saturday Night Comedy at The Tokyo Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9hNzkyOWRkN2ExYWMzYWJiMmIwOTcwMDM0YzdiMmZjYmViNzIwODc0M2U0YTkwNWNlOGY1NGNjZTQyZjlhYzE3LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTc4NzMzNjU.avif"
+},
+{
+"d": "2027-01-22",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Friday Night Comedy at The Tokyo Club",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yZGU5OWVmNzJiMzEwNWE3NWYzYTdhOTI0NWRlNTY1OWZlZWQ4YjBiMjY1OWRiMjRmN2I4NTA4MGNkMmU0MDAxLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTc4NzI2NDU.avif"
+},
+{
 "d": "2027-01-16",
 "l": "https://thearcadedistrict.org/",
 "s": "The Arcade District",
@@ -1341,6 +1355,13 @@
 "boone county history & culture center": {
 "name": "Boone County History & Culture Center",
 "photos": [
+{
+"d": "2027-01-20",
+"l": "https://boonehistory.org/events/things-that-matter-exploring-ancient-missouri-2027-01-20/",
+"s": "Boone County History & Culture Center",
+"t": "Things That Matter: Exploring Ancient Missouri",
+"u": "https://boonehistory.org/wp-content/uploads/2026/12/BCHCC_ThingsThatMatter2026_MURRNextGen_Webevent-scaled.jpg"
+},
 {
 "d": "2026-12-17",
 "l": "https://boonehistory.org/events/blind-boone-piano-concert-a-missouri-noel-by-landlocked-opera-2026-12-17/",
@@ -3336,11 +3357,6 @@
 0,
 "2027-02-05"
 ],
-"crafternoon|2027-01-21": [
-0,
-0,
-"2027-01-21"
-],
 "crafternoon|2027-02-06": [
 0,
 0,
@@ -3385,6 +3401,11 @@
 0,
 0,
 "2027-01-26"
+],
+"diy digital archiving lab|2027-01-21": [
+0,
+0,
+"2027-01-21"
 ],
 "diy digital archiving lab|2027-01-27": [
 0,
@@ -4885,6 +4906,13 @@
 "name": "Endwell Taverna",
 "photos": [
 {
+"d": "2027-01-20",
+"l": "https://allevents.in/columbia/queers-dining-out-endwell-taverna/200031342071335",
+"s": "AllEvents (Facebook & more)",
+"t": "Queers Dining Out @ Endwell Taverna",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy80MmJjOWNmZTIzZjk5YmJlMmZhZDdkZjZmMGVhMGNiMGMxZTRkYmFlOWI2MTc3MDU5NWNjODRlMzdhZmI2NmQ2LXJpbWctdzk2MC1oNTQwLWRjMzgzODM4LWdtaXI_dj0xNzk3ODI0MDE1.avif"
+},
+{
 "d": "2026-12-31",
 "l": "https://www.visitcolumbiamo.com/event/new-years-feast-at-endwell-taverna/",
 "s": "Visit Columbia",
@@ -5356,8 +5384,15 @@
 "prices": {}
 },
 "first christian church disciples of christ": {
-"name": "First Christian Church-Disciples of Christ",
+"name": "First Christian Church (Disciples of Christ)",
 "photos": [
+{
+"d": "2026-12-24",
+"l": "https://tockify.com/the.district.cid/detail/1585/1798153200000",
+"s": "The District",
+"t": "Christmas Eve Services at First Christian Church",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b298409d1dedfe75abd4432/scaled_1152.jpg"
+},
 {
 "d": "2026-12-20",
 "l": "https://tockify.com/the.district.cid/detail/1572/1797777000000",
@@ -5464,6 +5499,13 @@
 "first presbyterian church": {
 "name": "First Presbyterian Church",
 "photos": [
+{
+"d": "2026-12-24",
+"l": "https://tockify.com/the.district.cid/detail/1582/1798155000000",
+"s": "The District",
+"t": "Christmas Eve Candlelight Service at First Presbyterian Church",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b298408d1dedfe75abd3528/scaled_1152.jpg"
+},
 {
 "d": "2026-12-21",
 "l": "https://tockify.com/the.district.cid/detail/1576/1797895800000",
@@ -6217,6 +6259,11 @@
 0.0,
 "2026-11-28"
 ],
+"coffee & conversation|2026-12-26": [
+0,
+0,
+"2026-12-26"
+],
 "intuitive tarot readings w/ aubrey turner|2026-11-28": [
 40.0,
 40.0,
@@ -6435,11 +6482,6 @@
 5,
 "2027-02-17"
 ],
-"gundam organized play|2026-12-21": [
-5,
-5,
-"2026-12-21"
-],
 "gundam organized play|2026-12-28": [
 5.0,
 5.0,
@@ -6555,6 +6597,11 @@
 5,
 "2027-02-14"
 ],
+"mtg: casual commander|2026-12-21": [
+5,
+5,
+"2026-12-21"
+],
 "mtg: casual commander|2026-12-28": [
 5.0,
 5.0,
@@ -6635,6 +6682,11 @@
 5,
 "2027-02-12"
 ],
+"mtg: commander|2027-02-19": [
+5,
+5,
+"2027-02-19"
+],
 "nerd year's eve 2026|2026-12-31": [
 6,
 10,
@@ -6644,11 +6696,6 @@
 5.0,
 5.0,
 "2026-12-28"
-],
-"one-piece tcg organized play|2026-12-21": [
-5.0,
-5.0,
-"2026-12-21"
 ],
 "one-piece tcg organized play|2027-01-04": [
 5.0,
@@ -6814,6 +6861,37 @@
 5,
 5,
 "2027-02-16"
+]
+}
+},
+"hexagon alley suite 10": {
+"name": "Hexagon Alley, Suite 10",
+"photos": [
+{
+"d": "2026-12-29",
+"l": "https://tockify.com/the.district.cid/detail/1588/1798590600000",
+"s": "The District",
+"t": "Yu-Gi-Oh! Weekly Play at Hexagon Alley",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd2d/scaled_1152.jpg"
+},
+{
+"d": "2026-12-27",
+"l": "https://tockify.com/the.district.cid/detail/1586/1798398000000",
+"s": "The District",
+"t": "Flesh and Blood Weekly Play at Hexagon Alley",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd39/scaled_1152.jpg"
+}
+],
+"prices": {
+"flesh and blood weekly play at hexagon alley|2026-12-27": [
+5,
+5,
+"2026-12-27"
+],
+"yu-gi-oh! weekly play at hexagon alley|2026-12-29": [
+5,
+5,
+"2026-12-29"
 ]
 }
 },
@@ -7273,6 +7351,11 @@
 "photos": [],
 "prices": {}
 },
+"jay dix station mkt trail": {
+"name": "Jay Dix Station Mkt Trail",
+"photos": [],
+"prices": {}
+},
 "jazz a louisiana kitchen": {
 "name": "Jazz - A Louisiana Kitchen",
 "photos": [
@@ -7424,6 +7507,11 @@
 0.0,
 0.0,
 "2026-11-13"
+],
+"lincoln’s peace: the struggle to end the american civil war|2027-02-19": [
+0,
+0,
+"2027-02-19"
 ],
 "mu united way campaign kickoff|2026-11-05": [
 0.0,
@@ -7623,6 +7711,19 @@
 "s": "Base Local",
 "t": "Locust St. Holiday Market",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80YTA4NmQwNmYwOGE3MzJmZGYzYmMxNmIyNDY1Y2M0ZTJiNDU5ZTljZWI3YmQyMmFkNWRhZGM3ZWQzZjZiOWJmLXJpbWctdzEyMDAtaDE1OTYtZGMzODI4MjgtZ21pcj92PTE3OTUxODI2MDg.avif"
+}
+],
+"prices": {}
+},
+"kings church como": {
+"name": "King’s Church COMO",
+"photos": [
+{
+"d": "2026-12-24",
+"l": "https://tockify.com/the.district.cid/detail/1583/1798156800000",
+"s": "The District",
+"t": "Christmas Eve Candlelight Service at King’s Church",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b298408d1dedfe75abd3517/scaled_1152.jpg"
 }
 ],
 "prices": {}
@@ -8237,6 +8338,44 @@
 5,
 5,
 "2026-12-27"
+]
+}
+},
+"ladybird trading co suite 101": {
+"name": "Ladybird Trading Co., Suite 101",
+"photos": [
+{
+"d": "2026-12-29",
+"l": "https://tockify.com/the.district.cid/detail/1593/1798592400000",
+"s": "The District",
+"t": "Restorative Sound Bath at Ladybird Trading Co.",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984dad1dedfe75ac588cb/scaled_1152.jpg"
+},
+{
+"d": "2026-12-27",
+"l": "https://tockify.com/the.district.cid/detail/1589/1798387200000",
+"s": "The District",
+"t": "Sunday Service Live DJ Set at Ladybird Trading Co.",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd1a/scaled_1152.jpg"
+},
+{
+"d": "2026-12-26",
+"l": "https://tockify.com/the.district.cid/detail/1580/1798333200000",
+"s": "The District",
+"t": "Tea & Vinyl at Ladybird Trading Co.",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg"
+}
+],
+"prices": {
+"sunday service live dj set at ladybird trading co.|2026-12-27": [
+5,
+5,
+"2026-12-27"
+],
+"tea & vinyl at ladybird trading co.|2026-12-26": [
+10,
+10,
+"2026-12-26"
 ]
 }
 },
@@ -9757,6 +9896,11 @@
 0.0,
 "2026-12-06"
 ],
+"mizzou arts showcase|2027-02-19": [
+0,
+0,
+"2027-02-19"
+],
 "mizzou jazz fest|2027-02-13": [
 50,
 250,
@@ -10173,6 +10317,13 @@
 "name": "MoonYoga",
 "photos": [
 {
+"d": "2026-12-23",
+"l": "https://tockify.com/the.district.cid/detail/1584/1798074000000",
+"s": "The District",
+"t": "Radiant Moon at MoonYoga",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b298408d1dedfe75abd3520/scaled_1152.jpg"
+},
+{
 "d": "2026-12-12",
 "l": "https://allevents.in/columbia/power-yoga-club/200031243420805",
 "s": "AllEvents (Facebook & more)",
@@ -10194,7 +10345,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9iZGQwZTBjNTJiMzUwNmQyZDRlMzk1OGYxZjc5ZTA5MjIyM2FmY2RlYjU0NDM4M2ViZTU2ZTAyMTMzZTAxMzJlLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5MzA4OTE4Nw.avif"
 }
 ],
-"prices": {}
+"prices": {
+"radiant moon at moonyoga|2026-12-23": [
+39,
+39,
+"2026-12-23"
+]
+}
 },
 "mosers foods": {
 "name": "Moser's Foods",
@@ -10775,6 +10932,25 @@
 }
 ],
 "prices": {}
+},
+"nash vegas": {
+"name": "Nash Vegas",
+"photos": [
+{
+"d": "2026-12-26",
+"l": "https://tockify.com/the.district.cid/detail/1581/1798333200000",
+"s": "The District",
+"t": "Anthony Wilkerson Band Live at Nash Vegas",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b298179d1dedfe75aa28590/scaled_1152.jpg"
+}
+],
+"prices": {
+"anthony wilkerson band live at nash vegas|2026-12-26": [
+5,
+10,
+"2026-12-26"
+]
+}
 },
 "natural nail care salon": {
 "name": "Natural Nail Care Salon",
@@ -11438,6 +11614,11 @@
 },
 "pcclc": {
 "name": "PCCLC",
+"photos": [],
+"prices": {}
+},
+"peace nook": {
+"name": "The Peace Nook",
 "photos": [],
 "prices": {}
 },
@@ -12154,6 +12335,19 @@
 ],
 "prices": {}
 },
+"regulation como suite 101": {
+"name": "Regulation CoMo, Suite 101",
+"photos": [
+{
+"d": "2026-12-23",
+"l": "https://tockify.com/the.district.cid/detail/1590/1798036200000",
+"s": "The District",
+"t": "Weird Kids’ School’s Out Club at Regulation CoMo",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984dad1dedfe75ac5891c/scaled_1152.jpg"
+}
+],
+"prices": {}
+},
 "reichman pavilon": {
 "name": "Reichman Pavilon",
 "photos": [
@@ -12465,6 +12659,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Black Friday Hike, Campfire, and S'mores",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy85Yjk0Zjk4MmI1NGVkODZiZDk0NWM0ZGNkODIzOGVlMzkwOTc4N2JhNmVkN2E5YjNhYjg1ZGMwYmE5OTRiMjdhLXJpbWctdzc0Mi1oOTYwLWRjZjhmOGU4LWdtaXI_dj0xNzk1NjU0OTgz.avif"
+}
+],
+"prices": {}
+},
+"room 38": {
+"name": "Room 38",
+"photos": [
+{
+"d": "2026-12-31",
+"l": "https://tockify.com/the.district.cid/detail/1579/1798756200000",
+"s": "The District",
+"t": "Room 38 New Years Eve Party",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b29657ad1dedfe75a845cd4/scaled_1152.jpg"
 }
 ],
 "prices": {}
@@ -13172,6 +13379,13 @@
 "serendipity polish pottery & gallery": {
 "name": "Serendipity Polish Pottery & Gallery",
 "photos": [
+{
+"d": "2027-02-19",
+"l": "https://tockify.com/the.district.cid/detail/1321/1803085200000",
+"s": "The District",
+"t": "CoMo Cabaret",
+"u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab54d1947d5d2eab1c02a3c/scaled_1152.jpg"
+},
 {
 "d": "2027-01-29",
 "l": "https://allevents.in/columbia/speed-mahjong-with-mahj-mates/200031263030941",
@@ -14360,6 +14574,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Trivia with Tommy @ South Side Pizza and Pub",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMDk5YzI0OGQwNjVlMzA0MjY1ZTY4YzE2MDE1NjgwOWRmYTFlZmY0ZWIyODE0ZDAyOTgxODhkOGM4YTRlNTEyMS1yaW1nLXcxMDI0LWg2NDUtZGMzOGE4ZDgtZ21pci5qcGc_dj0xNzk0NjY1Nzcw.avif"
+}
+],
+"prices": {}
+},
+"southside pizza and pub": {
+"name": "Southside Pizza and Pub",
+"photos": [
+{
+"d": "2027-01-03",
+"l": "https://allevents.in/columbia/steelers-v-titans-watch-party/200031248022331",
+"s": "AllEvents (Facebook & more)",
+"t": "Steelers v. Titans Watch Party",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84OWE2MDAxZGEwZTEwZjY1Mjc1NjgyNjg2ZWRiNDRmMTFkYjMwYmEzNWJmMDk3NmRiZTc5ZWEyOWMyZTQ0NDg5LXJpbWctdzEwMjQtaDEwMjQtZGMyODI4MjgtZ21pcj92PTE3OTc0MTA1OTE.avif"
 }
 ],
 "prices": {}
@@ -16800,7 +17027,13 @@
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb637649b9323bd23c20e9/scaled_1152.jpg"
 }
 ],
-"prices": {}
+"prices": {
+"first friday|2027-01-01": [
+0,
+0,
+"2027-01-01"
+]
+}
 },
 "womens center": {
 "name": "Women's Center",

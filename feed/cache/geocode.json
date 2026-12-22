@@ -552,6 +552,11 @@
   "lng": -92.3381448,
   "name": null
  },
+ "14 business loop 70 east, columbia, mo": {
+  "lat": 38.9651671,
+  "lng": -92.3381448,
+  "name": null
+ },
  "14 s 2nd st, columbia, missouri, 65203": {
   "lat": 38.9514319,
   "lng": -92.3350369,
@@ -1028,6 +1033,11 @@
   "name": null
  },
  "2501 grindstone pkwy, columbia, mo 65201": null,
+ "2513 n stadium blvd, columbia, mo": {
+  "lat": 38.9816917,
+  "lng": -92.3746882,
+  "name": null
+ },
  "2513 n stadium blvd, columbia, mo 65202 columbia, mo 65202": null,
  "2525 bernadette dr, columbia, mo": {
   "lat": 38.9669274,
@@ -1395,6 +1405,11 @@
   "name": "Discovery Parkway"
  },
  "38 n 8th st, columbia, mo": {
+  "lat": 38.9524989,
+  "lng": -92.3284608,
+  "name": "Room 38 Restaurant & Lounge"
+ },
+ "38 north 8th street, columbia, mo": {
   "lat": 38.9524989,
   "lng": -92.3284608,
   "name": "Room 38 Restaurant & Lounge"
@@ -2403,6 +2418,7 @@
  "indian hills disc golf course, columbia, mo": null,
  "itap, columbia, mo": null,
  "jake’s bar & grill, columbia, mo": null,
+ "jay dix station mkt trail, columbia, mo": null,
  "jefferson farm, columbia, mo": null,
  "jesse hall auditorium, columbia, mo": null,
  "jesse hall university of missouri columbia mo 65211 united states, columbia, mo": null,
@@ -2809,6 +2825,7 @@
   "lng": -92.3277705,
   "name": "The Mud Room"
  },
+ "the peace nook, columbia, mo": null,
  "the rabbit hole stitchery, columbia, mo": null,
  "the reflector 201 townsend hall university of missouri columbia missouri united states, columbia, mo": null,
  "the reflector townsend hall, columbia, mo": null,

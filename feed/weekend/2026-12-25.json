@@ -107,7 +107,7 @@
   {
    "_slug": "friday-night-commander-at-hexagon-alley-d0a06e",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#friday-night-commander-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#friday-night-commander"
    ],
    "categories": [
     "sports"
@@ -263,7 +263,7 @@
   {
    "_slug": "gentle-yoga-with-rebecca-peters-wellness-3b43f7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#gentle-yoga-with-rebecca-peters-wellness"
+    "https://baselocal.com/mo/columbia/events/#gentle-yoga"
    ],
    "categories": [
     "community"
@@ -295,7 +295,7 @@
   {
    "_slug": "bottomless-mimosas-at-gunter-hans-8cbf27",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#bottomless-mimosas-at-g-nter-hans"
+    "https://baselocal.com/mo/columbia/events/#bottomless-mimosas"
    ],
    "categories": [
     "community"
@@ -311,7 +311,7 @@
    "venue": "Günter Hans"
   },
   {
-   "_slug": "coffee-conversation-a-weekly-chat-6d748a",
+   "_slug": "coffee-conversation-983666",
    "alsoOn": [
     "https://allevents.in/columbia/coffee-and-conversation-a-weekly-chat/200031297684926"
    ],
@@ -321,12 +321,12 @@
    "category": "food",
    "description": "Coffee & Conversation is a free, informal weekly gathering featuring a different topic each week in a relaxed, welcoming setting. Bring a coffee, tea, smoothie, or another drink of your choice, and enjoy meaningful, fun conversation with neighbors and new friends. There is no preparation required,…",
    "end": "2026-12-26T12:00:00-06:00",
-   "id": "6d748a4e1c8b7762",
+   "id": "9836663405106e3c",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8xODkyNjU1MzgyNjU5ZjRhYWMzOTkxNjhmNTY1YzRiOWI2ZDc2Y2I3Y2RlNWZkMmE1NDZlOTE1MzMyNWRlOTYxLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk3MzM2ODY1.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-26T11:00:00-06:00",
-   "title": "Coffee & Conversation - A Weekly Chat",
+   "title": "Coffee & Conversation",
    "venue": "Heart, Body, & Soul"
   },
   {
@@ -537,21 +537,38 @@
    "venue": "Shanthi Mandir"
   },
   {
-   "_slug": "tea-vinyl-79d549",
+   "_slug": "anthony-wilkerson-band-live-at-nash-vegas-055638",
+   "categories": [
+    "music"
+   ],
+   "category": "music",
+   "description": "The Anthony Wilkerson Band plays country favorites at Nash Vegas on Saturday, December 26. Doors open at 7 p.m. and the band takes the stage at 9 p.m. Cover is $5 before 9 p.m. and $10 after 9 p.m. Drink specials include $5 double well cocktails and $5 Busch Light tallboys.",
+   "end": "2026-12-26T19:00:00-06:00",
+   "id": "05563844a32edd7b",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b298179d1dedfe75aa28590/scaled_1152.jpg",
+   "source": "district",
+   "start": "2026-12-26T19:00:00-06:00",
+   "title": "Anthony Wilkerson Band Live at Nash Vegas",
+   "venue": "Nash Vegas"
+  },
+  {
+   "_slug": "tea-vinyl-at-ladybird-trading-co-79d549",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
     "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
    ],
    "categories": [
     "music"
    ],
    "category": "music",
-   "description": "Settle in for a cozy listening lounge gathering featuring a guest curator’s album, played from beginning to end. Afterward, the turntable opens to everyone, so you can bring a record to share or simply discover new music. Sip a cup of tea and get comfortable on the couch or floor for a quieter alte…",
+   "description": "Settle in with a cup of tea at Ladybird Trading Co. A guest curator will pick an album to play from start to finish. Afterward, the turntable opens up to everyone. Bring a record to share or come just to listen. https://www.facebook.com/events/1489211913178027/ Admission is $10 and includes a cup of",
    "end": "2026-12-26T21:00:00-06:00",
    "id": "79d5496e2ca08a9b",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9jN2MxZWMyNDQzNDk1MmYxN2U0MjI5Mzg1NGU5YWFhZjRlNGMwZWM0Mjg0MWJlZmRlMjZjNDEzMmY1OTY5ZDY4LXJpbWctdzk2MC1oNTQxLWRjMTgxODE4LWdtaXI_dj0xNzk1NzcyODEw.avif",
-   "source": "baselocal",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-26T19:00:00-06:00",
-   "title": "Tea & Vinyl"
+   "title": "Tea & Vinyl at Ladybird Trading Co.",
+   "venue": "Ladybird Trading Co., Suite 101"
   },
   {
    "_slug": "michael-olrdroyd-77bfc7",
@@ -649,7 +666,7 @@
   {
    "_slug": "hardcore-comedy-at-the-tokyo-club-c12c60",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe"
+    "https://baselocal.com/mo/columbia/events/#hardcore-comedy"
    ],
    "categories": [
     "arts"
@@ -711,8 +728,9 @@
    "venue": "Partner For Better"
   },
   {
-   "_slug": "sunday-service-c9c3ba",
+   "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#sunday-service",
     "https://allevents.in/columbia/sunday-service/200031299994623"
    ],
    "categories": [
@@ -722,14 +740,14 @@
     "food"
    ],
    "category": "party",
-   "description": "Enjoy a Sunday morning with coffee, good company, and a live DJ set featuring indie pop, alternative, and art pop. Read the paper, write letters to friends, relax on the couch, or discover new music. Admission is $5, and free for members.",
+   "description": "Spend Sunday morning at Ladybird with a live DJ spinning indie pop, alternative and art pop. Bring a book or catch up with friends over coffee. Admission is $5 or free for members. Details at ladybirdtradingco.com/events",
    "end": "2026-12-27T12:00:00-06:00",
    "id": "c9c3ba74bb096f44",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif",
-   "source": "baselocal",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd1a/scaled_1152.jpg",
+   "source": "district",
    "start": "2026-12-27T10:00:00-06:00",
-   "title": "Sunday Service",
-   "venue": "Ladybird Trading Co."
+   "title": "Sunday Service Live DJ Set at Ladybird Trading Co.",
+   "venue": "Ladybird Trading Co., Suite 101"
   },
   {
    "_slug": "yoga-at-partner-for-better-60a867",
@@ -777,23 +795,24 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "hexagon-alley-lorcana-weekly-play-241c01",
+   "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2"
+    "https://tockify.com/the.district.cid/detail/1328/1798398000000"
    ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
+   "description": "Join other Flesh and Blood players at Hexagon Alley for three hours of standard-format play. Entry is $5 per player. Find the game in Suite 10 at 111 S. Ninth Street. https://www.facebook.com/events/2085702785717628/",
    "end": "2026-12-27T16:00:00-06:00",
    "id": "241c01a981499044",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
+   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd39/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-27T13:00:00-06:00",
-   "title": "Hexagon Alley Lorcana Weekly Play",
-   "venue": "Hexagon Alley"
+   "title": "Flesh and Blood Weekly Play at Hexagon Alley",
+   "venue": "Hexagon Alley, Suite 10"
   },
   {
    "_slug": "the-debut-c4d0d2",
@@ -873,7 +892,8 @@
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
    "source": "district",
    "start": "2026-12-27T15:00:00-06:00",
-   "title": "Collage Without a Cause"
+   "title": "Collage Without a Cause",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "the-sunday-letter-project-fab49c",
@@ -1004,15 +1024,15 @@
  "friday": "2026-12-25",
  "modified": "2026-12-21",
  "picks": [
+  "1f8744ef839b8e04",
   "7371b53bf2961465",
   "d1e8a6b33459c1b9",
   "e5089fb044fe7bda",
-  "6d748a4e1c8b7762",
+  "9836663405106e3c",
   "79d5496e2ca08a9b",
   "77bfc7cd22b58387",
   "ac9da283355aa05e",
   "c12c606ec10de701",
-  "c9c3ba74bb096f44",
   "2672133e4b4c268e"
  ],
  "published": "2026-12-21"
