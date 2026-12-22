@@ -730,8 +730,8 @@
   {
    "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#sunday-service",
-    "https://allevents.in/columbia/sunday-service/200031299994623"
+    "https://allevents.in/columbia/sunday-service/200031299994623",
+    "https://baselocal.com/mo/columbia/events/#sunday-service"
    ],
    "categories": [
     "party",
@@ -797,8 +797,8 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000"
    ],
    "categories": [
@@ -847,8 +847,8 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-writers-room/200031287335250",
-    "https://baselocal.com/mo/columbia/events/#the-writers-room"
+    "https://baselocal.com/mo/columbia/events/#the-writers-room",
+    "https://allevents.in/columbia/the-writers-room/200031287335250"
    ],
    "categories": [
     "community"
@@ -915,6 +915,22 @@
    "venue": "Ladybird"
   },
   {
+   "_slug": "chiefs-game-day-at-the-kitchen-472604",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Catch every Chiefs game at The Kitchen with game-day specials, themed drinks, giveaways, and more! RSVP to let us know you're coming.",
+   "end": "2026-12-27T18:00:00-06:00",
+   "id": "47260452e2a694bf",
+   "imageUrl": "https://cdn.evbuc.com/images/1192719039/2276365863483/1/original.20260904-205414",
+   "source": "eventbrite",
+   "start": "2026-12-27T15:25:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/chiefs-game-day-at-the-kitchen-tickets-1999805720744",
+   "title": "Chiefs Game Day at The Kitchen",
+   "venue": "The Kitchen Grill and Games"
+  },
+  {
    "_slug": "the-debut-695a58",
    "categories": [
     "arts"
@@ -928,6 +944,25 @@
    "start": "2026-12-27T15:40:00-06:00",
    "title": "The Debut",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "super-smash-bros-tournament-e47027",
+   "alsoOn": [
+    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
+   ],
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "FREE Smash Bros Ultimate Tournament hosted at The Kitchen Grill & Games. Prizes to the top 4 winners. Sundays at 4:00pm",
+   "end": "2026-12-27T21:00:00-06:00",
+   "id": "e47027247d911c2e",
+   "imageUrl": "https://cdn.evbuc.com/images/1006203893/2276365863483/1/original.20250410-200503",
+   "source": "eventbrite",
+   "start": "2026-12-27T16:00:00-06:00",
+   "ticketUrl": "https://www.eventbrite.com/e/super-smash-bros-tournament-tickets-2006881762375",
+   "title": "Super Smash Bros Tournament",
+   "venue": "The Kitchen Grill & Games"
   },
   {
    "_slug": "werwulf-4bec7d",
@@ -1022,7 +1057,7 @@
   }
  ],
  "friday": "2026-12-25",
- "modified": "2026-12-21",
+ "modified": "2026-12-22",
  "picks": [
   "1f8744ef839b8e04",
   "7371b53bf2961465",

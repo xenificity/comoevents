@@ -3142,6 +3142,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy81NzAxYmE1NGIyMjJiYWVlNzAwMmM2N2QzZjNmZDM2NjgxNWFkNGIzZTNmZmVlYWFkM2E5MjcxZGVkMGM5YzNmLXJpbWctdzEyMDAtaDYyOC1kY2E4Yjg3OC1nbWlyP3Y9MTc5NzM2NjI4MA.avif"
 },
 {
+"d": "2027-01-04",
+"l": "https://events.dbrl.org/event/17913947",
+"s": "Daniel Boone Regional Library",
+"t": "Chess: Play & Learn",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9kMGI5MmNmZTU4M2E5NzRjNTk3OGMyMzgzODg4NDhhNzQzZmI1YWQxOGRmM2ZhODIyNDUzZTg2ZjBlNzc4YTY5LXJpbWctdzk2MC1oNTAzLWRjYjhhODk4LWdtaXI_dj0xNzk3OTA0OTc2.avif"
+},
+{
 "d": "2026-12-18",
 "l": "https://events.dbrl.org/event/17524812",
 "s": "Daniel Boone Regional Library",
@@ -3287,13 +3294,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "TRYPS Theater: Live at Eleven",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy81M2IzMGU2NjhhODJlZDgxNjU0YzQ3ZDU3MzM2MDVhMTI0Yzc2MzYzZDVkNGI1NmFhODcxNmQyZjgzODg4OTI0LXJpbWctdzEyMDAtaDYyOC1kY2Q4ZDhkOC1nbWlyP3Y9MTc5MzMyNjUwOQ.avif"
-},
-{
-"d": "2026-11-14",
-"l": "https://events.dbrl.org/event/17538218",
-"s": "Daniel Boone Regional Library",
-"t": "The Boone’s Lick Road",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy82M2Y0NTk1OTljODRiN2IwNjFjMTJjNWFmZDczOGNlMjBiNDUyNzdlOGMxMjdmMDQ2YWY2MzZlNjMyYjY5MTc5LXJpbWctdzEyMDAtaDYyOC1kYzQ4NDg0OC1nbWlyP3Y9MTc5MzMyNjUwNw.avif"
 }
 ],
 "prices": {
@@ -3342,6 +3342,11 @@
 0,
 "2027-02-15"
 ],
+"bored gamer night|2027-02-19": [
+0,
+0,
+"2027-02-19"
+],
 "brick builders|2027-02-10": [
 0,
 0,
@@ -3356,6 +3361,11 @@
 0,
 0,
 "2027-02-05"
+],
+"crafternoon|2027-01-21": [
+0,
+0,
+"2027-01-21"
 ],
 "crafternoon|2027-02-06": [
 0,
@@ -3397,15 +3407,15 @@
 0,
 "2027-02-16"
 ],
+"device advice and tech help drop-in|2027-02-19": [
+0,
+0,
+"2027-02-19"
+],
 "discovery time|2027-01-26": [
 0,
 0,
 "2027-01-26"
-],
-"diy digital archiving lab|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "diy digital archiving lab|2027-01-27": [
 0,
@@ -3441,11 +3451,6 @@
 0,
 0,
 "2027-02-16"
-],
-"easy english café|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "easy english café|2027-02-18": [
 0,
@@ -3646,11 +3651,6 @@
 0,
 0,
 "2027-01-26"
-],
-"toddler story time|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "toddler story time|2027-01-28": [
 0,
@@ -4738,6 +4738,11 @@
 0,
 0,
 "2027-01-26"
+],
+"as yet unnamed comedy show (free open mic)|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ]
 }
 },
@@ -6297,6 +6302,19 @@
 ]
 }
 },
+"heist": {
+"name": "The Heist",
+"photos": [
+{
+"d": "2027-01-12",
+"l": "https://www.eventbrite.com/e/2027-wcr-champagne-brunch-tickets-2003460991758",
+"s": "Eventbrite",
+"t": "2027 WCR Champagne Brunch",
+"u": "https://cdn.evbuc.com/images/1200228227/189277863903/1/original.20261221-202004"
+}
+],
+"prices": {}
+},
 "helmis gardens": {
 "name": "Helmi's Gardens",
 "photos": [
@@ -6597,11 +6615,6 @@
 5,
 "2027-02-14"
 ],
-"mtg: casual commander|2026-12-21": [
-5,
-5,
-"2026-12-21"
-],
 "mtg: casual commander|2026-12-28": [
 5.0,
 5.0,
@@ -6691,6 +6704,11 @@
 6,
 10,
 "2026-12-31"
+],
+"one piece open weekly play at hexagon alley|2026-12-21": [
+5,
+5,
+"2026-12-21"
 ],
 "one piece open weekly play at hexagon alley|2026-12-28": [
 5.0,
@@ -13231,6 +13249,11 @@
 0.0,
 0.0,
 "2027-02-05"
+],
+"bookmobile stop at battle crossing|2027-02-19": [
+0,
+0,
+"2027-02-19"
 ]
 }
 },
@@ -15633,6 +15656,13 @@
 "s": "Eventbrite",
 "t": "LIVE HARDCORE COMEDY at The Tokyo Club!!! Columbia's Own LADY MOE JOE!",
 "u": "https://cdn.evbuc.com/images/1199438727/1544611459373/1/original.20261208-211923"
+},
+{
+"d": "2027-01-02",
+"l": "https://www.eventbrite.com/e/live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-tickets-2006225384130",
+"s": "Eventbrite",
+"t": "Live Stand-Up COMEDY at The Tokyo Club - Nathan Timmell!!!",
+"u": "https://cdn.evbuc.com/images/1199437167/1544611459373/1/original.20261208-210143"
 },
 {
 "d": "2027-01-01",
