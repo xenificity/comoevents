@@ -460,7 +460,7 @@
   {
    "_slug": "crafternoon-saturdays-b5fda5",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays-ladybird-craft-cafe"
+    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays"
    ],
    "categories": [
     "arts"
@@ -554,8 +554,8 @@
   {
    "_slug": "tea-vinyl-at-ladybird-trading-co-79d549",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl",
-    "https://allevents.in/columbia/tea-and-vinyl/200031149695950"
+    "https://allevents.in/columbia/tea-and-vinyl/200031149695950",
+    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
    ],
    "categories": [
     "music"
@@ -810,9 +810,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://hexagonalley.com/events/",
-    "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://tockify.com/the.district.cid/detail/1328/1798398000000"
    ],
    "categories": [
     "community"
@@ -860,8 +860,8 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-writers-room/200031287335250",
-    "https://baselocal.com/mo/columbia/events/#the-writers-room"
+    "https://baselocal.com/mo/columbia/events/#the-writers-room",
+    "https://allevents.in/columbia/the-writers-room/200031287335250"
    ],
    "categories": [
     "community"
@@ -1070,7 +1070,7 @@
   }
  ],
  "friday": "2026-12-25",
- "modified": "2026-12-22",
+ "modified": "2026-12-23",
  "picks": [
   "1f8744ef839b8e04",
   "7371b53bf2961465",

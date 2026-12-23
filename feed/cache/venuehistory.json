@@ -1111,6 +1111,13 @@
 "name": "The Blue Note",
 "photos": [
 {
+"d": "2027-02-20",
+"l": "https://thebluenote.com/event/casey-donahew-2/",
+"s": "The Blue Note",
+"t": "Casey Donahew",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/RumoursATL-TBN-Web.jpg"
+},
+{
 "d": "2027-02-18",
 "l": "https://thebluenote.com/event/rumours-atl-a-fleetwood-mac-tribute-2/",
 "s": "The Blue Note",
@@ -1270,13 +1277,6 @@
 "s": "The Blue Note",
 "t": "My Posse In Effect",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/02/b94c81b4-351b-42f8-8944-53e4507b59f4_1426411_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-},
-{
-"d": "2026-12-03",
-"l": "https://thebluenote.com/event/chris-porter-3/",
-"s": "The Blue Note",
-"t": "Chris Porter",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/MAIN-PRESS-PHOTO-redlinetour-josiahthebonnevilles.kayleneliza-25-scaled-e1789423211311.jpg"
 }
 ],
 "prices": {
@@ -1360,6 +1360,13 @@
 "boone county history & culture center": {
 "name": "Boone County History & Culture Center",
 "photos": [
+{
+"d": "2027-02-10",
+"l": "https://boonehistory.org/events/things-that-matter-missouri-aviation-then-and-now-2027-02-10/",
+"s": "Boone County History & Culture Center",
+"t": "Things That Matter: Missouri Aviation, Then and Now",
+"u": "https://boonehistory.org/wp-content/uploads/2026/12/BCHCC_ThingsThatMatter2027_MissouriAviation_FBevent-02-scaled.jpg"
+},
 {
 "d": "2027-01-20",
 "l": "https://boonehistory.org/events/things-that-matter-exploring-ancient-missouri-2027-01-20/",
@@ -1830,6 +1837,11 @@
 0,
 0,
 "2026-12-31"
+],
+"dj trivia thursdays|2026-12-24": [
+0,
+0,
+"2026-12-24"
 ]
 }
 },
@@ -2010,6 +2022,11 @@
 0,
 0,
 "2027-01-27"
+],
+"geeks who drink trivia at café berlin|2027-02-03": [
+0,
+0,
+"2027-02-03"
 ],
 "geeks who drink trivia|2026-12-16": [
 0,
@@ -3327,6 +3344,11 @@
 0,
 "2027-02-08"
 ],
+"bird collisions: a collaborative art workshop|2027-02-20": [
+0,
+0,
+"2027-02-20"
+],
 "black history month baby story & play time|2027-02-15": [
 0,
 0,
@@ -3372,11 +3394,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-01-22": [
-0,
-0,
-"2027-01-22"
-],
 "device advice and tech help drop-in|2027-01-26": [
 0,
 0,
@@ -3416,11 +3433,6 @@
 0,
 0,
 "2027-01-26"
-],
-"diy digital archiving lab|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "diy digital archiving lab|2027-01-27": [
 0,
@@ -3487,20 +3499,10 @@
 0,
 "2027-01-30"
 ],
-"free magazine day|2027-01-23": [
-0,
-0,
-"2027-01-23"
-],
 "friends first wednesday book sale|2027-02-03": [
 0,
 0,
 "2027-02-03"
-],
-"friends of the columbia public library lobby book sale|2027-01-23": [
-0,
-0,
-"2027-01-23"
 ],
 "friends of the columbia public library lobby book sale|2027-01-27": [
 0,
@@ -3531,6 +3533,11 @@
 0,
 0,
 "2027-02-17"
+],
+"friends of the columbia public library lobby book sale|2027-02-20": [
+0,
+0,
+"2027-02-20"
 ],
 "is your child on track?|2027-02-03": [
 0,
@@ -3572,6 +3579,11 @@
 0,
 "2027-01-30"
 ],
+"mizzou pal-ooza story time|2027-02-20": [
+0,
+0,
+"2027-02-20"
+],
 "online security basics|2027-02-09": [
 0,
 0,
@@ -3601,6 +3613,11 @@
 0,
 0,
 "2027-02-09"
+],
+"rainbow story time|2027-02-20": [
+0,
+0,
+"2027-02-20"
 ],
 "read harder challenge check-in|2027-02-16": [
 0,
@@ -6288,6 +6305,11 @@
 40,
 40,
 "2026-12-17"
+],
+"intuitive tarot readings w/ aubrey turner|2026-12-31": [
+40,
+40,
+"2026-12-31"
 ],
 "intuitive tarot readings|2026-11-28": [
 40.0,
