@@ -425,6 +425,11 @@
 ],
 "prices": {}
 },
+"albert oakland disc golf course": {
+"name": "Albert-Oakland Disc Golf Course",
+"photos": [],
+"prices": {}
+},
 "albert oakland park": {
 "name": "Albert Oakland Park",
 "photos": [
@@ -3128,11 +3133,32 @@
 "name": "Columbia Public Library",
 "photos": [
 {
+"d": "2027-01-14",
+"l": "https://events.dbrl.org/event/17940713",
+"s": "Daniel Boone Regional Library",
+"t": "Toddler Story Time",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9mZDJmMGE4NWFmOGIyNWY1MWQ3NmZmMTRjNjUzYzk3MzJhMDA3ZjcwMzgzM2U4OGE5MjQxZDA2YjllZjRlZWRiLXJpbWctdzk2MC1oNTAzLWRjZjhiODA4LWdtaXI_dj0xNzk3OTUzOTI1.avif"
+},
+{
+"d": "2027-01-12",
+"l": "https://events.dbrl.org/event/17889199",
+"s": "Daniel Boone Regional Library",
+"t": "Introduction to Generative AI",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8wOTA3ZWU2ODZjMTYwYzdmYmFhMTA5NDMyMWNkNzE2MmVmOTlmY2UxMGMxMzVmZjEzMjVmNWRiNGJjMjgyMmM2LXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk3OTg3NDQw.avif"
+},
+{
 "d": "2027-01-10",
 "l": "https://events.dbrl.org/event/17913968",
 "s": "Daniel Boone Regional Library",
 "t": "Tunes at Two",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9jMmY3NGZhMmQ0Y2E1MzY2NTI1M2NkZDJmZGUxYjBmNzY5OTAwNzE3ZjgyM2QxNjBiYzk1MWYyNTM2ZGM4NmVmLXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk3OTUzODg3.avif"
+},
+{
+"d": "2027-01-09",
+"l": "https://events.dbrl.org/event/17913883",
+"s": "Daniel Boone Regional Library",
+"t": "TRYPS Theater: Live at Eleven",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmQ2NDhlMDJhYWQxZTlhMTQ5ODU1ZmFhYWZhYjUzYjJhNGUyMTllMzhkNDQ1NzU3YTVjNmIxMzUyZjY5MWQ0OS1yaW1nLXc5NjAtaDUwMy1kY2Q4ZDhkOC1nbWlyP3Y9MTc5Nzk4NzQ1OQ.avif"
 },
 {
 "d": "2027-01-07",
@@ -3273,27 +3299,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "Baby Story & Play Time",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85ZjcxNTZjYWJlZmQwYjM1Nzc0NTQ4NGFhZGJhOWNhMWI5YmI5ZGMyMWNiNDU2YmI0NDAyZjU1Y2Q4NzBiNGU0LXJpbWctdzEyMDAtaDYyOC1kY2M4ZThlOC1nbWlyP3Y9MTc5NDg2MjEzMg.avif"
-},
-{
-"d": "2026-11-21",
-"l": "https://events.dbrl.org/event/17448032",
-"s": "Daniel Boone Regional Library",
-"t": "Songs, Steps & Stories",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy80YmQ0ZWI2NTBjZDYzYzI5Njk1MWNlNDA4MWExNGQyN2FjY2M1N2NjNTUyNjQ5YzU3NzQ2YTVjNzhjYmRhZTUwLXJpbWctdzEyMDAtaDYyOC1kYzQ4NTgzOC1nbWlyP3Y9MTc5NDAxMjQ0Nw.avif"
-},
-{
-"d": "2026-11-21",
-"l": "https://events.dbrl.org/event/17410801",
-"s": "Daniel Boone Regional Library",
-"t": "Health Insurance Marketplace & Medicaid",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNjEwMWQwYjQ5MmY5MmVlMTIzMDkzODY5YTQyZDk3NTZhNTg3Y2QzYWRlZTM0NWNjMzYwZjc1NjMwMTE1MzdmMS1yaW1nLXcxMjAwLWg2MjgtZGNlOGU4ZTgtZ21pcj92PTE3OTQwODA3OTM.avif"
-},
-{
-"d": "2026-11-21",
-"l": "https://events.dbrl.org/event/17490378",
-"s": "Daniel Boone Regional Library",
-"t": "Is Your Child on Track?",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MDlkZDZkMzg4NTUxNTVlY2RkZTFlY2QyNDUwZjRlODJjMjEzMjYxMzM2NGFiYjI5ZTI2ZmIzZDY0NGFkZDMwLXJpbWctdzEyMDAtaDYyOC1kYzQ4NTgwOC1nbWlyP3Y9MTc5NDAxMjQ1NQ.avif"
 }
 ],
 "prices": {
@@ -3412,6 +3417,11 @@
 0,
 "2027-01-26"
 ],
+"diy digital archiving lab|2027-01-21": [
+0,
+0,
+"2027-01-21"
+],
 "diy digital archiving lab|2027-01-27": [
 0,
 0,
@@ -3446,11 +3456,6 @@
 0,
 0,
 "2027-02-16"
-],
-"easy english café|2027-01-21": [
-0,
-0,
-"2027-01-21"
 ],
 "easy english café|2027-02-18": [
 0,
@@ -5228,6 +5233,11 @@
 0.0,
 0.0,
 "2026-10-22"
+],
+"graduate recital- zach beran, trumpet & natalia bolshakova, |2027-02-20": [
+0,
+0,
+"2027-02-20"
 ],
 "graphic design showcase|2026-10-20": [
 0.0,
@@ -12909,6 +12919,13 @@
 "name": "Rose Music Hall (Inside)",
 "photos": [
 {
+"d": "2027-02-20",
+"l": "https://rosemusichall.com/event/we-practiced-santeria-tribute-to-sublime/",
+"s": "Rose Music Hall",
+"t": "We Practiced Santeria: Tribute To Sublime",
+"u": "https://rosemusichall.com/wp-content/uploads/sites/10/2026/10/DamienStyles-web.jpg"
+},
+{
 "d": "2027-02-06",
 "l": "https://rosemusichall.com/event/battle-of-the-bands/",
 "s": "Rose Music Hall",
@@ -14086,6 +14103,11 @@
 0.0,
 "2026-11-08"
 ],
+"amanda collins faculty recital|2027-02-20": [
+0,
+6,
+"2027-02-20"
+],
 "ars nova singers concert|2026-11-08": [
 6.0,
 6.0,
@@ -14636,6 +14658,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Steelers v. Titans Watch Party",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84OWE2MDAxZGEwZTEwZjY1Mjc1NjgyNjg2ZWRiNDRmMTFkYjMwYmEzNWJmMDk3NmRiZTc5ZWEyOWMyZTQ0NDg5LXJpbWctdzEwMjQtaDEwMjQtZGMyODI4MjgtZ21pcj92PTE3OTc0MTA1OTE.avif"
+},
+{
+"d": "2026-12-29",
+"l": "https://allevents.in/columbia/trivia-with-tommy-southside-pizza/200031340331431",
+"s": "AllEvents (Facebook & more)",
+"t": "Trivia with Tommy @ Southside Pizza",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Trivia+with+Tommy+%40+Southside+Pizza&date=Tue+Dec+29+2026&bg=2"
 }
 ],
 "prices": {}
