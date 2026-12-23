@@ -364,6 +364,21 @@
    "venue": "Columbia Public Library"
   },
   {
+   "_slug": "members-show-9afb14",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "We are close Christmas Eve, Christmas, and New Year’s Eve. But we are OPEN 12/23( last day to view our Member’s Show) 12/26, 12/30 AND for First Friday 1/1/27! (from @orr_street_studios on Instagram)",
+   "end": "2026-12-26T14:00:00-06:00",
+   "id": "9afb14946b388c65",
+   "imageUrl": "https://comoevent.com/img/gen/d7011663ff615a.webp",
+   "source": "instagram",
+   "start": "2026-12-26T12:00:00-06:00",
+   "title": "Member’s Show",
+   "venue": "Orr Street Studios Gallery"
+  },
+  {
    "_slug": "star-wars-unlimited-weekly-play-premiere-format-c0a999",
    "categories": [
     "community"
@@ -442,7 +457,7 @@
   {
    "_slug": "crafternoon-327934",
    "alsoOn": [
-    "https://allevents.in/columbia/crafternoon/200031129828815"
+    "https://baselocal.com/mo/columbia/events/#crafternoon"
    ],
    "categories": [
     "arts"
@@ -452,7 +467,7 @@
    "end": "2026-12-26T19:00:00-06:00",
    "id": "3279349349f3c6b3",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy84YmE2MDRjOWEwODM2MmJhMjg0NWIxMmVmYmNiOTFkZTYyNTlmMmY2NjMxZmJiY2UzYTU2YWY5N2RkODdkMDkzLXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZDg1OC1nbWlyP3Y9MTc5NTYwNzc3NA.avif",
-   "source": "baselocal",
+   "source": "allevents",
    "start": "2026-12-26T14:00:00-06:00",
    "title": "Crafternoon",
    "venue": "Ladybird Trading Co."
@@ -554,7 +569,6 @@
   {
    "_slug": "tea-vinyl-at-ladybird-trading-co-79d549",
    "alsoOn": [
-    "https://allevents.in/columbia/tea-and-vinyl/200031149695950",
     "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
    ],
    "categories": [
@@ -743,8 +757,8 @@
   {
    "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#sunday-service",
-    "https://allevents.in/columbia/sunday-service/200031299994623"
+    "https://allevents.in/columbia/sunday-service/200031299994623",
+    "https://baselocal.com/mo/columbia/events/#sunday-service"
    ],
    "categories": [
     "party",
@@ -793,6 +807,20 @@
    "venue": "Ladybird Trading Co."
   },
   {
+   "_slug": "columbia-petsmart-adoption-event-91e0f9",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "Barnie’s Place will have adoptable and adorable cats and kittens to meet and greet on Sunday 1:00-3:00",
+   "end": "2026-12-27T15:00:00-06:00",
+   "id": "91e0f9dc7c971592",
+   "imageUrl": "https://comoevent.com/img/gen/62a0a20abc84c2.webp",
+   "source": "macaronikid",
+   "start": "2026-12-27T13:00:00-06:00",
+   "title": "Columbia Petsmart Adoption Event"
+  },
+  {
    "_slug": "flesh-and-blood-armory-night-0bf768",
    "categories": [
     "community"
@@ -810,8 +838,8 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000"
    ],
    "categories": [
@@ -860,8 +888,8 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-writers-room",
-    "https://allevents.in/columbia/the-writers-room/200031287335250"
+    "https://allevents.in/columbia/the-writers-room/200031287335250",
+    "https://baselocal.com/mo/columbia/events/#the-writers-room"
    ],
    "categories": [
     "community"
@@ -960,9 +988,6 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
@@ -1072,11 +1097,11 @@
  "friday": "2026-12-25",
  "modified": "2026-12-23",
  "picks": [
-  "1f8744ef839b8e04",
   "7371b53bf2961465",
   "d1e8a6b33459c1b9",
   "e5089fb044fe7bda",
   "9836663405106e3c",
+  "3279349349f3c6b3",
   "79d5496e2ca08a9b",
   "77bfc7cd22b58387",
   "ac9da283355aa05e",
