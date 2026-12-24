@@ -348,7 +348,7 @@
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-f2a7d4",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays"
    ],
    "categories": [
     "family"
@@ -855,8 +855,8 @@
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -937,7 +937,7 @@
   {
    "_slug": "collage-without-a-cause-256c6c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-ladybird-trading-co"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
     "community"
@@ -1111,7 +1111,7 @@
   }
  ],
  "friday": "2026-12-25",
- "modified": "2026-12-23",
+ "modified": "2026-12-24",
  "picks": [
   "7371b53bf2961465",
   "d1e8a6b33459c1b9",

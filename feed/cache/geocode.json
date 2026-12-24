@@ -992,6 +992,11 @@
   "lng": -92.3289535,
   "name": "The Tiger Hotel"
  },
+ "23 s 8th st, columbia, mo": {
+  "lat": 38.9507968,
+  "lng": -92.3289535,
+  "name": "The Tiger Hotel"
+ },
  "23 s 8th st, columbia, mo 65201": {
   "lat": 38.9507968,
   "lng": -92.3289535,
@@ -1471,6 +1476,11 @@
   "name": "Forum Christian Church"
  },
  "3908 peach tree dr, columbia, mo": null,
+ "3908 peachtree dr, columbia, mo": {
+  "lat": 38.9083187,
+  "lng": -92.3386135,
+  "name": null
+ },
  "3908 peachtree dr, columbia, mo 65203": {
   "lat": 38.9083187,
   "lng": -92.3386135,
@@ -2649,6 +2659,7 @@
  },
  "regrowth vintage, columbia, mo": null,
  "regulation como, columbia, mo": null,
+ "regulation, columbia, mo": null,
  "rji lambert room (200a), columbia, mo": null,
  "rji lambert room 200a s 9th st reynolds journalism institute columbia mo 65201 united states, columbia, mo": null,
  "rji palmer 100 (j-school), columbia, mo": null,
