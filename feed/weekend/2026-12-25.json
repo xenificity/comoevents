@@ -773,8 +773,8 @@
   {
    "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#sunday-service",
-    "https://allevents.in/columbia/sunday-service/200031299994623"
+    "https://allevents.in/columbia/sunday-service/200031299994623",
+    "https://baselocal.com/mo/columbia/events/#sunday-service"
    ],
    "categories": [
     "party",
@@ -855,8 +855,8 @@
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
