@@ -15,6 +15,22 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "store-closed-on-christmas-day-6b4f45",
+   "allDay": true,
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "@",
+   "end": "2026-12-25T23:59:59-06:00",
+   "id": "6b4f45a994f11b1a",
+   "imageUrl": "https://comoevent.com/img/gen/p-85bb7a9cba8ffd.webp",
+   "source": "cooperslanding",
+   "start": "2026-12-25T00:00:00-06:00",
+   "title": "Store Closed on Christmas Day",
+   "venue": "Cooper's Landing"
+  },
+  {
    "_slug": "creative-morning-presents-a-vintage-christmas-craft-morning-58535c",
    "categories": [
     "arts"
@@ -364,18 +380,18 @@
    "venue": "Columbia Public Library"
   },
   {
-   "_slug": "members-show-9afb14",
+   "_slug": "members-show-11d91f",
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "We are close Christmas Eve, Christmas, and New Year’s Eve. But we are OPEN 12/23( last day to view our Member’s Show) 12/26, 12/30 AND for First Friday 1/1/27! (from @orr_street_studios on Instagram)",
+   "description": "We are close Christmas Eve, Christmas, and New Year’s Eve. But we are OPEN 12/23( last day to view our Members’ Show) 12/26, 12/30 AND for First Friday 1/1/27! (from @orr_street_studios on Instagram)",
    "end": "2026-12-26T14:00:00-06:00",
-   "id": "9afb14946b388c65",
-   "imageUrl": "https://comoevent.com/img/gen/d7011663ff615a.webp",
+   "id": "11d91f27672cf322",
+   "imageUrl": "https://comoevent.com/img/gen/0504ea0450e104.webp",
    "source": "instagram",
    "start": "2026-12-26T12:00:00-06:00",
-   "title": "Member’s Show",
+   "title": "Members’ Show",
    "venue": "Orr Street Studios Gallery"
   },
   {
@@ -757,8 +773,8 @@
   {
    "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
    "alsoOn": [
-    "https://allevents.in/columbia/sunday-service/200031299994623",
-    "https://baselocal.com/mo/columbia/events/#sunday-service"
+    "https://baselocal.com/mo/columbia/events/#sunday-service",
+    "https://allevents.in/columbia/sunday-service/200031299994623"
    ],
    "categories": [
     "party",
@@ -838,9 +854,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
+    "https://tockify.com/the.district.cid/detail/1328/1798398000000",
     "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://tockify.com/the.district.cid/detail/1328/1798398000000"
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -888,8 +904,8 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-writers-room/200031287335250",
-    "https://baselocal.com/mo/columbia/events/#the-writers-room"
+    "https://baselocal.com/mo/columbia/events/#the-writers-room",
+    "https://allevents.in/columbia/the-writers-room/200031287335250"
    ],
    "categories": [
     "community"

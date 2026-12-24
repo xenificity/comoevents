@@ -3169,6 +3169,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8wOTA3ZWU2ODZjMTYwYzdmYmFhMTA5NDMyMWNkNzE2MmVmOTlmY2UxMGMxMzVmZjEzMjVmNWRiNGJjMjgyMmM2LXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk3OTg3NDQw.avif"
 },
 {
+"d": "2027-01-11",
+"l": "https://events.dbrl.org/event/17855694",
+"s": "Daniel Boone Regional Library",
+"t": "An Introduction to 3D Printing",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy84OWFjN2NiMGZiOWU3MWQyYzY1NzNiYzVlYTk0MDdiZTVlNmU4ODM2ZDJmNzAwNTllNmU0NWZiMTM5NDM0NTQwLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5ODAzODY3Ng.avif"
+},
+{
 "d": "2027-01-10",
 "l": "https://events.dbrl.org/event/17913968",
 "s": "Daniel Boone Regional Library",
@@ -3314,13 +3321,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "Vaccination Clinic: COVID & Flu",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9kOWEyODY0YmI1ZTkwYzU5OWYzZTUyN2QyZmMxMTBiNDhhMDc0MzkwZTZiOWE1MTU5YzU5NTIzMGQ3M2NlMGRmLXJpbWctdzEyMDAtaDYyOC1kY2U4ZThlOC1nbWlyP3Y9MTc5NDk0NDQxNQ.avif"
-},
-{
-"d": "2026-11-30",
-"l": "https://events.dbrl.org/event/17484300",
-"s": "Daniel Boone Regional Library",
-"t": "Build an Online Community With Substack",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8wZWQwZTlkODM0MTFlMmE5YTVkYTUyYTkyMjI5NzU2ZjliNWI1NjFmNmFhMzhlNmI0YWFkYTk1NmVjYTJkMTdiLXJpbWctdzEyMDAtaDYyOC1kY2Y4NjgxOC1nbWlyP3Y9MTc5NDU1ODU2Ng.avif"
 }
 ],
 "prices": {
@@ -6666,6 +6666,11 @@
 5,
 "2027-02-14"
 ],
+"mtg pauper weekly play|2027-02-21": [
+5,
+5,
+"2027-02-21"
+],
 "mtg: casual commander|2026-12-28": [
 5.0,
 5.0,
@@ -6800,11 +6805,6 @@
 5,
 5,
 "2027-02-15"
-],
-"riftbound nexus night: organized play|2026-12-24": [
-5.0,
-5.0,
-"2026-12-24"
 ],
 "riftbound nexus night: organized play|2026-12-31": [
 5.0,
@@ -10095,6 +10095,11 @@
 0.0,
 6.0,
 "2026-10-25"
+],
+"university symphony orchestra concert|2027-02-21": [
+0,
+6,
+"2027-02-21"
 ],
 "wind ensemble concert|2026-11-18": [
 0.0,
@@ -14193,6 +14198,11 @@
 0.0,
 0.0,
 "2026-11-15"
+],
+"erin brage with dr. rachel aubuchon senior recital|2027-02-21": [
+0,
+0,
+"2027-02-21"
 ],
 "flute studio recital|2026-11-02": [
 0.0,
