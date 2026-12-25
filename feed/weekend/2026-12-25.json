@@ -7,7 +7,6 @@
    ],
    "category": "food",
    "id": "d71f45effc94d7c8",
-   "imageUrl": "https://comoevent.com/img/gen/e9dab16bb89d10.webp",
    "source": "divebar",
    "start": "2026-12-25T00:00:00-06:00",
    "timeTBD": true,
@@ -771,10 +770,23 @@
    "venue": "Albert-Oakland Disc Golf Course"
   },
   {
+   "_slug": "jacksn-league-ballers-tryouts-d89a6e",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "id": "d89a6e6a03f95cee",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xNWM3NzJhMDkyNjg2YzlhMmQyMWI1MWUzMDNjOTRhYTA5MDQxMjE3MTg2YTBkOTEyMjIwMzM5M2Y2NGYwYTgwLXJpbWctdzEwODAtaDEzNTAtZGMwODA4MDgtZ21pcj92PTE3OTgxNjc5Mzk.avif",
+   "source": "allevents",
+   "start": "2026-12-27T10:00:00-06:00",
+   "title": "JACKS🏀N LEAGUE BALLERS Tryouts",
+   "venue": "David H. Hickman High School - Home of the Kewpies"
+  },
+  {
    "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
    "alsoOn": [
-    "https://allevents.in/columbia/sunday-service/200031299994623",
-    "https://baselocal.com/mo/columbia/events/#sunday-service"
+    "https://baselocal.com/mo/columbia/events/#sunday-service",
+    "https://allevents.in/columbia/sunday-service/200031299994623"
    ],
    "categories": [
     "party",
@@ -854,9 +866,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
+    "https://hexagonalley.com/events/",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -904,8 +916,8 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
-    "https://allevents.in/columbia/the-writers-room/200031287335250",
-    "https://baselocal.com/mo/columbia/events/#the-writers-room"
+    "https://baselocal.com/mo/columbia/events/#the-writers-room",
+    "https://allevents.in/columbia/the-writers-room/200031287335250"
    ],
    "categories": [
     "community"
@@ -1111,7 +1123,7 @@
   }
  ],
  "friday": "2026-12-25",
- "modified": "2026-12-24",
+ "modified": "2026-12-25",
  "picks": [
   "7371b53bf2961465",
   "d1e8a6b33459c1b9",

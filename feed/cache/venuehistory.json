@@ -3346,11 +3346,6 @@
 0,
 "2027-01-27"
 ],
-"baby story & play time|2027-01-25": [
-0,
-0,
-"2027-01-25"
-],
 "baby story & play time|2027-02-01": [
 0,
 0,
@@ -3360,6 +3355,11 @@
 0,
 0,
 "2027-02-08"
+],
+"baby story & play time|2027-02-22": [
+0,
+0,
+"2027-02-22"
 ],
 "bird collisions: a collaborative art workshop|2027-02-20": [
 0,
@@ -4309,6 +4309,13 @@
 "david h hickman high school home of the kewpies": {
 "name": "David H. Hickman High School - Home of the Kewpies",
 "photos": [
+{
+"d": "2026-12-27",
+"l": "https://allevents.in/columbia/jacksn-league-ballers-tryouts/200031312013331",
+"s": "AllEvents (Facebook & more)",
+"t": "JACKS🏀N LEAGUE BALLERS Tryouts",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xNWM3NzJhMDkyNjg2YzlhMmQyMWI1MWUzMDNjOTRhYTA5MDQxMjE3MTg2YTBkOTEyMjIwMzM5M2Y2NGYwYTgwLXJpbWctdzEwODAtaDEzNTAtZGMwODA4MDgtZ21pcj92PTE3OTgxNjc5Mzk.avif"
+},
 {
 "d": "2026-11-24",
 "l": "https://allevents.in/columbia/2026-purple-and-gold-hickman-wrestling-scrimmage-and-alumni-night/200031066492817",
@@ -6351,6 +6358,11 @@
 40,
 40,
 "2026-12-17"
+],
+"intuitive tarot readings|2026-12-31": [
+40,
+40,
+"2026-12-31"
 ]
 }
 },
@@ -9615,7 +9627,15 @@
 },
 "mid missouri auctions": {
 "name": "Mid Missouri Auctions",
-"photos": [],
+"photos": [
+{
+"d": "2027-01-03",
+"l": "https://baselocal.com/mo/columbia/events/#january-outdoor-sporting-goods-auction",
+"s": "Base Local",
+"t": "January Outdoor Sporting Goods Auction",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zMTM2YWYwYTJkMGI0MDRmMzcyZjAwNTFmNGIzYWJjNzJhOTc0MGJkZGI2MGMzNDgyZjNmYTAwYmIxZmNlNWE1LXJpbWctdzk2MC1oODU3LWRjZjhmOGY4LWdtaXI_dj0xNzk4MTY3OTEw.avif"
+}
+],
 "prices": {}
 },
 "middlebush 205": {
@@ -11634,7 +11654,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82ZjI4NTlmZjZlMmJlYjgzODZhMzkyZTFmZDQ0MTBmNzY5NmMwZWE1OTE1MjAwMWQ5MTdkOWU2ZmU2Yzc1NGRhLXJpbWctdzEyMDAtaDE1NTItZGMwODQ4NDgtZ21pcj92PTE3OTcxODYxNDc.avif"
 }
 ],
-"prices": {}
+"prices": {
+"11th annual \"farewell to christmas\" concert|2027-01-03": [
+0,
+0,
+"2027-01-03"
+]
+}
 },
 "pancheros mexican grill columbia stadium": {
 "name": "Pancheros Mexican Grill (Columbia - Stadium)",
@@ -13288,6 +13314,13 @@
 "name": "Samadhi Yoga & Wellness",
 "photos": [
 {
+"d": "2027-01-02",
+"l": "https://baselocal.com/mo/columbia/events/#january-restorative-sound-immersion",
+"s": "Base Local",
+"t": "January Restorative Sound Immersion",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy81ZGM5OTJmMTlmODRlMzYzZTBiZWQzZTVmZWNhODVmYzdiZmI5NGI5MDBjZWE1OTY5ZjhiYzU4NmU0ZGFhYTIyLXJpbWctdzEyMDAtaDkwMC1kYzM4MzgzOC1nbWlyP3Y9MTc5NDk0NDQxOA.avif"
+},
+{
 "d": "2026-12-22",
 "l": "https://tockify.com/the.district.cid/detail/1578/1797987600000",
 "s": "The District",
@@ -13642,6 +13675,13 @@
 "serendipity polish pottery & gallery 1020 e walnut st ste 100 columbia mo": {
 "name": "Serendipity Polish Pottery & Gallery, 1020 E. Walnut St., Ste. 100, Columbia, MO",
 "photos": [
+{
+"d": "2027-01-23",
+"l": "https://allevents.in/columbia/mandala-mug-workshop/200031372903616",
+"s": "AllEvents (Facebook & more)",
+"t": "Mandala Mug Workshop",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9hMmQ0Yjg2OTQyMjhjMmJiNWExNzBiZjk4MWQ5ODJlOGUxOGYzNzdhMWQxNGRiN2FkZGZhYzQ1MTc3YjJkZmE0LXJpbWctdzEyMDAtaDYzMC1kYzI4Mjg0OC1nbWlyP3Y9MTc5ODE2NzkxNQ.avif"
+},
 {
 "d": "2026-12-19",
 "l": "https://allevents.in/columbia/mandala-journal-workshop/200031223539410",
@@ -16850,6 +16890,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "First Fridays w/ UltraViolets!",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy81NTcwYTRkYWE3ZDkwOTQ5MmI1M2UyZjUzNDBiZDVjNDFhNmFiNWMxYjY5NzI4MGQ0YmUxYTI4MjE4NGJlMmFiLXJpbWctdzEyMDAtaDE0NzctZGMwODA4MDgtZ21pcj92PTE3OTU4NTE0MTY.avif"
+}
+],
+"prices": {}
+},
+"walk ons sports bistreaux columbia mo": {
+"name": "Walk-On's Sports Bistreaux (Columbia,MO)",
+"photos": [
+{
+"d": "2027-02-13",
+"l": "https://allevents.in/columbia/boone-county-mizzou-chapter-watch-party/200031372904528",
+"s": "AllEvents (Facebook & more)",
+"t": "Boone County Mizzou Chapter Watch Party",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8yY2Q3NGRkZWU1Y2QzMzNjNThiYTFhMDgxM2I2MTgxNjZiNjJkZDkzM2YyMWVhZWY4Y2ViNDMxYTdhMzQ5ZjViLXJpbWctdzk2MC1oNjQwLWRjMDgwODA4LWdtaXI_dj0xNzk4MTY3OTI3.avif"
 }
 ],
 "prices": {}

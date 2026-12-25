@@ -204,6 +204,7 @@
   "name": null
  },
  "1020 e broadway, ste g, columbia, missouri, 65201": null,
+ "1020 e walnut st ste 100, columbia, mo 65201": null,
  "1020 e walnut st ste 100, columbia, mo 65201 columbia, mo 65201": null,
  "1020 e walnut st, columbia, mo": {
   "lat": 38.9524543,
@@ -2104,6 +2105,11 @@
  "901 rollins st, columbia, mo 65201, united states": {
   "lat": 38.9422635,
   "lng": -92.3275158,
+  "name": null
+ },
+ "903 bernadette dr, columbia, mo": {
+  "lat": 38.9646441,
+  "lng": -92.3679738,
   "name": null
  },
  "904 elm st, columbia, mo": {
