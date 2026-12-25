@@ -6622,10 +6622,10 @@
 5,
 "2027-02-15"
 ],
-"hexagon alley lorcana weekly play|2026-12-27": [
-5.0,
-5.0,
-"2026-12-27"
+"gundam organized play|2027-02-22": [
+5,
+5,
+"2027-02-22"
 ],
 "hexagon alley lorcana weekly play|2027-01-03": [
 5.0,
@@ -10956,6 +10956,11 @@
 0.0,
 "2026-12-06"
 ],
+"midday gallery talk|2027-02-23": [
+0,
+0,
+"2027-02-23"
+],
 "“deanna dikeman: a sense of place” guided tour|2026-11-07": [
 0.0,
 0.0,
@@ -14779,6 +14784,13 @@
 "southside pizza and pub": {
 "name": "Southside Pizza and Pub",
 "photos": [
+{
+"d": "2027-02-09",
+"l": "https://allevents.in/columbia/trivia-with-tommy-southside-pizza/200031340331431",
+"s": "AllEvents (Facebook & more)",
+"t": "Trivia with Tommy @ Southside Pizza",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Trivia+with+Tommy+%40+Southside+Pizza&date=Tue+Feb+09+2027&bg=2"
+},
 {
 "d": "2027-01-03",
 "l": "https://allevents.in/columbia/steelers-v-titans-watch-party/200031248022331",
