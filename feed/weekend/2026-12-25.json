@@ -120,6 +120,20 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "friday-night-commander-fa8b63",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy a casual night of Magic with players of all experience levels. Find a pod that suits you, try a Pick 2 Draft pickup, or explore rotating Commander variants. Door prizes are offered every week, with extra players, prizes, and energy for this marquee night.",
+   "end": "2026-12-25T21:00:00-06:00",
+   "id": "fa8b636070f39d06",
+   "source": "baselocal",
+   "start": "2026-12-25T18:00:00-06:00",
+   "title": "Friday Night Commander",
+   "venue": "Hexagon Alley"
+  },
+  {
    "_slug": "friday-night-commander-at-hexagon-alley-d0a06e",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#friday-night-commander"
@@ -162,7 +176,6 @@
    "description": "Fretboard Coffee hosts an open mic night on the third Friday of each month.",
    "end": "2026-12-25T21:00:00-06:00",
    "id": "7371b53bf2961465",
-   "imageUrl": "https://comoevent.com/img/gen/5c54edbb653335.webp",
    "source": "baselocal",
    "start": "2026-12-25T18:00:00-06:00",
    "title": "Third Fridays, Open Mic Night",
@@ -861,9 +874,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
+    "https://hexagonalley.com/events/",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -1117,7 +1130,7 @@
   }
  ],
  "friday": "2026-12-25",
- "modified": "2026-12-25",
+ "modified": "2026-12-26",
  "picks": [
   "1f8744ef839b8e04",
   "7371b53bf2961465",

@@ -1214,6 +1214,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xNDlmNWFlNTlhNDBkMTA4NWU0ZDEyM2RiZWQ3Nzc4MzY2YmEyYTMwNDU1ZDAyYjU4YzViMDkwZGVkMWJkMjM3LXJpbWctdzEwMjQtaDU3Ni1kYzI4MjgyOC1nbWlyLmpwZz92PTE3OTQ3MzM2MzU.avif"
 },
 {
+"d": "2026-12-31",
+"l": "https://www.visitcolumbiamo.com/event/latin-night-como-black-white-new-years-eve-celebration/",
+"s": "Visit Columbia",
+"t": "Latin Night CoMo: Black & White New Year’s Eve Celebration",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/Latin-Night-Como-presents-Black-White-New-Years-Celebration.jpg"
+},
+{
 "d": "2026-12-20",
 "l": "https://allevents.in/columbia/taylorville/210003002346298",
 "s": "AllEvents (Facebook & more)",
@@ -1282,13 +1289,6 @@
 "s": "The Blue Note",
 "t": "Dad Rock Royale",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/MyPosseInEffect-TBN-WEB.jpg"
-},
-{
-"d": "2026-12-04",
-"l": "https://thebluenote.com/event/my-posse-in-effect/",
-"s": "The Blue Note",
-"t": "My Posse In Effect",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/02/b94c81b4-351b-42f8-8944-53e4507b59f4_1426411_TABLET_LANDSCAPE_LARGE_16_9.jpg"
 }
 ],
 "prices": {
@@ -3346,11 +3346,6 @@
 0,
 "2027-02-11"
 ],
-"android basics|2027-01-27": [
-0,
-0,
-"2027-01-27"
-],
 "baby story & play time|2027-02-01": [
 0,
 0,
@@ -3365,6 +3360,11 @@
 0,
 0,
 "2027-02-22"
+],
+"backyard chicken care basics|2027-02-23": [
+0,
+0,
+"2027-02-23"
 ],
 "bird collisions: a collaborative art workshop|2027-02-20": [
 0,
@@ -3401,6 +3401,11 @@
 0,
 "2027-02-10"
 ],
+"canva basics|2027-02-23": [
+0,
+0,
+"2027-02-23"
+],
 "chess: play & learn|2027-02-09": [
 0,
 0,
@@ -3415,11 +3420,6 @@
 0,
 0,
 "2027-02-06"
-],
-"device advice and tech help drop-in|2027-01-26": [
-0,
-0,
-"2027-01-26"
 ],
 "device advice and tech help drop-in|2027-01-29": [
 0,
@@ -3451,15 +3451,10 @@
 0,
 "2027-02-19"
 ],
-"discovery time|2027-01-26": [
+"device advice and tech help drop-in|2027-02-23": [
 0,
 0,
-"2027-01-26"
-],
-"diy digital archiving lab|2027-01-27": [
-0,
-0,
-"2027-01-27"
+"2027-02-23"
 ],
 "diy digital archiving lab|2027-01-28": [
 0,
@@ -3641,6 +3636,11 @@
 0,
 "2027-02-09"
 ],
+"preschool story time|2027-02-23": [
+0,
+0,
+"2027-02-23"
+],
 "rainbow story time|2027-02-20": [
 0,
 0,
@@ -3656,15 +3656,20 @@
 0,
 "2027-02-08"
 ],
+"science exploration|2027-02-23": [
+0,
+0,
+"2027-02-23"
+],
 "sensory-friendly story time|2027-02-17": [
 0,
 0,
 "2027-02-17"
 ],
-"silent book club|2027-01-26": [
+"silent book club|2027-02-23": [
 0,
 0,
-"2027-01-26"
+"2027-02-23"
 ],
 "spring garden planning|2027-01-27": [
 0,
@@ -3690,11 +3695,6 @@
 0,
 0,
 "2027-02-15"
-],
-"the odyssey: an ancient poem for all times|2027-01-26": [
-0,
-0,
-"2027-01-26"
 ],
 "toddler story time|2027-01-28": [
 0,
@@ -4734,6 +4734,11 @@
 0,
 0,
 "2027-02-16"
+],
+"\"the as yet unnamed comedy show\" at eastside tavern|2027-02-23": [
+0,
+0,
+"2027-02-23"
 ],
 "as yet unnamed comedy show (free open mic)|2026-11-17": [
 0.0,
@@ -11245,6 +11250,11 @@
 0,
 0,
 "2027-02-09"
+],
+"bookmobile stop at hallsville|2027-02-23": [
+0,
+0,
+"2027-02-23"
 ]
 }
 },
