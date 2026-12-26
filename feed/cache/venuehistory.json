@@ -871,6 +871,13 @@
 "name": "The Atrium on Tenth",
 "photos": [
 {
+"d": "2027-01-23",
+"l": "https://allevents.in/columbia/jane-uary-afternoon-tea-at-the-atrium/200031379288111",
+"s": "AllEvents (Facebook & more)",
+"t": "Jane-uary Afternoon Tea at The Atrium",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wZWUxNTAyYzEzN2M1ODUzYTI5YzA4Mzg4YmI2NDdiYTY1MDc5NWZmZjI3MjVhY2ZlYjBhYzc3OTAxYjUyMjA3LXJpbWctdzk2MC1oNTQwLWRjZThlOGU4LWdtaXI_dj0xNzk4Mjg4NTcw.avif"
+},
+{
 "d": "2026-11-15",
 "l": "https://allevents.in/columbia/front-porch-stories-an-evening-of-bluegrass/200030970285731",
 "s": "AllEvents (Facebook & more)",
@@ -3346,11 +3353,6 @@
 0,
 "2027-02-11"
 ],
-"android basics|2027-01-27": [
-0,
-0,
-"2027-01-27"
-],
 "baby story & play time|2027-02-01": [
 0,
 0,
@@ -3461,11 +3463,6 @@
 0,
 "2027-02-23"
 ],
-"diy digital archiving lab|2027-01-27": [
-0,
-0,
-"2027-01-27"
-],
 "diy digital archiving lab|2027-01-28": [
 0,
 0,
@@ -3531,6 +3528,11 @@
 0,
 "2027-02-03"
 ],
+"friends of the columbia public library lobby book sale|2027-01-27": [
+0,
+0,
+"2027-01-27"
+],
 "friends of the columbia public library lobby book sale|2027-01-30": [
 0,
 0,
@@ -3595,6 +3597,11 @@
 0,
 0,
 "2027-02-12"
+],
+"mario party for adults of all abilities|2027-01-27": [
+0,
+0,
+"2027-01-27"
 ],
 "mizzou pal-ooza story time|2027-01-30": [
 0,
@@ -4801,6 +4808,11 @@
 "2027-02-02"
 ]
 }
+},
+"eckles hall": {
+"name": "Eckles Hall",
+"photos": [],
+"prices": {}
 },
 "eckles hall the wine and grape institute1st floor 2500 mu student center901 rollins columbia miss 65211 united states": {
 "name": "Eckles Hall  The Wine and Grape Institute1st Floor 2500 MU Student Center901 Rollins Columbia Miss 65211 United States",
@@ -9644,6 +9656,13 @@
 "s": "Base Local",
 "t": "January Outdoor Sporting Goods Auction",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zMTM2YWYwYTJkMGI0MDRmMzcyZjAwNTFmNGIzYWJjNzJhOTc0MGJkZGI2MGMzNDgyZjNmYTAwYmIxZmNlNWE1LXJpbWctdzk2MC1oODU3LWRjZjhmOGY4LWdtaXI_dj0xNzk4MTY3OTEw.avif"
+},
+{
+"d": "2026-12-27",
+"l": "https://baselocal.com/mo/columbia/events/#vintage-costume-gold-and-silver-jewelry-auction",
+"s": "Base Local",
+"t": "Vintage Costume, Gold and Silver Jewelry Auction",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmY2MDkyOTlkOWFkZmE0NjQ1Yzk1ODg4Njk2ZjZkNWMxZTBlZTdkNWNiNDJkNmZlNjBhZDc5M2M1ZTEyNTJkMy1yaW1nLXcxMjAwLWg4NDMtZGMyODI4MjgtZ21pcj92PTE3OTgzMTU3NDM.avif"
 }
 ],
 "prices": {}
@@ -13593,6 +13612,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Speed Mahjong with Mahj Mates",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iMTZhMjM2YjQ4ZGY2ZWJiNGQ1Yzc3OTAwNDc2Yjg5NThmZGYxMzNkMmZjNjE1Y2U1YWI4MThhN2Q3MDlhMmJiLXJpbWctdzExMjItaDE0MDItZGNmOGY4ZjgtZ21pcj92PTE3OTY5MDQ1MjE.avif"
+},
+{
+"d": "2027-01-18",
+"l": "https://allevents.in/columbia/middle-school-mahjong-workshop/200031380456419",
+"s": "AllEvents (Facebook & more)",
+"t": "Middle School Mahjong Workshop",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Middle+School+Mahjong+Workshop&date=Mon+Jan+18+2027+at+01%3A00+pm&bg=5"
 },
 {
 "d": "2026-12-20",

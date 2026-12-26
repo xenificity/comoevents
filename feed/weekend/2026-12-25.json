@@ -280,7 +280,6 @@
    "description": "Experience the taste of mid-Missouri year-round at Columbia Farmers Market. Visit the market from 9 a.m. to noon every Saturday from November …",
    "end": "2026-12-26T12:00:00-06:00",
    "id": "e5089fb044fe7bda",
-   "imageUrl": "https://comoevent.com/img/gen/4ea920ec9880cf.webp",
    "price": "Free",
    "source": "vox",
    "start": "2026-12-26T09:00:00-06:00",
@@ -349,6 +348,20 @@
    "title": "Deep Stretch Yoga w/Luna"
   },
   {
+   "_slug": "bottomless-mimosas-7b8dc1",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy bottomless mimosas at Günter Hans.",
+   "end": "2026-12-26T13:00:00-06:00",
+   "id": "7b8dc189b4ee6566",
+   "source": "baselocal",
+   "start": "2026-12-26T11:00:00-06:00",
+   "title": "Bottomless Mimosas",
+   "venue": "Günter Hans"
+  },
+  {
    "_slug": "bottomless-mimosas-at-gunter-hans-8cbf27",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#bottomless-mimosas"
@@ -386,6 +399,20 @@
    "venue": "Heart, Body, & Soul"
   },
   {
+   "_slug": "kids-club-saturdays-31033d",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "A club for children in kindergarten through eighth grade to learn new games from counselors or enjoy favorite games with friends. Games taught on a rotating schedule include Magic: The Gathering, Dungeons & Dragons, and Warhammer. No experience is necessary, and lunch is provided. The cost is $45 p…",
+   "end": "2026-12-26T14:00:00-06:00",
+   "id": "31033d0fb200231b",
+   "source": "baselocal",
+   "start": "2026-12-26T11:00:00-06:00",
+   "title": "Kids Club Saturdays",
+   "venue": "Hexagon Alley"
+  },
+  {
    "_slug": "kids-club-saturdays-at-hexagon-alley-f2a7d4",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#kids-club-saturdays"
@@ -412,7 +439,6 @@
    "description": "The Friends hold semiweekly sales in the library lobby. Shop every Wednesday and Saturday noon-3 p.m. Cash or checks only. All proceeds support library services.",
    "end": "2026-12-26T15:00:00-06:00",
    "id": "b2904b63ccd94186",
-   "imageUrl": "https://comoevent.com/img/gen/b8bee4f91807ca.webp",
    "price": "Free",
    "source": "dbrl",
    "start": "2026-12-26T12:00:00-06:00",
@@ -475,7 +501,6 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-26T14:45:00-06:00",
    "id": "1376f04d936cb184",
-   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
    "source": "ragtag",
    "start": "2026-12-26T13:00:00-06:00",
    "title": "The Debut",
@@ -505,7 +530,6 @@
    "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
    "end": "2026-12-26T15:50:00-06:00",
    "id": "4e2702591e8cefb6",
-   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
    "source": "ragtag",
    "start": "2026-12-26T13:50:00-06:00",
    "title": "Werwulf",
@@ -521,7 +545,6 @@
    "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
    "end": "2026-12-26T15:30:00-06:00",
    "id": "eedc3265e4de6e37",
-   "imageUrl": "https://comoevent.com/img/gen/d93054b781bd4f.webp",
    "source": "shanthimandir",
    "start": "2026-12-26T14:00:00-06:00",
    "title": "Bhagwad Gita Class",
@@ -920,9 +943,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://hexagonalley.com/events/"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
    ],
    "categories": [
     "community"
@@ -1130,13 +1153,16 @@
   },
   {
    "_slug": "vintage-costume-gold-and-silver-jewelry-auction-7678dd",
+   "alsoOn": [
+    "https://allevents.in/columbia/vintage-costume-gold-and-silver-jewelry-auction/200031275832409"
+   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
    "description": "Explore a single-estate collection of quality vintage costume, gold, and silver jewelry, featuring a range of designs by Eisenberg, Trifari, Weiss, Kramer, and other makers. The collection also includes handmade art glass bead jewelry and beads. The pieces are described as being in excellent condit…",
    "id": "7678dd6bb84efb3f",
-   "imageUrl": "https://comoevent.com/img/gen/0b509f8dd04f9f.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmY2MDkyOTlkOWFkZmE0NjQ1Yzk1ODg4Njk2ZjZkNWMxZTBlZTdkNWNiNDJkNmZlNjBhZDc5M2M1ZTEyNTJkMy1yaW1nLXcxMjAwLWg4NDMtZGMyODI4MjgtZ21pcj92PTE3OTgzMTU3NDM.avif",
    "source": "baselocal",
    "start": "2026-12-27T19:00:00-06:00",
    "title": "Vintage Costume, Gold and Silver Jewelry Auction",
