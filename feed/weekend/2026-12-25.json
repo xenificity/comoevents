@@ -288,6 +288,20 @@
    "venue": "MU Health Care Pavilion at Columbia’s Agriculture Park"
   },
   {
+   "_slug": "gentle-yoga-520d17",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy a gentle yoga practice that welcomes all, with yoga poses and breathing practices.",
+   "end": "2026-12-26T11:00:00-06:00",
+   "id": "520d178d4575a1c5",
+   "source": "baselocal",
+   "start": "2026-12-26T10:00:00-06:00",
+   "title": "Gentle Yoga",
+   "venue": "Rebecca Peters Wellness"
+  },
+  {
    "_slug": "gentle-yoga-with-rebecca-peters-wellness-3b43f7",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#gentle-yoga"
@@ -304,6 +318,21 @@
    "start": "2026-12-26T10:00:00-06:00",
    "title": "Gentle Yoga with Rebecca Peters Wellness",
    "venue": "Rebecca Peters Wellness"
+  },
+  {
+   "_slug": "so-happy-with-our-family-book-haul-but-if-you-didnt-quite-ge-79c481",
+   "categories": [
+    "family"
+   ],
+   "category": "family",
+   "description": "So happy with our family book haul… but if you didn’t quite get what you wanted, we’re open 10am-6pm today! . #bookmas #shoplocal #momandpopshop #bookstore (from @yellowdogbookshop on Instagram)",
+   "end": "2026-12-26T12:00:00-06:00",
+   "id": "79c481ba91eff5ba",
+   "imageUrl": "https://comoevent.com/img/gen/ffa006ec959c39.webp",
+   "source": "instagram",
+   "start": "2026-12-26T10:00:00-06:00",
+   "title": "So happy with our family book haul but if you didn’t quite get what",
+   "venue": "Yellow Dog Bookshop"
   },
   {
    "_slug": "deep-stretch-yoga-w-luna-96173f",
@@ -404,6 +433,23 @@
    "start": "2026-12-26T12:00:00-06:00",
    "title": "Members’ Show",
    "venue": "Orr Street Studios Gallery"
+  },
+  {
+   "_slug": "saturday-night-karaoke-4a3106",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "category": "nightlife",
+   "description": "🎤 The holiday fun isn’t over yet! 🌴 A quick update to our holiday schedule — South Trops will be open late tonight instead of earlier. Saturday, December 26th, we will be open for our regular Saturday Night Karaoke 8 - midnight. Bring your friends, sing your hearts out, win a prize, and have a great",
+   "end": "2026-12-26T14:00:00-06:00",
+   "id": "4a31067df82bcdda",
+   "imageUrl": "https://comoevent.com/img/gen/88e5794688e184.webp",
+   "source": "instagram",
+   "start": "2026-12-26T12:00:00-06:00",
+   "timeTBD": true,
+   "title": "Saturday Night Karaoke",
+   "venue": "Tropical Liqueurs"
   },
   {
    "_slug": "star-wars-unlimited-weekly-play-premiere-format-c0a999",
@@ -874,9 +920,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
