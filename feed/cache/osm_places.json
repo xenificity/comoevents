@@ -1,5 +1,5 @@
 {
- "at": 1797641931.2530365,
+ "at": 1798249863.396621,
  "elements": [
   {
    "id": 1486437904,
@@ -1032,7 +1032,8 @@
     "addr:street": "West Nifong Boulevard",
     "amenity": "restaurant",
     "cuisine": "pizza",
-    "name": "PaPPo's Pizzaria"
+    "name": "PaPPo's Pizzeria",
+    "website": "https://pappospizzeria.com/"
    },
    "type": "node"
   },
@@ -2206,7 +2207,8 @@
     "addr:street": "West Broadway",
     "amenity": "restaurant",
     "cuisine": "pizza",
-    "name": "G&D Pizzaria"
+    "name": "G&D Pizzaria",
+    "website": "https://www.gdpizzasteak.com/"
    },
    "type": "node"
   },
@@ -2552,17 +2554,6 @@
    "tags": {
     "leisure": "trampoline_park",
     "name": "Tiger Bounce"
-   },
-   "type": "node"
-  },
-  {
-   "id": 14271405413,
-   "lat": 38.8992014,
-   "lon": -92.3335936,
-   "tags": {
-    "amenity": "cafe",
-    "cuisine": "coffee_shop",
-    "name": "Carter's Coffee Bar"
    },
    "type": "node"
   },
@@ -4517,6 +4508,20 @@
     "payment:cash": "no",
     "phone": "+1 5734273602",
     "website": "https://trailstopbrewery.com"
+   },
+   "type": "way"
+  },
+  {
+   "center": {
+    "lat": 38.8991919,
+    "lon": -92.3337176
+   },
+   "id": 1595817923,
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "name": "Carter's Coffee Bar"
    },
    "type": "way"
   }

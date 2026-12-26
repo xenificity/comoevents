@@ -375,6 +375,11 @@
 ]
 }
 },
+"agriculture building": {
+"name": "Agriculture Building",
+"photos": [],
+"prices": {}
+},
 "agriculture building 2 64": {
 "name": "Agriculture Building: 2-64",
 "photos": [],
@@ -6657,11 +6662,6 @@
 22.75,
 "2027-01-31"
 ],
-"mtg pauper weekly play|2026-12-27": [
-5.0,
-5.0,
-"2026-12-27"
-],
 "mtg pauper weekly play|2027-01-03": [
 5.0,
 5.0,
@@ -6961,6 +6961,11 @@
 5,
 5,
 "2027-02-16"
+],
+"ygo: advanced constructed|2027-02-23": [
+5,
+5,
+"2027-02-23"
 ]
 }
 },
@@ -16619,6 +16624,11 @@
 5,
 5,
 "2027-02-16"
+],
+"mtg commander night|2027-02-23": [
+5,
+5,
+"2027-02-23"
 ],
 "pathfinder society smackdown|2026-12-12": [
 5.0,

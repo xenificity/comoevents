@@ -193,7 +193,6 @@
    "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
    "end": "2026-12-25T19:30:00-06:00",
    "id": "f0394b1de398da44",
-   "imageUrl": "https://comoevent.com/img/gen/b3496d30abf892.webp",
    "source": "shanthimandir",
    "start": "2026-12-25T18:30:00-06:00",
    "title": "Lakshmi Sahasranama and Kumkuma Archana",
@@ -862,9 +861,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1328/1798398000000",
     "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
-    "https://hexagonalley.com/events/",
-    "https://tockify.com/the.district.cid/detail/1328/1798398000000"
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
