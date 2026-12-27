@@ -837,17 +837,15 @@
    ],
    "category": "community",
    "id": "9e598f04b39936e9",
-   "imageUrl": "https://comoevent.com/img/gen/a1aa7e54349fa4.webp",
    "source": "allevents",
    "start": "2026-12-27T10:00:00-06:00",
    "title": "BYOP divisional dubs Winter League 12/28/25 Oak Back + 6",
    "venue": "Albert-Oakland Disc Golf Course"
   },
   {
-   "_slug": "sunday-service-live-dj-set-at-ladybird-trading-co-c9c3ba",
+   "_slug": "sunday-service-c9c3ba",
    "alsoOn": [
-    "https://allevents.in/columbia/sunday-service/200031299994623",
-    "https://baselocal.com/mo/columbia/events/#sunday-service"
+    "https://allevents.in/columbia/sunday-service/200031299994623"
    ],
    "categories": [
     "party",
@@ -856,14 +854,14 @@
     "food"
    ],
    "category": "party",
-   "description": "Spend Sunday morning at Ladybird with a live DJ spinning indie pop, alternative and art pop. Bring a book or catch up with friends over coffee. Admission is $5 or free for members. Details at ladybirdtradingco.com/events",
+   "description": "Enjoy a Sunday morning with coffee, good company, and a live DJ set featuring indie pop, alternative, and art pop. Read the paper, write letters to friends, relax on the couch, or discover new music. Admission is $5, and free for members.",
    "end": "2026-12-27T12:00:00-06:00",
    "id": "c9c3ba74bb096f44",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b2984a8d1dedfe75ac3bd1a/scaled_1152.jpg",
-   "source": "district",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif",
+   "source": "baselocal",
    "start": "2026-12-27T10:00:00-06:00",
-   "title": "Sunday Service Live DJ Set at Ladybird Trading Co.",
-   "venue": "Ladybird Trading Co., Suite 101"
+   "title": "Sunday Service",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "yoga-at-partner-for-better-60a867",
@@ -879,6 +877,20 @@
    "start": "2026-12-27T10:30:00-06:00",
    "title": "Yoga at Partner For Better",
    "venue": "Partner For Better"
+  },
+  {
+   "_slug": "were-open-12-4pm-today-01d7bd",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "We’re open 12-4pm today! Come by for a visit 💛🐶 . #bookshop #shoplocal #momandpopshop (from @yellowdogbookshop on Instagram)",
+   "end": "2026-12-27T14:00:00-06:00",
+   "id": "01d7bd1a2e273608",
+   "source": "instagram",
+   "start": "2026-12-27T12:00:00-06:00",
+   "title": "We’re open 12-4pm today",
+   "venue": "Yellow Dog Bookshop"
   },
   {
    "_slug": "sunday-reset-sound-bath-edb3a7",
@@ -927,9 +939,9 @@
   {
    "_slug": "flesh-and-blood-weekly-play-at-hexagon-alley-241c01",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
     "https://tockify.com/the.district.cid/detail/1328/1798398000000",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -977,8 +989,8 @@
   {
    "_slug": "the-writers-room-6c445b",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-writers-room",
-    "https://allevents.in/columbia/the-writers-room/200031287335250"
+    "https://allevents.in/columbia/the-writers-room/200031287335250",
+    "https://baselocal.com/mo/columbia/events/#the-writers-room"
    ],
    "categories": [
     "community"
@@ -1144,16 +1156,13 @@
   },
   {
    "_slug": "vintage-costume-gold-and-silver-jewelry-auction-7678dd",
-   "alsoOn": [
-    "https://allevents.in/columbia/vintage-costume-gold-and-silver-jewelry-auction/200031275832409"
-   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
    "description": "Explore a single-estate collection of quality vintage costume, gold, and silver jewelry, featuring a range of designs by Eisenberg, Trifari, Weiss, Kramer, and other makers. The collection also includes handmade art glass bead jewelry and beads. The pieces are described as being in excellent condit…",
    "id": "7678dd6bb84efb3f",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmY2MDkyOTlkOWFkZmE0NjQ1Yzk1ODg4Njk2ZjZkNWMxZTBlZTdkNWNiNDJkNmZlNjBhZDc5M2M1ZTEyNTJkMy1yaW1nLXcxMjAwLWg4NDMtZGMyODI4MjgtZ21pcj92PTE3OTgzMTU3NDM.avif",
+   "imageUrl": "https://comoevent.com/img/gen/0b509f8dd04f9f.webp",
    "source": "baselocal",
    "start": "2026-12-27T19:00:00-06:00",
    "title": "Vintage Costume, Gold and Silver Jewelry Auction",
