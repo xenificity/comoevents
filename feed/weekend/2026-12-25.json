@@ -381,9 +381,6 @@
   },
   {
    "_slug": "coffee-conversation-983666",
-   "alsoOn": [
-    "https://allevents.in/columbia/coffee-and-conversation-a-weekly-chat/200031297684926"
-   ],
    "categories": [
     "food"
    ],
@@ -391,7 +388,6 @@
    "description": "Coffee & Conversation is a free, informal weekly gathering featuring a different topic each week in a relaxed, welcoming setting. Bring a coffee, tea, smoothie, or another drink of your choice, and enjoy meaningful, fun conversation with neighbors and new friends. There is no preparation required,…",
    "end": "2026-12-26T12:00:00-06:00",
    "id": "9836663405106e3c",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8xODkyNjU1MzgyNjU5ZjRhYWMzOTkxNjhmNTY1YzRiOWI2ZDc2Y2I3Y2RlNWZkMmE1NDZlOTE1MzMyNWRlOTYxLXJpbWctdzgyMC1oMzEyLWRjZjhmOGY4LWdtaXI_dj0xNzk3MzM2ODY1.avif",
    "price": "Free",
    "source": "baselocal",
    "start": "2026-12-26T11:00:00-06:00",
@@ -559,7 +555,6 @@
    "description": "Spend an afternoon getting creative at Ladybird. Bring a project you’re already working on, use free craft supplies, or choose from drop-in projects such as painting, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are also available to make on-site or take home.…",
    "end": "2026-12-26T19:00:00-06:00",
    "id": "3279349349f3c6b3",
-   "imageUrl": "https://comoevent.com/img/gen/f85c81eec86e6c.webp",
    "source": "baselocal",
    "start": "2026-12-26T14:00:00-06:00",
    "title": "Crafternoon",
@@ -567,18 +562,14 @@
   },
   {
    "_slug": "crafternoon-saturdays-b5fda5",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#crafternoon-saturdays"
-   ],
    "categories": [
     "arts"
    ],
    "category": "arts",
-   "description": "Come spend the afternoon making stuff at Ladybird! Crafternoon is our weekly open crafting hangout. Bring whatever you’re working on, grab something from our cabinet of free craft supplies, or choose from the paid projects we’ll have available that week. We’ll set up Collage Without a Cause every we",
+   "description": "Spend an afternoon crafting at Ladybird. Bring a project you are working on, browse the free craft supplies, or choose from paid projects offered that week. Collage materials, including magazines, scissors, and glue, are available for making whatever you like.",
    "end": "2026-12-26T18:00:00-06:00",
    "id": "b5fda58d15c9c063",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb5d2649b9323bd2fa4b22/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-26T15:00:00-06:00",
    "title": "Crafternoon Saturdays",
    "venue": "Ladybird Trading Co."
@@ -660,28 +651,21 @@
    "venue": "Nash Vegas"
   },
   {
-   "_slug": "tea-vinyl-at-ladybird-trading-co-79d549",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#tea-and-vinyl"
-   ],
+   "_slug": "tea-vinyl-79d549",
    "categories": [
     "music"
    ],
    "category": "music",
-   "description": "Settle in with a cup of tea at Ladybird Trading Co. A guest curator will pick an album to play from start to finish. Afterward, the turntable opens up to everyone. Bring a record to share or come just to listen. https://www.facebook.com/events/1489211913178027/ Admission is $10 and includes a cup of",
+   "description": "Settle in for a cozy listening lounge gathering featuring a guest curator’s album, played from beginning to end. Afterward, the turntable opens to everyone, so you can bring a record to share or simply discover new music. Sip a cup of tea and get comfortable on the couch or floor for a quieter alte…",
    "end": "2026-12-26T21:00:00-06:00",
    "id": "79d5496e2ca08a9b",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b11a7376b7eb123f9bb4dec/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-26T19:00:00-06:00",
-   "title": "Tea & Vinyl at Ladybird Trading Co.",
-   "venue": "Ladybird Trading Co., Suite 101"
+   "title": "Tea & Vinyl",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "michael-olrdroyd-77bfc7",
-   "alsoOn": [
-    "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-michael-olrdroyd/100002005155899272"
-   ],
    "categories": [
     "sports",
     "arts"
@@ -690,7 +674,6 @@
    "description": "Michael Oldroyd brings his comedy to The Tokyo Club, drawing on stories from his time as a Missouri Tigers walk-on wide receiver and his transition from football to comedy. A two-time winner of Mid-Missouri’s Last Comic Standing competition, he has since performed around the world and studied at th…",
    "end": "2026-12-26T21:00:00-06:00",
    "id": "77bfc7cd22b58387",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNmE3OWQ2MGZkMDVhOGE0ZTBlNDAzNzI2ZWY0ZmQ4ZTFlNDM5MjM3OTE3OTM5MzczNWM5NTNiOTczYzc1MDNmNC1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk1MjI0NzI0.avif",
    "source": "baselocal",
    "start": "2026-12-26T19:30:00-06:00",
    "title": "Michael Olrdroyd",
@@ -734,7 +717,6 @@
    "category": "music",
    "end": "2026-12-26T23:00:00-06:00",
    "id": "bf0a7af4c78823f6",
-   "imageUrl": "https://comoevent.com/img/gen/83ed1f6c01cf9e.webp",
    "source": "divebar",
    "start": "2026-12-26T20:00:00-06:00",
    "title": "Jack S",
@@ -769,6 +751,20 @@
    "start": "2026-12-26T20:50:00-06:00",
    "title": "The Debut",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "hardcore-comedy-0589e7",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Columbia’s own Lady Moe Joe brings spontaneous, unfiltered crowdwork to The Tokyo Club, turning the room into part of the comedy. Expect sharp, edgy roasts about audience members and plenty of attitude. Those in the front row may become part of the material.",
+   "end": "2026-12-26T22:30:00-06:00",
+   "id": "0589e7edb106112c",
+   "source": "baselocal",
+   "start": "2026-12-26T21:00:00-06:00",
+   "title": "Hardcore Comedy",
+   "venue": "The Tokyo Club"
   },
   {
    "_slug": "hardcore-comedy-at-the-tokyo-club-c12c60",
@@ -1202,7 +1198,7 @@
   }
  ],
  "friday": "2026-12-25",
- "modified": "2026-12-26",
+ "modified": "2026-12-27",
  "picks": [
   "1f8744ef839b8e04",
   "7371b53bf2961465",
