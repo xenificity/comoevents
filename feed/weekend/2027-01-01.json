@@ -137,6 +137,51 @@
    "venue": "Cooper's Landing"
   },
   {
+   "_slug": "the-debut-0506d2",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-01T15:45:00-06:00",
+   "id": "0506d27aebf2fc28",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-01T14:00:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-59b6ba",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-01T16:50:00-06:00",
+   "id": "59b6ba0ec8bc8cf3",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-01T14:50:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "the-debut-64cd6d",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-01T18:25:00-06:00",
+   "id": "64cd6db2ffe1c11c",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-01T16:40:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "staci-linthacum-63592f",
    "categories": [
     "music"
@@ -163,6 +208,21 @@
    "source": "baselocal",
    "start": "2027-01-01T17:30:00-06:00",
    "title": "Craft Night"
+  },
+  {
+   "_slug": "werwulf-2842a8",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-01T19:40:00-06:00",
+   "id": "2842a89b2a0e7a39",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-01T17:40:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "a-new-years-day-5967e9",
@@ -204,13 +264,13 @@
   {
    "_slug": "first-friday-34bb13",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#first-fridays",
-    "https://tockify.com/the.district.cid/detail/84/1798848000000",
-    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
-    "https://baselocal.com/mo/columbia/events/#first-friday",
-    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
-    "https://allevents.in/columbia/tiny-flea-first-fridays-ladybird/200031129827557"
+    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://allevents.in/columbia/tiny-flea-first-fridays-ladybird/200031129827557",
+    "https://tockify.com/the.district.cid/detail/84/1798848000000",
+    "https://baselocal.com/mo/columbia/events/#first-fridays",
+    "https://baselocal.com/mo/columbia/events/#first-friday",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/"
    ],
    "categories": [
     "food",
@@ -324,6 +384,21 @@
    "venue": "First Christian Church-Disciples of Christ, Columbia, Missouri"
   },
   {
+   "_slug": "the-debut-be0ed2",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-01T21:00:00-06:00",
+   "id": "be0ed29510d7f1d4",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-01T19:15:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-ca6168",
    "alsoOn": [
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-nathan-timmell/100002006225384130"
@@ -369,6 +444,21 @@
    "start": "2027-01-01T20:00:00-06:00",
    "title": "Salad Grease",
    "venue": "Dive Bar"
+  },
+  {
+   "_slug": "werwulf-24b129",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-01T22:30:00-06:00",
+   "id": "24b129b328ae782c",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-01T20:30:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "new-years-wellness-therapy-api-elite-97685f",
@@ -448,8 +538,8 @@
   {
    "_slug": "deep-stretch-yoga-w-luna-0d6c03",
    "alsoOn": [
-    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210",
-    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna"
+    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna",
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210"
    ],
    "categories": [
     "community"
@@ -580,6 +670,21 @@
    "venue": "Valhalla's Gate"
   },
   {
+   "_slug": "the-debut-84222e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T14:45:00-06:00",
+   "id": "84222ed6c390af27",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T13:00:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "daggerheart-rpg-open-play-4540b9",
    "categories": [
     "sports"
@@ -593,6 +698,21 @@
    "start": "2027-01-02T13:30:00-06:00",
    "title": "Daggerheart RPG Open Play",
    "venue": "Valhalla's Gate"
+  },
+  {
+   "_slug": "werwulf-b818fe",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T15:50:00-06:00",
+   "id": "b818fe779d2f0275",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T13:50:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "bhagwad-gita-class-bcf07d",
@@ -658,6 +778,36 @@
    "venue": "Ladybird Trading Co."
   },
   {
+   "_slug": "the-debut-43b36e",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T17:25:00-06:00",
+   "id": "43b36e883d05cdb7",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T15:40:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-beff3f",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T18:40:00-06:00",
+   "id": "beff3f62f42f71d7",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T16:40:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "gymnastics-missouri-vs-black-gold-86419a",
    "alsoOn": [
     "https://www.visitcolumbiamo.com/event/mizzou-gymnastics-black-gold-exhibition/"
@@ -673,6 +823,21 @@
    "start": "2027-01-02T17:00:00-06:00",
    "title": "Gymnastics - Missouri vs. Black & Gold",
    "venue": "Mizzou Arena"
+  },
+  {
+   "_slug": "the-debut-d66bf4",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T20:00:00-06:00",
+   "id": "d66bf4fe24f68f9b",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T18:15:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "robbie-burt-duo-live-at-nash-vegas-8931ad",
@@ -745,6 +910,21 @@
    "venue": "The Tokyo Club"
   },
   {
+   "_slug": "werwulf-778f0a",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T21:30:00-06:00",
+   "id": "778f0afa9f19b33b",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T19:30:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "chip-gubera-gets-down-at-old-plank-d20ab1",
    "categories": [
     "community"
@@ -786,10 +966,25 @@
    "venue": "Dive Bar"
   },
   {
+   "_slug": "the-debut-25ca80",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-02T22:35:00-06:00",
+   "id": "25ca80649bad6a56",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-02T20:50:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-d9a79c",
    "alsoOn": [
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
    ],
    "categories": [
     "arts"
@@ -804,19 +999,6 @@
    "ticketUrl": "https://www.eventbrite.com/e/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe-tickets-2006225680015",
    "title": "LIVE HARDCORE COMEDY at The Tokyo Club!!! Columbia's Own LADY MOE JOE!",
    "venue": "The Tokyo Club"
-  },
-  {
-   "_slug": "hexagon-alley-presents-flesh-and-blood-weekly-play-d012d3",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "d012d307e4d7e698",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9iODQwZDZlMjk1MjgyMTVjN2Q5ZDg3ZTQ4OGE5ODViZjcwMzY4YWNmNDM3YjdjNmZmZTIxMWMxYzMyZTUxMGEzLXJpbWctdzEyMDAtaDY3NS1kYzI4MTgwOC1nbWlyP3Y9MTc5MzAwNTU1NQ.avif",
-   "source": "allevents",
-   "start": "2027-01-03T00:00:00-06:00",
-   "timeTBD": true,
-   "title": "Hexagon Alley Presents Flesh and Blood Weekly Play"
   },
   {
    "_slug": "christmas-cantata-first-christian-church-disciples-of-christ-620f7e",
@@ -949,8 +1131,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-a667a9",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2",
-    "https://hexagonalley.com/events/"
+    "https://hexagonalley.com/events/",
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2"
    ],
    "categories": [
     "community"
@@ -964,6 +1146,36 @@
    "start": "2027-01-03T13:00:00-06:00",
    "title": "Hexagon Alley Lorcana Weekly Play",
    "venue": "Hexagon Alley"
+  },
+  {
+   "_slug": "the-debut-812e73",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-03T14:45:00-06:00",
+   "id": "812e7376584f30ff",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-03T13:00:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-881e54",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-03T15:50:00-06:00",
+   "id": "881e545770487628",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-03T13:50:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "astrology-class-ab48f0",
@@ -1083,6 +1295,36 @@
    "venue": "International Tap House"
   },
   {
+   "_slug": "the-debut-10c000",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-03T17:25:00-06:00",
+   "id": "10c0009069f7ae8a",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-03T15:40:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "werwulf-5d5ed9",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-03T18:40:00-06:00",
+   "id": "5d5ed9fd75a4970e",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-03T16:40:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "mtg-pauper-weekly-play-6a1ac2",
    "categories": [
     "community"
@@ -1117,6 +1359,21 @@
    "venue": "Cafe Berlin"
   },
   {
+   "_slug": "the-debut-a4ca13",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-03T20:00:00-06:00",
+   "id": "a4ca13615019b35e",
+   "imageUrl": "https://comoevent.com/img/gen/aad5ebbb8b8da0.webp",
+   "source": "ragtag",
+   "start": "2027-01-03T18:15:00-06:00",
+   "title": "The Debut",
+   "venue": "Ragtag Cinema"
+  },
+  {
    "_slug": "january-outdoor-sporting-goods-auction-dfa418",
    "alsoOn": [
     "https://allevents.in/columbia/january-outdoor-sporting-goods-auction/200031314559421"
@@ -1132,6 +1389,21 @@
    "start": "2027-01-03T19:00:00-06:00",
    "title": "January Outdoor Sporting Goods Auction",
    "venue": "Mid Missouri Auctions"
+  },
+  {
+   "_slug": "werwulf-bb82be",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "Film screening at Ragtag Cinema, Columbia's independent movie theater.",
+   "end": "2027-01-03T21:30:00-06:00",
+   "id": "bb82be7f32875372",
+   "imageUrl": "https://comoevent.com/img/gen/4f6c31830804d7.webp",
+   "source": "ragtag",
+   "start": "2027-01-03T19:30:00-06:00",
+   "title": "Werwulf",
+   "venue": "Ragtag Cinema"
   },
   {
    "_slug": "sloppy-sunday-at-the-social-room-d17cf2",

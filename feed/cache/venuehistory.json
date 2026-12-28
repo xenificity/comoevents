@@ -1752,6 +1752,19 @@
 ]
 }
 },
+"broadway columbia a doubletree by hilton hotel": {
+"name": "The Broadway Columbia - a DoubleTree by Hilton Hotel",
+"photos": [
+{
+"d": "2027-02-26",
+"l": "https://allevents.in/columbia/como-mastermind-2027/100002003471852242",
+"s": "AllEvents (Facebook & more)",
+"t": "COMO Mastermind 2027",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYzUwYmI4YzJkYmUwMjM2OWIyZjc2ZDNmMGFlNWM0MDU0NmY1NzIyYzg2OTBmZWIxZTk3ZWFhYzg5Mjg4MTEyMC1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzkzNTU0MjY0.avif"
+}
+],
+"prices": {}
+},
 "broadway hotel": {
 "name": "The Broadway Hotel",
 "photos": [
@@ -6645,11 +6658,6 @@
 5,
 "2027-02-17"
 ],
-"gundam organized play|2026-12-28": [
-5,
-5,
-"2026-12-28"
-],
 "gundam organized play|2027-01-04": [
 5.0,
 5.0,
@@ -6759,6 +6767,11 @@
 5,
 5,
 "2027-02-21"
+],
+"mtg: casual commander|2026-12-28": [
+5,
+5,
+"2026-12-28"
 ],
 "mtg: casual commander|2027-01-04": [
 5.0,
@@ -7689,6 +7702,11 @@
 0.0,
 0.0,
 "2026-11-13"
+],
+"hydrarchy in the age of the atlantic revolution|2027-02-26": [
+0,
+0,
+"2027-02-26"
 ],
 "lincoln’s peace: the struggle to end the american civil war|2027-02-19": [
 0,
@@ -9329,6 +9347,11 @@
 "2026-12-03"
 ]
 }
+},
+"maplewood barn theatre": {
+"name": "Maplewood Barn Theatre",
+"photos": [],
+"prices": {}
 },
 "mark on 5th": {
 "name": "The Mark on 5th",
