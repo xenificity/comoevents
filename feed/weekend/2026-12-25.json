@@ -844,9 +844,6 @@
   },
   {
    "_slug": "sunday-service-c9c3ba",
-   "alsoOn": [
-    "https://allevents.in/columbia/sunday-service/200031299994623"
-   ],
    "categories": [
     "party",
     "music",
@@ -857,7 +854,6 @@
    "description": "Enjoy a Sunday morning with coffee, good company, and a live DJ set featuring indie pop, alternative, and art pop. Read the paper, write letters to friends, relax on the couch, or discover new music. Admission is $5, and free for members.",
    "end": "2026-12-27T12:00:00-06:00",
    "id": "c9c3ba74bb096f44",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9kZGNhMDViZGNlY2FkYmNkZTJjODQ5YzQ4ZjU2OTFjMzAxNWRmMjE5NmI3MDFhYjM0YWM3MDc0YWRiNjE0MGM4LXJpbWctdzEyMDAtaDY3Ni1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM2NjI2Mw.avif",
    "source": "baselocal",
    "start": "2026-12-27T10:00:00-06:00",
    "title": "Sunday Service",
@@ -957,6 +953,20 @@
    "venue": "Hexagon Alley, Suite 10"
   },
   {
+   "_slug": "hexagon-alley-lorcana-weekly-play-94d6a0",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy weekly Lorcana play in a Standard format. Entry is $5.",
+   "end": "2026-12-27T16:00:00-06:00",
+   "id": "94d6a04e8f2b07e9",
+   "source": "baselocal",
+   "start": "2026-12-27T13:00:00-06:00",
+   "title": "Hexagon Alley Lorcana Weekly Play",
+   "venue": "Hexagon Alley"
+  },
+  {
    "_slug": "the-debut-c4d0d2",
    "categories": [
     "arts"
@@ -988,22 +998,17 @@
   },
   {
    "_slug": "the-writers-room-6c445b",
-   "alsoOn": [
-    "https://allevents.in/columbia/the-writers-room/200031287335250",
-    "https://baselocal.com/mo/columbia/events/#the-writers-room"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "A weekly gathering for writers, aspiring writers and people who would simply like to write more. We'll start with a writing prompt, spend 30 minutes writing independently and dedicate the remainder of our time to reading and discussing our work. Sharing is entirely optional. This is a writing group,",
+   "description": "A weekly gathering for writers, aspiring writers, and anyone who would like to write more. Each session begins with a writing prompt, followed by 30 minutes of independent writing and time to read and discuss participants’ work. Sharing is optional. This is a writing group, not a class, so bring wh…",
    "end": "2026-12-27T15:00:00-06:00",
    "id": "6c445b90ba359034",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f21bd18e028db96a402e/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-27T14:00:00-06:00",
-   "title": "The Writers’ Room",
-   "venue": "Ladybird"
+   "title": "The Writers' Room",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "sunday-bingo-bb2d68",
@@ -1013,7 +1018,6 @@
    "category": "community",
    "end": "2026-12-27T17:30:00-06:00",
    "id": "bb2d684757a6fa52",
-   "imageUrl": "https://comoevent.com/img/gen/83e99f93bafc84.webp",
    "source": "divebar",
    "start": "2026-12-27T14:30:00-06:00",
    "title": "Sunday Bingo",
@@ -1021,46 +1025,34 @@
   },
   {
    "_slug": "collage-without-a-cause-256c6c",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
-   "description": "Collage Without a Cause happens every Sunday! Cut up magazines, glue things to other things, and see what happens. We’ll have all the supplies you need, but feel free to bring magazines, photos, paper, stickers, or other stuff you want to use. Sundays 3–6pm $8 • All supplies included Ladybird Tradin",
+   "description": "Explore collage-making by combining magazine clippings and other materials in creative ways. Supplies are provided, and you can also bring magazines, photos, paper, stickers, or other items to use. Participation costs $8.",
    "end": "2026-12-27T18:00:00-06:00",
    "id": "256c6cef93399723",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6afb624549b9323bd2300df5/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-27T15:00:00-06:00",
    "title": "Collage Without a Cause",
    "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "the-sunday-letter-project-fab49c",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-sunday-letter-project"
-   ],
    "categories": [
-    "arts",
     "family"
    ],
-   "category": "arts",
-   "description": "One letter, every Sunday. Ladybird is an official Letter-Keeper for The Sunday Letter Project, a worldwide initiative that began in a little stationery shop in Cheltenham, England, with the aim of reviving the art of handwritten correspondence. Come spend an hour each Sunday writing letters to frien",
+   "category": "family",
+   "description": "Spend an hour writing handwritten letters to friends, family, your future self, or a new pen pal. As an official Letter-Keeper for the worldwide Sunday Letter Project, Ladybird can serve as your mailing address for exchanges with other participants, keeping your home address private. Bring your own…",
    "end": "2026-12-27T16:00:00-06:00",
    "id": "fab49cea82854431",
-   "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6b22f1bad18e028db9669d3d/scaled_1152.jpg",
-   "source": "district",
+   "source": "baselocal",
    "start": "2026-12-27T15:00:00-06:00",
    "title": "The Sunday Letter Project",
-   "venue": "Ladybird"
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "chiefs-game-day-at-the-kitchen-472604",
-   "alsoOn": [
-    "https://allevents.in/columbia/chiefs-game-day-at-the-kitchen/100001999805314529"
-   ],
    "categories": [
     "community"
    ],
@@ -1092,15 +1084,12 @@
   },
   {
    "_slug": "super-smash-bros-tournament-e47027",
-   "alsoOn": [
-    "https://allevents.in/columbia/super-smash-bros-tournament/100001424508426049"
-   ],
    "categories": [
     "community"
    ],
    "category": "community",
    "description": "FREE Smash Bros Ultimate Tournament hosted at The Kitchen Grill & Games. Prizes to the top 4 winners. Sundays at 4:00pm",
-   "end": "2026-12-27T21:00:00-06:00",
+   "end": "2027-01-03T00:00:00-06:00",
    "id": "e47027247d911c2e",
    "imageUrl": "https://cdn.evbuc.com/images/1006203893/2276365863483/1/original.20250410-200503",
    "source": "eventbrite",
@@ -1162,7 +1151,6 @@
    "category": "arts",
    "description": "Explore a single-estate collection of quality vintage costume, gold, and silver jewelry, featuring a range of designs by Eisenberg, Trifari, Weiss, Kramer, and other makers. The collection also includes handmade art glass bead jewelry and beads. The pieces are described as being in excellent condit…",
    "id": "7678dd6bb84efb3f",
-   "imageUrl": "https://comoevent.com/img/gen/0b509f8dd04f9f.webp",
    "source": "baselocal",
    "start": "2026-12-27T19:00:00-06:00",
    "title": "Vintage Costume, Gold and Silver Jewelry Auction",
