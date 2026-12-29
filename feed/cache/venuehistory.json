@@ -3240,6 +3240,13 @@
 "name": "Columbia Public Library",
 "photos": [
 {
+"d": "2027-01-18",
+"l": "https://events.dbrl.org/event/17941598",
+"s": "Daniel Boone Regional Library",
+"t": "Lifelong Learning Resources",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYWJlZDRmODZhNjQ1YTFiNWY3NDAwY2YyNGJlODg3NmVhMTgzYTg5OWZmYTc3YmQ5YmU3NGJkZDUyZjQxMGYxYi1yaW1nLXcxMjAwLWg2MjgtZGMzODQ4MjgtZ21pcj92PTE3OTg1MzI3Mzk.avif"
+},
+{
 "d": "2027-01-14",
 "l": "https://events.dbrl.org/event/17940713",
 "s": "Daniel Boone Regional Library",
@@ -3399,13 +3406,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "Crafting + Movie",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMTQ5ZmUxMjU2YWE0YWYwYTdmZDkxMGRiOWExNDM2Njg3ZjdjMzM5NzBhNDVmZDU1OGVlNzQ1NGNiNjA0Nzc5ZC1yaW1nLXcxMjAwLWg2MjgtZGMwODA4MDgtZ21pcj92PTE3OTU0ODU1ODU.avif"
-},
-{
-"d": "2026-12-05",
-"l": "https://events.dbrl.org/event/17481849",
-"s": "Daniel Boone Regional Library",
-"t": "Mizzou PAL-OOZA Story Time",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNDExNmUwOWRlOWZlNWMzM2Q0NGI3MTdlYmRiYjc1ZmFiZTNlOWUzNmJhMDM3NmE2OTE1YjBmYWVjNzlmYTA1Zi1yaW1nLXcxMjAwLWg2MjgtZGNhODg4NjgtZ21pcj92PTE3OTUzNjE3OTY.avif"
 }
 ],
 "prices": {
@@ -3428,6 +3428,11 @@
 0,
 0,
 "2027-02-26"
+],
+"baby story & play time|2027-02-01": [
+0,
+0,
+"2027-02-01"
 ],
 "baby story & play time|2027-02-08": [
 0,
@@ -3673,11 +3678,6 @@
 0,
 0,
 "2027-02-09"
-],
-"parents as teachers|2027-02-01": [
-0,
-0,
-"2027-02-01"
 ],
 "poetry out loud|2027-02-11": [
 0,
@@ -15266,6 +15266,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80MTIxM2FjNzE2ZWY1NjgzZjlkNWE0ZGEzODE5MWExODUzNTIyMDgxYTEwYmYxMTlmOGU4ZWFhZDMwMzBkMzhkLXJpbWctdzg1MS1oMzE1LWRjMzgxODI4LWdtaXI_dj0xNzkyODU2MzU1.avif"
 },
 {
+"d": "2027-01-06",
+"l": "https://allevents.in/columbia/2027-pfr-insight-meeting-columbia-mo/200031398931540",
+"s": "AllEvents (Facebook & more)",
+"t": "2027 PFR Insight Meeting - Columbia, MO",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZjUzZGNmYjhjNTVjMzMxZjM0M2ZmMDc3YmJjZjNhOTExNTc0ZDk1YjI1ODRmODAzMDdhNGRlYzY5NmQ4YTY2Mi1yaW1nLXcxMjAwLWg2NzUtZGMwODI4MTgtZ21pcj92PTE3OTg1MzI3NDA.avif"
+},
+{
 "d": "2026-10-28",
 "l": "https://allevents.in/columbia/2026-empowering-our-community-anti-human-trafficking-conference/200030628247509",
 "s": "AllEvents (Facebook & more)",
@@ -16031,6 +16038,13 @@
 "tokyo club": {
 "name": "The Tokyo Club",
 "photos": [
+{
+"d": "2027-01-29",
+"l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-dustin-slentz/100002008046033742",
+"s": "AllEvents (Facebook & more)",
+"t": "Live Stand-Up COMEDY at The Tokyo Club - Dustin Slentz!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmFhZDE5NWUzZTk2NmE1NjNlYmVmZTA2OTczYThjNzkyNTkwZjcxNjBjNWUyYmFhM2I2YTE3ZjEzZWVjMTdlOS1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk4NTQ3NTg3.avif"
+},
 {
 "d": "2027-01-15",
 "l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-cayce-mautino/100002006853721504",
