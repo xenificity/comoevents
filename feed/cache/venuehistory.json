@@ -614,6 +614,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy81NmQxZTY3NjJhMWMzNWFlYjQ5MjljMjllNDkwMTA1Yzg3YWM2M2FmZTM4OTk3OWNlNmZlNmFiZmM3Yzg3OGM3LXJpbWctdzExMjUtaDE0MzQtZGMwODA4MDgtZ21pcj92PTE3OTQ3ODM1MDQ.avif"
 },
 {
+"d": "2026-12-31",
+"l": "https://thearcadedistrict.org/",
+"s": "The Arcade District",
+"t": "Tokyo Club Epic New Years Eve Party - Comedy Showcase & DJ Dance Party",
+"u": "https://www.visitcolumbiamo.com/wp-content/uploads/2026/12/The-Hooten-Hallers-live-at-Rose-Music-Hall.jpg"
+},
+{
 "d": "2026-12-26",
 "l": "https://thearcadedistrict.org/",
 "s": "The Arcade District",
@@ -1137,6 +1144,13 @@
 "name": "The Blue Note",
 "photos": [
 {
+"d": "2027-02-26",
+"l": "https://thebluenote.com/event/seattle-royale/",
+"s": "The Blue Note",
+"t": "Seattle Royale",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/CaseyDonahew-TBN-Web.jpg"
+},
+{
 "d": "2027-02-20",
 "l": "https://thebluenote.com/event/casey-donahew-2/",
 "s": "The Blue Note",
@@ -1296,13 +1310,6 @@
 "s": "Base Local",
 "t": "Dustin Nickerson: CoMo Comedy Club at The Blue Note",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2024/03/Newsletter-1230x80-1.jpg"
-},
-{
-"d": "2026-12-05",
-"l": "https://thebluenote.com/event/dad-rock-royale/",
-"s": "The Blue Note",
-"t": "Dad Rock Royale",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/09/MyPosseInEffect-TBN-WEB.jpg"
 }
 ],
 "prices": {
@@ -1911,6 +1918,13 @@
 "name": "Cafe Berlin",
 "photos": [
 {
+"d": "2027-01-04",
+"l": "https://baselocal.com/mo/columbia/events/#community-showcase-open-mic-w-dougie-d",
+"s": "Base Local",
+"t": "Community Showcase Open Mic w/ Dougie D",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9kMjk5ZGI4MGYzZmQzMWM1MjJhZjZmNGM3YjQxM2I0ZWFhZGRkZTQxMWIwOGM4MmYwNDA2ZjJmOGVmMmNjMWU1LXJpbWctdzEyMDAtaDYwMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NDY3NzE2NQ.avif"
+},
+{
 "d": "2026-12-12",
 "l": "https://tockify.com/the.district.cid/detail/1531/1797123600000",
 "s": "The District",
@@ -1991,6 +2005,11 @@
 0.0,
 0.0,
 "2026-12-07"
+],
+"community showcase open mic w/ dougie d|2027-01-04": [
+0,
+0,
+"2027-01-04"
 ],
 "geeks who drink trivia at cafe b|2026-12-02": [
 0.0,
@@ -3400,10 +3419,15 @@
 0,
 "2027-02-24"
 ],
-"baby story & play time|2027-02-01": [
+"3d printing 101 for tweens and teens|2027-02-26": [
 0,
 0,
-"2027-02-01"
+"2027-02-26"
+],
+"after hours open mic night|2027-02-26": [
+0,
+0,
+"2027-02-26"
 ],
 "baby story & play time|2027-02-08": [
 0,
@@ -3565,20 +3589,10 @@
 0,
 "2027-02-04"
 ],
-"fix-it fair|2027-01-30": [
-0,
-0,
-"2027-01-30"
-],
 "friends first wednesday book sale|2027-02-03": [
 0,
 0,
 "2027-02-03"
-],
-"friends of the columbia public library lobby book sale|2027-01-30": [
-0,
-0,
-"2027-01-30"
 ],
 "friends of the columbia public library lobby book sale|2027-02-06": [
 0,
@@ -3650,11 +3664,6 @@
 0,
 "2027-02-12"
 ],
-"mizzou pal-ooza story time|2027-01-30": [
-0,
-0,
-"2027-01-30"
-],
 "mizzou pal-ooza story time|2027-02-20": [
 0,
 0,
@@ -3695,10 +3704,20 @@
 0,
 "2027-02-23"
 ],
+"puppet petting zoo with priscilla howe|2027-02-26": [
+0,
+0,
+"2027-02-26"
+],
 "puppets, stories & silliness with priscilla howe|2027-02-25": [
 0,
 0,
 "2027-02-25"
+],
+"puppets, stories & silliness with priscilla howe|2027-02-26": [
+0,
+0,
+"2027-02-26"
 ],
 "rainbow story time|2027-02-20": [
 0,
@@ -4848,6 +4867,11 @@
 0,
 0,
 "2027-02-02"
+],
+"as yet unnamed comedy show (free open mic)|2027-02-09": [
+0,
+0,
+"2027-02-09"
 ]
 }
 },
@@ -6768,11 +6792,6 @@
 5,
 "2027-02-21"
 ],
-"mtg: casual commander|2026-12-28": [
-5,
-5,
-"2026-12-28"
-],
 "mtg: casual commander|2027-01-04": [
 5.0,
 5.0,
@@ -6853,14 +6872,19 @@
 5,
 "2027-02-19"
 ],
+"mtg: commander|2027-02-26": [
+5,
+5,
+"2027-02-26"
+],
 "nerd year's eve 2026|2026-12-31": [
 6,
 10,
 "2026-12-31"
 ],
-"one piece open weekly play at hexagon alley|2026-12-28": [
-5.0,
-5.0,
+"one piece open weekly play|2026-12-28": [
+5,
+5,
 "2026-12-28"
 ],
 "one-piece tcg organized play|2026-12-28": [
@@ -8435,6 +8459,13 @@
 "s": "The District",
 "t": "First Friday",
 "u": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ae8fa17581a5a50258ca58c/scaled_1152.jpg"
+},
+{
+"d": "2027-01-01",
+"l": "https://baselocal.com/mo/columbia/events/#first-fridays",
+"s": "Base Local",
+"t": "First Fridays",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9hYWQ0ZDAyZDg0NGY3MjUzZDEwZTdjOTY1NjI0YWUwODQyMWRlMGJkZTg1NTc4OTI5MzY3ZWM5NjJmZDk4MjgyLXJpbWctdzEyMDAtaDY3Ni1kYzA4MzgyOC1nbWlyP3Y9MTc5NTYwNzc1Nw.avif"
 },
 {
 "d": "2026-12-27",
@@ -14386,6 +14417,11 @@
 6.0,
 "2026-11-08"
 ],
+"carter thiemann vocal recital|2027-02-26": [
+0,
+0,
+"2027-02-26"
+],
 "christopher harris, euphonium recital|2026-11-01": [
 0.0,
 0.0,
@@ -17042,6 +17078,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Trunk or Treat so Others Can Eat",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YWQ3ZWQzNGFmYmQ0LmpwZw.avif"
+}
+],
+"prices": {}
+},
+"voco the tiger hotel": {
+"name": "voco The Tiger Hotel",
+"photos": [
+{
+"d": "2027-01-03",
+"l": "https://baselocal.com/mo/columbia/events/#winter-tea-at-the-tiger",
+"s": "Base Local",
+"t": "Winter Tea at the Tiger",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy84MWQzZTcwNzdhY2I2ZTZhNjViNGY3NDNiZTk3OWRjOTJmZWY3ZTI2YzE4MjRkZmEwMWEyODU0YWU2ZjRhNjMzLXJpbWctdzk2MC1oNjQwLWRjZThlOGQ4LWdtaXI_dj0xNzk1NDg1NTc3.avif"
 }
 ],
 "prices": {}

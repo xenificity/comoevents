@@ -204,10 +204,11 @@
    "description": "Spend an evening crafting at your own pace. Bring a project you’re already working on, choose from craft kits for purchase, or make a project with the complimentary supplies. Try something new and meet others in a relaxed, self-directed setting. The $5 admission can be applied toward a craft kit pu…",
    "end": "2027-01-01T21:00:00-06:00",
    "id": "6c6677b4a04e6a8f",
-   "imageUrl": "https://comoevent.com/img/gen/dce39619e6ff08.webp",
+   "imageUrl": "https://comoevent.com/img/gen/438ca2a8104964.webp",
    "source": "baselocal",
    "start": "2027-01-01T17:30:00-06:00",
-   "title": "Craft Night"
+   "title": "Craft Night",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "werwulf-2842a8",
@@ -262,30 +263,49 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "first-friday-34bb13",
+   "_slug": "first-friday-ec522f",
    "alsoOn": [
-    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
-    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
-    "https://allevents.in/columbia/tiny-flea-first-fridays-ladybird/200031129827557",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
-    "https://baselocal.com/mo/columbia/events/#first-fridays",
+    "https://allevents.in/columbia/first-friday/200031397091617",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
+    "https://baselocal.com/mo/columbia/events/#first-friday-2",
     "https://baselocal.com/mo/columbia/events/#first-friday",
-    "https://www.instagram.com/p/DhGS3zqCJwQ/"
+    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://tockify.com/the.district.cid/detail/1362/1798848000000"
    ],
    "categories": [
-    "food",
     "arts",
+    "food",
     "music"
    ],
-   "category": "food",
+   "category": "arts",
    "description": "https://www.nightjarartscollective.com/events",
    "end": "2027-01-01T21:00:00-06:00",
-   "id": "34bb13a647fecaeb",
+   "id": "ec522f91c84fa04a",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ae8fa17581a5a50258ca58c/scaled_1152.jpg",
    "price": "Free",
    "source": "district",
    "start": "2027-01-01T18:00:00-06:00",
    "title": "First Friday",
+   "venue": "North Village Arts District"
+  },
+  {
+   "_slug": "first-fridays-34bb13",
+   "alsoOn": [
+    "https://allevents.in/columbia/tiny-flea-first-fridays-ladybird/200031129827557"
+   ],
+   "categories": [
+    "food"
+   ],
+   "category": "food",
+   "description": "Tiny Flea is a small night market at Ladybird for vintage lovers, collectors, artists, makers, and anyone drawn to unusual finds. Browse treasures, discover local makers, enjoy a drink, and shop at Ladybird. Vendors can offer garage sale finds, vintage and antique items, handmade goods, records, bo…",
+   "end": "2027-01-01T21:00:00-06:00",
+   "id": "34bb13a647fecaeb",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9hYWQ0ZDAyZDg0NGY3MjUzZDEwZTdjOTY1NjI0YWUwODQyMWRlMGJkZTg1NTc4OTI5MzY3ZWM5NjJmZDk4MjgyLXJpbWctdzEyMDAtaDY3Ni1kYzA4MzgyOC1nbWlyP3Y9MTc5NTYwNzc1Nw.avif",
+   "source": "baselocal",
+   "start": "2027-01-01T18:00:00-06:00",
+   "title": "First Fridays",
    "venue": "Ladybird Trading Co."
   },
   {
@@ -334,26 +354,6 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "nvad-first-friday-ec522f",
-   "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#first-friday-2"
-   ],
-   "categories": [
-    "arts",
-    "food"
-   ],
-   "category": "arts",
-   "description": "The artistic community celebrates August and a shared love of art at participating venues that vary from month to month. Venues named include Coming Home Curations, 573 Fretboard Coffee, Hedda, John Fennell, Julie Youmans, Lisa Bartlett, Orr Street Studios, Rose Music Hall, Sager Reeves Gallery, Se…",
-   "end": "2027-01-01T21:00:00-06:00",
-   "id": "ec522f91c84fa04a",
-   "imageUrl": "https://comoevent.com/img/gen/13eb0fa7dae229.webp",
-   "price": "Free",
-   "source": "baselocal",
-   "start": "2027-01-01T18:00:00-06:00",
-   "title": "NVAD First Friday",
-   "venue": "North Village Arts District"
-  },
-  {
    "_slug": "lakshmi-sahasranama-and-kumkuma-archana-b966e8",
    "categories": [
     "religious",
@@ -399,7 +399,7 @@
    "venue": "Ragtag Cinema"
   },
   {
-   "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-ca6168",
+   "_slug": "live-stand-up-comedy-e2873c",
    "alsoOn": [
     "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-nathan-timmell/100002006225384130"
    ],
@@ -409,11 +409,11 @@
    "category": "arts",
    "description": "Nathan Timmel brings years of experience performing at comedy clubs, corporate events, schools, and for American troops overseas. He has released seven comedy albums, with several receiving SiriusXM airplay and two reaching the iTunes comedy chart’s top 20. His comedy blends thoughtful observations…",
    "end": "2027-01-01T21:00:00-06:00",
-   "id": "ca61688906bc515a",
+   "id": "e2873c4e79d1b017",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lZjgzN2JmOWE3ZGIzMmE4MTI2ZmFmODk3YTA2YzRlYTNmNjM1ZDJkYjY1NTFhMDVkMjgwZjZlZTY2OTRiZDQ1LXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTY3ODcxODY.avif",
    "source": "baselocal",
    "start": "2027-01-01T19:30:00-06:00",
-   "title": "Live Stand-Up COMEDY at The Tokyo Club - Nathan Timmell!!!",
+   "title": "Live Stand-Up Comedy",
    "venue": "The Tokyo Club"
   },
   {
@@ -538,8 +538,8 @@
   {
    "_slug": "deep-stretch-yoga-w-luna-0d6c03",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna",
-    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210"
+    "https://allevents.in/columbia/deep-stretch-yoga-with-luna/200031121904210",
+    "https://baselocal.com/mo/columbia/events/#deep-stretch-yoga-with-luna"
    ],
    "categories": [
     "community"
@@ -754,10 +754,11 @@
    "description": "Spend an afternoon crafting at Ladybird. Bring a project of your own, use the free craft supplies, or choose from drop-in activities such as painting canvases and plaster creations, collage, Shrinky Dinks, and potting plants. DIY jewelry-making and other craft kits are available to make there or ta…",
    "end": "2027-01-02T19:00:00-06:00",
    "id": "3279349349f3c6b3",
-   "imageUrl": "https://comoevent.com/img/gen/66ab3e4556986a.webp",
+   "imageUrl": "https://comoevent.com/img/gen/f85c81eec86e6c.webp",
    "source": "baselocal",
    "start": "2027-01-02T14:00:00-06:00",
-   "title": "Crafternoon"
+   "title": "Crafternoon",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "crafternoon-saturdays-105a4c",
@@ -983,8 +984,8 @@
   {
    "_slug": "live-hardcore-comedy-at-the-tokyo-club-columbia-s-own-lady-m-d9a79c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025"
+    "https://allevents.in/columbia/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe/100002004322658025",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1032,7 +1033,7 @@
    "venue": "Partner For Better"
   },
   {
-   "_slug": "sunday-service-5a98c9",
+   "_slug": "sunday-service-c9c3ba",
    "categories": [
     "party",
     "music",
@@ -1042,7 +1043,7 @@
    "category": "party",
    "description": "Spend a Sunday morning with coffee, good company, and a live DJ set featuring an eclectic mix of indie pop, alternative, and art pop. Relax on the couch, read the paper, write letters to friends, or discover new music.",
    "end": "2027-01-03T12:00:00-06:00",
-   "id": "5a98c9700b9e8059",
+   "id": "c9c3ba74bb096f44",
    "imageUrl": "https://comoevent.com/img/gen/8b8fd33b6a7992.webp",
    "source": "baselocal",
    "start": "2027-01-03T10:00:00-06:00",
@@ -1079,7 +1080,7 @@
    "source": "baselocal",
    "start": "2027-01-03T11:00:00-06:00",
    "title": "Winter Tea at the Tiger",
-   "venue": "The Tiger Hotel"
+   "venue": "voco The Tiger Hotel"
   },
   {
    "_slug": "steelers-v-titans-watch-party-0ea608",
@@ -1096,7 +1097,7 @@
    "venue": "Southside Pizza and Pub"
   },
   {
-   "_slug": "sunday-reset-sound-bath-029131",
+   "_slug": "sunday-reset-sound-bath-edb3a7",
    "alsoOn": [
     "https://allevents.in/columbia/sunday-reset-sound-bath/200031287349158"
    ],
@@ -1106,7 +1107,7 @@
    "category": "community",
    "description": "Take time to unwind before the week begins with an hour of immersive sound featuring crystal singing bowls, chimes, and other instruments. Get comfortable, close your eyes, and enjoy a moment of deep rest as a gentle ritual to end the weekend.",
    "end": "2027-01-03T23:00:00-06:00",
-   "id": "02913186c6d54a13",
+   "id": "edb3a7f57e87b17f",
    "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zMTI4NDYzNzRhYmQyMTZlNmFjMjhkNWFlZDdiZDVjNDFkM2ZmOWNlM2RmYWI3MzY4MGEwMWIyNDg5ZDRiYmI4LXJpbWctdzk2MC1oNzIwLWRjNzg2ODU4LWdtaXI_dj0xNzk3ODAxMzI5.avif",
    "source": "baselocal",
    "start": "2027-01-03T12:30:00-06:00",
@@ -1129,10 +1130,10 @@
    "venue": "Hexagon Alley"
   },
   {
-   "_slug": "hexagon-alley-lorcana-weekly-play-a667a9",
+   "_slug": "hexagon-alley-lorcana-weekly-play-94d6a0",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play-2"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -1140,7 +1141,7 @@
    "category": "community",
    "description": "The House of Mouse and Hexagon Alley collide at our Lorcana weekly play! Entry: $5 Format: Standard",
    "end": "2027-01-03T16:00:00-06:00",
-   "id": "a667a9ee0f755511",
+   "id": "94d6a04e8f2b07e9",
    "imageUrl": "https://d3fd4e4oyqldw5.cloudfront.net/687684eb59c020602cb8f384/6ab5536347d5d2eab1fcb662/scaled_1152.jpg",
    "source": "district",
    "start": "2027-01-03T13:00:00-06:00",
@@ -1212,7 +1213,8 @@
   {
    "_slug": "the-writers-room-ab5782",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-writers-room-2"
+    "https://allevents.in/columbia/the-writers-room/200031287335250",
+    "https://baselocal.com/mo/columbia/events/#the-writers-room"
    ],
    "categories": [
     "community"
@@ -1245,7 +1247,7 @@
   {
    "_slug": "collage-without-a-cause-aa0d91",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause-2"
+    "https://baselocal.com/mo/columbia/events/#collage-without-a-cause"
    ],
    "categories": [
     "community"
@@ -1263,7 +1265,7 @@
   {
    "_slug": "the-sunday-letter-project-21fcd7",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#the-sunday-letter-project-2"
+    "https://baselocal.com/mo/columbia/events/#the-sunday-letter-project"
    ],
    "categories": [
     "arts",
@@ -1438,7 +1440,7 @@
   }
  ],
  "friday": "2027-01-01",
- "modified": "2026-12-28",
+ "modified": "2026-12-29",
  "picks": [
   "63592f5103e35541",
   "ec522f91c84fa04a",
