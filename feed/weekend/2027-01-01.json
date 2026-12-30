@@ -266,13 +266,13 @@
    "_slug": "first-friday-ec522f",
    "alsoOn": [
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
-    "https://www.instagram.com/p/DhGS3zqCJwQ/",
-    "https://baselocal.com/mo/columbia/events/#first-friday",
     "https://allevents.in/columbia/first-friday/200031397091617",
-    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://baselocal.com/mo/columbia/events/#first-friday-2",
     "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0"
+    "https://baselocal.com/mo/columbia/events/#first-friday",
+    "https://tockify.com/the.district.cid/detail/1362/1798848000000"
    ],
    "categories": [
     "arts",
@@ -457,6 +457,20 @@
    "start": "2027-01-01T20:30:00-06:00",
    "title": "Werwulf",
    "venue": "Ragtag Cinema"
+  },
+  {
+   "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-e6a897",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "id": "e6a8973b5480c609",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9lZjgzN2JmOWE3ZGIzMmE4MTI2ZmFmODk3YTA2YzRlYTNmNjM1ZDJkYjY1NTFhMDVkMjgwZjZlZTY2OTRiZDQ1LXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTY3ODcxODY.avif",
+   "source": "allevents",
+   "start": "2027-01-02T00:00:00-06:00",
+   "timeTBD": true,
+   "title": "Live Stand-Up COMEDY at The Tokyo Club - Nathan Timmell!!!",
+   "venue": "The Tokyo Club"
   },
   {
    "_slug": "new-years-wellness-therapy-api-elite-97685f",
@@ -822,6 +836,9 @@
   },
   {
    "_slug": "gymnastics-missouri-vs-black-gold-86419a",
+   "alsoOn": [
+    "https://www.visitcolumbiamo.com/event/mizzou-gymnastics-black-gold-exhibition/"
+   ],
    "categories": [
     "sports"
    ],
@@ -1102,7 +1119,7 @@
   {
    "_slug": "sunday-reset-sound-bath-edb3a7",
    "alsoOn": [
-    "https://allevents.in/columbia/sunday-reset-sound-bath/200031287349158"
+    "https://allevents.in/columbia/sunday-reset-sound-bath/200031287346746"
    ],
    "categories": [
     "community"
@@ -1111,7 +1128,7 @@
    "description": "Take time to unwind before the week begins with an hour of immersive sound featuring crystal singing bowls, chimes, and other instruments. Get comfortable, close your eyes, and enjoy a moment of deep rest as a gentle ritual to end the weekend.",
    "end": "2027-01-03T23:00:00-06:00",
    "id": "edb3a7f57e87b17f",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zMTI4NDYzNzRhYmQyMTZlNmFjMjhkNWFlZDdiZDVjNDFkM2ZmOWNlM2RmYWI3MzY4MGEwMWIyNDg5ZDRiYmI4LXJpbWctdzk2MC1oNzIwLWRjNzg2ODU4LWdtaXI_dj0xNzk3ODAxMzI5.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8xNDIyMDE0YmVjNjAzYzE5OGFhY2JmMWE0MzMwMmQxZjAxZTE4ZTQ1NDZkOTM0ZDQwMWUwOTU5ODEyNWMzZWU4LXJpbWctdzEyMDAtaDkwMC1kYzc4Njg1OC1nbWlyP3Y9MTc5ODQxMDYyMg.avif",
    "source": "baselocal",
    "start": "2027-01-03T12:30:00-06:00",
    "title": "Sunday Reset Sound Bath",
@@ -1255,7 +1272,7 @@
    "price": "Free",
    "source": "baselocal",
    "start": "2027-01-03T14:30:00-06:00",
-   "title": "11th Annual \"Farewell To Christmas\" Concert",
+   "title": "11th Annual \"Farewell to Christmas\" Concert",
    "venue": "Our Lady of Lourdes Catholic Church"
   },
   {
@@ -1477,9 +1494,9 @@
   "5967e9330da3ce41",
   "e2873c4e79d1b017",
   "fc498a9e7c4cfedf",
+  "86419acdb9773ab1",
   "a8324370933b9da6",
   "2e2c191b49b7179d",
-  "0ea60879704a6499",
   "31cf5c80c757b7f1",
   "d17cf2fe166c77b5"
  ],

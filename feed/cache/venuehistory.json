@@ -2001,6 +2001,11 @@
 0.0,
 "2026-12-07"
 ],
+"community showcase at cafe berlin|2027-01-04": [
+0,
+0,
+"2027-01-04"
+],
 "community showcase open mic w/ dougie d|2026-12-07": [
 0.0,
 0.0,
@@ -3247,6 +3252,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYWJlZDRmODZhNjQ1YTFiNWY3NDAwY2YyNGJlODg3NmVhMTgzYTg5OWZmYTc3YmQ5YmU3NGJkZDUyZjQxMGYxYi1yaW1nLXcxMjAwLWg2MjgtZGMzODQ4MjgtZ21pcj92PTE3OTg1MzI3Mzk.avif"
 },
 {
+"d": "2027-01-18",
+"l": "https://events.dbrl.org/event/18075923",
+"s": "Daniel Boone Regional Library",
+"t": "Quilting Fun: Sew Prepared",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8yMWE4NDNhMTg0YWVmMzU5ZTViZTQ4NGRiMjkwMGJhZWEwMmE1NjJiYWJjODdiMWM3MzIyY2FhZjBkYmJjYzdkLXJpbWctdzk2MC1oNTAzLWRjZDhjOGI4LWdtaXI_dj0xNzk4NTMyNzM5.avif"
+},
+{
 "d": "2027-01-14",
 "l": "https://events.dbrl.org/event/17940713",
 "s": "Daniel Boone Regional Library",
@@ -3399,13 +3411,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "Stuffie Snuggle Party",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83ZDgyOGU4NmZjYzlhZmMyMjQxNzQzY2ZkMjU2YjY1NTU3Yjk2NzZmY2E2N2MyNzdhMGU3ZmE4YTgzZmYzNGM1LXJpbWctdzEyMDAtaDYyOC1kYzk4NTg0OC1nbWlyP3Y9MTc5NTA0MjEyMA.avif"
-},
-{
-"d": "2026-12-07",
-"l": "https://events.dbrl.org/event/17486998",
-"s": "Daniel Boone Regional Library",
-"t": "Crafting + Movie",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMTQ5ZmUxMjU2YWE0YWYwYTdmZDkxMGRiOWExNDM2Njg3ZjdjMzM5NzBhNDVmZDU1OGVlNzQ1NGNiNjA0Nzc5ZC1yaW1nLXcxMjAwLWg2MjgtZGMwODA4MDgtZ21pcj92PTE3OTU0ODU1ODU.avif"
 }
 ],
 "prices": {
@@ -3428,11 +3433,6 @@
 0,
 0,
 "2027-02-26"
-],
-"baby story & play time|2027-02-01": [
-0,
-0,
-"2027-02-01"
 ],
 "baby story & play time|2027-02-08": [
 0,
@@ -3678,6 +3678,11 @@
 0,
 0,
 "2027-02-09"
+],
+"parents as teachers|2027-02-01": [
+0,
+0,
+"2027-02-01"
 ],
 "poetry out loud|2027-02-11": [
 0,
@@ -5373,6 +5378,11 @@
 0,
 "2027-02-20"
 ],
+"graduate recital: zach beran, trumpet and dr. natalia bolsha|2027-02-27": [
+0,
+0,
+"2027-02-27"
+],
 "graphic design showcase|2026-10-20": [
 0.0,
 0.0,
@@ -5682,6 +5692,11 @@
 0.0,
 0.0,
 "2026-12-05"
+],
+"university singers concert|2027-02-27": [
+6,
+6,
+"2027-02-27"
 ]
 }
 },
@@ -5754,6 +5769,11 @@
 0.0,
 0.0,
 "2026-11-17"
+],
+"library resource table at the food bank market|2027-02-16": [
+0,
+0,
+"2027-02-16"
 ]
 }
 },
@@ -6882,11 +6902,6 @@
 10,
 "2026-12-31"
 ],
-"one piece open weekly play|2026-12-28": [
-5,
-5,
-"2026-12-28"
-],
 "one-piece tcg organized play|2026-12-28": [
 5,
 5,
@@ -7016,6 +7031,11 @@
 5,
 5,
 "2027-02-20"
+],
+"star wars unlimited: weekly play: premiere format|2027-02-27": [
+5,
+5,
+"2027-02-27"
 ],
 "ygo: advanced constructed|2026-12-29": [
 5.0,
@@ -7311,6 +7331,11 @@
 "2026-11-08"
 ]
 }
+},
+"historic parlors & recital hall": {
+"name": "Historic Parlors & Recital Hall",
+"photos": [],
+"prices": {}
 },
 "hitt records": {
 "name": "Hitt Records",
@@ -8636,6 +8661,11 @@
 }
 ],
 "prices": {
+"restorative sound bath at ladybird trading co.|2027-01-05": [
+20,
+20,
+"2027-01-05"
+],
 "sunday service live dj set at ladybird trading co.|2026-12-27": [
 5,
 5,
@@ -12569,6 +12599,13 @@
 "name": "The Reflector",
 "photos": [
 {
+"d": "2027-02-27",
+"l": "https://engage.missouri.edu/rsvp?id=453357",
+"s": "MU Engage · student organizations",
+"t": "Hook Center Assembly",
+"u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2415218_Hook_Center_Assembly_202610_MU_Engagejpg_aed58d8d-963a-467a-b87a-55b5e63a17c4_1016105958.jpeg"
+},
+{
 "d": "2026-11-19",
 "l": "https://engage.missouri.edu/rsvp?id=453919",
 "s": "MU Engage · student organizations",
@@ -14247,7 +14284,13 @@
 "sidney larson gallery": {
 "name": "The Sidney Larson Gallery",
 "photos": [],
-"prices": {}
+"prices": {
+"sidney larson gallery: annual high school art exhibition rec|2027-02-27": [
+0,
+0,
+"2027-02-27"
+]
+}
 },
 "simmons bank 801 east broadway columbia mo": {
 "name": "Simmons Bank (801 East Broadway, Columbia, MO)",
@@ -14536,6 +14579,11 @@
 0,
 6,
 "2027-02-01"
+],
+"piano area recital: preludes and etudes|2027-02-27": [
+0,
+0,
+"2027-02-27"
 ],
 "professor valerie malvinni faculty recital|2027-01-24": [
 0.0,
