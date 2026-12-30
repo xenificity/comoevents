@@ -123,6 +123,9 @@
   },
   {
    "_slug": "mint-jelly-128397",
+   "alsoOn": [
+    "https://allevents.in/columbia/happy-new-years-day-with-mint-jelly/200031407304834"
+   ],
    "categories": [
     "music"
    ],
@@ -265,14 +268,14 @@
   {
    "_slug": "first-friday-ec522f",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#first-friday-2",
-    "https://baselocal.com/mo/columbia/events/#first-friday",
     "https://allevents.in/columbia/first-friday/200031397091617",
-    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
     "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
+    "https://baselocal.com/mo/columbia/events/#first-friday-2",
     "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://www.instagram.com/p/DhGS3zqCJwQ/"
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
+    "https://baselocal.com/mo/columbia/events/#first-friday"
    ],
    "categories": [
     "arts",
@@ -755,6 +758,9 @@
   },
   {
    "_slug": "billy-harring-31af75",
+   "alsoOn": [
+    "https://allevents.in/columbia/billy-harring-is-back-and-this-time-in-coopers-upstairs/200031407305652"
+   ],
    "categories": [
     "music"
    ],
@@ -880,9 +886,6 @@
   },
   {
    "_slug": "sister-disco-a83243",
-   "alsoOn": [
-    "https://allevents.in/columbia/sister-disco-ladybird/200031129825950"
-   ],
    "categories": [
     "party",
     "nightlife",
@@ -892,7 +895,7 @@
    "description": "Sister Disco is a dance party welcoming girls, gays, theys, and everyone who loves them. The music spans decades of queer community favorites, with pop anthems, throwbacks, deep cuts, camp, and requests. Guests can dress up or come as they are, with friends, a crush, or on their own. The space feat…",
    "end": "2027-01-02T22:00:00-06:00",
    "id": "a8324370933b9da6",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9kYTg2ZDgwOWZiNDIxZDVjNTJlMjA3MDY4YjliMDk2ZDVhYTFiMzAyZTM0NDFkYTQ2M2VmMTYyZGFhY2NhZTQ4LXJpbWctdzk2MC1oNTQwLWRjZjhkOGM4LWdtaXI_dj0xNzk1NjA3NzQ5.avif",
+   "imageUrl": "https://comoevent.com/img/gen/86f49144857af4.webp",
    "source": "baselocal",
    "start": "2027-01-02T19:00:00-06:00",
    "title": "Sister Disco",
@@ -1245,6 +1248,7 @@
   {
    "_slug": "the-writers-room-ab5782",
    "alsoOn": [
+    "https://allevents.in/columbia/the-writers-room/200031287335250",
     "https://baselocal.com/mo/columbia/events/#the-writers-room"
    ],
    "categories": [
@@ -1489,14 +1493,14 @@
  "friday": "2027-01-01",
  "modified": "2026-12-30",
  "picks": [
-  "63592f5103e35541",
   "ec522f91c84fa04a",
   "5967e9330da3ce41",
   "e2873c4e79d1b017",
   "fc498a9e7c4cfedf",
+  "31af7557746cb905",
   "86419acdb9773ab1",
-  "a8324370933b9da6",
   "2e2c191b49b7179d",
+  "a8324370933b9da6",
   "31cf5c80c757b7f1",
   "d17cf2fe166c77b5"
  ],

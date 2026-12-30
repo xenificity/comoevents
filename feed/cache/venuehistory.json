@@ -3525,6 +3525,11 @@
 0,
 "2027-02-06"
 ],
+"device advice and tech help drop-in|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3569,6 +3574,11 @@
 0,
 0,
 "2027-02-25"
+],
+"drop-in genealogy help|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3665,11 +3675,6 @@
 0,
 "2027-02-09"
 ],
-"learn to be a library catalog power user|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3699,11 +3704,6 @@
 0,
 0,
 "2027-02-17"
-],
-"preschool story time|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -4918,6 +4918,19 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Trade Night",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy85ZDA3ODcwMzBhYzRjMDNmMWZhZjk5NDFkNjhmOTIyNmJhMTM1NTQ3YTNlOTczZTk1NGMyOGY1NjEzMTE1ZjQ1LXJpbWctdzEyMDAtaDkwMC1kY2I4YjhiOC1nbWlyP3Y9MTc5NjMwMjcwMw.avif"
+}
+],
+"prices": {}
+},
+"elev8": {
+"name": "Elev8",
+"photos": [
+{
+"d": "2026-12-31",
+"l": "https://allevents.in/columbia/new-year-new-energy-only-at-elev8-bottemless/100002008152997674",
+"s": "AllEvents (Facebook & more)",
+"t": "NEW YEAR. NEW ENERGY. ONLY AT ELEV8 - BOTTEMLESS!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy83NmZhZWY2NmI4ZmEwMzNiMjU5MDllMjVlY2YyYTc2ZjBhMjVhZDBmYWY3Yzk1ZmJlMzE1YWY5NTE0OWQwYmM4LXJpbWctdzEyMDAtaDEyMDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk4NjQ1NTY0.avif"
 }
 ],
 "prices": {}
@@ -16124,6 +16137,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy85Y2E2YTkwYzY2Yjg4NThlMmQ1Yzk2NWEyNzA5OTJlOGJiMTRkY2Y1NjMyNTgxNDBjNjE5YzRmNmQ1OGMyOTRlLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTczNjQ4NjQ.avif"
 },
 {
+"d": "2027-01-08",
+"l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-andrew-gaffigan/100002006850026452",
+"s": "AllEvents (Facebook & more)",
+"t": "Live Stand-Up COMEDY at The Tokyo Club - Andrew Gaffigan",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmZlMjZlMDk4YWJhYzUzYTJlMjVmOGQ4ZWU5MDgwZjk3MjkzODE3NDExYWMxZWZhYTEzYjdhNDIyMzY2MWY3Yi1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzU0OTY1.avif"
+},
+{
 "d": "2027-01-02",
 "l": "https://www.eventbrite.com/e/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe-tickets-2006225680015",
 "s": "Eventbrite",
@@ -16269,13 +16289,6 @@
 "s": "AllEvents (Facebook & more)",
 "t": "LIVE COMEDY at The Tokyo Club - Matt \"BLINDSTEIN\" Stein!!!",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZDNjNmM3ZDc3NzJjZWQ5YmMwZWYxOTA5ZjViYzljMzQ3MzVjMmVkYWY1NTkyZGExMWEyZDFlYTIwYzVmMDZkNC1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzg5NzY3MDY0.avif"
-},
-{
-"d": "2026-10-23",
-"l": "https://www.eventbrite.com/e/live-comedy-at-the-tokyo-club-matt-blindstein-stein-tickets-2001614607172",
-"s": "Eventbrite",
-"t": "LIVE COMEDY at The Tokyo Club - Matt \"BLINDSTEIN\" Stein!!!",
-"u": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193849360%2F1544611459373%2F1%2Foriginal.20260918-162019?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4aa740573238b0038f54cd7a0bc16721"
 }
 ],
 "prices": {
