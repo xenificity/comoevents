@@ -552,7 +552,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8wOTM0ODVlNjAwMWYwZGQ0Y2NkMjExNWJhZjczNjc3NDZmODVjMTQ0MWIyMzA2MTQxNGZlOWYwYTQ2ZGFkZjc1LXJpbWctdzEyMDAtaDYyOC1kYzE4Nzg0OC1nbWlyP3Y9MTc5Mzk0MjIxMg.avif"
 }
 ],
-"prices": {}
+"prices": {
+"winter well-being expo|2027-02-27": [
+0,
+0,
+"2027-02-27"
+]
+}
 },
 "arcade district": {
 "name": "The Arcade District",
@@ -1144,6 +1150,13 @@
 "name": "The Blue Note",
 "photos": [
 {
+"d": "2027-02-27",
+"l": "https://thebluenote.com/event/voodoo-talking-heads/",
+"s": "The Blue Note",
+"t": "Voodoo Talking Heads",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/12/SeattleRoyale-TBN-WEB.jpg"
+},
+{
 "d": "2027-02-26",
 "l": "https://thebluenote.com/event/seattle-royale/",
 "s": "The Blue Note",
@@ -1303,13 +1316,6 @@
 "s": "The Blue Note",
 "t": "Dustin Nickerson",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/DadRockRoyale-TBN-Web.png"
-},
-{
-"d": "2026-12-06",
-"l": "https://baselocal.com/mo/columbia/events/#dustin-nickerson-como-comedy-club-at-the-blue-note",
-"s": "Base Local",
-"t": "Dustin Nickerson: CoMo Comedy Club at The Blue Note",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2024/03/Newsletter-1230x80-1.jpg"
 }
 ],
 "prices": {
@@ -2105,6 +2111,11 @@
 0,
 0,
 "2027-02-03"
+],
+"geeks who drink trivia at café berlin|2027-02-10": [
+0,
+0,
+"2027-02-10"
 ],
 "geeks who drink trivia|2026-12-16": [
 0,
@@ -3454,6 +3465,11 @@
 0,
 "2027-02-20"
 ],
+"black history & culture trivia night|2027-02-27": [
+0,
+0,
+"2027-02-27"
+],
 "black history month baby story & play time|2027-02-15": [
 0,
 0,
@@ -3509,11 +3525,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3558,11 +3569,6 @@
 0,
 0,
 "2027-02-25"
-],
-"drop-in genealogy help|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3629,6 +3635,11 @@
 0,
 "2027-02-24"
 ],
+"friends of the columbia public library lobby book sale|2027-02-27": [
+0,
+0,
+"2027-02-27"
+],
 "genealogy resources in missouri|2027-02-21": [
 0,
 0,
@@ -3679,11 +3690,6 @@
 0,
 "2027-02-09"
 ],
-"parents as teachers|2027-02-01": [
-0,
-0,
-"2027-02-01"
-],
 "poetry out loud|2027-02-11": [
 0,
 0,
@@ -3723,6 +3729,11 @@
 0,
 0,
 "2027-02-26"
+],
+"puzzle play and swap|2027-02-27": [
+0,
+0,
+"2027-02-27"
 ],
 "rainbow story time|2027-02-20": [
 0,
@@ -6902,11 +6913,6 @@
 10,
 "2026-12-31"
 ],
-"one-piece tcg organized play|2026-12-28": [
-5,
-5,
-"2026-12-28"
-],
 "one-piece tcg organized play|2027-01-04": [
 5.0,
 5.0,
@@ -7081,6 +7087,11 @@
 5,
 5,
 "2027-02-23"
+],
+"yu-gi-oh! weekly play|2026-12-29": [
+5,
+5,
+"2026-12-29"
 ]
 }
 },
@@ -10394,6 +10405,11 @@
 0.0,
 20.0,
 "2026-12-19"
+],
+"mumc concert series: organ concert - dr. gail archer|2027-02-27": [
+0,
+20,
+"2027-02-27"
 ],
 "project homeless connect|2027-01-28": [
 0,
@@ -15025,6 +15041,13 @@
 "s": "AllEvents (Facebook & more)",
 "t": "Trivia with Tommy @ Southside Pizza",
 "u": "https://dyn-image.allevents.in/generate-image?v=4&title=Trivia+with+Tommy+%40+Southside+Pizza&date=Tue+Feb+09+2027&bg=2"
+},
+{
+"d": "2027-01-05",
+"l": "https://allevents.in/columbia/trivia-with-tommy-southside-pizza/200031340331431",
+"s": "AllEvents (Facebook & more)",
+"t": "Trivia with Tommy @ Southside Pizza",
+"u": "https://dyn-image.allevents.in/generate-image?v=4&title=Trivia+with+Tommy+%40+Southside+Pizza&date=Tue+Jan+05+2027+at+06%3A00+pm&bg=2"
 },
 {
 "d": "2027-01-03",
