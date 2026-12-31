@@ -268,14 +268,14 @@
   {
    "_slug": "first-friday-ec522f",
    "alsoOn": [
-    "https://www.instagram.com/p/DhGS3zqCJwQ/",
-    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://baselocal.com/mo/columbia/events/#first-friday-2",
+    "https://allevents.in/columbia/first-friday/200031397091617",
     "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
     "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
-    "https://baselocal.com/mo/columbia/events/#first-friday-2",
-    "https://baselocal.com/mo/columbia/events/#first-friday",
-    "https://allevents.in/columbia/first-friday/200031397091617"
+    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://baselocal.com/mo/columbia/events/#first-friday"
    ],
    "categories": [
     "arts",
@@ -295,6 +295,9 @@
   },
   {
    "_slug": "first-fridays-34bb13",
+   "alsoOn": [
+    "https://allevents.in/columbia/first-fridays-w-ultraviolets/200031410333614"
+   ],
    "categories": [
     "food"
    ],
@@ -302,7 +305,7 @@
    "description": "Tiny Flea is a small night market at Ladybird for vintage lovers, collectors, artists, makers, and anyone drawn to unusual finds. Browse treasures, discover local makers, enjoy a drink, and shop at Ladybird. Vendors can offer garage sale finds, vintage and antique items, handmade goods, records, bo…",
    "end": "2027-01-01T21:00:00-06:00",
    "id": "34bb13a647fecaeb",
-   "imageUrl": "https://comoevent.com/img/gen/6588c8cd90b1d4.webp",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OGI5OWEzNGMyZmIxNTc2MDNiNWQxYTU3OTA0NWUzNWI2OGI3OWUwYWRhNDU4MzdhZmRiZWFlNjI3OGYxNjRhLXJpbWctdzgwMy1oOTE0LWRjMDgwODA4LWdtaXI_dj0xNzk4NjgwMTk0.avif",
    "source": "baselocal",
    "start": "2027-01-01T18:00:00-06:00",
    "title": "First Fridays",
@@ -1157,8 +1160,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-94d6a0",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -1494,7 +1497,7 @@
   }
  ],
  "friday": "2027-01-01",
- "modified": "2026-12-30",
+ "modified": "2026-12-31",
  "picks": [
   "ec522f91c84fa04a",
   "5967e9330da3ce41",
