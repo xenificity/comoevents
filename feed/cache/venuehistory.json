@@ -3540,11 +3540,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3589,11 +3584,6 @@
 0,
 0,
 "2027-02-25"
-],
-"drop-in genealogy help|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3690,6 +3680,11 @@
 0,
 "2027-02-09"
 ],
+"learn to be a library catalog power user|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3719,6 +3714,11 @@
 0,
 0,
 "2027-02-17"
+],
+"preschool story time|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -10551,6 +10551,19 @@
 "mizzou athletics": {
 "name": "Mizzou Athletics",
 "photos": [],
+"prices": {}
+},
+"mizzou rec center university of missouri columbia missouri united states": {
+"name": "Mizzou Rec Center University of Missouri Columbia Missouri United States",
+"photos": [
+{
+"d": "2027-03-01",
+"l": "https://engage.missouri.edu/CEHD/rsvp?id=450114",
+"s": "Mizzou Calendar",
+"t": "MOJOE The Missouri Job Opportunities in Education Career Fair 2027",
+"u": "https://engage.missouri.edu/upload/missouri/2025/image_upload_2386988_MOJOE_2025_Employers_Registrationjpg_728134440.jpeg"
+}
+],
 "prices": {}
 },
 "mizzou store": {
