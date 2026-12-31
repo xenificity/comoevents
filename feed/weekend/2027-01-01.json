@@ -268,14 +268,14 @@
   {
    "_slug": "first-friday-ec522f",
    "alsoOn": [
-    "https://allevents.in/columbia/first-friday/200031397091617",
-    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
+    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
     "https://baselocal.com/mo/columbia/events/#first-friday-2",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://www.instagram.com/p/DhGS3zqCJwQ/",
-    "https://baselocal.com/mo/columbia/events/#first-friday"
+    "https://baselocal.com/mo/columbia/events/#first-friday",
+    "https://allevents.in/columbia/first-friday/200031397091617"
    ],
    "categories": [
     "arts",
@@ -401,7 +401,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-e2873c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy"
+    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -600,7 +601,7 @@
   {
    "_slug": "kids-club-saturdays-at-hexagon-alley-e5fc83",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays-at-hexagon-alley"
+    "https://baselocal.com/mo/columbia/events/#kids-club-saturdays"
    ],
    "categories": [
     "family"
@@ -643,10 +644,11 @@
    "description": "Make it work! Each Saturday, we'll reveal a new creative design challenge. Working in teams of two, you'll put your personal style, creativity and…",
    "end": "2027-01-02T14:00:00-06:00",
    "id": "cc3fe3e879d3c6b3",
-   "imageUrl": "https://comoevent.com/img/gen/6a71d0c1771b8a.webp",
+   "imageUrl": "https://comoevent.com/img/gen/c005c6e5e7bd60.webp",
    "source": "macaronikid",
    "start": "2027-01-02T12:00:00-06:00",
-   "title": "Project Ladybird | Tween & Teen Fashion Lab"
+   "title": "Project Ladybird | Tween & Teen Fashion Lab",
+   "venue": "Ladybird Trading Co."
   },
   {
    "_slug": "star-wars-unlimited-weekly-play-premiere-format-a6e051",
@@ -926,7 +928,7 @@
    ],
    "category": "arts",
    "description": "🎤 Comedy Night at The Tokyo Club! Doors Open at 5 PM Show is at 7:30 PM ⭐ Headliner: Nathan Timmel ⭐ Featuring: Geoff Christy & Ryan Kanavich 🤣 Get ready for laughs, drinks, and games — all under one roof. Come find out why The Tokyo Club is Missouri’s go-to spot for comedy every weekend! 🙌 📍 709 Fa",
-   "end": "2027-01-02T21:00:00-06:00",
+   "end": "2027-01-02T20:50:00-06:00",
    "id": "003690cf393f1092",
    "imageUrl": "https://comoevent.com/img/gen/c81ec9963d40a2.webp",
    "source": "arcadedistrict",
@@ -1240,10 +1242,11 @@
    "description": "Teen Culinary Masters offers hands-on cooking instruction for teens ages 13 to 18 in a professional commercial kitchen. Led by Chef Ashley, who has more than 12 years of teaching experience with children and adults, the class helps young cooks develop confidence, independence, decision-making skill…",
    "end": "2027-01-03T16:00:00-06:00",
    "id": "d4bcd20ee705781a",
-   "imageUrl": "https://comoevent.com/img/gen/264db86b4fab26.webp",
+   "imageUrl": "https://comoevent.com/img/gen/1488fce0b5ebd5.webp",
    "source": "baselocal",
    "start": "2027-01-03T14:00:00-06:00",
-   "title": "Teen Culinary Masters"
+   "title": "Teen Culinary Masters",
+   "venue": "Como Cooks"
   },
   {
    "_slug": "the-writers-room-ab5782",

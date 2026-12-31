@@ -2142,6 +2142,11 @@
 0,
 "2026-12-10"
 ],
+"moving pictures club @ cafe berlin|2027-01-07": [
+0,
+0,
+"2027-01-07"
+],
 "rogue segue live with monsterya|2026-12-12": [
 10.0,
 10.0,
@@ -3256,6 +3261,20 @@
 "name": "Columbia Public Library",
 "photos": [
 {
+"d": "2027-02-06",
+"l": "https://events.dbrl.org/event/17932170",
+"s": "Daniel Boone Regional Library",
+"t": "Is Your Child on Track?",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82YzcxZjllZDAwNzVjNzRhZWQ0ZmQ3NTBlMTIxN2Q1YWNkOGJjYTdmYWU5NTg1NmZhYWQyYTQzMGFiYzJlNjQ0LXJpbWctdzEyMDAtaDYyOC1kYzQ4MzgyOC1nbWlyP3Y9MTc5ODY1NzEwMA.avif"
+},
+{
+"d": "2027-02-01",
+"l": "https://events.dbrl.org/event/17940859",
+"s": "Daniel Boone Regional Library",
+"t": "Parents as Teachers",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xNjBiMmFlNTZmZjYwZjc4Zjk3MGVjY2U5MjAwZDRiYTEyYWYzMTYyY2VkZjVkNzM4YzkxYzUxYmY0Y2FjMjhjLXJpbWctdzk2MC1oNTAzLWRjZDhkOGQ4LWdtaXI_dj0xNzk4NjU1NDQz.avif"
+},
+{
 "d": "2027-01-18",
 "l": "https://events.dbrl.org/event/17941598",
 "s": "Daniel Boone Regional Library",
@@ -3408,20 +3427,6 @@
 "s": "Daniel Boone Regional Library",
 "t": "Hinkebein & Watson Concert",
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9jYjI4Yjk5ZGYwOTVmOTU4ODRmMjA3NTc1MmM1MmRhMDA5ZDYyYTNhZmNlOTk4NjIwNjAxN2MxMzBjMDE1NTRjLXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk1NjkxOTU5.avif"
-},
-{
-"d": "2026-12-09",
-"l": "https://events.dbrl.org/event/17487661",
-"s": "Daniel Boone Regional Library",
-"t": "Pusheen Party",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9lMGRjNTc0MzZlOTJjMmUzOGY1NGU4ZDEyNjI3ZTZhNzM3MGZkZmE0NzZhYWZiNTVhZDc1NDQwYzU4YTA0MmM3LXJpbWctdzEyMDAtaDYyOC1kY2Y4ZThlOC1nbWlyP3Y9MTc5NTY0OTk1Mg.avif"
-},
-{
-"d": "2026-12-09",
-"l": "https://events.dbrl.org/event/17512588",
-"s": "Daniel Boone Regional Library",
-"t": "Stuffie Snuggle Party",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83ZDgyOGU4NmZjYzlhZmMyMjQxNzQzY2ZkMjU2YjY1NTU3Yjk2NzZmY2E2N2MyNzdhMGU3ZmE4YTgzZmYzNGM1LXJpbWctdzEyMDAtaDYyOC1kYzk4NTg0OC1nbWlyP3Y9MTc5NTA0MjEyMA.avif"
 }
 ],
 "prices": {
@@ -3525,11 +3530,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3574,11 +3574,6 @@
 0,
 0,
 "2027-02-25"
-],
-"drop-in genealogy help|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3675,6 +3670,11 @@
 0,
 "2027-02-09"
 ],
+"learn to be a library catalog power user|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3704,6 +3704,11 @@
 0,
 0,
 "2027-02-17"
+],
+"preschool story time|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -3891,7 +3896,7 @@
 }
 },
 "como cooks": {
-"name": "CoMo Cooks",
+"name": "Como Cooks",
 "photos": [
 {
 "d": "2026-11-27",
@@ -4240,6 +4245,19 @@
 "2026-10-24"
 ]
 }
+},
+"courtyard by marriott columbia": {
+"name": "Courtyard by Marriott Columbia",
+"photos": [
+{
+"d": "2027-01-05",
+"l": "https://allevents.in/columbia/columbia-mo-roadshow-a-free-five-day-only-buying-event/100002008149890380",
+"s": "AllEvents (Facebook & more)",
+"t": "Columbia, MO Roadshow- A free, Five Day Only Buying Event",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8zODIyOGViOTI2N2FiNTViNTUwYTAxYWVmZmQ1ZWFkYzFhNGY3NDY5MjZlM2QyZTlhMGRmOTgwOTVjMmVhMWViLXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTg2NTc2ODU.avif"
+}
+],
+"prices": {}
 },
 "courtyard by marriott columbia mo": {
 "name": "Courtyard by Marriott Columbia, MO",
@@ -5396,6 +5414,11 @@
 0.0,
 0.0,
 "2026-10-22"
+],
+"faculty recital “schubert fantasies” - peter miyamoto, curti|2027-02-28": [
+0,
+6,
+"2027-02-28"
 ],
 "graduate recital- zach beran, trumpet & natalia bolshakova, |2027-02-20": [
 0,
@@ -6836,6 +6859,11 @@
 5,
 "2027-02-21"
 ],
+"mtg pauper weekly play|2027-02-28": [
+5,
+5,
+"2027-02-28"
+],
 "mtg: casual commander|2027-01-04": [
 5.0,
 5.0,
@@ -7055,11 +7083,6 @@
 5,
 5,
 "2027-02-27"
-],
-"ygo: advanced constructed|2026-12-29": [
-5.0,
-5.0,
-"2026-12-29"
 ],
 "ygo: advanced constructed|2027-01-05": [
 5.0,
@@ -14473,6 +14496,11 @@
 6.0,
 6.0,
 "2027-01-22"
+],
+"alexis doebelin junior recital|2027-02-28": [
+0,
+0,
+"2027-02-28"
 ],
 "all-state prep day|2026-11-08": [
 0.0,
