@@ -3540,6 +3540,11 @@
 0,
 "2027-02-06"
 ],
+"device advice and tech help drop-in|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3584,6 +3589,11 @@
 0,
 0,
 "2027-02-25"
+],
+"drop-in genealogy help|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3680,11 +3690,6 @@
 0,
 "2027-02-09"
 ],
-"learn to be a library catalog power user|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3714,11 +3719,6 @@
 0,
 0,
 "2027-02-17"
-],
-"preschool story time|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -4004,6 +4004,13 @@
 "u": "https://cooperslandingmo.com/wp-content/uploads/2024/11/Trail-Boss-BBQ.jpg"
 },
 {
+"d": "2027-01-23",
+"l": "https://cooperslandingmo.com/event2022/daniel-nathan-electracoustic/",
+"s": "Cooper's Landing",
+"t": "Daniel Nathan",
+"u": "https://cooperslandingmo.com/wp-content/uploads/2026/12/Fresh-scaled.jpg"
+},
+{
 "d": "2027-01-15",
 "l": "https://cooperslandingmo.com/event2022/ty-toomsen-his-twang-city-smokers-2/",
 "s": "Cooper's Landing",
@@ -4149,13 +4156,6 @@
 "s": "Cooper's Landing",
 "t": "Sizzled & Sealed",
 "u": "https://cooperslandingmo.com/wp-content/uploads/2026/09/770938049_122119151084730976_2509058724331148716_n.jpg"
-},
-{
-"d": "2026-11-05",
-"l": "https://cooperslandingmo.com/event2022/sarah-and-mark-3/",
-"s": "Cooper's Landing",
-"t": "Sarah and Mark",
-"u": "https://cooperslandingmo.com/wp-content/uploads/2021/09/Sarah-and-Mark.jpg"
 }
 ],
 "prices": {}
@@ -10500,6 +10500,13 @@
 "u": "https://calendar.missouri.edu/live/image/gid/4/width/80/height/80/crop/1/src_region/0,0,400,400/17_OvalTiger-FullColor-Std.png"
 },
 {
+"d": "2026-12-31",
+"l": "https://allevents.in/columbia/2026-27-mizzou-womens-basketball-v-mississippi-st/210001402381848",
+"s": "AllEvents (Facebook & more)",
+"t": "2026-27 Mizzou Women's Basketball v Mississippi St.",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9mODVjZjVlM2QyZjU2YTQzNzA0MjU2OTYzYzVhMTgxYmU0ODllZGQ0ZDYxYzNkNTE0ZDU4YmE2M2E5M2E4Y2VmLXJpbWctdzEwMjQtaDU3Ni1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTc2Mjg1ODM.avif"
+},
+{
 "d": "2026-12-01",
 "l": "https://allevents.in/columbia/alabama-crimson-tide/200030581855041",
 "s": "AllEvents (Facebook & more)",
@@ -14642,6 +14649,11 @@
 0.0,
 "2027-02-01"
 ],
+"missouri old-time jam|2027-03-01": [
+0,
+0,
+"2027-03-01"
+],
 "missouri quintet recital|2026-11-09": [
 0.0,
 6.0,
@@ -17272,6 +17284,13 @@
 "wabash railroad station and freight house": {
 "name": "Wabash Railroad Station and Freight House",
 "photos": [
+{
+"d": "2027-01-01",
+"l": "https://allevents.in/columbia/first-fridays-w-ultraviolets/200031410333614",
+"s": "AllEvents (Facebook & more)",
+"t": "First Fridays w/ UltraViolets!",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OGI5OWEzNGMyZmIxNTc2MDNiNWQxYTU3OTA0NWUzNWI2OGI3OWUwYWRhNDU4MzdhZmRiZWFlNjI3OGYxNjRhLXJpbWctdzgwMy1oOTE0LWRjMDgwODA4LWdtaXI_dj0xNzk4NjgwMTk0.avif"
+},
 {
 "d": "2026-12-04",
 "l": "https://allevents.in/columbia/first-fridays-w-ultraviolets/200031158723156",
