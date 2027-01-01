@@ -39,7 +39,6 @@
    "description": "At Shanthi Mandir, the Hindu Temple and Community Center of Mid-Missouri. Everyone is welcome; regular poojas are led by volunteers and can be sponsored. Details: shanthimandir.missouri.org",
    "end": "2027-01-01T10:30:00-06:00",
    "id": "3d1d8aa1088e484b",
-   "imageUrl": "https://comoevent.com/img/gen/73166460077eb9.webp",
    "source": "shanthimandir",
    "start": "2027-01-01T09:30:00-06:00",
    "title": "Lakshmi Abhishekam",
@@ -53,7 +52,6 @@
    "category": "community",
    "description": "Start the new year with a ride. Meet on the east side parking lot. Weather permitting, the ride distance will depend on weather and trail conditions.",
    "id": "442b110fd8c1c678",
-   "imageUrl": "https://comoevent.com/img/gen/0664638dca9532.webp",
    "source": "baselocal",
    "start": "2027-01-01T10:30:00-06:00",
    "title": "New Year's Ride",
@@ -268,14 +266,14 @@
   {
    "_slug": "first-friday-15c6b1",
    "alsoOn": [
-    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
-    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
     "https://allevents.in/columbia/first-friday/200031397091617",
-    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
-    "https://baselocal.com/mo/columbia/events/#first-friday-2",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
     "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://baselocal.com/mo/columbia/events/#first-friday"
+    "https://baselocal.com/mo/columbia/events/#first-friday",
+    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://baselocal.com/mo/columbia/events/#first-friday-2"
    ],
    "categories": [
     "arts",
@@ -404,8 +402,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-e2873c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
-    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy"
+    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy",
+    "https://thearcadedistrict.org/"
    ],
    "categories": [
     "arts"
@@ -1230,7 +1228,7 @@
    "description": "Explore the basics of astrology in greater depth, including planets, signs, houses, and transits, and learn how to apply them to your personal birth chart. The class will also cover the 2027 retrogrades, Chiron’s move into Taurus and its connections to healing, self-worth, and abundance, as well as…",
    "end": "2027-01-03T16:00:00-06:00",
    "id": "ab48f0439f7ff052",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85MzMwYmE4MDI4YjhkMThhOWNjOTRjZjNjZTc3NjJkYzMyYTI3ZjE2YWMwNmM4ODI1NTMyYTY1MzIwY2EyNTEyLXJpbWctdzgyMC1oMzEyLWRjZjhlOGU4LWdtaXI_dj0xNzk4MTY3OTEx.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85MzMwYmE4MDI4YjhkMThhOWNjOTRjZjNjZTc3NjJkYzMyYTI3ZjE2YWMwNmM4ODI1NTMyYTY1MzIwY2EyNTEyLXJpbWctdzgyMC1oMzEyLWRjZjhlOGU4LWdtaXI_dj0xNzk4Nzk2NTA3.avif",
    "source": "baselocal",
    "start": "2027-01-03T14:00:00-06:00",
    "title": "Astrology Class",
@@ -1254,7 +1252,6 @@
   {
    "_slug": "the-writers-room-ab5782",
    "alsoOn": [
-    "https://allevents.in/columbia/the-writers-room/200031287335250",
     "https://baselocal.com/mo/columbia/events/#the-writers-room"
    ],
    "categories": [

@@ -1255,6 +1255,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mMzU5ZmZiZDhhNDA0NGQ1MGJmMjA5YmQ2NDk0YTdiMDYyMTVmMWZlMTE5MjRiMTBkZmJhZDhmMzdhNjQyNmIwLXJpbWctdzEwMjQtaDU3Ni1kYzQ4NDg0OC1nbWlyLmpwZz92PTE3OTM3NTI2ODY.avif"
 },
 {
+"d": "2027-01-08",
+"l": "https://thebluenote.com/event/mo-blues-fest-3/",
+"s": "The Blue Note",
+"t": "MO Blues Fest",
+"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/11/Blues-Web.jpg"
+},
+{
 "d": "2026-12-31",
 "l": "https://allevents.in/columbia/black-and-white-new-years-eve-celebration-ages-18/210002794729186",
 "s": "AllEvents (Facebook & more)",
@@ -1309,13 +1316,6 @@
 "s": "The Blue Note",
 "t": "Last Podcast On The Left: Side Stories",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/08/38785f77-00bf-439f-8bb8-cb57862acb53_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-},
-{
-"d": "2026-12-11",
-"l": "https://thebluenote.com/event/william-clark-green/",
-"s": "The Blue Note",
-"t": "William Clark Green",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/02/DustinNickerson-Web.jpg"
 }
 ],
 "prices": {
@@ -3545,6 +3545,11 @@
 0,
 "2027-02-06"
 ],
+"device advice and tech help drop-in|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3589,6 +3594,11 @@
 0,
 0,
 "2027-02-25"
+],
+"drop-in genealogy help|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3685,11 +3695,6 @@
 0,
 "2027-02-09"
 ],
-"learn to be a library catalog power user|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3719,11 +3724,6 @@
 0,
 0,
 "2027-02-17"
-],
-"preschool story time|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -4712,6 +4712,17 @@
 "name": "Drury Inn Columbia Stadium Boulevard",
 "photos": [],
 "prices": {}
+},
+"eagles club": {
+"name": "Eagles Club",
+"photos": [],
+"prices": {
+"new year’s eve|2026-12-31": [
+10,
+10,
+"2026-12-31"
+]
+}
 },
 "east nifong boulevard": {
 "name": "East Nifong Boulevard",
@@ -8341,6 +8352,11 @@
 0.0,
 "2026-11-24"
 ],
+"new year's eve dink n' drink|2026-12-31": [
+20,
+20,
+"2026-12-31"
+],
 "santa's on his way! free pictures at the kitchen|2026-12-12": [
 0,
 0,
@@ -9757,6 +9773,19 @@
 "2026-10-22"
 ]
 }
+},
+"memorial student union north 2nd floor 518 hitt st columbia mo 65201 united states": {
+"name": "Memorial Student Union North 2nd Floor 518 Hitt St Columbia MO 65201 United States",
+"photos": [
+{
+"d": "2027-03-02",
+"l": "https://engage.missouri.edu/CEL/rsvp?id=453886",
+"s": "Mizzou Calendar",
+"t": "Public Service Career Fair Spring 2027",
+"u": "https://engage.missouri.edu/upload/missouri/2026/image_upload_2395377_Untitled_November_10_2026_at_1047435_50ec8831-32ce-448e-8315-4c9c05b555cf_1110155510.png"
+}
+],
+"prices": {}
 },
 "memorial student union stotler lounge": {
 "name": "Memorial Student Union - Stotler Lounge",
@@ -11399,6 +11428,13 @@
 "name": "Natural Nail Care Salon",
 "photos": [
 {
+"d": "2027-01-17",
+"l": "https://www.eventbrite.com/e/finding-the-roots-of-unity-free-event-tickets-2006773386219",
+"s": "Eventbrite",
+"t": "Finding the Roots of Unity (Free Event)",
+"u": "https://cdn.evbuc.com/images/1004007103/610970432583/1/original.20250408-170316"
+},
+{
 "d": "2027-01-10",
 "l": "https://allevents.in/columbia/whats-your-spiritual-new-years-resolution-free-event/100002006597608463",
 "s": "AllEvents (Facebook & more)",
@@ -11446,6 +11482,11 @@
 0.0,
 0.0,
 "2026-12-20"
+],
+"finding the roots of unity (free event)|2027-01-17": [
+0,
+0,
+"2027-01-17"
 ],
 "in search of a moral economy (free event)|2026-10-25": [
 0.0,
@@ -11959,6 +12000,17 @@
 ]
 }
 },
+"palmer rji": {
+"name": "Palmer, RJI",
+"photos": [],
+"prices": {
+"rji professional innovation fellows presentation|2027-03-02": [
+0,
+0,
+"2027-03-02"
+]
+}
+},
 "pancheros mexican grill columbia stadium": {
 "name": "Pancheros Mexican Grill (Columbia - Stadium)",
 "photos": [
@@ -12174,6 +12226,11 @@
 },
 "pierpont general store outdoor stage": {
 "name": "Pierpont General Store (Outdoor stage)",
+"photos": [],
+"prices": {}
+},
+"pilgrim mortgage": {
+"name": "Pilgrim Mortgage",
 "photos": [],
 "prices": {}
 },
@@ -16381,6 +16438,11 @@
 0,
 0,
 "2026-12-31"
+],
+"new year's eve epic comedy showcase|2026-12-31": [
+0,
+0,
+"2026-12-31"
 ]
 }
 },
@@ -16539,6 +16601,13 @@
 "tropical liqueurs": {
 "name": "Tropical Liqueurs",
 "photos": [
+{
+"d": "2027-01-07",
+"l": "https://www.eventbrite.com/e/trivia-with-tommy-tropical-liqueurs-south-providence-tickets-2004835033554",
+"s": "Eventbrite",
+"t": "Trivia with Tommy @ Tropical Liqueur's - South Providence",
+"u": "https://cdn.evbuc.com/images/1197962975/183816112408/1/original.20261114-034639"
+},
 {
 "d": "2026-11-19",
 "l": "https://allevents.in/columbia/trivia-with-tommy-tropical-liqueurs-south-providence/100002004835000455",
