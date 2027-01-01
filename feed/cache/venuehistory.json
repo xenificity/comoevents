@@ -1234,6 +1234,13 @@
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/11/Bluegrass-Web.jpg"
 },
 {
+"d": "2027-01-16",
+"l": "https://allevents.in/columbia/mo-heavy-fest-27/210002453901186",
+"s": "AllEvents (Facebook & more)",
+"t": "MO Heavy Fest '27",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84MDA5MDVkZGU5OGE2ZDAwODkwZGM5YzdjZDNjNjk3NWE0MjNhZjQ4MzFkZDgyYjViZTI0YzMwMGQzZjk4MDdhLXJpbWctdzEwMjQtaDU3Ni1kYzI4MTgxOC1nbWlyLmpwZz92PTE3OTM3NTI2ODk.avif"
+},
+{
 "d": "2027-01-09",
 "l": "https://thebluenote.com/event/mo-bluegrass-fest/",
 "s": "The Blue Note",
@@ -1309,13 +1316,6 @@
 "s": "The Blue Note",
 "t": "William Clark Green",
 "u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/02/DustinNickerson-Web.jpg"
-},
-{
-"d": "2026-12-06",
-"l": "https://thebluenote.com/event/dustin-nickerson-2/",
-"s": "The Blue Note",
-"t": "Dustin Nickerson",
-"u": "https://thebluenote.com/wp-content/uploads/sites/9/2026/10/DadRockRoyale-TBN-Web.png"
 }
 ],
 "prices": {
@@ -2148,6 +2148,11 @@
 "2026-12-10"
 ],
 "moving pictures club @ cafe berlin|2027-01-07": [
+0,
+0,
+"2027-01-07"
+],
+"moving pictures club|2027-01-07": [
 0,
 0,
 "2027-01-07"
@@ -3540,11 +3545,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3589,11 +3589,6 @@
 0,
 0,
 "2027-02-25"
-],
-"drop-in genealogy help|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3690,6 +3685,11 @@
 0,
 "2027-02-09"
 ],
+"learn to be a library catalog power user|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3719,6 +3719,11 @@
 0,
 0,
 "2027-02-17"
+],
+"preschool story time|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -6799,6 +6804,11 @@
 5,
 "2027-02-22"
 ],
+"gundam organized play|2027-03-01": [
+5,
+5,
+"2027-03-01"
+],
 "hexagon alley lorcana weekly play|2027-01-03": [
 5.0,
 5.0,
@@ -6914,6 +6924,11 @@
 5,
 "2027-02-22"
 ],
+"mtg: casual commander|2027-03-01": [
+5,
+5,
+"2027-03-01"
+],
 "mtg: commander|2027-01-01": [
 5.0,
 5.0,
@@ -6959,11 +6974,6 @@
 5,
 "2027-02-26"
 ],
-"nerd year's eve 2026|2026-12-31": [
-6,
-10,
-"2026-12-31"
-],
 "one-piece tcg organized play|2027-01-04": [
 5.0,
 5.0,
@@ -7003,11 +7013,6 @@
 5,
 5,
 "2027-02-22"
-],
-"riftbound nexus night: organized play|2026-12-31": [
-5.0,
-5.0,
-"2026-12-31"
 ],
 "riftbound nexus night: organized play|2027-01-07": [
 5.0,
@@ -7134,10 +7139,10 @@
 5,
 "2027-02-23"
 ],
-"yu-gi-oh! weekly play|2026-12-29": [
+"yu-gi-oh! weekly play|2027-01-05": [
 5,
 5,
-"2026-12-29"
+"2027-01-05"
 ]
 }
 },
@@ -8659,6 +8664,11 @@
 0,
 0,
 "2026-12-18"
+],
+"boombox bingo|2027-01-06": [
+10,
+10,
+"2027-01-06"
 ],
 "collage without a cause|2026-12-13": [
 8,
@@ -16219,6 +16229,13 @@
 "u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvYmZlMjZlMDk4YWJhYzUzYTJlMjVmOGQ4ZWU5MDgwZjk3MjkzODE3NDExYWMxZWZhYTEzYjdhNDIyMzY2MWY3Yi1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk3MzU0OTY1.avif"
 },
 {
+"d": "2027-01-08",
+"l": "https://allevents.in/columbia/live-stand-up-comedy-at-the-tokyo-club-enzo-nitti/100002008288036579",
+"s": "AllEvents (Facebook & more)",
+"t": "Live Stand-Up COMEDY at The Tokyo Club - Enzo Nitti",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82ODI4MzFjMmU0NjhiOTkwMmMxNzJjYmY1NGVmOTE3YmYxNDY5NWJjMGIzODQzOTI3OWQ1ZGFhOTU1NzRhOWU0LXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTg3Njk3Njk.avif"
+},
+{
 "d": "2027-01-02",
 "l": "https://www.eventbrite.com/e/live-hardcore-comedy-at-the-tokyo-club-columbias-own-lady-moe-joe-tickets-2006225680015",
 "s": "Eventbrite",
@@ -16357,13 +16374,6 @@
 "s": "Eventbrite",
 "t": "LIVE HARDCORE COMEDY at The Tokyo Club!!! Lady Moe Joe with Blind Stein!!!",
 "u": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193851484%2F1544611459373%2F1%2Foriginal.20260918-164645?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1f698f68b562b938a37b2d1ac8eadefa"
-},
-{
-"d": "2026-10-24",
-"l": "https://allevents.in/columbia/live-comedy-at-the-tokyo-club-matt-blindstein-stein/100002001614607172",
-"s": "AllEvents (Facebook & more)",
-"t": "LIVE COMEDY at The Tokyo Club - Matt \"BLINDSTEIN\" Stein!!!",
-"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvZDNjNmM3ZDc3NzJjZWQ5YmMwZWYxOTA5ZjViYzljMzQ3MzVjMmVkYWY1NTkyZGExMWEyZDFlYTIwYzVmMDZkNC1yaW1nLXcxMjAwLWg2MDAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzg5NzY3MDY0.avif"
 }
 ],
 "prices": {
