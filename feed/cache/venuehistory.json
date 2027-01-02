@@ -1414,6 +1414,13 @@
 "u": "https://boonehistory.org/wp-content/uploads/2026/12/BCHCC_ThingsThatMatter2026_MURRNextGen_Webevent-scaled.jpg"
 },
 {
+"d": "2027-01-09",
+"l": "https://baselocal.com/mo/columbia/events/#free-family-event-winter-hygge",
+"s": "Base Local",
+"t": "Free Family Event - Winter Hygge",
+"u": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9iZDA3YWViM2JhYWQxM2U5Y2FiYzAyMzA0NDM3OTA5ZTkxNjdjNDk3NmZkMjg1YTA0MzAyMzJiZTc0YzJhOGZlLXJpbWctdzk2MC1oNTAzLWRjMDg0ODU4LWdtaXI_dj0xNzk4NTE0Njk3.avif"
+},
+{
 "d": "2026-12-17",
 "l": "https://boonehistory.org/events/blind-boone-piano-concert-a-missouri-noel-by-landlocked-opera-2026-12-17/",
 "s": "Boone County History & Culture Center",
@@ -1904,6 +1911,11 @@
 0,
 0,
 "2026-12-31"
+],
+"dj trivia thursdays|2027-01-07": [
+0,
+0,
+"2027-01-07"
 ]
 }
 },
@@ -3545,11 +3557,6 @@
 0,
 "2027-02-06"
 ],
-"device advice and tech help drop-in|2027-02-02": [
-0,
-0,
-"2027-02-02"
-],
 "device advice and tech help drop-in|2027-02-09": [
 0,
 0,
@@ -3594,11 +3601,6 @@
 0,
 0,
 "2027-02-25"
-],
-"drop-in genealogy help|2027-02-02": [
-0,
-0,
-"2027-02-02"
 ],
 "drop-in genealogy help|2027-02-16": [
 0,
@@ -3695,6 +3697,11 @@
 0,
 "2027-02-09"
 ],
+"learn to be a library catalog power user|2027-02-02": [
+0,
+0,
+"2027-02-02"
+],
 "lunch & learn: i-70 expansion update|2027-02-10": [
 0,
 0,
@@ -3724,6 +3731,11 @@
 0,
 0,
 "2027-02-17"
+],
+"preschool story time|2027-02-02": [
+0,
+0,
+"2027-02-02"
 ],
 "preschool story time|2027-02-09": [
 0,
@@ -8670,6 +8682,11 @@
 0,
 0,
 "2026-12-30"
+],
+"(not your mama's) paint and sip|2027-01-07": [
+0,
+0,
+"2027-01-07"
 ],
 "boombox bingo|2026-12-11": [
 0.0,
@@ -14176,7 +14193,7 @@
 "prices": {}
 },
 "shack mu student center": {
-"name": "The Shack (MU Student Center)",
+"name": "The Shack - MU Student Center",
 "photos": [
 {
 "d": "2027-01-22",
@@ -15264,6 +15281,11 @@
 },
 "st louis union station hotel": {
 "name": "St. Louis Union Station Hotel",
+"photos": [],
+"prices": {}
+},
+"st luke umc columbia mo": {
+"name": "St. Luke UMC- Columbia, MO",
 "photos": [],
 "prices": {}
 },

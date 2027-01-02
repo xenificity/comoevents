@@ -66,27 +66,10 @@
    "description": "Help with the store’s annual inventory by counting everything for sale. Volunteers are needed to make this communal work party a success. Refreshments will be provided, and participants are welcome to bring treats to share. Help with counting backstock in the days leading up to the inventory is als…",
    "end": "2027-01-01T17:00:00-06:00",
    "id": "7e5f92f6b395f8d7",
-   "imageUrl": "https://comoevent.com/img/gen/45cd7bf36666eb.webp",
    "source": "baselocal",
    "start": "2027-01-01T11:00:00-06:00",
    "title": "New Year's Day Fun Fest",
    "venue": "The Peace Nook"
-  },
-  {
-   "_slug": "13th-annual-masters-exhibit-1a47cd",
-   "categories": [
-    "arts"
-   ],
-   "category": "arts",
-   "description": "MEET THE MASTERS | Eric Brown The enduring tradition of British landscape painting finds a particularly beautiful expression in Eric Brown’s Cliffs at the Shore, featured in our 13th Annual Masters Exhibit. Brown’s remarkable handling of light transforms the coastal terrain, illuminating the rocky c",
-   "end": "2027-01-01T14:00:00-06:00",
-   "id": "1a47cd52ce0662f9",
-   "imageUrl": "https://comoevent.com/img/gen/d95b741c9a4f98.webp",
-   "source": "instagram",
-   "start": "2027-01-01T12:00:00-06:00",
-   "timeTBD": true,
-   "title": "13th Annual Masters Exhibit",
-   "venue": "Sager Reeves Gallery"
   },
   {
    "_slug": "members-show-21e5df",
@@ -121,9 +104,6 @@
   },
   {
    "_slug": "mint-jelly-128397",
-   "alsoOn": [
-    "https://allevents.in/columbia/happy-new-years-day-with-mint-jelly/200031407304834"
-   ],
    "categories": [
     "music"
    ],
@@ -227,6 +207,21 @@
    "venue": "Ragtag Cinema"
   },
   {
+   "_slug": "13th-annual-masters-exhibit-1a47cd",
+   "categories": [
+    "arts"
+   ],
+   "category": "arts",
+   "description": "MEET THE MASTERS | Eric Brown The enduring tradition of British landscape painting finds a particularly beautiful expression in Eric Brown’s Cliffs at the Shore, featured in our 13th Annual Masters Exhibit. Brown’s remarkable handling of light transforms the coastal terrain, illuminating the rocky c",
+   "end": "2027-01-01T20:00:00-06:00",
+   "id": "1a47cd52ce0662f9",
+   "imageUrl": "https://comoevent.com/img/gen/d95b741c9a4f98.webp",
+   "source": "instagram",
+   "start": "2027-01-01T18:00:00-06:00",
+   "title": "13th Annual Masters Exhibit",
+   "venue": "Sager Reeves Gallery"
+  },
+  {
    "_slug": "a-new-years-day-473388",
    "alsoOn": [
     "https://baselocal.com/mo/columbia/events/#a-fresh-shuffle-new-years-day-open-play"
@@ -266,13 +261,13 @@
   {
    "_slug": "first-friday-15c6b1",
    "alsoOn": [
+    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
+    "https://www.instagram.com/p/DhGS3zqCJwQ/",
+    "https://baselocal.com/mo/columbia/events/#first-friday",
+    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
+    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
     "https://tockify.com/the.district.cid/detail/84/1798848000000",
     "https://allevents.in/columbia/first-friday/200031397091617",
-    "https://www.instagram.com/p/DhGS3zqCJwQ/",
-    "https://baselocal.com/mo/columbia/events/#nvad-first-friday",
-    "https://baselocal.com/mo/columbia/events/#first-friday",
-    "https://tockify.com/the.district.cid/detail/1362/1798848000000",
-    "https://columbiamo.macaronikid.com/events/6b2ca3b477b4beb67bed3ce0",
     "https://baselocal.com/mo/columbia/events/#first-friday-2"
    ],
    "categories": [
@@ -293,9 +288,6 @@
   },
   {
    "_slug": "first-fridays-34bb13",
-   "alsoOn": [
-    "https://allevents.in/columbia/first-fridays-w-ultraviolets/200031410333614"
-   ],
    "categories": [
     "food"
    ],
@@ -303,7 +295,7 @@
    "description": "Tiny Flea is a small night market at Ladybird for vintage lovers, collectors, artists, makers, and anyone drawn to unusual finds. Browse treasures, discover local makers, enjoy a drink, and shop at Ladybird. Vendors can offer garage sale finds, vintage and antique items, handmade goods, records, bo…",
    "end": "2027-01-01T21:00:00-06:00",
    "id": "34bb13a647fecaeb",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy83OGI5OWEzNGMyZmIxNTc2MDNiNWQxYTU3OTA0NWUzNWI2OGI3OWUwYWRhNDU4MzdhZmRiZWFlNjI3OGYxNjRhLXJpbWctdzgwMy1oOTE0LWRjMDgwODA4LWdtaXI_dj0xNzk4NjgwMTk0.avif",
+   "imageUrl": "https://comoevent.com/img/gen/6588c8cd90b1d4.webp",
    "source": "baselocal",
    "start": "2027-01-01T18:00:00-06:00",
    "title": "First Fridays",
@@ -371,20 +363,6 @@
    "venue": "Shanthi Mandir"
   },
   {
-   "_slug": "mmtd-contra-dance-at-the-first-christian-church-of-columbia-d812f4",
-   "categories": [
-    "arts",
-    "religious"
-   ],
-   "category": "arts",
-   "id": "d812f4eaaa5de2b0",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9mNmZhMzU2YTY0N2U2YTY1MGVhN2ZhMDI5MGQyZjA2MDE2YjYwYjUzMDFhNmM3NWRkZjVmNTVhY2JiMzU1YTkxLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgxOC1nbWlyP3Y9MTc5ODY5MjgwOA.avif",
-   "source": "allevents",
-   "start": "2027-01-01T19:00:00-06:00",
-   "title": "MMTD Contra Dance at the First Christian Church of Columbia",
-   "venue": "First Christian Church-Disciples of Christ, Columbia, Missouri"
-  },
-  {
    "_slug": "the-debut-be0ed2",
    "categories": [
     "arts"
@@ -402,8 +380,8 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-e2873c",
    "alsoOn": [
-    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy",
-    "https://thearcadedistrict.org/"
+    "https://thearcadedistrict.org/",
+    "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy"
    ],
    "categories": [
     "arts"
@@ -1303,6 +1281,7 @@
   {
    "_slug": "the-sunday-letter-project-21fcd7",
    "alsoOn": [
+    "https://allevents.in/columbia/the-sunday-letter-project/200031340283731",
     "https://baselocal.com/mo/columbia/events/#the-sunday-letter-project"
    ],
    "categories": [
