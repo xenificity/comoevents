@@ -103,6 +103,20 @@
    "venue": "Sager Reeves Gallery"
   },
   {
+   "_slug": "a-fresh-shuffle-new-years-day-open-play-5967e9",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Start the new year around the mahjong table with an afternoon of open play hosted by Mid MO Mahjong. Enjoy light snacks, catch up with mahjong friends, or meet new players. Come with a friend or on your own.",
+   "end": "2027-01-01T16:00:00-06:00",
+   "id": "5967e9330da3ce41",
+   "source": "baselocal",
+   "start": "2027-01-01T13:00:00-06:00",
+   "title": "A Fresh Shuffle New Year’s Day Open Play",
+   "venue": "Serendipity Polish Pottery & Gallery"
+  },
+  {
    "_slug": "mint-jelly-128397",
    "categories": [
     "music"
@@ -170,7 +184,6 @@
    "category": "music",
    "end": "2027-01-01T20:00:00-06:00",
    "id": "63592f5103e35541",
-   "imageUrl": "https://comoevent.com/img/gen/b6bc4dc740afea.webp",
    "source": "divebar",
    "start": "2027-01-01T17:00:00-06:00",
    "title": "Staci Linthacum",
@@ -185,7 +198,6 @@
    "description": "Spend an evening crafting at your own pace. Bring a project you’re already working on, choose from craft kits for purchase, or make a project with the complimentary supplies. Try something new and meet others in a relaxed, self-directed setting. The $5 admission can be applied toward a craft kit pu…",
    "end": "2027-01-01T21:00:00-06:00",
    "id": "6c6677b4a04e6a8f",
-   "imageUrl": "https://comoevent.com/img/gen/438ca2a8104964.webp",
    "source": "baselocal",
    "start": "2027-01-01T17:30:00-06:00",
    "title": "Craft Night",
@@ -295,11 +307,24 @@
    "description": "Tiny Flea is a small night market at Ladybird for vintage lovers, collectors, artists, makers, and anyone drawn to unusual finds. Browse treasures, discover local makers, enjoy a drink, and shop at Ladybird. Vendors can offer garage sale finds, vintage and antique items, handmade goods, records, bo…",
    "end": "2027-01-01T21:00:00-06:00",
    "id": "34bb13a647fecaeb",
-   "imageUrl": "https://comoevent.com/img/gen/6588c8cd90b1d4.webp",
    "source": "baselocal",
    "start": "2027-01-01T18:00:00-06:00",
    "title": "First Fridays",
    "venue": "Ladybird Trading Co."
+  },
+  {
+   "_slug": "friday-night-commander-fa8b63",
+   "categories": [
+    "community"
+   ],
+   "category": "community",
+   "description": "Enjoy casual Magic play with players of all skill levels, with pods suited to a range of experience. The gathering features weekly door prizes, Pick 2 Draft pick-ups, and rotating Commander variants throughout the month.",
+   "end": "2027-01-01T21:00:00-06:00",
+   "id": "fa8b636070f39d06",
+   "source": "baselocal",
+   "start": "2027-01-01T18:00:00-06:00",
+   "title": "Friday Night Commander",
+   "venue": "Hexagon Alley"
   },
   {
    "_slug": "friday-night-commander-at-hexagon-alley-383329",
@@ -347,6 +372,26 @@
    "venue": "Hexagon Alley"
   },
   {
+   "_slug": "nvad-first-friday-e39a71",
+   "alsoOn": [
+    "https://baselocal.com/mo/columbia/events/#first-friday-2",
+    "https://baselocal.com/mo/columbia/events/#first-friday"
+   ],
+   "categories": [
+    "arts",
+    "food"
+   ],
+   "category": "arts",
+   "description": "The artistic community celebrates August and a shared love of art at participating venues that vary from month to month. Venues named include Coming Home Curations, 573 Fretboard Coffee, Hedda, John Fennell, Julie Youmans, Lisa Bartlett, Orr Street Studios, Rose Music Hall, Sager Reeves Gallery, Se…",
+   "end": "2027-01-01T21:00:00-06:00",
+   "id": "e39a718952759b85",
+   "price": "Free",
+   "source": "baselocal",
+   "start": "2027-01-01T18:00:00-06:00",
+   "title": "NVAD First Friday",
+   "venue": "North Village Arts District"
+  },
+  {
    "_slug": "lakshmi-sahasranama-and-kumkuma-archana-b966e8",
    "categories": [
     "religious",
@@ -380,7 +425,6 @@
   {
    "_slug": "live-stand-up-comedy-at-the-tokyo-club-nathan-timmell-e2873c",
    "alsoOn": [
-    "https://thearcadedistrict.org/",
     "https://baselocal.com/mo/columbia/events/#live-stand-up-comedy"
    ],
    "categories": [
@@ -420,7 +464,6 @@
    "category": "music",
    "end": "2027-01-01T23:00:00-06:00",
    "id": "9578dd56e9fed69e",
-   "imageUrl": "https://comoevent.com/img/gen/479d2e51f0ff04.webp",
    "source": "divebar",
    "start": "2027-01-01T20:00:00-06:00",
    "title": "Salad Grease",
@@ -1136,8 +1179,8 @@
   {
    "_slug": "hexagon-alley-lorcana-weekly-play-94d6a0",
    "alsoOn": [
-    "https://hexagonalley.com/events/",
-    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play"
+    "https://baselocal.com/mo/columbia/events/#hexagon-alley-lorcana-weekly-play",
+    "https://hexagonalley.com/events/"
    ],
    "categories": [
     "community"
@@ -1151,18 +1194,6 @@
    "start": "2027-01-03T13:00:00-06:00",
    "title": "Hexagon Alley Lorcana Weekly Play",
    "venue": "Hexagon Alley"
-  },
-  {
-   "_slug": "jan-2027-vgc-go-league-challenge-tournaments-561ed6",
-   "categories": [
-    "community"
-   ],
-   "category": "community",
-   "id": "561ed6d7f923e1e2",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zM2JlYThmMGUxZTFjMjQzNGI0ZTJiNWY2NWEyZTU5NmNiYzk4NGQ0OWU4MmNkMjAwMTY3ZjIxYTkxZmEwNDcxLXJpbWctdzcyMC1oMzQ3LWRjZTgxODI4LWdtaXI_dj0xNzk4NTMyNzYw.avif",
-   "source": "allevents",
-   "start": "2027-01-03T13:00:00-06:00",
-   "title": "Jan 2027 VGC & GO League Challenge Tournaments"
   },
   {
    "_slug": "the-debut-812e73",
@@ -1419,7 +1450,7 @@
    "category": "community",
    "description": "Browse an auction featuring camping, hunting, reloading, fishing, and outdoor sporting goods.",
    "id": "dfa418013a660dcd",
-   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zMTM2YWYwYTJkMGI0MDRmMzcyZjAwNTFmNGIzYWJjNzJhOTc0MGJkZGI2MGMzNDgyZjNmYTAwYmIxZmNlNWE1LXJpbWctdzk2MC1oODU3LWRjZjhmOGY4LWdtaXI_dj0xNzk4MTY3OTEw.avif",
+   "imageUrl": "https://cdn-ip.allevents.in/s/rs:fill:1200:600/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8zMTM2YWYwYTJkMGI0MDRmMzcyZjAwNTFmNGIzYWJjNzJhOTc0MGJkZGI2MGMzNDgyZjNmYTAwYmIxZmNlNWE1LXJpbWctdzEyMDAtaDEwNzEtZGNmOGY4ZjgtZ21pcj92PTE3OTg4NTg1NDQ.avif",
    "source": "baselocal",
    "start": "2027-01-03T19:00:00-06:00",
    "title": "January Outdoor Sporting Goods Auction",
@@ -1473,7 +1504,7 @@
   }
  ],
  "friday": "2027-01-01",
- "modified": "2027-01-01",
+ "modified": "2027-01-02",
  "picks": [
   "15c6b1da813d987a",
   "4733886aeb35164b",

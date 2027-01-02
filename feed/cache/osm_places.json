@@ -1,5 +1,5 @@
 {
- "at": 1798249863.396621,
+ "at": 1798874160.1351519,
  "elements": [
   {
    "id": 1486437904,
@@ -2605,7 +2605,7 @@
     "addr:postcode": "65201",
     "addr:state": "MO",
     "addr:street": "East Broadway",
-    "addr:unit": "2",
+    "addr:unit": "102",
     "amenity": "restaurant",
     "email": "Sava.eats@gmail.com",
     "name": "Sava",
@@ -2703,14 +2703,12 @@
     "addr:postcode": "65202",
     "addr:state": "MO",
     "addr:street": "Clark Lane",
-    "amenity": "restaurant",
-    "brand": "Pizza Hut",
+    "amenity": "cafe",
     "brand:wikidata": "Q191615",
-    "cuisine": "pizza",
+    "check_date": "2026-12-30",
+    "cuisine": "coffee_shop",
     "demolished:building": "yes",
-    "name": "Pizza Hut",
-    "phone": "+1 573-886-6675",
-    "website": "https://locations.pizzahut.com/mo/columbia/3307-clark-ln"
+    "name": "Seven Brew"
    },
    "type": "way"
   },
